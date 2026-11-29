@@ -104,3 +104,11 @@ $env:OPENBLAS_NUM_THREADS = '1'
 ```
 
 正式请求保持为 0。新增实测总额最多 56 个逻辑节点和 672 局逻辑战斗，冒烟计入总预算。已评价 Layout 的重复出现保留原路径并复用同条件证书。在 Viewer 的「学习实验」选择 **6.8.1 V1 诊断** 或 **6.8.2 真实两步树**。 [V1 诊断报告](../reports/combat_v3/PHASE68_V1_DIAGNOSIS.md) · [两步编辑树报告](../reports/combat_v3/PHASE68_MULTI_STEP_VALUE.md)
+
+## 6.8.2b 战斗可评性审计
+
+沿用上节的本地 Python 环境。审计只读 6.8.2 证书与原对局，向单独的学习目录写入轻量分析表。重新执行会核对输出与已发布表一致。Viewer 的「学习实验 → 6.8.2b 战斗可评性审计」可读取这些表，父子地图使用本地原 Layout 包。 [审计报告](../reports/combat_v3/PHASE68_COMBAT_FEASIBILITY_AUDIT.md)
+
+```powershell
+& $pcgPython -X utf8 -B -m learning_pcg.pcgrl.v2.combat_audit
+```

@@ -4,6 +4,7 @@
 *
 
 !/.gitignore
+!/.gitattributes
 !/README.md
 !/实验索引.csv
 !/迁移记录.json
@@ -56,3 +57,24 @@
 # logs： Viewer / 协调器日志体量很小，全部纳入
 !/logs/
 !/logs/**
+
+# Phase 6.8: exact allowlist of the published audit derivatives.
+!/learning/
+!/learning/phase68_diagnosis_v1/
+!/learning/phase68_diagnosis_v1/manifest.json
+!/learning/phase68_diagnosis_v1/reward_correlation.json
+!/learning/phase68_diagnosis_v1/state_coverage.json
+!/learning/phase68_diagnosis_v1/action_coverage.json
+!/learning/phase68_diagnosis_v1/termination_analysis.json
+!/learning/phase68_diagnosis_v1/diagnostic_comparisons.csv
+!/learning/phase68_diagnosis_v1/reward_diagnostic.svg
+!/learning/phase68_diagnosis_v1/reward_diagnostic.png
+!/learning/phase68_edit_tree_v1/
+!/learning/phase68_edit_tree_v1/evaluation_manifest.json
+!/learning/phase68_edit_tree_v1/sequence_metrics.csv
+!/learning/phase68_combat_feasibility_audit_v1/
+!/learning/phase68_combat_feasibility_audit_v1/audit_summary.json
+!/learning/phase68_combat_feasibility_audit_v1/node_evidence_audit.csv
+!/learning/phase68_combat_feasibility_audit_v1/battle_failure_analysis.csv
+!/learning/phase68_combat_feasibility_audit_v1/parent_child_analysis.csv
+!/learning/phase68_combat_feasibility_audit_v1/reward_candidates.json
