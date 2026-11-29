@@ -1,0 +1,15 @@
+{
+  "schema": "phase68-edit-tree/1",
+  "run_id": "phase68_edit_tree_v1",
+  "seed": 68026,
+  "roots": 8,
+  "smoke_roots": 2,
+  "geometry_pool": 12,
+  "max_root_draws": 48,
+  "depth": 2,
+  "branching": 2,
+  "max_geometry_attempts_per_node": 10,
+  "expected_v1_registration_sha256": "3f0a9af67527a390f8b9d6c52c81aa69ecca6370f4a76573985e320ece5fc826",
+  "gate": {"improved_roots": 3, "mean_extra_hv": 0.001, "meaningful_nongreedy_hv": 0.001,
+           "max_completeness_drop": 0.0}
+}

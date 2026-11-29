@@ -13,7 +13,8 @@ from full_pcg.viewer.figures import SCORE_COLORS, draw_layout, styled
 LEARNING = ROOT.parent / '04_PCG实验输出' / 'learning'
 PAGES = {'接入结果': 'phase6_comparison_v1', '6.2 评分预测': 'phase6_surrogate_offline_v1',
          '6.3 单步编辑': 'phase6_paired_edits_measured_v1', '6.4 算子选择': 'phase6_contextual_bandit_v1',
-         '6.5 多步编辑': 'phase6_pcgrl_two_step_v1'}
+         '6.5 多步编辑': 'phase6_pcgrl_two_step_v1', '6.8.1 V1 诊断': 'phase68_diagnosis_v1',
+         '6.8.2 真实两步树': 'phase68_edit_tree_v1'}
 METHOD_NAMES = {'random': '随机', 'action_mean': '历史动作均值', 'bandit': 'Bandit',
                 'random_two_step': '随机多步', 'greedy_two_step': '贪心多步',
                 'historical_single_step': '历史均值单步', 'pcgrl': 'PCGRL'}
@@ -156,6 +157,10 @@ def render_learning(root=LEARNING):
             prediction(archive, edits=page.startswith('6.3'))
         elif page.startswith('6.4'):
             bandit(archive)
+        elif page.startswith('6.8'):
+            from full_pcg.viewer.phase68 import diagnostic, edit_tree
+
+            (diagnostic if page.startswith('6.8.1') else edit_tree)(archive)
         else:
             pcgrl(archive)
     except FileNotFoundError:

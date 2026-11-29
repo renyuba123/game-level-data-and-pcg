@@ -86,3 +86,21 @@ $env:PYTHONPATH = "$phase6Deps;$phase6Rl"
 ## 6.7 查看学习实验
 
 双击工程中的 `Open Viewer.cmd`，在侧栏「工作区」切换到「学习实验」。可查看实测／预测对照、四轮算子决策和概率、两步编辑的几何训练曲线、逐步地图与终点真实评分，以及 6.6 接入判定。
+
+## 6.8 V1 诊断与真实两步编辑树
+
+从 `03_PCG工程` 使用已有 PCG Python。`diagnosis` 只读历史证书并重放几何。`smoke` 锁定八个亲代与全树，实测前两个亲代。`run` 只在冒烟通过后继续，复用冒烟证书。`verify` 复算已有树并校验证书，缺少真实文件时直接停止。
+
+```powershell
+$pcgPython = 'D:/GODOT Prams/boss-level-pcg/evolution/.venv/Scripts/python.exe'
+$toolRoot = Join-Path (Split-Path (Get-Location).Path -Parent) '.tools'
+$env:PYTHONPATH = (Join-Path $toolRoot 'phase6-ml') + ';' + (Join-Path $toolRoot 'phase6-rl')
+$env:OPENBLAS_NUM_THREADS = '1'
+& $pcgPython -X utf8 -B -m learning_pcg.pcgrl.v2.diagnosis
+& $pcgPython -X utf8 -B -m unittest learning_pcg.test_phase68_diagnosis learning_pcg.test_phase68_tree
+& $pcgPython -X utf8 -B -m learning_pcg.pcgrl.v2.edit_tree smoke --workers 8
+& $pcgPython -X utf8 -B -m learning_pcg.pcgrl.v2.edit_tree run --workers 8
+& $pcgPython -X utf8 -B -m learning_pcg.pcgrl.v2.edit_tree verify --workers 2
+```
+
+正式请求保持为 0。新增实测总额最多 56 个逻辑节点和 672 局逻辑战斗，冒烟计入总预算。已评价 Layout 的重复出现保留原路径并复用同条件证书。在 Viewer 的「学习实验」选择 **6.8.1 V1 诊断** 或 **6.8.2 真实两步树**。 [V1 诊断报告](../reports/combat_v3/PHASE68_V1_DIAGNOSIS.md) · [两步编辑树报告](../reports/combat_v3/PHASE68_MULTI_STEP_VALUE.md)

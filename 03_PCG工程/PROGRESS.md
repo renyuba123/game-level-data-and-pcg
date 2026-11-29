@@ -1,6 +1,8 @@
 # 鼠王关 PCG 开发进度
 
-**Phase 6.8.1 V1 诊断完成，进入 6.8.2 两步树。** V1 同亲代的 8 个终点对中，4 个几何代理排序与实测 HV 相反。离散编码得到 31 个状态，其中 11 个对应多个 Layout。16 个合法但未选中的第二步只有 6 个有真实增量，1 个证实提高 HV。诊断新增正式或工程评价为 0。下一步按冻结配置执行两亲代冒烟，计入 8 亲代、56 节点及 672 局上限。 [实施计划](PLANS.md#9-phase-68-pcgrl-v2-优化与准入验证) · [诊断报告](reports/combat_v3/PHASE68_V1_DIAGNOSIS.md)
+**Phase 6.8.2 真实两步树完成，初筛未通过。** 冒烟的 14 个节点计入 56 个唯一实测布局。共 672 局 Godot、560 次 DepthmapX，35/56 有完整四轴证据。8 个亲代中有 3 个可比，1 个两步优于单步，全样本平均额外边际 HV 为 −0.000318。执行决策 C，保留 B0，下一步先诊断缺失的战斗和路线证据，6.8.3 暂停。续接、两工作进程证书核查、独立 HV 复算、27 项学习回归、9 项 Viewer 回归及真实归档切换通过。正式请求 0。 [多步实测报告](reports/combat_v3/PHASE68_MULTI_STEP_VALUE.md)
+
+**Phase 6.8.1 V1 诊断完成。** V1 同亲代的 8 个终点对中，4 个几何代理排序与实测 HV 相反。离散编码得到 31 个状态，其中 11 个对应多个 Layout。16 个合法但未选中的第二步只有 6 个有真实增量，1 个证实提高 HV。诊断新增正式和工程评价均为 0。提交 `090e053`。 [实施计划](PLANS.md#9-phase-68-pcgrl-v2-优化与准入验证) · [诊断报告](reports/combat_v3/PHASE68_V1_DIAGNOSIS.md)
 
 **Viewer 启动入口。** `Open Viewer.cmd` 和 `tools/open_viewer.ps1` 优先使用课程目录中 Git 忽略的 `.tools/viewer/`。沿用已验证的 Streamlit、Plotly 和 NetworkX 版本，Viewer 地址为 `127.0.0.1:8503`。 [启动命令](full_pcg/viewer/README.md#启动)
 
