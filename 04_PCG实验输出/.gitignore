@@ -78,3 +78,6 @@
 !/learning/phase68_combat_feasibility_audit_v1/battle_failure_analysis.csv
 !/learning/phase68_combat_feasibility_audit_v1/parent_child_analysis.csv
 !/learning/phase68_combat_feasibility_audit_v1/reward_candidates.json
+!/learning/phase68_fixed_input_diagnosis_v1/
+!/learning/phase68_fixed_input_diagnosis_v1/fixed_input_plan.json
+!/learning/phase68_fixed_input_diagnosis_v1/pair_evidence.json
