@@ -1,0 +1,21 @@
+{
+  "official_requests": 0,
+  "logical_nodes": 56,
+  "logical_battles_requested": 672,
+  "unique_evaluated_layouts": 56,
+  "measured_battles": 672,
+  "depthmap_cli": 560,
+  "precheck_status_counts": {
+    "accepted": 48,
+    "invalid": 18,
+    "duplicate_or_ancestor": 4
+  },
+  "unused_child_slots": 0,
+  "evidence_counts": {
+    "UNCERTAIN": 21,
+    "COMPLETE_DRAFT": 35
+  },
+  "passed": false,
+  "plan_sha256": "0c3518816f74f29b7af2b710a1e941538dc97bd82edb3885e7e29b90d0d26b2b",
+  "formal_admission_changed": false
+}

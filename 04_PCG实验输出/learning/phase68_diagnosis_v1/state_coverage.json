@@ -1,0 +1,43 @@
+{
+  "unique_states": 31,
+  "aliased_states": 11,
+  "unique_state_layout_pairs": 47,
+  "pairs_in_aliased_states": 27,
+  "train_states": 18,
+  "test_states": 19,
+  "test_states_seen": 6,
+  "q_visits_distribution": {
+    "8": 2,
+    "3": 1,
+    "5": 4,
+    "7": 3,
+    "2": 9,
+    "10": 2,
+    "1": 9,
+    "13": 1,
+    "12": 1,
+    "9": 2,
+    "11": 1,
+    "16": 1,
+    "25": 2,
+    "14": 1,
+    "15": 1
+  },
+  "test_fallback_edits": 4,
+  "same_state_action_measured_spread": [
+    {
+      "state": [
+        2,
+        2,
+        2,
+        1,
+        4,
+        6
+      ],
+      "arm": "partition",
+      "n": 3,
+      "min_hv": 0.0,
+      "max_hv": 0.0449930851460804
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 """Read only Phase 6 evidence in the existing evolution Viewer."""
 
 import csv
+from importlib import invalidate_caches
 from statistics import mean
 
 import plotly.graph_objects as go
@@ -14,7 +15,8 @@ LEARNING = ROOT.parent / '04_PCG实验输出' / 'learning'
 PAGES = {'接入结果': 'phase6_comparison_v1', '6.2 评分预测': 'phase6_surrogate_offline_v1',
          '6.3 单步编辑': 'phase6_paired_edits_measured_v1', '6.4 算子选择': 'phase6_contextual_bandit_v1',
          '6.5 多步编辑': 'phase6_pcgrl_two_step_v1', '6.8.1 V1 诊断': 'phase68_diagnosis_v1',
-         '6.8.2 真实两步树': 'phase68_edit_tree_v1'}
+         '6.8.2 真实两步树': 'phase68_edit_tree_v1',
+         '6.8.2b 战斗可评性审计': 'phase68_combat_feasibility_audit_v1'}
 METHOD_NAMES = {'random': '随机', 'action_mean': '历史动作均值', 'bandit': 'Bandit',
                 'random_two_step': '随机多步', 'greedy_two_step': '贪心多步',
                 'historical_single_step': '历史均值单步', 'pcgrl': 'PCGRL'}
@@ -158,9 +160,16 @@ def render_learning(root=LEARNING):
         elif page.startswith('6.4'):
             bandit(archive)
         elif page.startswith('6.8'):
-            from full_pcg.viewer.phase68 import diagnostic, edit_tree
+            # The service can reload this file while keeping its old package finder.
+            invalidate_caches()
+            if page.startswith('6.8.2b'):
+                from full_pcg.viewer.combat_audit import render
 
-            (diagnostic if page.startswith('6.8.1') else edit_tree)(archive)
+                render(archive)
+            else:
+                from full_pcg.viewer.phase68 import diagnostic, edit_tree
+
+                (diagnostic if page.startswith('6.8.1') else edit_tree)(archive)
         else:
             pcgrl(archive)
     except FileNotFoundError:

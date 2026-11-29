@@ -1,0 +1,861 @@
+{
+  "audit": [
+    {
+      "source": "phase6_pcgrl_two_step_v1",
+      "status": "same_evaluator_and_conditions",
+      "records": 18
+    },
+    {
+      "source": "phase6_contextual_bandit_v1",
+      "status": "same_evaluator_and_conditions",
+      "records": 33
+    },
+    {
+      "source": "phase6_paired_edits_measured_v1",
+      "status": "same_evaluator_and_conditions",
+      "records": 96
+    },
+    {
+      "source": "shell_targeted_g4_b0_v1",
+      "status": "context_only",
+      "protocol_differences": [],
+      "reason": "genetic samples lack the V1 stopped-state offer mask"
+    },
+    {
+      "source": "shell_targeted_g4_b0_v1r",
+      "status": "context_only",
+      "protocol_differences": [],
+      "reason": "genetic samples lack the V1 stopped-state offer mask"
+    },
+    {
+      "source": "shell_targeted_g4_b1_v1",
+      "status": "context_only",
+      "protocol_differences": [],
+      "reason": "genetic samples lack the V1 stopped-state offer mask"
+    },
+    {
+      "source": "shell_targeted_g4_c_v1",
+      "status": "context_only",
+      "protocol_differences": [],
+      "reason": "genetic samples lack the V1 stopped-state offer mask"
+    },
+    {
+      "source": "shell_topology_explore_g4_v1",
+      "status": "context_only",
+      "protocol_differences": [],
+      "reason": "genetic samples lack the V1 stopped-state offer mask"
+    }
+  ],
+  "v1_terminals": {
+    "delta_hv": {
+      "n": 17,
+      "pearson": 0.3935582450851717,
+      "spearman": 0.392330267097454,
+      "proxy_up": 7,
+      "proxy_up_real_down": 0,
+      "proxy_up_no_real_gain": 0
+    },
+    "delta_S": {
+      "n": 18,
+      "pearson": 0.09162213675418382,
+      "spearman": 0.4246702312625544,
+      "proxy_up": 8,
+      "proxy_up_real_down": 0,
+      "proxy_up_no_real_gain": 0
+    },
+    "delta_F": {
+      "n": 18,
+      "pearson": 0.10483448689545093,
+      "spearman": 0.24586171283621572,
+      "proxy_up": 8,
+      "proxy_up_real_down": 3,
+      "proxy_up_no_real_gain": 3
+    },
+    "delta_P": {
+      "n": 18,
+      "pearson": 0.08644921975543637,
+      "spearman": 0.12665603388532326,
+      "proxy_up": 8,
+      "proxy_up_real_down": 4,
+      "proxy_up_no_real_gain": 4
+    },
+    "delta_D": {
+      "n": 17,
+      "pearson": 0.1349653350266032,
+      "spearman": 0.08259378889285622,
+      "proxy_up": 7,
+      "proxy_up_real_down": 4,
+      "proxy_up_no_real_gain": 4
+    }
+  },
+  "v1_steps": {
+    "delta_hv": {
+      "n": 16,
+      "pearson": 0.7586836616873267,
+      "spearman": 0.5223749311401661,
+      "proxy_up": 5,
+      "proxy_up_real_down": 0,
+      "proxy_up_no_real_gain": 0
+    },
+    "delta_S": {
+      "n": 18,
+      "pearson": -0.01003202330412763,
+      "spearman": 0.38788807449273766,
+      "proxy_up": 6,
+      "proxy_up_real_down": 0,
+      "proxy_up_no_real_gain": 0
+    },
+    "delta_F": {
+      "n": 18,
+      "pearson": 0.016706697804084236,
+      "spearman": 0.06266715409631973,
+      "proxy_up": 6,
+      "proxy_up_real_down": 2,
+      "proxy_up_no_real_gain": 2
+    },
+    "delta_P": {
+      "n": 18,
+      "pearson": 0.0934431187413145,
+      "spearman": 0.06050621774817077,
+      "proxy_up": 6,
+      "proxy_up_real_down": 3,
+      "proxy_up_no_real_gain": 3
+    },
+    "delta_D": {
+      "n": 16,
+      "pearson": 0.2672162962091729,
+      "spearman": 0.21970379455334563,
+      "proxy_up": 5,
+      "proxy_up_real_down": 2,
+      "proxy_up_no_real_gain": 2
+    }
+  },
+  "v1_terminals_net_reward": {
+    "delta_hv": {
+      "n": 17,
+      "pearson": 0.39855955917999875,
+      "spearman": 0.4007691585637128,
+      "proxy_up": 7,
+      "proxy_up_real_down": 0,
+      "proxy_up_no_real_gain": 0
+    },
+    "delta_S": {
+      "n": 18,
+      "pearson": 0.09051285927620947,
+      "spearman": 0.44238439547040415,
+      "proxy_up": 8,
+      "proxy_up_real_down": 0,
+      "proxy_up_no_real_gain": 0
+    },
+    "delta_F": {
+      "n": 18,
+      "pearson": 0.10617523448896288,
+      "spearman": 0.2764902471690026,
+      "proxy_up": 8,
+      "proxy_up_real_down": 3,
+      "proxy_up_no_real_gain": 3
+    },
+    "delta_P": {
+      "n": 18,
+      "pearson": 0.0862282520059696,
+      "spearman": 0.13146328733318616,
+      "proxy_up": 8,
+      "proxy_up_real_down": 4,
+      "proxy_up_no_real_gain": 4
+    },
+    "delta_D": {
+      "n": 17,
+      "pearson": 0.1396541761246577,
+      "spearman": 0.11049976717091643,
+      "proxy_up": 7,
+      "proxy_up_real_down": 4,
+      "proxy_up_no_real_gain": 4
+    }
+  },
+  "v1_steps_net_reward": {
+    "delta_hv": {
+      "n": 16,
+      "pearson": 0.7586836616873267,
+      "spearman": 0.5223749311401661,
+      "proxy_up": 5,
+      "proxy_up_real_down": 0,
+      "proxy_up_no_real_gain": 0
+    },
+    "delta_S": {
+      "n": 18,
+      "pearson": -0.010032023304127622,
+      "spearman": 0.38788807449273766,
+      "proxy_up": 6,
+      "proxy_up_real_down": 0,
+      "proxy_up_no_real_gain": 0
+    },
+    "delta_F": {
+      "n": 18,
+      "pearson": 0.01670669780408423,
+      "spearman": 0.06266715409631973,
+      "proxy_up": 6,
+      "proxy_up_real_down": 2,
+      "proxy_up_no_real_gain": 2
+    },
+    "delta_P": {
+      "n": 18,
+      "pearson": 0.09344311874131449,
+      "spearman": 0.06050621774817077,
+      "proxy_up": 6,
+      "proxy_up_real_down": 3,
+      "proxy_up_no_real_gain": 3
+    },
+    "delta_D": {
+      "n": 16,
+      "pearson": 0.26721629620917287,
+      "spearman": 0.21970379455334563,
+      "proxy_up": 5,
+      "proxy_up_real_down": 2,
+      "proxy_up_no_real_gain": 2
+    }
+  },
+  "same_root_comparable_pairs": 8,
+  "higher_proxy_lower_measured_pairs": 4,
+  "counterexamples": [
+    {
+      "seed": 1364618555,
+      "lower_proxy": {
+        "source": "phase6_pcgrl_two_step_v1",
+        "seed": 1364618555,
+        "action": "merge",
+        "before": "71d3b82b227360c5cfb972adbe32abf15274384e1fd2b0c536c99bec7e0edb27",
+        "after": "22cba5b8b3ee2943cdf2563d64764e930a2a1ba1fa75725fc148604de9dab0f5",
+        "before_status": "COMPLETE_DRAFT",
+        "after_status": "COMPLETE_DRAFT",
+        "delta_proxy": -0.029017857142857206,
+        "net_proxy": -0.03201785714285721,
+        "delta_hv": 0.01433986429326689,
+        "delta_S": -0.30960661950962276,
+        "delta_F": 9.719918006376318,
+        "delta_P": 4.520445053727514,
+        "delta_D": -5.511911914487392
+      },
+      "higher_proxy": {
+        "source": "phase6_pcgrl_two_step_v1",
+        "seed": 1364618555,
+        "action": "shift_opening",
+        "before": "71d3b82b227360c5cfb972adbe32abf15274384e1fd2b0c536c99bec7e0edb27",
+        "after": "0c2bed21241417c31c8b86c12183c4fe421512e734ca24b592e4c0dd0973caf0",
+        "before_status": "COMPLETE_DRAFT",
+        "after_status": "COMPLETE_DRAFT",
+        "delta_proxy": 0.0,
+        "net_proxy": -0.003,
+        "delta_hv": 1.3877787807814457e-17,
+        "delta_S": -0.10600941382273277,
+        "delta_F": -47.442974720752495,
+        "delta_P": -42.75766831641213,
+        "delta_D": -19.640880910199446
+      },
+      "hv_difference": -0.014339864293266877
+    },
+    {
+      "seed": 843385163,
+      "lower_proxy": {
+        "source": "phase6_pcgrl_two_step_v1",
+        "seed": 843385163,
+        "action": "merge",
+        "before": "575e97ef6939218e39468c9acd435f8743347299e6700b7c78c048b0484e8c3b",
+        "after": "c2282fc2a3b9b7ce3b507adcbb13a2d36a999ea7c0684e9bfcc178a438bace6c",
+        "before_status": "COMPLETE_DRAFT",
+        "after_status": "COMPLETE_DRAFT",
+        "delta_proxy": 0.026785714285714413,
+        "net_proxy": 0.023785714285714413,
+        "delta_hv": 0.011999169569040576,
+        "delta_S": 0.12442023254635615,
+        "delta_F": 3.1566228631338333,
+        "delta_P": -10.676962953221846,
+        "delta_D": 5.06270856885865
+      },
+      "higher_proxy": {
+        "source": "phase6_pcgrl_two_step_v1",
+        "seed": 843385163,
+        "action": "move_partition + shift_opening",
+        "before": "575e97ef6939218e39468c9acd435f8743347299e6700b7c78c048b0484e8c3b",
+        "after": "a7f633c3e9c320717be43652e4c23cd8c2c8245fee34b7531908d7c4b8a77fb0",
+        "before_status": "COMPLETE_DRAFT",
+        "after_status": "COMPLETE_DRAFT",
+        "delta_proxy": 0.09375,
+        "net_proxy": 0.08775,
+        "delta_hv": 0.00013374725137343946,
+        "delta_S": 1.1350441925148402,
+        "delta_F": -16.039591254099925,
+        "delta_P": -26.475976229044512,
+        "delta_D": -3.3639881120324215
+      },
+      "hv_difference": -0.011865422317667136
+    },
+    {
+      "seed": 1526414479,
+      "lower_proxy": {
+        "source": "phase6_pcgrl_two_step_v1",
+        "seed": 1526414479,
+        "action": "move_partition",
+        "before": "e7405be25d7dfb2067b7ae9f00d011a91aa49ddad84648ae407ef2695cddd97a",
+        "after": "670a14227145a28b677741c1181f0bc17806ca19eb9ed1ee1ba65a886f6438aa",
+        "before_status": "COMPLETE_DRAFT",
+        "after_status": "COMPLETE_DRAFT",
+        "delta_proxy": -0.06944444444444442,
+        "net_proxy": -0.07244444444444442,
+        "delta_hv": 0.0002516643582886613,
+        "delta_S": 2.1673184556636187,
+        "delta_F": -10.151952206422663,
+        "delta_P": -22.39246402004688,
+        "delta_D": -1.9971197181680722
+      },
+      "higher_proxy": {
+        "source": "phase6_pcgrl_two_step_v1",
+        "seed": 1526414479,
+        "action": "shift_opening + move_partition",
+        "before": "e7405be25d7dfb2067b7ae9f00d011a91aa49ddad84648ae407ef2695cddd97a",
+        "after": "1f43a157fad101b2d7baab28bc0d61928ee0c22e4fd40da3b6761ef2381fff21",
+        "before_status": "COMPLETE_DRAFT",
+        "after_status": "COMPLETE_DRAFT",
+        "delta_proxy": 0.0,
+        "net_proxy": -0.006,
+        "delta_hv": 0.0,
+        "delta_S": -0.10749141402395423,
+        "delta_F": -17.349958817117393,
+        "delta_P": -5.685053176410527,
+        "delta_D": -13.793589811686818
+      },
+      "hv_difference": -0.0002516643582886613
+    },
+    {
+      "seed": 1526414479,
+      "lower_proxy": {
+        "source": "phase6_pcgrl_two_step_v1",
+        "seed": 1526414479,
+        "action": "move_partition",
+        "before": "e7405be25d7dfb2067b7ae9f00d011a91aa49ddad84648ae407ef2695cddd97a",
+        "after": "670a14227145a28b677741c1181f0bc17806ca19eb9ed1ee1ba65a886f6438aa",
+        "before_status": "COMPLETE_DRAFT",
+        "after_status": "COMPLETE_DRAFT",
+        "delta_proxy": -0.06944444444444442,
+        "net_proxy": -0.07244444444444442,
+        "delta_hv": 0.0002516643582886613,
+        "delta_S": 2.1673184556636187,
+        "delta_F": -10.151952206422663,
+        "delta_P": -22.39246402004688,
+        "delta_D": -1.9971197181680722
+      },
+      "higher_proxy": {
+        "source": "phase6_pcgrl_two_step_v1",
+        "seed": 1526414479,
+        "action": "shift_opening",
+        "before": "e7405be25d7dfb2067b7ae9f00d011a91aa49ddad84648ae407ef2695cddd97a",
+        "after": "8aaa67feb2dd23c541f63a36c165ef9103e6ceea37d699130a25ce9371308d06",
+        "before_status": "COMPLETE_DRAFT",
+        "after_status": "COMPLETE_DRAFT",
+        "delta_proxy": 0.0,
+        "net_proxy": -0.003,
+        "delta_hv": 0.0,
+        "delta_S": -0.0766960345972052,
+        "delta_F": -0.8611111111111143,
+        "delta_P": -1.0989929438183594,
+        "delta_D": -0.19818450975419388
+      },
+      "hv_difference": -0.0002516643582886613
+    },
+    {
+      "seed": 256000954,
+      "lower_proxy": {
+        "source": "phase6_pcgrl_two_step_v1",
+        "seed": 256000954,
+        "action": "shift_opening",
+        "before": "5cea6c914f3f38450bb0f92f74bb427b1a21c7bb4de452b9395c4b4a9f3e31bc",
+        "after": "f50000d270b7b362e0f9073870063471519f8ef58702ab6ad6abfe3d8f583f38",
+        "before_status": "COMPLETE_DRAFT",
+        "after_status": "COMPLETE_DRAFT",
+        "delta_proxy": 0.0,
+        "net_proxy": -0.003,
+        "delta_hv": 0.04205358325986072,
+        "delta_S": 0.006737649036708149,
+        "delta_F": 6.037180425563207,
+        "delta_P": 5.8787485747212855,
+        "delta_D": 6.306621933577162
+      },
+      "higher_proxy": {
+        "source": "phase6_pcgrl_two_step_v1",
+        "seed": 256000954,
+        "action": "merge",
+        "before": "5cea6c914f3f38450bb0f92f74bb427b1a21c7bb4de452b9395c4b4a9f3e31bc",
+        "after": "b14f4a5fd0ec0f237a6298d6d4fcb9ebc91f262599f47c8dee962a8780bea8a7",
+        "before_status": "COMPLETE_DRAFT",
+        "after_status": "COMPLETE_DRAFT",
+        "delta_proxy": 0.0888888888888889,
+        "net_proxy": 0.0858888888888889,
+        "delta_hv": 0.04620646771612959,
+        "delta_S": 0.3696298958036266,
+        "delta_F": -0.3328169003561925,
+        "delta_P": 9.69381832892607,
+        "delta_D": 8.325367914970695
+      },
+      "hv_difference": 0.0041528844562688655
+    },
+    {
+      "seed": 256000954,
+      "lower_proxy": {
+        "source": "phase6_pcgrl_two_step_v1",
+        "seed": 256000954,
+        "action": "shift_opening + seal_connection",
+        "before": "5cea6c914f3f38450bb0f92f74bb427b1a21c7bb4de452b9395c4b4a9f3e31bc",
+        "after": "c2b3ef4c9cb2af7d00346bb7070fa2ea0a9194a3b62a8517f0d957e6f1fbfa71",
+        "before_status": "COMPLETE_DRAFT",
+        "after_status": "COMPLETE_DRAFT",
+        "delta_proxy": -0.19999999999999996,
+        "net_proxy": -0.20599999999999996,
+        "delta_hv": 0.006198789605281099,
+        "delta_S": 0.8685458771272465,
+        "delta_F": -5.1552477416913405,
+        "delta_P": 6.939573101731085,
+        "delta_D": -5.159198024344047
+      },
+      "higher_proxy": {
+        "source": "phase6_pcgrl_two_step_v1",
+        "seed": 256000954,
+        "action": "shift_opening",
+        "before": "5cea6c914f3f38450bb0f92f74bb427b1a21c7bb4de452b9395c4b4a9f3e31bc",
+        "after": "f50000d270b7b362e0f9073870063471519f8ef58702ab6ad6abfe3d8f583f38",
+        "before_status": "COMPLETE_DRAFT",
+        "after_status": "COMPLETE_DRAFT",
+        "delta_proxy": 0.0,
+        "net_proxy": -0.003,
+        "delta_hv": 0.04205358325986072,
+        "delta_S": 0.006737649036708149,
+        "delta_F": 6.037180425563207,
+        "delta_P": 5.8787485747212855,
+        "delta_D": 6.306621933577162
+      },
+      "hv_difference": 0.03585479365457962
+    }
+  ],
+  "secondary": {
+    "phase6_paired_edits_measured_v1": {
+      "delta_hv": {
+        "n": 36,
+        "pearson": 0.12083119465596054,
+        "spearman": 0.08045428457942636,
+        "proxy_up": 5,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_S": {
+        "n": 38,
+        "pearson": -0.21286438957120468,
+        "spearman": -0.05812648951772851,
+        "proxy_up": 6,
+        "proxy_up_real_down": 2,
+        "proxy_up_no_real_gain": 2
+      },
+      "delta_F": {
+        "n": 38,
+        "pearson": 0.17100196098576065,
+        "spearman": 0.2147077592608245,
+        "proxy_up": 6,
+        "proxy_up_real_down": 1,
+        "proxy_up_no_real_gain": 1
+      },
+      "delta_P": {
+        "n": 38,
+        "pearson": 0.13838845863360488,
+        "spearman": 0.13118816706845682,
+        "proxy_up": 6,
+        "proxy_up_real_down": 2,
+        "proxy_up_no_real_gain": 2
+      },
+      "delta_D": {
+        "n": 36,
+        "pearson": 0.07082156479594211,
+        "spearman": 0.16243573844210693,
+        "proxy_up": 5,
+        "proxy_up_real_down": 2,
+        "proxy_up_no_real_gain": 2
+      }
+    },
+    "phase6_contextual_bandit_v1": {
+      "delta_hv": {
+        "n": 15,
+        "pearson": -0.2792523385974407,
+        "spearman": -0.2971976096078928,
+        "proxy_up": 2,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 1
+      },
+      "delta_S": {
+        "n": 17,
+        "pearson": -0.6848910544005559,
+        "spearman": -0.09879545224703146,
+        "proxy_up": 2,
+        "proxy_up_real_down": 1,
+        "proxy_up_no_real_gain": 1
+      },
+      "delta_F": {
+        "n": 17,
+        "pearson": 0.2688874523351627,
+        "spearman": 0.06915681657292201,
+        "proxy_up": 2,
+        "proxy_up_real_down": 1,
+        "proxy_up_no_real_gain": 1
+      },
+      "delta_P": {
+        "n": 17,
+        "pearson": 0.38278317312936044,
+        "spearman": -0.013172726966270861,
+        "proxy_up": 2,
+        "proxy_up_real_down": 2,
+        "proxy_up_no_real_gain": 2
+      },
+      "delta_D": {
+        "n": 15,
+        "pearson": -0.36907375219594574,
+        "spearman": 0.03574034502874479,
+        "proxy_up": 2,
+        "proxy_up_real_down": 1,
+        "proxy_up_no_real_gain": 1
+      }
+    }
+  },
+  "by_operation": {
+    "merge": {
+      "delta_hv": {
+        "n": 4,
+        "pearson": 0.4530117153352937,
+        "spearman": 0.6000000000000001,
+        "proxy_up": 3,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_S": {
+        "n": 4,
+        "pearson": 0.9308605686129878,
+        "spearman": 1.0,
+        "proxy_up": 3,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_F": {
+        "n": 4,
+        "pearson": -0.3906606321055044,
+        "spearman": -0.39999999999999997,
+        "proxy_up": 3,
+        "proxy_up_real_down": 1,
+        "proxy_up_no_real_gain": 1
+      },
+      "delta_P": {
+        "n": 4,
+        "pearson": 0.5808346013935044,
+        "spearman": 0.7999999999999999,
+        "proxy_up": 3,
+        "proxy_up_real_down": 1,
+        "proxy_up_no_real_gain": 1
+      },
+      "delta_D": {
+        "n": 4,
+        "pearson": -0.0045045929313124455,
+        "spearman": -0.19999999999999998,
+        "proxy_up": 3,
+        "proxy_up_real_down": 1,
+        "proxy_up_no_real_gain": 1
+      }
+    },
+    "merge + shift_opening": {
+      "delta_hv": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 1,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_S": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 1,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_F": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 1,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_P": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 1,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_D": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 1,
+        "proxy_up_real_down": 1,
+        "proxy_up_no_real_gain": 1
+      }
+    },
+    "move_partition": {
+      "delta_hv": {
+        "n": 4,
+        "pearson": 0.9273800385685879,
+        "spearman": 0.7999999999999999,
+        "proxy_up": 2,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_S": {
+        "n": 5,
+        "pearson": -0.531899407809596,
+        "spearman": -0.19999999999999998,
+        "proxy_up": 3,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_F": {
+        "n": 5,
+        "pearson": -0.07264247933186452,
+        "spearman": 0.19999999999999998,
+        "proxy_up": 3,
+        "proxy_up_real_down": 1,
+        "proxy_up_no_real_gain": 1
+      },
+      "delta_P": {
+        "n": 5,
+        "pearson": 0.4468821421951565,
+        "spearman": 0.3,
+        "proxy_up": 3,
+        "proxy_up_real_down": 2,
+        "proxy_up_no_real_gain": 2
+      },
+      "delta_D": {
+        "n": 4,
+        "pearson": 0.8891813311036784,
+        "spearman": 0.39999999999999997,
+        "proxy_up": 2,
+        "proxy_up_real_down": 1,
+        "proxy_up_no_real_gain": 1
+      }
+    },
+    "move_partition + shift_opening": {
+      "delta_hv": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 1,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_S": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 1,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_F": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 1,
+        "proxy_up_real_down": 1,
+        "proxy_up_no_real_gain": 1
+      },
+      "delta_P": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 1,
+        "proxy_up_real_down": 1,
+        "proxy_up_no_real_gain": 1
+      },
+      "delta_D": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 1,
+        "proxy_up_real_down": 1,
+        "proxy_up_no_real_gain": 1
+      }
+    },
+    "shift_opening": {
+      "delta_hv": {
+        "n": 4,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_S": {
+        "n": 4,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_F": {
+        "n": 4,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_P": {
+        "n": 4,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_D": {
+        "n": 4,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      }
+    },
+    "shift_opening + move_partition": {
+      "delta_hv": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_S": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_F": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_P": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_D": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      }
+    },
+    "shift_opening + seal_connection": {
+      "delta_hv": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_S": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_F": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_P": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_D": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      }
+    },
+    "shift_opening + shift_opening": {
+      "delta_hv": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_S": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_F": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_P": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      },
+      "delta_D": {
+        "n": 1,
+        "pearson": null,
+        "spearman": null,
+        "proxy_up": 0,
+        "proxy_up_real_down": 0,
+        "proxy_up_no_real_gain": 0
+      }
+    }
+  }
+}
