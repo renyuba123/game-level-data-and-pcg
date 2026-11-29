@@ -1,5 +1,9 @@
 # 鼠王关 PCG 开发进度
 
+**Phase 6.8.2 真实两步树完成，初筛未通过。** 冒烟的 14 个节点计入 56 个唯一实测布局。共 672 局 Godot、560 次 DepthmapX，35/56 有完整四轴证据。8 个亲代中有 3 个可比，1 个两步优于单步，全样本平均额外边际 HV 为 −0.000318。执行决策 C，保留 B0，下一步先诊断缺失的战斗和路线证据，6.8.3 暂停。续接、两工作进程证书核查、独立 HV 复算、27 项学习回归、9 项 Viewer 回归及真实归档切换通过。正式请求 0。 [多步实测报告](reports/combat_v3/PHASE68_MULTI_STEP_VALUE.md)
+
+**Phase 6.8.1 V1 诊断完成。** V1 同亲代的 8 个终点对中，4 个几何代理排序与实测 HV 相反。离散编码得到 31 个状态，其中 11 个对应多个 Layout。16 个合法但未选中的第二步只有 6 个有真实增量，1 个证实提高 HV。诊断新增正式和工程评价均为 0。提交 `090e053`。 [实施计划](PLANS.md#9-phase-68-pcgrl-v2-优化与准入验证) · [诊断报告](reports/combat_v3/PHASE68_V1_DIAGNOSIS.md)
+
 **Viewer 启动入口。** `Open Viewer.cmd` 和 `tools/open_viewer.ps1` 优先使用课程目录中 Git 忽略的 `.tools/viewer/`。沿用已验证的 Streamlit、Plotly 和 NetworkX 版本，Viewer 地址为 `127.0.0.1:8503`。 [启动命令](full_pcg/viewer/README.md#启动)
 
 **Phase 6 已完成组件试验、准入评审和 Viewer。** 6.5 在 8 个训练根完成 128 个几何训练回合，在 8 个留出亲代比较四种策略，共 32 个逻辑终点和 18 个实测终点。PCGRL 平均实测边际 HV 为 0.014797，低于历史均值单步的 0.018640，8 条路径只编辑一步。几何训练与实测终点分开记录，两工作进程复算一致。6.6 的 D／E／F／G 未通过组件门槛，未启动整轮对照。6.7 学习实验五个视图已加到原 Viewer。23 项学习测试和 9 项 Viewer 回归通过。6.3–6.5 主档案共 1,512 局 Godot、1,260 次 DepthmapX，正式请求为 0，保留 B0。 [Phase 6 总验收](reports/combat_v3/PHASE6_LEARNING_ACCEPTANCE.md)
