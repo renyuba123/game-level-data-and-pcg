@@ -1,0 +1,39 @@
+{
+  "counts": {
+    "invocation:started": 3,
+    "geometry:started": 17,
+    "geometry:complete": 17,
+    "evaluation:started": 17,
+    "certificate_hit:started": 61,
+    "certificate_hit:complete": 61,
+    "evaluation:complete": 17,
+    "selection:started": 17,
+    "selection:complete": 17,
+    "commit_generation:started": 9,
+    "commit_generation:complete": 9,
+    "invocation:complete": 3,
+    "reference_cache:seeded": 51,
+    "spatial:started": 51,
+    "depthmap:started": 510,
+    "depthmap:complete": 510,
+    "spatial:complete": 51,
+    "godot_evidence:started": 51,
+    "godot:started": 51,
+    "godot_episodes_requested": 612,
+    "godot:complete": 51,
+    "godot_evidence:complete": 51,
+    "godot_episodes_certified": 612
+  },
+  "seconds": {
+    "geometry": 812.2912580999546,
+    "certificate_hit": 10.03098759992281,
+    "evaluation": 2095.715279000113,
+    "selection": 0.3175664000445977,
+    "commit_generation": 1.1408594000095036,
+    "invocation": 2913.5579051999957,
+    "depthmap": 1858.262110799551,
+    "spatial": 2411.021847300115,
+    "godot": 3014.245315200038,
+    "godot_evidence": 3471.9161784999305
+  }
+}

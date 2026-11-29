@@ -9,7 +9,7 @@ import streamlit as st
 
 from full_pcg.common import ROOT, read
 from full_pcg.viewer.archive import (
-    Archive, OBJECTIVES, SINGLE_PARENT_SCHEMAS, display_q, representative, room_graph, shown_scores,
+    Archive, GENERATION_FILE, OBJECTIVES, SINGLE_PARENT_SCHEMAS, display_q, representative, room_graph, shown_scores,
 )
 from full_pcg.viewer.depthmap import DEPTHMAP_METRICS, DEPTHMAP_STATES, DISTANCE
 from full_pcg.viewer.figures import draw_layout, plot_pareto, plot_scores
@@ -23,12 +23,78 @@ ARCHIVES = {
     "shell_breeding_v2": "双亲交叉 · 历史试跑",
     "shell_draft_pilot_v1": "局部变异与随机 · 历史对照",
 }
+LIVE = "跟随最新遗传实验"
+ARMS = ("genetic", "random", "legacy")
 
 
 def file_signature(root):
     files = [root / "config_snapshot.json", root / "registration.json",
              *sorted(root.glob("*/generation_*.json"))]
-    return tuple((p.name, p.stat().st_mtime_ns, p.stat().st_size) for p in files)
+    signature = []
+    for path in files:
+        stat = path.stat()
+        signature.append((path.relative_to(root).as_posix(), stat.st_mtime_ns, stat.st_size))
+    return tuple(signature)
+
+
+def committed_runs(runs):
+    """Find viewable runs and rank genetic runs by their latest committed file."""
+    latest_genetic = []
+    catalog = []
+    for root in runs.iterdir():
+        if not root.is_dir() or not all((root / name).is_file() for name in ("registration.json", "config_snapshot.json")):
+            continue
+        stamps = {}
+        for arm in ARMS:
+            directory = root / arm
+            if not (directory / "generation_00.json").is_file():
+                continue
+            try:
+                stamp = max(path.stat().st_mtime_ns for path in directory.glob("generation_*.json")
+                            if GENERATION_FILE.fullmatch(path.name))
+            except (FileNotFoundError, ValueError):
+                continue
+            stamps[arm] = stamp
+        if stamps:
+            catalog.append((max(stamps.values()), root.name))
+        if "genetic" in stamps:
+            latest_genetic.append((stamps["genetic"], root.name))
+    choices = tuple(name for _, name in sorted(catalog, reverse=True))
+    return choices, max(latest_genetic)[1] if latest_genetic else next(iter(choices), None)
+
+
+def live_archive(runs):
+    choices, newest = committed_runs(runs)
+    key = "live_archive_choice"
+    if key not in st.session_state:
+        requested = st.query_params.get("run")
+        st.session_state[key] = requested if requested in choices else LIVE
+    elif st.session_state[key] != LIVE and st.session_state[key] not in choices:
+        st.session_state[key] = LIVE
+    def choose():
+        if st.session_state[key] == LIVE:
+            st.session_state["live_tail"] = True
+
+    selected = st.selectbox("运行档案", (LIVE, *choices), key=key, on_change=choose)
+    name = newest if selected == LIVE else selected
+    root = runs / name if name else None
+    signature = file_signature(root) if root else None
+
+    @st.fragment(run_every=5)
+    def watch():
+        refreshed, latest = committed_runs(runs)
+        if set(refreshed) != set(choices) or (selected == LIVE and latest != newest):
+            st.rerun()
+        if root and file_signature(root) != signature:
+            st.rerun()
+
+    watch()
+    if st.session_state.get("live_archive_root") != root:
+        st.session_state.pop("generation", None)
+        st.session_state["playing"] = False
+        st.session_state["live_archive_root"] = root
+    st.caption("每 5 秒检查归档。新代写入完成后显示，手动选档可回看历史。")
+    return root, signature
 
 
 def fit_lineage_view(figure, view_key):
@@ -67,16 +133,38 @@ def get_archive(root, signature):
     return archive
 
 
-def controls(generations):
+def controls(generations, live=False):
     last = max(generations)
     st.session_state.setdefault("playing", False)
     st.session_state.setdefault("generation", min(1, last))
     st.session_state["generation"] = min(st.session_state["generation"], last)
+    if live:
+        st.session_state.setdefault("live_tail", True)
+        if st.toggle("跟随最新代", key="live_tail"):
+            st.session_state["generation"] = last
+            st.session_state["playing"] = False
+
+    def pause_live():
+        st.session_state["live_tail"] = False
+        root = st.session_state.get("live_archive_root")
+        if root and st.session_state.get("live_archive_choice") == LIVE:
+            st.session_state["live_archive_choice"] = root.name
+
+    def manual():
+        if live:
+            pause_live()
+            st.session_state["playing"] = False
 
     def move(offset):
         st.session_state["generation"] = min(last, max(0, st.session_state["generation"]+offset))
 
+    def step(offset):
+        manual()
+        move(offset)
+
     def toggle():
+        if live:
+            pause_live()
         st.session_state["playing"] = not st.session_state["playing"]
         if st.session_state["playing"] and st.session_state["generation"] == last:
             st.session_state["generation"] = 0
@@ -93,11 +181,11 @@ def controls(generations):
     ticker()
     left, mid, right, track = st.columns([1, 1, 1, 5], vertical_alignment="center")
     current = st.session_state["generation"]
-    left.button("上一代", on_click=move, args=(-1,), disabled=current == 0, width="stretch")
-    mid.button("下一代", on_click=move, args=(1,), disabled=current == last, width="stretch")
+    left.button("上一代", on_click=step, args=(-1,), disabled=current == 0, width="stretch")
+    mid.button("下一代", on_click=step, args=(1,), disabled=current == last, width="stretch")
     right.button("暂停" if st.session_state["playing"] else "自动播放", on_click=toggle,
                  disabled=last == 0, width="stretch")
-    return track.slider("Generation", 0, last, key="generation") if last else 0
+    return track.slider("Generation", 0, last, key="generation", on_change=manual if live else None) if last else 0
 
 
 def counts(requests, rows):
@@ -165,6 +253,35 @@ def evidence(archive, row, generation, reference):
         sample = row["parent_sample"]
         st.caption(f"亲代抽样 · Pareto 第 {sample['rank']} 层 · 此前派生请求 {sample['prior_requests']} 次 · "
                    f"权重 {sample['weight']:.3g}")
+    if credit := row.get("operator_credit"):
+        region = credit.get("chosen_region") or "回退原编辑"
+        st.caption(f"实测收益分配 · {region} · 加入上一代前沿贡献 {credit.get('gain',0):.6f}")
+        with st.expander("区域优先级与重排尝试"):
+            st.json(credit, expanded=False)
+    if topology := row.get("topology_explore"):
+        decisions = {"new_topology":"采用新拓扑", "ordinary_already_novel":"原编辑已有新拓扑",
+                     "no_novel_legal_edit":"保留原编辑", "ordinary_used_budget":"原编辑用完检查额度"}
+        st.caption(f"拓扑探索 · {decisions[topology['decision']]} · 额外检查 {len(topology['attempts'])} 次")
+        with st.expander("拓扑检查与探索亲代"):
+            st.json(topology, expanded=False)
+    if fresh := row.get("fresh_front"):
+        detail = "沿用原抽样" if fresh["fallback"] else "繁殖上一代 Pareto 第一层亲代"
+        st.caption(f"前沿亲代试验 · {detail} · 符合条件 {fresh['fresh_front_count']} 张")
+    if tactical := row.get("tactical_explore"):
+        detail = {"high_transfer": "高转移", "low_transfer": "低转移", None: "沿用原抽样"}
+        st.caption(f"战术亲代试验 · {detail[tactical['chosen_class']]}")
+    if target := row.get("targeting"):
+        problem_names = {"pickup_exit": "取弹后离场受限", "low_ammo": "低弹量", "blocked_shot": "射击线受遮挡"}
+        if chosen := target.get("chosen"):
+            problem = problem_names[chosen["problem"]]
+            st.caption(f"定向编辑 · {problem} · {chosen['room']} · "
+                       f"重复证据 {chosen['episode_count']} 局 · {chosen.get('portal') or '无门洞 ID'}")
+        else:
+            reason = ("重复观测没有可用编辑目标" if target["fallback"] == "no_actionable_repeated_evidence"
+                      else "候选的配对几何估计未改善")
+            st.caption(f"定向编辑回退 · {reason}")
+        with st.expander("定向根据与候选检查"):
+            st.json(target, expanded=False)
     events = row.get("operations") or []
     if events:
         steps = []
@@ -385,7 +502,7 @@ def inspect_candidate(generation, rows, candidate_key, default, name_for):
     return st.selectbox("当前个体", ids, index=None, key=candidate_key, format_func=name_for)
 
 
-def render(archive, godot):
+def render(archive, godot, live=False):
     is_pilot = archive.config.get("purpose") == "development_only"
     single_parent = archive.config.get("schema") in SINGLE_PARENT_SCHEMAS
     st.caption(f"{archive.config['run_id']} · {'工程试跑 · 草案评分' if is_pilot else '归档实验'} · "
@@ -396,7 +513,7 @@ def render(archive, godot):
     arm = arms[0] if len(arms) == 1 else st.radio(
         "实验组", arms, format_func=lambda k: GROUPS.get(k, k), horizontal=True)
     generations, rows = archive.arms[arm]
-    number = controls(generations)
+    number = controls(generations, live)
     generation = generations[number]
     representatives = {n: representative(g.current_pareto, rows) for n, g in generations.items()}
     total, valid, wins, episodes = counts(generation.requests, rows)
@@ -502,6 +619,44 @@ def render(archive, godot):
         st.caption(f"在本代请求中，{len(hashes)} 个保存了布局，{repeats} 个重复出现，"
                    f"{repaired} 个有布局修复记录，{failures} 个有算子失败或回退记录。")
     with trend_tab:
+        diagnostics = archive.root.parent.parent / "diagnostics"
+        optimizer_seed = archive.config.get("optimizer_seed")
+        replication = "phase4_regional_credit_v1/replication"
+        for relative in (f"{replication}/pair_{optimizer_seed}_g20.json",
+                         f"{replication}/pair_{optimizer_seed}_g08.json",
+                         "phase4_topology_explore_v1/g4_comparison.json",
+                         "phase4_regional_credit_v1/g4_comparison.json",
+                         "phase4_targeted_startup_v1/g4_comparison.json",
+                         f"phase4_tactical_trial_v1/pair_{optimizer_seed}_g04.json",
+                         f"phase4_fresh_front_trial_v1/pair_{optimizer_seed}_g08.json",
+                         f"phase4_fresh_front_trial_v1/pair_{optimizer_seed}_g04.json"):
+            trial = diagnostics / relative
+            if not trial.is_file():
+                continue
+            comparison = read(trial)
+            if any(arm["run_id"] == archive.config["run_id"] for arm in comparison["arms"].values()):
+                from full_pcg.viewer.figures import plot_targeted_comparison
+
+                st.plotly_chart(plot_targeted_comparison(comparison, archive.root.parent), width="stretch")
+                st.caption("三个系列共用 G0 与固定参考点。每个标记对应一代真实归档。"
+                           "Q 实线为历史最高或幸存均值，点线为当代请求最高或幸存中位数。")
+                checkpoints = []
+                for label, arm in comparison["arms"].items():
+                    observed = {g["generation"]:g["cumulative_hv"] for g in arm["curves"]}
+                    for end in range(5, comparison["through"] + 1, 5):
+                        if end - 5 in observed and end in observed:
+                            checkpoints.append({"组别":label, "代次":f"G{end - 5}–G{end}",
+                                                "新增 HV":round(observed[end]-observed[end - 5],6)})
+                if checkpoints:
+                    st.dataframe(checkpoints, hide_index=True, width="stretch")
+                if relative.startswith(replication):
+                    gate_path = diagnostics / replication / f"gate_g{comparison['through']:02}.json"
+                    if gate_path.is_file():
+                        gate = read(gate_path)
+                        label = "通过" if gate["numeric_pass"] else "未通过"
+                        st.caption(f"三种子 G{gate['through']} 数值门槛{label} · "
+                                   f"配对增益中位数 {gate['median_paired_gain']:+.5f} HV")
+                break
         mode = st.radio("曲线口径", ("当代代表", "当代各目标最优", "累计各目标最优"), horizontal=True)
         st.plotly_chart(plot_scores(generations, rows, representatives, mode), width="stretch")
         st.caption("当代代表为当代 Pareto 中离固定理想点 (100, 100, 100, 100) 最近的个体。"
@@ -510,7 +665,9 @@ def render(archive, godot):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--run", type=Path, required=True)
+    sources = parser.add_mutually_exclusive_group(required=True)
+    sources.add_argument("--run", type=Path)
+    sources.add_argument("--runs", type=Path)
     parser.add_argument("--godot", type=Path)
     args = parser.parse_args()
     st.set_page_config(page_title="关卡进化查看器", layout="wide")
@@ -549,7 +706,20 @@ def main():
         </style>
     """)
     st.title("关卡进化查看器")
+    workspace = st.sidebar.radio("工作区", ("遗传档案", "学习实验"), key="viewer_workspace")
+    if workspace == "学习实验":
+        from full_pcg.viewer.learning import render_learning
+
+        render_learning()
+        return
     try:
+        if args.runs is not None:
+            root, signature = live_archive(args.runs.resolve())
+            if root:
+                render(get_archive(root, signature), args.godot, live=True)
+            else:
+                st.info("等待首个实验提交 G0。")
+            return
         root = args.run.resolve()
         if root.name in ARCHIVES:
             choices = [root.with_name(name) for name in ARCHIVES

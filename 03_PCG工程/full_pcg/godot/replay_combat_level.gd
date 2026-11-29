@@ -6,6 +6,29 @@ var score_telemetry := false
 var reaction_scale := 1.0
 
 
+func await_navigation_ready() -> bool:
+	# A forced iteration can still be empty while the initial region build
+	# is pending. Keep physics-driven combat paused until both maps own
+	# navigation near their layout spawns.
+	for rid in maps.values():
+		NavigationServer3D.map_set_use_async_iterations(rid, false)
+		NavigationServer3D.map_force_update(rid)
+	await get_tree().physics_frame
+	await get_tree().physics_frame
+	var deadline := Time.get_ticks_msec() + 5000
+	while true:
+		var player_owner := NavigationServer3D.map_get_closest_point_owner(
+			maps["player"], point(data.layout.spawn.position))
+		var boss_owner := NavigationServer3D.map_get_closest_point_owner(
+			maps["boss"], point(data.layout.boss.position))
+		if player_owner.is_valid() and boss_owner.is_valid():
+			return true
+		if Time.get_ticks_msec() >= deadline:
+			return false
+		await get_tree().physics_frame
+	return false
+
+
 func _move_direction() -> Vector3:
 	return Vector3(float(command.move_direction[0]), 0, float(command.move_direction[1]))
 

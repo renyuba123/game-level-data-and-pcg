@@ -27,13 +27,12 @@ func _run() -> void:
 			push_error("Wrong layout package")
 			quit(2)
 			return
-		for rid in level.maps.values():
-			NavigationServer3D.map_set_use_async_iterations(rid, false)
-			NavigationServer3D.map_force_update(rid)
 		level.setup(case)
 		level.score_telemetry = true
-		await physics_frame
-		await physics_frame
+		if not await level.await_navigation_ready():
+			push_error("Combat navigation did not load both spawn regions")
+			quit(2)
+			return
 		var frames: Array = []
 		var inputs: Array = []
 		var limit := ceili(float(level.combat.simulation.time_limit_s) * hz) + 2

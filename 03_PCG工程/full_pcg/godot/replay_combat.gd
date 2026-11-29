@@ -25,9 +25,6 @@ func _run() -> void:
 		push_error("Wrong replay layout package")
 		quit(2)
 		return
-	for rid in level.maps.values():
-		NavigationServer3D.map_set_use_async_iterations(rid, false)
-		NavigationServer3D.map_force_update(rid)
 	level.native_boss = spec.native_boss
 	level.score_telemetry = spec.get("score_telemetry",false)
 	level.reaction_scale = spec.get("reaction_scale",1.0)
@@ -38,10 +35,10 @@ func _run() -> void:
 		level.boss_body.set_collision_mask_value(5, false)
 	level.player_body.position = level.point(spec.start_player, level.player_body.position.y)
 	level.boss_body.position = level.point(spec.start_boss, level.boss_body.position.y)
-	# A tick already scheduled before changing Engine's rate may still use 60 Hz.
-	# Wait until the fixed physics rate applies before feeding the first command.
-	await physics_frame
-	await physics_frame
+	if not await level.await_navigation_ready():
+		push_error("Combat navigation did not load both spawn regions")
+		quit(2)
+		return
 	var frames: Array = []
 	for input in spec.inputs:
 		await physics_frame

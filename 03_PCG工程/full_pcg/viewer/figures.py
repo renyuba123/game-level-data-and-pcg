@@ -1,7 +1,11 @@
 """Plot the archived Layout and battle evidence in consistent world coordinates."""
 
-import plotly.graph_objects as go
+from statistics import median
 
+import plotly.graph_objects as go
+from plotly.subplots import make_subplots
+
+from full_pcg.common import read
 from full_pcg.viewer.archive import display_q, shown_scores
 from full_pcg.viewer.depthmap import DEPTHMAP_METRICS, DISTANCE
 
@@ -217,3 +221,71 @@ def plot_scores(generations, rows, representatives, mode):
                         hovertemplate="%{text}<br>%{fullData.name} %{y:.2f}<extra></extra>")
     return styled(fig, 370).update_xaxes(title="Generation", dtick=1).update_yaxes(
         title="分数", range=[-3, 103])
+
+
+def archived_quality(run, arm, through):
+    """Fill display-only statistics for reports saved before these fields existed."""
+    files = [run / arm / f"generation_{n:02}.json" for n in range(through + 1)]
+    if not all(path.is_file() for path in files):
+        return {}
+    results, completed = {}, {}
+    for n, path in enumerate(files):
+        generation = read(path)
+        cohort = {}
+        for item in generation["requests"]:
+            if item["status"] == "COMPLETE_DRAFT" and (value := display_q(item)) is not None:
+                cohort[item["id"]] = value
+        completed.update(cohort)
+        survivors = [completed[key] for key in generation["survivors"] if key in completed]
+        results[n] = {"q_evaluated_max":max(cohort.values(), default=None),
+                      "q_survivor_median":median(survivors) if survivors else None,
+                      "survivors_with_scores":len(survivors)}
+    return results
+
+
+def plot_targeted_comparison(comparison, runs=None):
+    fig = make_subplots(rows=4, cols=1, shared_xaxes=True, vertical_spacing=.075)
+    variant = {"regional_credit":"B1 区域收益", "topology_explore":"B1 拓扑探索",
+               "tactical_explore":"B1 战术亲代", "fresh_front":"B1 上一代前沿亲代"}.get(
+        comparison.get("method"), "B1 定向")
+    for label, color, name in (("B0", "#526878", "B0 原 B"), ("B1", "#087c72", variant),
+                               ("C", "#b66826", "C 随机")):
+        arm = comparison["arms"][label]
+        series = arm["curves"]
+        generations = [row["generation"] for row in series]
+        if runs is not None and any("q_survivor_median" not in row for row in series):
+            real = archived_quality(runs / arm["run_id"], "random" if label == "C" else "genetic", generations[-1])
+            series = [row | real.get(row["generation"], {}) for row in series]
+        counts = []
+        total = 0
+        for row in series:
+            total += row["requests"]
+            counts.append([total, row["status"].get("COMPLETE_DRAFT",0), row["requests"],
+                           row.get("survivors_with_scores")])
+        fig.add_scatter(x=generations,
+                        y=[row["cumulative_hv"] for row in series], mode="lines+markers",
+                        line={"color": color, "shape": "linear"}, name=name, legendgroup=label,
+                        customdata=counts, hovertemplate="G%{x} · 累计 %{customdata[0]} 次请求<br>HV %{y:.6f}",
+                        row=1, col=1)
+        fig.add_bar(x=generations[1:], y=[b["cumulative_hv"]-a["cumulative_hv"] for a,b in zip(series,series[1:])],
+                    name=name, marker_color=color, legendgroup=label, showlegend=False, customdata=counts[1:],
+                    hovertemplate="G%{x} · 新增 HV %{y:.6f}<br>当代完整评分 %{customdata[1]}/%{customdata[2]}",
+                    row=2, col=1)
+        for panel, key, title, style in (
+            (3,"q_historical_max","历史最高","solid"), (3,"q_evaluated_max","当代请求最高","dot"),
+            (4,"q_survivor_mean","幸存均值","solid"), (4,"q_survivor_median","幸存中位数","dot"),
+        ):
+            values = [row.get(key) for row in series]
+            if any(value is not None for value in values):
+                count = ("<br>当代完整评分 %{customdata[1]}/%{customdata[2]}" if panel == 3 else
+                         "<br>可评分幸存者 %{customdata[3]}")
+                fig.add_scatter(x=generations, y=values, mode="lines+markers",
+                                line={"color":color,"dash":style}, marker={"size":4},
+                                name=name, legendgroup=label, showlegend=False, customdata=counts,
+                                hovertemplate=f"G%{{x}} · {title} %{{y:.2f}}" + count, row=panel, col=1)
+    styled(fig, 770).update_layout(barmode="group").update_xaxes(dtick=1)
+    fig.update_xaxes(title="Generation", row=4, col=1)
+    fig.update_yaxes(title="累计 Pareto 超体积", rangemode="tozero", row=1, col=1)
+    fig.update_yaxes(title="当代新增 HV", rangemode="tozero", row=2, col=1)
+    fig.update_yaxes(title="最高 Q（历史／当代）", range=[0, 100], row=3, col=1)
+    return fig.update_yaxes(title="幸存 Q（均值／中位数）", range=[0, 100], row=4, col=1)

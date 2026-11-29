@@ -1,0 +1,255 @@
+{
+  "schema": "shell-single-parent-experiment/1",
+  "run_id": "shell_fresh_front_177_v1",
+  "purpose": "development_only",
+  "layout_scale": 1.5,
+  "optimizer_seed": 177,
+  "population": 8,
+  "reproductions": 4,
+  "initial_seeds": [
+    177,
+    6,
+    84,
+    78,
+    44,
+    48,
+    4,
+    37
+  ],
+  "excluded_layout_seeds": [
+    1101,
+    1102,
+    1103,
+    1104
+  ],
+  "scenario_seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "policies": [
+    "output",
+    "occlusion",
+    "supply"
+  ],
+  "decision_variant": "paced",
+  "grid": 400,
+  "max_repairs": 8,
+  "source_candidate": "near_1_-1",
+  "source_candidate_sha256": "08d8f23b6a1835225d040c42c0be61a5e8a526d9ad4f0f4a3a86bc524ed367a8",
+  "combat": {
+    "boss": {
+      "attack_warning_s": 0.85,
+      "awareness": "visible_target_or_heard_event_then_last_known_position",
+      "grab_range_m": 1.2,
+      "grab_requires_clearance_and_los": true,
+      "height_m": 2.2,
+      "hp": 1000,
+      "radius_m": 0.58,
+      "speed_mps": 2
+    },
+    "frozen": false,
+    "parameter_status": "All numeric combat values below are provisional research assumptions, not official game data.",
+    "player": {
+      "aim_fov_deg": 55,
+      "aim_speed_mps": 2.65,
+      "fov_deg": 80,
+      "height_m": 1.8,
+      "hp": 100,
+      "radius_m": 0.35,
+      "reaction_s": 0.25,
+      "speed_mps": 5,
+      "turn_deg_per_s": 180,
+      "vision_range_m": 30
+    },
+    "portals": {
+      "after_boss_smash": "both_roles_open",
+      "break_boss_smash_s": 1.8,
+      "player_can_break": false,
+      "through_boss_smash_s": 1.5,
+      "through_player_interaction_range_m": 1.6,
+      "through_player_squeeze_s": 0.65
+    },
+    "protocol_id": "inspector_balance_177_v1",
+    "provenance": {
+      "geometry_source": "Python Layout",
+      "graph_source": "shuwang.graph",
+      "official_numeric_parameters": false,
+      "physical_scale_calibrated": false
+    },
+    "sampling": {
+      "episodes_per_candidate": 12,
+      "heldout_seeds": [
+        101,
+        102,
+        103,
+        104
+      ],
+      "policies": [
+        "output",
+        "occlusion",
+        "supply"
+      ],
+      "scenario_seeds": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "schema_version": "combat-pcg/3",
+    "score_sampling": {
+      "grid_m": 0.5,
+      "loss_of_target_min_s": 0.5,
+      "maximum_alternative_endpoint_pairs": 32,
+      "threat_margin_s": 0.5
+    },
+    "search_budget": {
+      "arms": [
+        "legacy_ga",
+        "full_ga",
+        "full_random"
+      ],
+      "candidate_requests": 6048,
+      "counterfactual_full_simulation_count": 72576,
+      "population": 32,
+      "reproductions": 20,
+      "seeds": [
+        11,
+        29,
+        47
+      ]
+    },
+    "simulation": {
+      "seed_streams": [
+        "perception",
+        "aim",
+        "decision",
+        "stalker"
+      ],
+      "tick_s": 0.05,
+      "time_limit_s": 180
+    },
+    "stalker": {
+      "boss_kill_only_after_split_in_later_tick": true,
+      "control_s": 0.8,
+      "cooldown_s": 4,
+      "crossing_hit_overflow": "discard_and_clamp_to_threshold",
+      "damage": 17,
+      "independent_final_arena": false,
+      "radius_m": 0.3,
+      "shot_response": "interrupt_and_retreat",
+      "spawn": "collision_valid_point_near_boss_not_behind_player_teleport",
+      "speed_mps": 2.85,
+      "split_hp_fraction": 0.5,
+      "states": [
+        "hide",
+        "approach",
+        "warn",
+        "control",
+        "retreat"
+      ],
+      "warning_s": 0.6
+    },
+    "supplies": {
+      "initial_rounds_including_magazine": 12,
+      "pack_count": 6,
+      "pickup_radius_m": 1.25,
+      "pickup_s": 0.3,
+      "positions_are_genes": true,
+      "respawn": false,
+      "rounds_per_pack": 8
+    },
+    "termination": {
+      "death": "valid_large_boss_grab_or_player_hp_zero",
+      "exit_is_victory": false,
+      "simultaneous_grab_and_lethal_shot": "earliest_event_time_then_death_on_exact_tie",
+      "success": "large_boss_hp_zero",
+      "timeout": "separate_non_victory"
+    },
+    "units": "model_m",
+    "weapon": {
+      "aim_s": 0.25,
+      "angular_error_sd_deg": 1.5,
+      "damage": 51,
+      "fire_interval_s": 0.26,
+      "magazine": 8,
+      "must_test_camera_and_muzzle_separately": true,
+      "range_m": 30,
+      "reload_s": 1.6,
+      "type": "hitscan_single_research_weapon"
+    }
+  },
+  "full_edit_probability": 0.5,
+  "diff_edits": [
+    1,
+    3
+  ],
+  "full_edit_regions": [
+    "left_inner",
+    "east_high"
+  ],
+  "sampling": "focused",
+  "fresh_front": "fresh-front/1",
+  "reference_cache": {
+    "archive": "F:\\大学作业\\游戏空间设计微专业\\04_PCG实验输出\\runs\\shell_targeted_g4_b0_v1r",
+    "seed": 177,
+    "layout_hash": "4d0ffffdbd9fe69bd0bf8fc56f2ee3839184ba5d8326ea22d5616ab12ad5eba6",
+    "files": {
+      "initial/metrics.csv": "157f987ea53071e7df7973dcdb7ef2e541ee58add19348e7f28c51e6917e10e5",
+      "initial/complete.json": "2248f1ed1dc50d94ad1bc3fca2612cca241bc24a5e45111c61b522a9738cb1a3",
+      "all_open/metrics.csv": "cf5634499abcc989c899f305776ed499ae13893730822904614752de9e7326c8",
+      "all_open/complete.json": "c06bd844ee58201a8d73f839fc43a0e556083d0693cb3f1daa7f701a35380b08"
+    },
+    "proof_sha256": "f9aeb4f09bf1c106cc452fbf665a9621cd9d2dfb248b69ff32759748b8994ef6",
+    "comparison_sha256": "ad4e18ea8d9ce0993ece9b377a24e4eb9658a5d4010e0c875dc42ee798c9e317"
+  },
+  "initial_evidence": {
+    "registration.json": "70f229b50850f3cf286b7a8cbdc3f9706aebe1c21a4096cb81ecc4bf82a1472c",
+    "config_snapshot.json": "edd6e338f3824a54e5065773370ae9abeae08a7ae5937bb537aea1739a8b730f",
+    "genetic/generation_00.json": "1cb442c6abbac8e2f99cf166a4b8e165b4a1942417eda9a204f02b5a3ccbdb5b",
+    "kind": "same_protocol_g0",
+    "exact_layout_certificates": {
+      "f66e941bd5a9716f34e8cc33e60762d5723dfe76c48b36ad71f6815a6c6d572d": "4da9bc3be8e9f2b91a087a05aa8d1972c9f8f137ff4cf7930331c2318e2285ca",
+      "b58adb8129c50117ec45c81a31c5a1373f778cfe50def19c0bb010ce88be993e": "bea52aa6ea738438a3ba6f43dad338f9c0782801ea4563880abd0cfccede8496",
+      "c9bb605eb37440cc80c0e5dee32d2f3ffc2fb435f30d8f6813bef630b0793a20": "a575a88d854306843eadaee005759d18aae9cebb7248b647ca1c22224d03184a",
+      "dd2c8cad36682fd0d925fcef1e5b12d3d374402c56099495ad673be3249b4332": "250a99a64740bd780ddf2adf85e855f77b1761acd2f65fb6c06d47833bd82629",
+      "450c0b20ce8f1b2379aac0fc536555392d178645e798e609fc5e6c001b82a47b": "35ca456eea4f2c834e3065cd8ea31e3b7f999ed6cef14a8f9e7a9a0a22aa6135",
+      "3d23e144d23d0c767f03de5b23177920c9e1e680c752cf1316c4ca6664b3b12c": "02d21890c0c0bc8c5b6975785af37e887df7b414ce26db0570a2fe33c8340d57",
+      "79d26d71398bc1be8dce4141169eab8d9b125fb8ac6c5f9f5af6796e9ddc1718": "164b2956363b5ec040e021524b07cc6e40b22b160c35d0fe51cf653e810c8b80",
+      "ef1047d5e8c3934e2b2d7867fda91c66d05b3ac8cd6889fe83186342b9adf1c5": "0251987844879a638e293d53bbb7c43ff11e27f96a406446d3e3a65bae955b20",
+      "4d0ffffdbd9fe69bd0bf8fc56f2ee3839184ba5d8326ea22d5616ab12ad5eba6": "f9aeb4f09bf1c106cc452fbf665a9621cd9d2dfb248b69ff32759748b8994ef6",
+      "4baea5fe91b0f8e74fee7470d0eeab942ab2d8a2044dbc2534a2748c3ac2f30b": "52a73dab06b276213c7d09a573cc29beac6316e72aa0b8a8e0b3b29e05bd6a6f",
+      "61d2a918e6ed39629b8aa4a4eef3266ba52352df9e7d37c8446744f97e0c5266": "37006743fedbc11d1a472a2ed31cdce775116b7430dfebfa7381491c7a0f2b32",
+      "1a4bd4d0cd89e091153dddac597ad7a60bcb530bf4d83d0ff5b005907e968847": "1f62153513ff2680f3f4f4b97afcfba947ad0526d9382e17d4ebd76f572b7a43",
+      "00a631b02ec3d76d554ac91dd320a4f4c0a046cfeb23738cd008413d4c90023e": "baa600eb744297cdff7c172a3da0ac485c97f294ee3e9066d903884344b5e73f",
+      "b5807406b977a816e65704c65c7208cf6930cd412900f643c1489decc7044731": "845c84e599a586517edb9880ee5956161204daa78dbecfa7d8dbd9d817453e8d",
+      "d75392079a4a9e9765b227e916537602014903538e2c8ae95f41d2216f21c788": "f1531d84b705fe9b1ef4a95876ca802d80bb22e75db657026c47514edfba2c5f",
+      "ad497b5d6f7e056251c5b3d9b52299b96b8e67057af9536542ac61052170ebea": "55c8c3ded575107952d2b9db99b1449f046279a992d1c468a81da4362e5d381c",
+      "7378dc6a979e73b923bd342ed55fd1bc208e06e43d168b51234410ee7e399de9": "793c79772f26f5eb18b98dbe5b1f42bd9c592d4c531d9109ee8d11542af3a91a",
+      "546261f2e7892d6eeec73d00dcb410bb2f858e397165167634c984165364d3b7": "d88683814c1c697462e8b28927cbc2c9a737ec07836bc6a153fd11e8960dbe62",
+      "1fc565e8222307d3788f4e95c67b2daa787b3afe0e2cf476062a926c24cc8fc5": "4e111b22aa7c2a0f0aceb817ec454731944597c840a4c00bc9e38b558121e7d2",
+      "9f179fc3745d2b724cf4d0976497a03d11efc16c60ad8d1ee5f21e994054d1b1": "c3356daa4f0d18efb3030d24652fa123a840afb494fafd3240129470d72e1d5c",
+      "2041b75fa0811f94dece0be2311c6a50f54d4e3db82acfafd23a1a820c217a61": "f3f39a64084345e1b406cfecf1c179dbbfc001434505985aeae2100cd64a5702",
+      "7a862fe9766f1d7ddc7026cc9610b0ba1b190554226199ea01150aa0f62ecde4": "bfbe17949186754064e8e70164569dc595e8ab31251240f7b0a678067ca550b5",
+      "4fc1e31b822bbecaecf47fde0e9f8d34c62fdcc470879daa0b985cf285e9398a": "ce5e1e7dab9e74eb97b1b8f7a2e03bac3d03c56083bb8f85a64feffc335e8c3e",
+      "8ca4b41cc5aa4282a0538dd149bc9d2cb1223773315ab3aa656eb82036b8c188": "b9d1fc7ccd097fe7cefecebbfb8d78231b6429c8db8351415638ce830d22c000",
+      "74184951d95c733e65ef8f4b50075da2ed48395f8b664812988e7872eed541a4": "e64105365fd0a9db08514dcc66ad6033a8848fc87c416d7c6ffa5ad76beaf8e4",
+      "327bee6598350ba2bbbbbbd985c53c393c278e2e195ad9bd4cfd5d818a1db268": "216e9266e84fcf31faa4bbd8f6bc41caa933bb9a853c5267dfee3d2ef182d382",
+      "e5bb815a3a71c2fadf0f7f85551af71a7622f67110795af6310a277d42116cbf": "f9c70bad47c445d1ac3ff880d9ceda6e38bf3ee5cad382da1d5e4b6480051045",
+      "ac4c92feb4336b7686501d6ee7892819a5c8719a5377a4d833fa200e4da225d9": "0d69ea4c1a395c6df78fbe913e028db50f29e21e748488defa23455778a875d6",
+      "6c55ba4820fd83ada396ee2d1ddaed3736640b935b16e3212e643dee3fae0a84": "d5c91f41ffb5f39da3fa717e658a926524da8b1b77c2632ffc271e7bc4096fa6",
+      "53dc1e7b22d7a4360beb7c7fce0eaa4fdc2fecb4bd638ea98bacb175811aa4e8": "8b7130a4e342b7e234eb99ea60cd8bf0482a1066263ae7e877e867a8874375d9",
+      "443b01a434d59f49c4c6468bced0f0b75d3a59e6c17451f211d725fe405549c3": "0b751f5949a823278e0309d5fc840e5c015f4170e44faba29f602200337bc672",
+      "23f61c1aeb6faf4eedb487467fb2066cc928557a48f77d35fb885148cca81ffd": "ddf7bac51b966056fa08ce7f17ce056032edfecc5330f478e380d14b40a9dec7",
+      "47da9ffd21845a80365c0e386df412250d2caa84fd56dd1e673f61d12d7fbe72": "61fbef24867703ce5cabca899a60da9338a7b9c73fb8635e6e702b936ba816e1",
+      "4f1006265aea557339b7742bf965d96cf259b09e6df145a3cc90bc2a055d7354": "c1ba6ef008a97c76099b5d5494906783fac49a68af9dc03518e2b997ff1a9964",
+      "2d744ada2f9c287364e5cf44be43e18b1b9a5370946606ba7d25a40d5692051c": "90b272e602bf1a14cbc51afe977432fa55e5e0b9aed1ee529134aa3bab633281",
+      "bbac3dc571f61774615df45432b84526bcac8ed7cfafa937cc32be2c8b23461f": "d6e932846d1b55a9549d956a387588c2b80e690c406f1b02f9fe4206d2dcbc11",
+      "d4743d5260926b9ea3c2fd7abb1505e2d3245a67fdff051a77bc108f6254f16d": "a2d019006684880e308dc87f9654ebe6a5d5fc251e9318e47929e9a8aa5e2192",
+      "72a871877c0208a5790e26f57bcc4d1faf791cb3234fecb3d08ea5bb7c23d3af": "5dc6e2cfc1503ea054cdf6662d553d7729ddad4030b5f201752196d382fd79aa",
+      "d6f0f7b1b92f1ca5dee75da7bfef6916e8ad588044003a29c61b93ed11e46cca": "9cd803e7a6d771bf42679a4f4f5c7ad00cd354c063a949aee7983978b26129db"
+    }
+  }
+}

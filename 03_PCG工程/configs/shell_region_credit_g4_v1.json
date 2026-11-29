@@ -1,0 +1,25 @@
+{
+  "schema": "shell-single-parent-experiment/1",
+  "purpose": "development_only",
+  "run_id": "shell_region_credit_g4_v1",
+  "sampling": "focused",
+  "optimizer_seed": 177,
+  "population": 8,
+  "reproductions": 4,
+  "workers": 6,
+  "initial_seeds": [
+    177,
+    6,
+    84,
+    78,
+    44,
+    48,
+    4,
+    37
+  ],
+  "output_root": "F:/大学作业/游戏空间设计微专业/04_PCG实验输出/runs",
+  "godot": "D:/steam/steamapps/common/Godot Engine/godot.windows.opt.tools.64.exe",
+  "depthmap": "F:/大学作业/游戏空间设计微专业/.tools/depthmapXcli_win64.exe",
+  "initial_archive": "F:\\大学作业\\游戏空间设计微专业\\04_PCG实验输出\\runs\\shell_targeted_g4_b0_v1r",
+  "operator_credit_prior": "shell_operator_credit_prior_v1.json"
+}

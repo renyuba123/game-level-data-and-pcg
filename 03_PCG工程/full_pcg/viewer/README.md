@@ -1,6 +1,6 @@
 # 关卡进化查看器
 
-当前推荐入口是 `shell_sampling_focused_g20_v1`（B 组，G0–G20）。在项目根目录执行 `& .\tools\open_viewer.ps1`。其他 run 见根目录 `RUNS.md` 和 `RUN_OUTPUTS.html`；下方 v3/v2 检查条目是历史归档复查方法。
+固定入口在项目根目录的 [`Open Viewer.cmd`](../../Open%20Viewer.cmd)，地址为 <http://127.0.0.1:8503/>。默认跟随最近提交代次的实验。要查看原 B 的 G0–G20，在「运行档案」选 `shell_sampling_focused_g20_v1`。其他 run 见根目录 `RUNS.md` 和 `RUN_OUTPUTS.html`。
 
 谱系顶端的三角形 Initial 展示原始 `鼠王关.dxf` 的墙线、特殊开口和障碍。蓝色点线标记 G0 初始种群的生成来源。实线连接归档中的真实亲代。所有轮廓使用同样大小的正方形外接框，正方形为初始种群、独立样本和区域重排，圆形为局部编辑，新单亲实验的加号形为成功的档案参考编辑，详情显示参考 ID，谱系线仍连接唯一实际亲代。历史双亲档案的加号形表示双亲交叉。已保存的 v3 试跑早于这项算子。× 表示验证无效，− 表示未入选，? 表示证据不足，≡ 表示布局重复，! 表示系统错误。候选轮廓按固定 0–100 的 Q 刻度着色。星标是截至所选代有效个体的最高完整 Q，粗线连接这个个体的实际祖先。
 
@@ -16,17 +16,24 @@
 
 ## 启动
 
-在项目根目录执行。当前电脑的 Viewer 依赖装在 `%LOCALAPPDATA%\RatKingPCG\viewer`。其它电脑可另建 Python 环境，安装 `full_pcg/viewer_requirements.txt`，再在命令中指定对应的 Python、档案和 Godot 路径。
+双击 `Open Viewer.cmd` 即可启动并打开浏览器。重复双击会复用已经运行的服务。关掉浏览器标签不会停止服务。电脑重启后如页面打不开，再双击一次。
+
+页面每 5 秒检查 `04_PCG实验输出/runs/`。新的 run 提交 `generation_00.json` 后会出现在选择栏。默认选项「跟随最新遗传实验」会切到最近有遗传代提交的 run，「跟随最新代」会显示该 run 已提交的最新代。手动切代会暂停跟随并固定当前 run。手动选择一个历史 run，可再单独开启「跟随最新代」以看该 run 后续提交的代次。遗传实验仍由原入口启动。
+
+Viewer 优先使用课程目录的 `.tools/viewer/`，也兼容 `%LOCALAPPDATA%\RatKingPCG\viewer` 中已有的环境。PowerShell 可从任意目录执行以下启动命令。
 
 ```powershell
-$course = 'F:\大学作业\游戏空间设计微专业\04_PCG实验输出\runs'
-$python = Join-Path $env:LOCALAPPDATA 'RatKingPCG\viewer\Scripts\python.exe'
-$run = Join-Path $course 'shell_sampling_focused_g20_v1'
-$godot = 'D:\steam\steamapps\common\Godot Engine\godot.windows.opt.tools.64.exe'
-& $python -B -m streamlit run full_pcg/viewer/app.py --server.address 127.0.0.1 --server.port 8503 --browser.gatherUsageStats false --theme.base light -- --run $run --godot $godot
+& 'F:\大学作业\游戏空间设计微专业\03_PCG工程\Open Viewer.cmd'
 ```
 
-浏览器地址为 <http://127.0.0.1:8503>。
+也可在项目根目录直接使用 PowerShell 脚本。
+
+```powershell
+& .\tools\open_viewer.ps1
+& .\tools\open_viewer.ps1 -Run 'shell_sampling_focused_g20_v1'
+```
+
+`-Run` 使用同一服务打开一个指定档案。其它电脑可安装 `full_pcg/viewer_requirements.txt`，再通过 `-Python` 指定 Viewer 的 Python 路径。发给别人的离线 HTML 记录的是导出时的结果。
 
 ## 检查新版单亲谱系
 

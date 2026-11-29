@@ -8,3 +8,6 @@
 .tools/
 **/__pycache__/
 ~ai-*.tmp
+
+# WorkBuddy workspace data (local only)
+.workbuddy/

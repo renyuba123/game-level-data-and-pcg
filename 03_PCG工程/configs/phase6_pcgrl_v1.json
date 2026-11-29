@@ -1,0 +1,19 @@
+{
+  "schema": "phase6-pcgrl/1",
+  "run_id": "phase6_pcgrl_two_step_v1",
+  "seed": 65026,
+  "budget": 2,
+  "training_episodes_per_root": 16,
+  "train_roots": 8,
+  "test_roots": 8,
+  "alpha": 0.35,
+  "discount": 0.9,
+  "training_exploration": 0.35,
+  "minimum_visits": 2,
+  "edit_cost": 0.003,
+  "invalid_cost": 0.10,
+  "geometry_proxy": {"cycles": 0.45, "boss_reach": 0.30, "portal_density": 0.25, "boss_reach_target": 0.72, "boss_reach_tolerance": 0.40},
+  "bandit_registration_sha256": "a36dc027fde126f6d420913a58dedbdee8c622acc35949498190c8589ab0c2d9",
+  "bandit_plan_sha256": "943ab26c69b43d91d37843fcf41e40fcbfa62512f919f8f5ad933d18ad71b2ab",
+  "gate": {"min_parents": 8, "min_hv_advantage": 0.001, "min_paired_win_rate": 0.6, "max_completeness_drop": 0.1, "min_learned_edit_share": 0.5}
+}

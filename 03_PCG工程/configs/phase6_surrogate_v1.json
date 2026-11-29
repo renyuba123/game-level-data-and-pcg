@@ -1,0 +1,20 @@
+{
+  "run_id": "phase6_surrogate_offline_v1",
+  "dataset_id": "phase6_b0_protocol_v1",
+  "dataset_manifest_sha256": "c2bd7403176430e746142e419dfbaf9f6d47b78219babb863def55235a04752c",
+  "seed": 62026,
+  "cv_folds": 5,
+  "coverage": 0.8,
+  "proposal_cap": 4,
+  "reserve_denominator": 7,
+  "screen_repeats": 256,
+  "bootstrap_repeats": 1000,
+  "heuristic_fields": ["f_net_m2", "f_hall_aspect", "f_cycle_count", "f_initial_boss_reach_ratio", "f_portal_width_mean_m", "f_player_boss_spawn_distance_m"],
+  "gate": {
+    "minimum_axis_improvements": 3,
+    "max_relative_mae_degradation": 0.1,
+    "min_mean_hv_gain": 0.003,
+    "min_paired_win_rate": 0.6,
+    "min_incomplete_per_heldout_split": 10
+  }
+}

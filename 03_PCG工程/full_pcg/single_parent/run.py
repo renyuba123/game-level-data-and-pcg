@@ -55,7 +55,8 @@ def prepare(config, source, output, godot, depthmap):
     return spec, cohort
 
 
-def proposals(spec, generation, initial, records, pool, packets, source, *, focused=None):
+def proposals(spec, generation, initial, records, pool, packets, source, *, focused=None, evidence=None,
+              survivors=(), tactical=None):
     if generation == 0:
         for initial_row in initial:
             row = {key: initial_row[key] for key in ("id", "genome", "seed", "layout_hash", "operation")}
@@ -73,6 +74,35 @@ def proposals(spec, generation, initial, records, pool, packets, source, *, focu
         focus_ids = {entry["id"] for entry in focused}
         exploratory = [entry for entry in pool if entry["id"] not in focus_ids]
         focus_slots = focused_slots(spec, generation)
+    target_modes = {}
+    if spec.get("targeting"):
+        from full_pcg.single_parent.targeted import modes, targeted_edit
+
+        if spec["targeting"] == "evidence_v2":
+            target_modes = modes(spec, generation, focus_slots - reference_slots)
+        else:
+            target_modes = modes(spec, generation, focus_slots)
+            explore_slots = sorted(set(range(spec["population"])) - focus_slots)
+            placement = Random(f"{spec['optimizer_seed']}:targeted-reference:{generation}")
+            reference_slots = set(placement.sample(explore_slots, len(reference_slots)))
+    credit_slots = set()
+    if spec.get("operator_credit"):
+        from full_pcg.single_parent import credit
+
+        credit_slots = credit.slots(spec, generation, focus_slots, reference_slots)
+        region_weights = credit.weights(spec, records)
+    exploration = None
+    if spec.get("topology_explore") and focused is not None and exploratory:
+        from full_pcg.single_parent.topology import Exploration
+
+        slots = set(range(spec["population"])) - focus_slots - reference_slots
+        exploration = Exploration(spec, records, packets, survivors, exploratory, slots, generation)
+    tactical_slot = None
+    if (spec.get("tactical_explore") or spec.get("fresh_front")) and focused is not None:
+        slots = sorted(set(range(spec["population"])) - focus_slots - reference_slots)
+        if slots:
+            mode = "fresh-front-slot" if spec.get("fresh_front") else "tactical-slot"
+            tactical_slot = Random(f"{spec['optimizer_seed']}:{mode}:{generation}").choice(slots)
     for slot in range(spec["population"]):
         random_key = f'{spec["optimizer_seed"]}:single-parent-v3:{generation}:{slot}'
         rng = Random(random_key)
@@ -85,12 +115,31 @@ def proposals(spec, generation, initial, records, pool, packets, source, *, focu
             sample = rng.choices(candidates or pool, weights=(
                 [entry["weight"] for entry in candidates] if candidates else weights
             ), k=1)[0] | {"source": source_name, "fallback": not candidates}
+        tactical_detail = None
+        front_detail = None
+        if slot == tactical_slot and spec.get("fresh_front"):
+            from full_pcg.single_parent.sampling import fresh_front_parent
+
+            sample, front_detail = fresh_front_parent(sample, pool, generation, Random(f"{random_key}:fresh-front"))
+        elif slot == tactical_slot:
+            from full_pcg.single_parent.tactical_sampling import sample_parent
+
+            sample, tactical_detail = sample_parent(sample, exploratory, tactical, records,
+                                                    Random(f"{random_key}:tactical-parent"))
         parent = records[sample["id"]]
         base = packets[parent["layout_hash"]]
         if slot in reference_slots:
             reference_rng = Random(f"{random_key}:reference")
             row, packet = edit_with_reference(parent, base, reference_rng, spec,
                                               (records[entry["id"]] for entry in pool))
+        elif slot in credit_slots:
+            row, packet = credit.propose(parent, base, rng, spec, random_key, region_weights)
+        elif slot in target_modes:
+            row, packet = targeted_edit(parent, base, rng, spec, target_modes[slot], evidence(parent, base), random_key)
+        elif exploration is not None and slot == exploration.slot:
+            row, packet, sample = exploration.propose(sample, rng, random_key)
+            parent = records[sample["id"]]
+            base = packets[parent["layout_hash"]]
         else:
             row, packet = edit(parent, base, rng, spec)
         row.update(id=f"single-{generation}-{slot:02}", seed=parent["seed"],
@@ -98,18 +147,25 @@ def proposals(spec, generation, initial, records, pool, packets, source, *, focu
                    layout_hash=packet["layout"]["layout_hash"] if packet else None,
                    topology_changed=not nx.is_isomorphic(graph(base["layout"]), graph(packet["layout"]))
                    if packet else None)
+        if tactical_detail is not None:
+            row["tactical_explore"] = tactical_detail
+        if front_detail is not None:
+            row["fresh_front"] = front_detail
         yield row, packet
 
 
 def evaluate_cohort(proposed, output, source, spec, godot, executor, packets, results, cache_only,
                     *, evaluate=evaluate_packet):
     cohort, jobs = [], {}
+    catalog = (spec.get("initial_evidence") or {}).get("exact_layout_certificates", {})
     for row, packet in proposed:
         key = row["layout_hash"]
         equivalent = key is not None and (key in results or key in jobs)
         initial = row["edit"] == "initial" and source is not None
-        row["shared_evaluation"] = equivalent or initial
-        row["evidence_origin"] = ("v1_verified_cache" if initial else "same_run_cache" if equivalent
+        exact = not initial and not equivalent and key in catalog
+        row["shared_evaluation"] = equivalent or initial or exact
+        source_kind = "same_protocol_g0" if (spec.get("initial_evidence") or {}).get("kind") == "same_protocol_g0" else "v1_verified_cache"
+        row["evidence_origin"] = (source_kind if initial else "same_run_cache" if equivalent else "exact_archive_cache" if exact
                                   else "evaluation" if packet else None)
         row["duplicate_layout"] = equivalent
         if key is not None and not equivalent:
@@ -117,6 +173,11 @@ def evaluate_cohort(proposed, output, source, spec, godot, executor, packets, re
                 require(certificate(output, row).is_file(), f"missing certified evaluation: {key}")
             elif initial:
                 inherit_evidence(source, output, row)
+            elif exact:
+                require(file_hash(certificate(source, row)) == catalog[key], "matching baseline certificate changed")
+                inherit_evidence(source, output, row)
+            if exact:
+                require(file_hash(certificate(output, row)) == catalog[key], "matching local certificate changed")
             packets[key] = packet
             jobs[key] = executor.submit(evaluate, output, godot, packet, spec)
         cohort.append(row)
@@ -141,6 +202,10 @@ def evaluate_cohort(proposed, output, source, spec, godot, executor, packets, re
 
 
 def generation_record(generation, cohort, records, population, spec, pool):
+    if spec.get("operator_credit") and generation:
+        from full_pcg.single_parent.credit import assign_gain
+
+        assign_gain(records, cohort)
     survivors, selection = choose(population + cohort, spec["population"])
     known = records | {row["id"]: row for row in cohort}
     front = pareto(survivors)
@@ -164,7 +229,8 @@ def generation_record(generation, cohort, records, population, spec, pool):
 
 def summarize(records, results):
     offspring = [row for row in records.values() if row["parents"]]
-    inherited = {row["layout_hash"] for row in records.values() if row["evidence_origin"] == "v1_verified_cache"}
+    inherited = {row["layout_hash"] for row in records.values() if row["evidence_origin"] in
+                 ("v1_verified_cache", "same_protocol_g0", "exact_archive_cache")}
     return {
         "requests": len(records), "official_requests": 0,
         "unique_genomes": len({row["genome_hash"] for row in records.values()}),

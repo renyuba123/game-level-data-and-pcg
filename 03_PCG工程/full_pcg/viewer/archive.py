@@ -139,7 +139,7 @@ class Archive:
     def depthmap(self, row, state):
         if not row.get("layout_hash"):
             return None
-        return self._depthmap(row["layout_hash"], state, row.get("evidence_origin") == "v1_verified_cache")
+        return self._depthmap(row["layout_hash"], state, row.get("evidence_origin"))
 
     @lru_cache(maxsize=64)
     def _depthmap(self, layout_hash, state, inherited):
@@ -153,12 +153,36 @@ class Archive:
         comparison = json.loads(raw)
         require(comparison["layout_hash"] == layout_hash, "Depthmap 布局哈希不一致")
         layer = read_depthmap_grid(self.root, layout_hash, state, comparison)
-        if layer is None and inherited:
+        if layer is None and inherited == "v1_verified_cache":
             # The historical pilots copied the certified summary, while the v1 run retained the raw exports.
             original = self.root.with_name("shell_draft_pilot_v1")
             source = original / relative
             if source.is_file() and source.read_bytes() == raw:
                 layer = read_depthmap_grid(original, layout_hash, state, comparison)
+        source_bindings = self.config.get("initial_evidence") or {}
+        if layer is None and (inherited == "same_protocol_g0"
+                              or layout_hash in source_bindings.get("exact_layout_certificates", {})):
+            # Follow recorded source fingerprints across sibling comparison
+            # arms. Never substitute a summary or a grid from a different G0.
+            seen = {self.root}
+            ancestry = source_bindings
+            while ancestry.get("kind") == "same_protocol_g0":
+                identity = ancestry["registration.json"]
+                source = next((path.parent.resolve() for path in sorted(self.root.parent.glob("*/registration.json"))
+                               if hashlib.sha256(path.read_bytes()).hexdigest() == identity), None)
+                if source is None or source in seen:
+                    break
+                seen.add(source)
+                source_summary = source / relative
+                if not source_summary.is_file() or source_summary.read_bytes() != raw:
+                    break
+                layer = read_depthmap_grid(source, layout_hash, state, comparison)
+                if layer is not None:
+                    break
+                config = source / "config_snapshot.json"
+                if not config.is_file() or hashlib.sha256(config.read_bytes()).hexdigest() != ancestry["config_snapshot.json"]:
+                    break
+                ancestry = read(config).get("initial_evidence") or {}
         return layer
 
     def episode_index(self, row):
