@@ -1,0 +1,23 @@
+{
+  "requests": 40,
+  "official_requests": 0,
+  "unique_genomes": 40,
+  "evaluated_layouts": 40,
+  "status": {
+    "COMPLETE_DRAFT": 40
+  },
+  "new_certified_battles": 384,
+  "inherited_battles": 96,
+  "duplicate_requests": 0,
+  "edits_requested": {
+    "diff": 11,
+    "full": 20,
+    "archive_reference": 1
+  },
+  "edits_realized": {
+    "diff": 11,
+    "full": 20,
+    "archive_reference": 1
+  },
+  "actual_topology_changes": 13
+}

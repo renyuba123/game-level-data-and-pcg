@@ -1,0 +1,5788 @@
+{
+  "generation": 8,
+  "arm": "genetic",
+  "random_seed": 913,
+  "parent_pool": [
+    {
+      "id": "initial-01",
+      "layout_hash": "875fa9c4a5d0e1efbd1f458432bc4163d19706ffb40882c4c0f600b19147f944",
+      "rank": 1,
+      "prior_requests": 4,
+      "weight": 0.2
+    },
+    {
+      "id": "initial-07",
+      "layout_hash": "b6b5a8a572223e88cea8db15a101cb059ef038edbc5f5dfbfa73808cb527727b",
+      "rank": 1,
+      "prior_requests": 5,
+      "weight": 0.16666666666666666
+    },
+    {
+      "id": "single-1-01",
+      "layout_hash": "378ce64d5808d3a4e3bb363cc48842704f58d37bcedf5332602a089d8412096e",
+      "rank": 1,
+      "prior_requests": 7,
+      "weight": 0.125
+    },
+    {
+      "id": "single-1-02",
+      "layout_hash": "3f528faeb3622058f328311cf14c815c73956704b9b7b3b6a8c28ba33a775ed3",
+      "rank": 1,
+      "prior_requests": 4,
+      "weight": 0.2
+    },
+    {
+      "id": "single-1-04",
+      "layout_hash": "61288512d89d17e00651e93aabc99926a9de40c5cb50ee0ecb3bb20b2822c3cc",
+      "rank": 1,
+      "prior_requests": 1,
+      "weight": 0.5
+    },
+    {
+      "id": "single-1-05",
+      "layout_hash": "1f7a6b32b936c426f94f471d4f57983c578cb0fd7034cfda0396f26da79264d1",
+      "rank": 1,
+      "prior_requests": 1,
+      "weight": 0.5
+    },
+    {
+      "id": "single-1-07",
+      "layout_hash": "5984b62476c57c5e8217b2c88bc44df83a7327256e1e327ebbac9a3f84349b22",
+      "rank": 1,
+      "prior_requests": 1,
+      "weight": 0.5
+    },
+    {
+      "id": "single-2-00",
+      "layout_hash": "76f08e56b3a0a4b6355b701a86198e2851bc87543a21f2362db982bb23314e94",
+      "rank": 1,
+      "prior_requests": 0,
+      "weight": 1.0
+    },
+    {
+      "id": "single-2-02",
+      "layout_hash": "17dab28d12cfd1cabc648d2d9e3890e6b93d376f10a6d4f95f9d835101f8360e",
+      "rank": 1,
+      "prior_requests": 1,
+      "weight": 0.5
+    },
+    {
+      "id": "single-2-07",
+      "layout_hash": "e9298738d05954bad2c20425391679e145bd58f6dc0f6a6e02cd0f773f41115b",
+      "rank": 1,
+      "prior_requests": 3,
+      "weight": 0.25
+    },
+    {
+      "id": "single-3-02",
+      "layout_hash": "b00721d89e7dedb84ac8b7ea3ffabc99c05d1508d06adfa1e70111657ed184f9",
+      "rank": 1,
+      "prior_requests": 1,
+      "weight": 0.5
+    },
+    {
+      "id": "single-3-03",
+      "layout_hash": "4c368b2f0c0f87580c21f109a54f96ea1ddf54c9fe7946f2e2f8d3fa1fef00ed",
+      "rank": 1,
+      "prior_requests": 0,
+      "weight": 1.0
+    },
+    {
+      "id": "single-3-07",
+      "layout_hash": "13037b08dfa2a5b6a88559900aac2565acaa73e87f69b10231278b115bfb44cf",
+      "rank": 1,
+      "prior_requests": 1,
+      "weight": 0.5
+    },
+    {
+      "id": "single-4-00",
+      "layout_hash": "2049cab46ed2223dfa60f7ccab3ea388497508f0e7608f4088efad6d7b2c7fa0",
+      "rank": 1,
+      "prior_requests": 2,
+      "weight": 0.3333333333333333
+    },
+    {
+      "id": "single-4-01",
+      "layout_hash": "892aa794c32345779de68024c112a1774e294a17a2672908fb962809bd040b47",
+      "rank": 1,
+      "prior_requests": 0,
+      "weight": 1.0
+    },
+    {
+      "id": "single-4-03",
+      "layout_hash": "2bbe53d9818a7d579f0df6ce3f7d592e27c593292f7b7ef2e5ea6b7337c31d55",
+      "rank": 1,
+      "prior_requests": 3,
+      "weight": 0.25
+    },
+    {
+      "id": "single-4-07",
+      "layout_hash": "c20510c1189380cb1dccc30208f1fa24efeab63aab5674337290e2be95f4dbb5",
+      "rank": 1,
+      "prior_requests": 3,
+      "weight": 0.25
+    },
+    {
+      "id": "single-5-01",
+      "layout_hash": "06c4adf11fe58fe0be3af5c205793a2eb51554a4c759e63765fb5743a0b7bfea",
+      "rank": 1,
+      "prior_requests": 0,
+      "weight": 1.0
+    },
+    {
+      "id": "single-5-03",
+      "layout_hash": "616222aabcec0dd6cdf5741e0ca6230b4c685324f031ba10c706a4a2f4afe170",
+      "rank": 1,
+      "prior_requests": 0,
+      "weight": 1.0
+    },
+    {
+      "id": "single-5-07",
+      "layout_hash": "0dbe34dade25c4a9794f4d64cc8f74737e63103e8e7d8980d0ab43ac1cc07e07",
+      "rank": 1,
+      "prior_requests": 0,
+      "weight": 1.0
+    },
+    {
+      "id": "single-6-00",
+      "layout_hash": "4a832dbbf0fb6669ff9a56f6089fdb1858f789e8fb526d6ce799159a2541485f",
+      "rank": 1,
+      "prior_requests": 1,
+      "weight": 0.5
+    },
+    {
+      "id": "single-6-05",
+      "layout_hash": "5f12393540c49aba00a4a3e87a91a71663e21386cd024f01bf96e6398754f35d",
+      "rank": 1,
+      "prior_requests": 1,
+      "weight": 0.5
+    },
+    {
+      "id": "single-6-06",
+      "layout_hash": "9ee128a283d30d787c89e4cd002d35ed6cef1bec991cbe4dbfe6c2754823a117",
+      "rank": 1,
+      "prior_requests": 2,
+      "weight": 0.3333333333333333
+    },
+    {
+      "id": "single-7-00",
+      "layout_hash": "327e27561f9a41d7b8b0dda8c9501769313ba057cca99e1df5077cb58db4f980",
+      "rank": 1,
+      "prior_requests": 0,
+      "weight": 1.0
+    },
+    {
+      "id": "single-7-01",
+      "layout_hash": "a57f3c42658e3cb48d176f9e9480fc86a1db5b7c39650e0bd0de0c9b8cd3e07d",
+      "rank": 1,
+      "prior_requests": 0,
+      "weight": 1.0
+    },
+    {
+      "id": "single-7-04",
+      "layout_hash": "2d7bbde94037115206f8148ef2462d5a25c83f0b430f07d07c6508b71f2874bb",
+      "rank": 1,
+      "prior_requests": 0,
+      "weight": 1.0
+    },
+    {
+      "id": "single-7-05",
+      "layout_hash": "2fc39e864b278f0f3ee6daf20b32bf49398bca8ea057e05944789281afcbb78f",
+      "rank": 1,
+      "prior_requests": 0,
+      "weight": 1.0
+    },
+    {
+      "id": "single-7-06",
+      "layout_hash": "ceb0906278a135d554829ef3c447668ef0913693b77f20229cb8c1da2e65663a",
+      "rank": 1,
+      "prior_requests": 0,
+      "weight": 1.0
+    },
+    {
+      "id": "initial-02",
+      "layout_hash": "4556fffc2a4bc07e603857d6910a24f4ea67833e51f73dec9900dd4a50a16064",
+      "rank": 2,
+      "prior_requests": 1,
+      "weight": 0.25
+    },
+    {
+      "id": "initial-04",
+      "layout_hash": "98cde44272d7388b27ae9ed3915d3754e98faf4fc6ccfaab8117ac746a82813b",
+      "rank": 2,
+      "prior_requests": 4,
+      "weight": 0.1
+    },
+    {
+      "id": "initial-06",
+      "layout_hash": "4ac5cf60123bca8f622f315e0ed38e760f2d4c434eef608e27143b83af056c05",
+      "rank": 2,
+      "prior_requests": 2,
+      "weight": 0.16666666666666666
+    },
+    {
+      "id": "single-1-00",
+      "layout_hash": "093b9d88efbc7c49cb87a1a49b91b46a4f10fdac1cf1e37ca63e18385780ef55",
+      "rank": 2,
+      "prior_requests": 0,
+      "weight": 0.5
+    },
+    {
+      "id": "single-1-03",
+      "layout_hash": "7df4567620944993892c66b86b99c7b8226dce7931c2ee9775029fb4aadebaad",
+      "rank": 2,
+      "prior_requests": 0,
+      "weight": 0.5
+    },
+    {
+      "id": "single-2-04",
+      "layout_hash": "694df158cb1af5965ae6b0b9fbc8a3ad215e4b299f14b1a02b66b8907cef8665",
+      "rank": 2,
+      "prior_requests": 1,
+      "weight": 0.25
+    },
+    {
+      "id": "single-4-04",
+      "layout_hash": "495f313da1e645523e31d047441226c581445615e7fd065ac2e9a2675a07b462",
+      "rank": 2,
+      "prior_requests": 0,
+      "weight": 0.5
+    },
+    {
+      "id": "single-4-06",
+      "layout_hash": "7ee80adc0da36f9b273642e6df3177b836f47c7988207bb1414778466e216c56",
+      "rank": 2,
+      "prior_requests": 0,
+      "weight": 0.5
+    },
+    {
+      "id": "single-6-04",
+      "layout_hash": "768b310eff10db85ba2de2f5a6fe61b871aa8a12a958bcfd2badd1cefd1f89c0",
+      "rank": 2,
+      "prior_requests": 1,
+      "weight": 0.25
+    },
+    {
+      "id": "single-7-07",
+      "layout_hash": "041593bd3f7d84ecf33b3b9757f48156bd116c993d8a49c5968e2e23222d1eef",
+      "rank": 2,
+      "prior_requests": 0,
+      "weight": 0.5
+    },
+    {
+      "id": "initial-03",
+      "layout_hash": "ead21c0506a59f53c666ed162070b78f2622fe695439f72bab6e40e161b3222d",
+      "rank": 3,
+      "prior_requests": 1,
+      "weight": 0.16666666666666666
+    },
+    {
+      "id": "initial-05",
+      "layout_hash": "3a2bde03d25a6529b8f904a81f40bd2d51e90ab044bcb0f0d99db8e45c49cf71",
+      "rank": 3,
+      "prior_requests": 1,
+      "weight": 0.16666666666666666
+    },
+    {
+      "id": "single-2-06",
+      "layout_hash": "c1a6e60e1da893bc4eef2843d47b09fd912418e4a1f984968236677b313617b5",
+      "rank": 3,
+      "prior_requests": 1,
+      "weight": 0.16666666666666666
+    },
+    {
+      "id": "single-3-00",
+      "layout_hash": "b9720162299ef0c6fe5cc88e7ecb4907ae62468424f9fb038d3f55a68b30b188",
+      "rank": 3,
+      "prior_requests": 0,
+      "weight": 0.3333333333333333
+    },
+    {
+      "id": "single-3-06",
+      "layout_hash": "8c6c36a7da0075bdd329752cd52022e1bcba65630bc2b803c50511f8349648dd",
+      "rank": 3,
+      "prior_requests": 0,
+      "weight": 0.3333333333333333
+    },
+    {
+      "id": "single-4-02",
+      "layout_hash": "a22b4c5d1177c0d6105cfaca2a2a35edd718bf3856e230235572c6b5beffeeaf",
+      "rank": 3,
+      "prior_requests": 0,
+      "weight": 0.3333333333333333
+    },
+    {
+      "id": "single-5-00",
+      "layout_hash": "b0b887c0ab7b57b2195ee7cefb2602a109b464e95b6baaccbbd123459b24d471",
+      "rank": 3,
+      "prior_requests": 0,
+      "weight": 0.3333333333333333
+    },
+    {
+      "id": "single-5-02",
+      "layout_hash": "74bcb5e1795df36100e7a39adcff6c4c040a28f20d2ab6d8132c80539435590f",
+      "rank": 3,
+      "prior_requests": 0,
+      "weight": 0.3333333333333333
+    },
+    {
+      "id": "single-5-04",
+      "layout_hash": "9943ca80f476fb18ab064b82c050dc34e95ca23024d2e859763c8ceab4b39ab7",
+      "rank": 3,
+      "prior_requests": 0,
+      "weight": 0.3333333333333333
+    },
+    {
+      "id": "single-6-01",
+      "layout_hash": "97ea5ed8e5467f0877ff10787c0b73ff057f01357d5a327e07f55fe0a55cb413",
+      "rank": 3,
+      "prior_requests": 0,
+      "weight": 0.3333333333333333
+    },
+    {
+      "id": "single-6-02",
+      "layout_hash": "fa2f23a946cdeedc248997e1f73136be5d776f4603af88f0a458af22793b9a33",
+      "rank": 3,
+      "prior_requests": 0,
+      "weight": 0.3333333333333333
+    },
+    {
+      "id": "single-6-03",
+      "layout_hash": "f9f9d34c7a606397e6523f6f45d136f3d032e7f7fe71247df152ab8a5f10e53c",
+      "rank": 3,
+      "prior_requests": 0,
+      "weight": 0.3333333333333333
+    },
+    {
+      "id": "single-7-03",
+      "layout_hash": "3039eee3f2b4daa973227fd12e58d929018952eda96d17a60ef6fb3c062ee995",
+      "rank": 3,
+      "prior_requests": 0,
+      "weight": 0.3333333333333333
+    },
+    {
+      "id": "single-1-06",
+      "layout_hash": "662964588c76e9f74ffd2c5cd37deec071c90e996d436eaa95e5d21c786cba74",
+      "rank": 4,
+      "prior_requests": 2,
+      "weight": 0.08333333333333333
+    },
+    {
+      "id": "single-2-05",
+      "layout_hash": "0bce44e819a6b971f03f45937bb0b84b5b9a5041496962463bf863af45332757",
+      "rank": 4,
+      "prior_requests": 0,
+      "weight": 0.25
+    },
+    {
+      "id": "single-3-01",
+      "layout_hash": "6534d464e116ba4cb6f0216f4df307e348bcf4b2d6c4e6402d38acb6502cd078",
+      "rank": 4,
+      "prior_requests": 1,
+      "weight": 0.125
+    },
+    {
+      "id": "single-3-05",
+      "layout_hash": "0a90a30c820ad7ecc9b182cfa6d11420f0a66926a324519edcf0fade42e7d450",
+      "rank": 4,
+      "prior_requests": 0,
+      "weight": 0.25
+    },
+    {
+      "id": "single-4-05",
+      "layout_hash": "b73bf1585137cf3f96b56181930003f7bf515adda7b4b99359f49ded9c0ac426",
+      "rank": 4,
+      "prior_requests": 0,
+      "weight": 0.25
+    },
+    {
+      "id": "single-6-07",
+      "layout_hash": "7d122db047236199f1915d8b36d761b492a40cd51780f0607245e44f921822ff",
+      "rank": 4,
+      "prior_requests": 0,
+      "weight": 0.25
+    },
+    {
+      "id": "single-2-03",
+      "layout_hash": "0aec0fd7958da646abbbd9a319bcfc7275b7034a5e59b820e028904dd38cd6b5",
+      "rank": 5,
+      "prior_requests": 0,
+      "weight": 0.2
+    },
+    {
+      "id": "single-5-06",
+      "layout_hash": "3be802e56f49338fa277ca8072ee76b25ca305a4b8f296049443e1d63a841877",
+      "rank": 5,
+      "prior_requests": 0,
+      "weight": 0.2
+    }
+  ],
+  "requests": [
+    {
+      "parents": [
+        "single-7-00"
+      ],
+      "parent_layout_hash": "327e27561f9a41d7b8b0dda8c9501769313ba057cca99e1df5077cb58db4f980",
+      "genome": {
+        "schema": "shell-pilot-genome/1",
+        "seed": 107297707,
+        "door_attempt": 2,
+        "repair_reasons": [
+          "net_playable_area_ratio",
+          "all_open_boss_disconnected,boss_cannot_reach_smash_face"
+        ],
+        "partitions": [
+          [
+            "hall",
+            [
+              [
+                16.961579,
+                4.901744
+              ],
+              [
+                16.961579,
+                3.383147
+              ],
+              [
+                16.25826,
+                2.632358
+              ],
+              [
+                10.161692,
+                2.632358
+              ],
+              [
+                8.046158,
+                2.632358
+              ],
+              [
+                8.046158,
+                2.755081
+              ],
+              [
+                7.699862,
+                2.755081
+              ],
+              [
+                7.699862,
+                6.283518
+              ],
+              [
+                8.152291,
+                6.283518
+              ],
+              [
+                8.152291,
+                6.184041
+              ],
+              [
+                10.07488,
+                4.895429
+              ],
+              [
+                10.161692,
+                4.895429
+              ],
+              [
+                10.278166,
+                4.895429
+              ],
+              [
+                10.278166,
+                4.772705
+              ],
+              [
+                14.839638,
+                4.772705
+              ],
+              [
+                14.839638,
+                11.441189
+              ],
+              [
+                16.961579,
+                11.441189
+              ],
+              [
+                16.961579,
+                10.060133
+              ],
+              [
+                16.961579,
+                4.901744
+              ]
+            ]
+          ],
+          [
+            "east_end",
+            [
+              [
+                16.961579,
+                10.060133
+              ],
+              [
+                19.405532,
+                10.060133
+              ],
+              [
+                19.715463,
+                9.57366
+              ],
+              [
+                19.715463,
+                5.388216
+              ],
+              [
+                19.405532,
+                4.901744
+              ],
+              [
+                16.961579,
+                4.901744
+              ],
+              [
+                16.961579,
+                10.060133
+              ]
+            ]
+          ],
+          [
+            "left_core",
+            [
+              [
+                2.012922,
+                -2.260476
+              ],
+              [
+                -0.361518,
+                -2.260476
+              ],
+              [
+                -0.361518,
+                3.203477
+              ],
+              [
+                2.012922,
+                3.203477
+              ],
+              [
+                2.786461,
+                3.203477
+              ],
+              [
+                2.786461,
+                2.755081
+              ],
+              [
+                8.046158,
+                2.755081
+              ],
+              [
+                8.046158,
+                2.632358
+              ],
+              [
+                8.046158,
+                -1.088743
+              ],
+              [
+                2.012922,
+                -1.088743
+              ],
+              [
+                2.012922,
+                -2.260476
+              ]
+            ]
+          ],
+          [
+            "left_inner",
+            [
+              [
+                2.012922,
+                -4.322812
+              ],
+              [
+                2.012922,
+                -1.088743
+              ],
+              [
+                8.046158,
+                -1.088743
+              ],
+              [
+                8.046158,
+                -4.244898261247159
+              ],
+              [
+                4.232600797857824,
+                -4.244898261247159
+              ],
+              [
+                4.232600797857824,
+                -6.32222
+              ],
+              [
+                2.012922,
+                -6.32222
+              ],
+              [
+                2.012922,
+                -4.322812
+              ]
+            ]
+          ],
+          [
+            "left_low",
+            [
+              [
+                8.046158,
+                -6.32222
+              ],
+              [
+                5.780465,
+                -6.32222
+              ],
+              [
+                4.232600797857824,
+                -6.32222
+              ],
+              [
+                4.232600797857824,
+                -4.244898261247159
+              ],
+              [
+                8.046158,
+                -4.244898261247159
+              ],
+              [
+                8.046158,
+                -6.32222
+              ]
+            ]
+          ],
+          [
+            "north",
+            [
+              [
+                2.786461,
+                6.283518
+              ],
+              [
+                2.786461,
+                9.961141
+              ],
+              [
+                8.152291,
+                9.961141
+              ],
+              [
+                8.152291,
+                6.283518
+              ],
+              [
+                2.786461,
+                6.283518
+              ]
+            ]
+          ],
+          [
+            "east_high",
+            [
+              [
+                10.278166,
+                4.895429
+              ],
+              [
+                10.278166,
+                8.562762
+              ],
+              [
+                10.278166,
+                11.441189
+              ],
+              [
+                14.839638,
+                11.441189
+              ],
+              [
+                14.839638,
+                8.505364294031487
+              ],
+              [
+                12.822189918256214,
+                8.505364294031487
+              ],
+              [
+                12.822189918256214,
+                4.772705
+              ],
+              [
+                12.340074,
+                4.772705
+              ],
+              [
+                10.278166,
+                4.772705
+              ],
+              [
+                10.278166,
+                4.895429
+              ]
+            ]
+          ],
+          [
+            "east_low",
+            [
+              [
+                14.839638,
+                4.772705
+              ],
+              [
+                12.822189918256214,
+                4.772705
+              ],
+              [
+                12.822189918256214,
+                8.505364294031487
+              ],
+              [
+                14.839638,
+                8.505364294031487
+              ],
+              [
+                14.839638,
+                4.772705
+              ]
+            ]
+          ],
+          [
+            "foyer",
+            [
+              [
+                2.786461,
+                3.203477
+              ],
+              [
+                2.786461,
+                6.283518
+              ],
+              [
+                7.699862,
+                6.283518
+              ],
+              [
+                7.699862,
+                2.755081
+              ],
+              [
+                2.786461,
+                2.755081
+              ],
+              [
+                2.786461,
+                3.203477
+              ]
+            ]
+          ]
+        ],
+        "edited_partition": true,
+        "closed_pairs": [],
+        "opening_shifts": []
+      },
+      "genome_hash": "f50c57b6ccf2d875c7136c0cb491abb842cf73b584f7c471b3b2f72f2cc38dd2",
+      "edit": "full",
+      "edit_target": 1,
+      "operation": [
+        "rewrite_region",
+        "left_inner",
+        "left_low"
+      ],
+      "operations": [
+        {
+          "kind": "rewrite_region",
+          "operation": [
+            "rewrite_region",
+            "left_inner",
+            "left_low"
+          ],
+          "before_genome": "5f045552a28c6bd0552d929e2eee3cb419524fda52c265e22d8c8d7547fedc0f",
+          "after_genome": "f50c57b6ccf2d875c7136c0cb491abb842cf73b584f7c471b3b2f72f2cc38dd2",
+          "partitions": {
+            "left_inner": {
+              "before": [
+                [
+                  8.046158,
+                  -1.088743
+                ],
+                [
+                  8.046158,
+                  -6.32222
+                ],
+                [
+                  5.780465,
+                  -6.32222
+                ],
+                [
+                  5.780465,
+                  -4.322812
+                ],
+                [
+                  2.012922,
+                  -4.322812
+                ],
+                [
+                  2.012922,
+                  -1.088743
+                ],
+                [
+                  8.046158,
+                  -1.088743
+                ]
+              ],
+              "after": [
+                [
+                  2.012922,
+                  -4.322812
+                ],
+                [
+                  2.012922,
+                  -1.088743
+                ],
+                [
+                  8.046158,
+                  -1.088743
+                ],
+                [
+                  8.046158,
+                  -4.244898261247159
+                ],
+                [
+                  4.232600797857824,
+                  -4.244898261247159
+                ],
+                [
+                  4.232600797857824,
+                  -6.32222
+                ],
+                [
+                  2.012922,
+                  -6.32222
+                ],
+                [
+                  2.012922,
+                  -4.322812
+                ]
+              ]
+            },
+            "left_low": {
+              "before": [
+                [
+                  5.780465,
+                  -4.322812
+                ],
+                [
+                  5.780465,
+                  -6.32222
+                ],
+                [
+                  2.012922,
+                  -6.32222
+                ],
+                [
+                  2.012922,
+                  -4.322812
+                ],
+                [
+                  5.780465,
+                  -4.322812
+                ]
+              ],
+              "after": [
+                [
+                  8.046158,
+                  -6.32222
+                ],
+                [
+                  5.780465,
+                  -6.32222
+                ],
+                [
+                  4.232600797857824,
+                  -6.32222
+                ],
+                [
+                  4.232600797857824,
+                  -4.244898261247159
+                ],
+                [
+                  8.046158,
+                  -4.244898261247159
+                ],
+                [
+                  8.046158,
+                  -6.32222
+                ]
+              ]
+            }
+          },
+          "opening_shifts": [
+            [],
+            []
+          ],
+          "closed_pairs": [
+            [],
+            []
+          ],
+          "adjacency_added": [],
+          "adjacency_removed": []
+        }
+      ],
+      "failures": [
+        {
+          "operation": [
+            "rewrite_region",
+            "east_high",
+            "east_low"
+          ],
+          "issue": "no_safe_window"
+        },
+        {
+          "operation": [
+            "rewrite_region",
+            "left_inner",
+            "left_low"
+          ],
+          "issue": "same_corner"
+        },
+        {
+          "operation": [
+            "rewrite_region",
+            "left_inner",
+            "left_low"
+          ],
+          "issue": "same_corner"
+        },
+        {
+          "operation": [
+            "rewrite_region",
+            "east_high",
+            "east_low"
+          ],
+          "issue": "same_corner"
+        },
+        {
+          "operation": [
+            "rewrite_region",
+            "east_high",
+            "east_low"
+          ],
+          "issue": "same_corner"
+        }
+      ],
+      "checks": 6,
+      "id": "single-8-00",
+      "seed": 107297707,
+      "random_key": "913:single-parent-v3:8:0",
+      "parent_sample": {
+        "id": "single-7-00",
+        "layout_hash": "327e27561f9a41d7b8b0dda8c9501769313ba057cca99e1df5077cb58db4f980",
+        "rank": 1,
+        "prior_requests": 0,
+        "weight": 1.0,
+        "source": "focused",
+        "fallback": false
+      },
+      "layout_hash": "27625a8ccec515b19960fd9f3f3017c66e6f66cf47965a2df608d440152ceeb6",
+      "topology_changed": false,
+      "shared_evaluation": false,
+      "evidence_origin": "evaluation",
+      "duplicate_layout": false,
+      "scores": {
+        "S": 83.44311497483858,
+        "F": 68.5020302854938,
+        "P": 85.6513181502101,
+        "D": 14.053579962554466
+      },
+      "outcomes": {
+        "victory": 5,
+        "death": 7
+      },
+      "phase2": 12,
+      "missing": [],
+      "violations": {},
+      "status": "COMPLETE_DRAFT"
+    },
+    {
+      "parents": [
+        "single-7-00"
+      ],
+      "parent_layout_hash": "327e27561f9a41d7b8b0dda8c9501769313ba057cca99e1df5077cb58db4f980",
+      "genome": {
+        "schema": "shell-pilot-genome/1",
+        "seed": 107297707,
+        "door_attempt": 2,
+        "repair_reasons": [
+          "net_playable_area_ratio",
+          "all_open_boss_disconnected,boss_cannot_reach_smash_face"
+        ],
+        "partitions": [
+          [
+            "hall",
+            [
+              [
+                16.961579,
+                4.901744
+              ],
+              [
+                16.961579,
+                3.383147
+              ],
+              [
+                16.25826,
+                2.632358
+              ],
+              [
+                10.161692,
+                2.632358
+              ],
+              [
+                8.046158,
+                2.632358
+              ],
+              [
+                8.046158,
+                2.755081
+              ],
+              [
+                7.699862,
+                2.755081
+              ],
+              [
+                7.699862,
+                6.283518
+              ],
+              [
+                8.152291,
+                6.283518
+              ],
+              [
+                8.152291,
+                6.184041
+              ],
+              [
+                10.07488,
+                4.895429
+              ],
+              [
+                10.161692,
+                4.895429
+              ],
+              [
+                10.278166,
+                4.895429
+              ],
+              [
+                10.278166,
+                4.772705
+              ],
+              [
+                14.839638,
+                4.772705
+              ],
+              [
+                14.839638,
+                11.441189
+              ],
+              [
+                16.961579,
+                11.441189
+              ],
+              [
+                16.961579,
+                10.060133
+              ],
+              [
+                16.961579,
+                4.901744
+              ]
+            ]
+          ],
+          [
+            "east_end",
+            [
+              [
+                16.961579,
+                10.060133
+              ],
+              [
+                19.405532,
+                10.060133
+              ],
+              [
+                19.715463,
+                9.57366
+              ],
+              [
+                19.715463,
+                5.388216
+              ],
+              [
+                19.405532,
+                4.901744
+              ],
+              [
+                16.961579,
+                4.901744
+              ],
+              [
+                16.961579,
+                10.060133
+              ]
+            ]
+          ],
+          [
+            "left_core",
+            [
+              [
+                2.012922,
+                -2.260476
+              ],
+              [
+                -0.361518,
+                -2.260476
+              ],
+              [
+                -0.361518,
+                3.203477
+              ],
+              [
+                2.012922,
+                3.203477
+              ],
+              [
+                2.786461,
+                3.203477
+              ],
+              [
+                2.786461,
+                2.755081
+              ],
+              [
+                8.046158,
+                2.755081
+              ],
+              [
+                8.046158,
+                2.632358
+              ],
+              [
+                8.046158,
+                -1.088743
+              ],
+              [
+                2.012922,
+                -1.088743
+              ],
+              [
+                2.012922,
+                -2.260476
+              ]
+            ]
+          ],
+          [
+            "left_inner",
+            [
+              [
+                2.012922,
+                -4.322812
+              ],
+              [
+                2.012922,
+                -1.088743
+              ],
+              [
+                8.046158,
+                -1.088743
+              ],
+              [
+                8.046158,
+                -4.22684392540789
+              ],
+              [
+                4.307780769956082,
+                -4.22684392540789
+              ],
+              [
+                4.307780769956082,
+                -6.32222
+              ],
+              [
+                2.012922,
+                -6.32222
+              ],
+              [
+                2.012922,
+                -4.322812
+              ]
+            ]
+          ],
+          [
+            "left_low",
+            [
+              [
+                8.046158,
+                -6.32222
+              ],
+              [
+                5.780465,
+                -6.32222
+              ],
+              [
+                4.307780769956082,
+                -6.32222
+              ],
+              [
+                4.307780769956082,
+                -4.22684392540789
+              ],
+              [
+                8.046158,
+                -4.22684392540789
+              ],
+              [
+                8.046158,
+                -6.32222
+              ]
+            ]
+          ],
+          [
+            "north",
+            [
+              [
+                2.786461,
+                6.283518
+              ],
+              [
+                2.786461,
+                9.961141
+              ],
+              [
+                8.152291,
+                9.961141
+              ],
+              [
+                8.152291,
+                6.283518
+              ],
+              [
+                2.786461,
+                6.283518
+              ]
+            ]
+          ],
+          [
+            "east_high",
+            [
+              [
+                10.278166,
+                4.895429
+              ],
+              [
+                10.278166,
+                8.562762
+              ],
+              [
+                10.278166,
+                11.441189
+              ],
+              [
+                14.839638,
+                11.441189
+              ],
+              [
+                14.839638,
+                8.505364294031487
+              ],
+              [
+                12.822189918256214,
+                8.505364294031487
+              ],
+              [
+                12.822189918256214,
+                4.772705
+              ],
+              [
+                12.340074,
+                4.772705
+              ],
+              [
+                10.278166,
+                4.772705
+              ],
+              [
+                10.278166,
+                4.895429
+              ]
+            ]
+          ],
+          [
+            "east_low",
+            [
+              [
+                14.839638,
+                4.772705
+              ],
+              [
+                12.822189918256214,
+                4.772705
+              ],
+              [
+                12.822189918256214,
+                8.505364294031487
+              ],
+              [
+                14.839638,
+                8.505364294031487
+              ],
+              [
+                14.839638,
+                4.772705
+              ]
+            ]
+          ],
+          [
+            "foyer",
+            [
+              [
+                2.786461,
+                3.203477
+              ],
+              [
+                2.786461,
+                6.283518
+              ],
+              [
+                7.699862,
+                6.283518
+              ],
+              [
+                7.699862,
+                2.755081
+              ],
+              [
+                2.786461,
+                2.755081
+              ],
+              [
+                2.786461,
+                3.203477
+              ]
+            ]
+          ]
+        ],
+        "edited_partition": true,
+        "closed_pairs": [],
+        "opening_shifts": [
+          [
+            [
+              "east_high",
+              "east_low"
+            ],
+            0.16
+          ],
+          [
+            [
+              "left_core",
+              "left_inner"
+            ],
+            0.16
+          ]
+        ]
+      },
+      "genome_hash": "83499891b4dd2081927374028150e3a35135974548134203e13d7471ff171fda",
+      "edit": "diff",
+      "edit_target": 3,
+      "operation": [
+        "move_partition",
+        "left_inner",
+        "left_low"
+      ],
+      "operations": [
+        {
+          "kind": "move_partition",
+          "operation": [
+            "move_partition",
+            "left_inner",
+            "left_low"
+          ],
+          "before_genome": "5f045552a28c6bd0552d929e2eee3cb419524fda52c265e22d8c8d7547fedc0f",
+          "after_genome": "909749f77a9e7a8dc95c41abc383d773e2a4f9c2bb82354581f76ebd88c0ebf3",
+          "partitions": {
+            "left_inner": {
+              "before": [
+                [
+                  8.046158,
+                  -1.088743
+                ],
+                [
+                  8.046158,
+                  -6.32222
+                ],
+                [
+                  5.780465,
+                  -6.32222
+                ],
+                [
+                  5.780465,
+                  -4.322812
+                ],
+                [
+                  2.012922,
+                  -4.322812
+                ],
+                [
+                  2.012922,
+                  -1.088743
+                ],
+                [
+                  8.046158,
+                  -1.088743
+                ]
+              ],
+              "after": [
+                [
+                  2.012922,
+                  -4.322812
+                ],
+                [
+                  2.012922,
+                  -1.088743
+                ],
+                [
+                  8.046158,
+                  -1.088743
+                ],
+                [
+                  8.046158,
+                  -4.22684392540789
+                ],
+                [
+                  4.307780769956082,
+                  -4.22684392540789
+                ],
+                [
+                  4.307780769956082,
+                  -6.32222
+                ],
+                [
+                  2.012922,
+                  -6.32222
+                ],
+                [
+                  2.012922,
+                  -4.322812
+                ]
+              ]
+            },
+            "left_low": {
+              "before": [
+                [
+                  5.780465,
+                  -4.322812
+                ],
+                [
+                  5.780465,
+                  -6.32222
+                ],
+                [
+                  2.012922,
+                  -6.32222
+                ],
+                [
+                  2.012922,
+                  -4.322812
+                ],
+                [
+                  5.780465,
+                  -4.322812
+                ]
+              ],
+              "after": [
+                [
+                  8.046158,
+                  -6.32222
+                ],
+                [
+                  5.780465,
+                  -6.32222
+                ],
+                [
+                  4.307780769956082,
+                  -6.32222
+                ],
+                [
+                  4.307780769956082,
+                  -4.22684392540789
+                ],
+                [
+                  8.046158,
+                  -4.22684392540789
+                ],
+                [
+                  8.046158,
+                  -6.32222
+                ]
+              ]
+            }
+          },
+          "opening_shifts": [
+            [],
+            []
+          ],
+          "closed_pairs": [
+            [],
+            []
+          ],
+          "adjacency_added": [],
+          "adjacency_removed": []
+        },
+        {
+          "kind": "shift_opening",
+          "operation": [
+            "shift_opening",
+            "left_core",
+            "left_inner"
+          ],
+          "before_genome": "909749f77a9e7a8dc95c41abc383d773e2a4f9c2bb82354581f76ebd88c0ebf3",
+          "after_genome": "e7f1dd7b89a4769abbc4f5bc5fb15f9152021b2795b5528752b550c71d1770bf",
+          "partitions": {},
+          "opening_shifts": [
+            [],
+            [
+              [
+                [
+                  "left_core",
+                  "left_inner"
+                ],
+                0.16
+              ]
+            ]
+          ],
+          "closed_pairs": [
+            [],
+            []
+          ],
+          "adjacency_added": [],
+          "adjacency_removed": []
+        },
+        {
+          "kind": "shift_opening",
+          "operation": [
+            "shift_opening",
+            "east_high",
+            "east_low"
+          ],
+          "before_genome": "e7f1dd7b89a4769abbc4f5bc5fb15f9152021b2795b5528752b550c71d1770bf",
+          "after_genome": "83499891b4dd2081927374028150e3a35135974548134203e13d7471ff171fda",
+          "partitions": {},
+          "opening_shifts": [
+            [
+              [
+                [
+                  "left_core",
+                  "left_inner"
+                ],
+                0.16
+              ]
+            ],
+            [
+              [
+                [
+                  "east_high",
+                  "east_low"
+                ],
+                0.16
+              ],
+              [
+                [
+                  "left_core",
+                  "left_inner"
+                ],
+                0.16
+              ]
+            ]
+          ],
+          "closed_pairs": [
+            [],
+            []
+          ],
+          "adjacency_added": [],
+          "adjacency_removed": []
+        }
+      ],
+      "failures": [
+        {
+          "operation": [
+            "move_partition",
+            "east_high",
+            "east_low"
+          ],
+          "issue": "no_safe_window"
+        }
+      ],
+      "checks": 4,
+      "id": "single-8-01",
+      "seed": 107297707,
+      "random_key": "913:single-parent-v3:8:1",
+      "parent_sample": {
+        "id": "single-7-00",
+        "layout_hash": "327e27561f9a41d7b8b0dda8c9501769313ba057cca99e1df5077cb58db4f980",
+        "rank": 1,
+        "prior_requests": 0,
+        "weight": 1.0,
+        "source": "focused",
+        "fallback": false
+      },
+      "layout_hash": "2a986270d5a4f9341bf2203efd9711dc30fabe633774e7fdf1749f001ce5e46b",
+      "topology_changed": false,
+      "shared_evaluation": false,
+      "evidence_origin": "evaluation",
+      "duplicate_layout": false,
+      "scores": {
+        "S": 83.6350555350607,
+        "F": 60.41459379098259,
+        "P": 76.02723197094683,
+        "D": 7.620340052145271
+      },
+      "outcomes": {
+        "victory": 4,
+        "death": 8
+      },
+      "phase2": 12,
+      "missing": [],
+      "violations": {},
+      "status": "COMPLETE_DRAFT"
+    },
+    {
+      "parents": [
+        "single-6-06"
+      ],
+      "parent_layout_hash": "9ee128a283d30d787c89e4cd002d35ed6cef1bec991cbe4dbfe6c2754823a117",
+      "genome": {
+        "schema": "shell-pilot-genome/1",
+        "seed": 943190636,
+        "door_attempt": 0,
+        "repair_reasons": [],
+        "partitions": [
+          [
+            "hall",
+            [
+              [
+                8.164913,
+                1.258332
+              ],
+              [
+                8.164913,
+                0.165415
+              ],
+              [
+                2.793101,
+                0.165415
+              ],
+              [
+                2.793101,
+                4.049439
+              ],
+              [
+                2.793101,
+                4.403827
+              ],
+              [
+                8.065331,
+                4.403827
+              ],
+              [
+                8.065331,
+                4.584255
+              ],
+              [
+                9.941602,
+                4.584255
+              ],
+              [
+                10.044587,
+                4.584255
+              ],
+              [
+                10.044587,
+                4.403827
+              ],
+              [
+                14.473464,
+                4.403827
+              ],
+              [
+                14.473464,
+                10.71394
+              ],
+              [
+                16.068092,
+                10.71394
+              ],
+              [
+                16.068092,
+                9.919739
+              ],
+              [
+                16.068092,
+                4.208945
+              ],
+              [
+                16.068092,
+                3.1681
+              ],
+              [
+                15.43553,
+                2.465034
+              ],
+              [
+                9.941602,
+                2.465034
+              ],
+              [
+                9.864843,
+                2.465034
+              ],
+              [
+                8.164913,
+                1.258332
+              ]
+            ]
+          ],
+          [
+            "east_end",
+            [
+              [
+                19.722899,
+                4.208945
+              ],
+              [
+                16.068092,
+                4.208945
+              ],
+              [
+                16.068092,
+                9.919739
+              ],
+              [
+                19.722899,
+                9.919739
+              ],
+              [
+                20.588299,
+                8.958021
+              ],
+              [
+                20.588299,
+                5.170663
+              ],
+              [
+                19.722899,
+                4.208945
+              ]
+            ]
+          ],
+          [
+            "left_core",
+            [
+              [
+                5.25179,
+                4.403827
+              ],
+              [
+                2.793101,
+                4.403827
+              ],
+              [
+                2.793101,
+                4.049439
+              ],
+              [
+                -2.35472,
+                4.049439
+              ],
+              [
+                -2.35472,
+                9.16608
+              ],
+              [
+                2.017718,
+                9.16608
+              ],
+              [
+                2.017718,
+                7.92743
+              ],
+              [
+                5.25179,
+                7.92743
+              ],
+              [
+                5.25179,
+                4.403827
+              ]
+            ]
+          ],
+          [
+            "left_inner",
+            [
+              [
+                8.065331,
+                4.584255
+              ],
+              [
+                8.065331,
+                4.403827
+              ],
+              [
+                5.25179,
+                4.403827
+              ],
+              [
+                5.25179,
+                7.92743
+              ],
+              [
+                2.017718,
+                7.92743
+              ],
+              [
+                2.017718,
+                9.16608
+              ],
+              [
+                2.017718,
+                12.035858
+              ],
+              [
+                8.065331,
+                12.035858
+              ],
+              [
+                8.065331,
+                7.92743
+              ],
+              [
+                8.065331,
+                4.584255
+              ]
+            ]
+          ],
+          [
+            "north",
+            [
+              [
+                2.793101,
+                -2.51958
+              ],
+              [
+                2.793101,
+                0.165415
+              ],
+              [
+                8.164913,
+                0.165415
+              ],
+              [
+                8.164913,
+                -2.51958
+              ],
+              [
+                2.793101,
+                -2.51958
+              ]
+            ]
+          ],
+          [
+            "east_high",
+            [
+              [
+                12.375265295143553,
+                4.403827
+              ],
+              [
+                10.044587,
+                4.403827
+              ],
+              [
+                10.044587,
+                4.584255
+              ],
+              [
+                10.044587,
+                10.71394
+              ],
+              [
+                12.470524998013914,
+                10.71394
+              ],
+              [
+                14.473464,
+                10.71394
+              ],
+              [
+                14.473464,
+                8.214787
+              ],
+              [
+                14.473464,
+                8.206262129847357
+              ],
+              [
+                12.380507262540927,
+                8.206262129847357
+              ],
+              [
+                12.380507262540927,
+                4.403827
+              ],
+              [
+                12.375265295143553,
+                4.403827
+              ]
+            ]
+          ],
+          [
+            "east_low",
+            [
+              [
+                12.429425583503663,
+                4.403827
+              ],
+              [
+                12.400117,
+                4.403827
+              ],
+              [
+                12.380507262540927,
+                4.403827
+              ],
+              [
+                12.380507262540927,
+                8.206262129847357
+              ],
+              [
+                14.473464,
+                8.206262129847357
+              ],
+              [
+                14.473464,
+                8.14055418061876
+              ],
+              [
+                14.473464,
+                8.133173716126654
+              ],
+              [
+                14.473464,
+                8.127020153079021
+              ],
+              [
+                14.473464,
+                6.903599541290232
+              ],
+              [
+                14.473464,
+                4.403827
+              ],
+              [
+                12.456368763881866,
+                4.403827
+              ],
+              [
+                12.429425583503663,
+                4.403827
+              ]
+            ]
+          ]
+        ],
+        "edited_partition": true,
+        "closed_pairs": [],
+        "opening_shifts": [
+          [
+            [
+              "east_high",
+              "east_low"
+            ],
+            0.16
+          ],
+          [
+            [
+              "left_core",
+              "left_inner"
+            ],
+            -0.35
+          ]
+        ]
+      },
+      "genome_hash": "c7444c588899b1058e1bb7f033e16f3ee372ca1aa98a6c4ab497606fcd9ae7bc",
+      "edit": "diff",
+      "edit_target": 1,
+      "operation": [
+        "shift_opening",
+        "east_high",
+        "east_low"
+      ],
+      "operations": [
+        {
+          "kind": "shift_opening",
+          "operation": [
+            "shift_opening",
+            "east_high",
+            "east_low"
+          ],
+          "before_genome": "c3db29dd8572f68e009194be92fae4821aa5af5987354b607969180a28b9c6a2",
+          "after_genome": "c7444c588899b1058e1bb7f033e16f3ee372ca1aa98a6c4ab497606fcd9ae7bc",
+          "partitions": {},
+          "opening_shifts": [
+            [
+              [
+                [
+                  "left_core",
+                  "left_inner"
+                ],
+                -0.35
+              ]
+            ],
+            [
+              [
+                [
+                  "east_high",
+                  "east_low"
+                ],
+                0.16
+              ],
+              [
+                [
+                  "left_core",
+                  "left_inner"
+                ],
+                -0.35
+              ]
+            ]
+          ],
+          "closed_pairs": [
+            [],
+            []
+          ],
+          "adjacency_added": [],
+          "adjacency_removed": []
+        }
+      ],
+      "failures": [],
+      "checks": 1,
+      "id": "single-8-02",
+      "seed": 943190636,
+      "random_key": "913:single-parent-v3:8:2",
+      "parent_sample": {
+        "id": "single-6-06",
+        "layout_hash": "9ee128a283d30d787c89e4cd002d35ed6cef1bec991cbe4dbfe6c2754823a117",
+        "rank": 1,
+        "prior_requests": 2,
+        "weight": 0.3333333333333333,
+        "source": "focused",
+        "fallback": false
+      },
+      "layout_hash": "6aeab6edaf0a248bdc7419b94220a955683df26a0ab78db0c2c96baf0c47db86",
+      "topology_changed": false,
+      "shared_evaluation": false,
+      "evidence_origin": "evaluation",
+      "duplicate_layout": false,
+      "scores": {
+        "S": 88.10429397378802,
+        "F": 65.91052830246393,
+        "P": 66.64423974636709,
+        "D": 26.630776525944174
+      },
+      "outcomes": {
+        "death": 5,
+        "victory": 7
+      },
+      "phase2": 11,
+      "missing": [],
+      "violations": {},
+      "status": "COMPLETE_DRAFT"
+    },
+    {
+      "parents": [
+        "single-2-00"
+      ],
+      "parent_layout_hash": "76f08e56b3a0a4b6355b701a86198e2851bc87543a21f2362db982bb23314e94",
+      "genome": {
+        "schema": "shell-pilot-genome/1",
+        "seed": 1962154301,
+        "door_attempt": 1,
+        "repair_reasons": [
+          "net_playable_area_ratio"
+        ],
+        "partitions": [
+          [
+            "hall",
+            [
+              [
+                16.000932,
+                4.350246
+              ],
+              [
+                16.000932,
+                3.435152
+              ],
+              [
+                15.361172,
+                2.672821
+              ],
+              [
+                9.624168,
+                2.672821
+              ],
+              [
+                9.542368,
+                2.672821
+              ],
+              [
+                7.730801,
+                1.364401
+              ],
+              [
+                7.730801,
+                1.030496
+              ],
+              [
+                7.302094,
+                1.030496
+              ],
+              [
+                7.302094,
+                4.80076
+              ],
+              [
+                7.630501,
+                4.80076
+              ],
+              [
+                7.630501,
+                4.970679
+              ],
+              [
+                9.624168,
+                4.970679
+              ],
+              [
+                9.733915,
+                4.970679
+              ],
+              [
+                9.733915,
+                4.80076
+              ],
+              [
+                14.200114,
+                4.80076
+              ],
+              [
+                14.200114,
+                11.617058
+              ],
+              [
+                16.000932,
+                11.617058
+              ],
+              [
+                16.000932,
+                10.469211
+              ],
+              [
+                16.000932,
+                4.350246
+              ]
+            ]
+          ],
+          [
+            "east_end",
+            [
+              [
+                16.000932,
+                10.469211
+              ],
+              [
+                20.057135,
+                10.469211
+              ],
+              [
+                20.418746,
+                9.97526
+              ],
+              [
+                20.418746,
+                4.844196
+              ],
+              [
+                20.057135,
+                4.350246
+              ],
+              [
+                16.000932,
+                4.350246
+              ],
+              [
+                16.000932,
+                10.469211
+              ]
+            ]
+          ],
+          [
+            "left_core",
+            [
+              [
+                2.266847,
+                4.390781
+              ],
+              [
+                -0.175343,
+                4.390781
+              ],
+              [
+                -0.175343,
+                9.938724
+              ],
+              [
+                1.954673,
+                9.938724
+              ],
+              [
+                1.954673,
+                7.825727
+              ],
+              [
+                2.266847,
+                7.825727
+              ],
+              [
+                7.630501,
+                7.825727
+              ],
+              [
+                7.630501,
+                4.970679
+              ],
+              [
+                7.630501,
+                4.80076
+              ],
+              [
+                2.642516,
+                4.80076
+              ],
+              [
+                2.642516,
+                4.390781
+              ],
+              [
+                2.266847,
+                4.390781
+              ]
+            ]
+          ],
+          [
+            "left_inner",
+            [
+              [
+                1.954673,
+                7.825727
+              ],
+              [
+                1.954673,
+                11.552929
+              ],
+              [
+                1.954673,
+                13.600947
+              ],
+              [
+                2.266847,
+                13.600947
+              ],
+              [
+                7.630501,
+                13.600947
+              ],
+              [
+                7.630501,
+                11.561914531944254
+              ],
+              [
+                5.533532748692854,
+                11.561914531944254
+              ],
+              [
+                5.533532748692854,
+                7.825727
+              ],
+              [
+                3.939679,
+                7.825727
+              ],
+              [
+                2.266847,
+                7.825727
+              ],
+              [
+                1.954673,
+                7.825727
+              ]
+            ]
+          ],
+          [
+            "left_low",
+            [
+              [
+                7.630501,
+                7.825727
+              ],
+              [
+                5.533532748692854,
+                7.825727
+              ],
+              [
+                5.533532748692854,
+                11.561914531944254
+              ],
+              [
+                7.630501,
+                11.561914531944254
+              ],
+              [
+                7.630501,
+                7.825727
+              ]
+            ]
+          ],
+          [
+            "north",
+            [
+              [
+                2.642516,
+                1.030496
+              ],
+              [
+                7.730801,
+                1.030496
+              ],
+              [
+                7.730801,
+                -1.905586
+              ],
+              [
+                2.642516,
+                -1.905586
+              ],
+              [
+                2.642516,
+                1.030496
+              ]
+            ]
+          ],
+          [
+            "east_high",
+            [
+              [
+                12.177522,
+                4.80076
+              ],
+              [
+                9.733915,
+                4.80076
+              ],
+              [
+                9.733915,
+                4.970679
+              ],
+              [
+                9.733915,
+                11.617058
+              ],
+              [
+                12.08936329523864,
+                11.617058
+              ],
+              [
+                12.08936329523864,
+                7.835085272816093
+              ],
+              [
+                14.200114,
+                7.835085272816093
+              ],
+              [
+                14.200114,
+                4.80076
+              ],
+              [
+                12.177522,
+                4.80076
+              ]
+            ]
+          ],
+          [
+            "east_low",
+            [
+              [
+                14.200114,
+                11.617058
+              ],
+              [
+                14.200114,
+                8.554958
+              ],
+              [
+                14.200114,
+                7.835085272816093
+              ],
+              [
+                12.08936329523864,
+                7.835085272816093
+              ],
+              [
+                12.08936329523864,
+                11.617058
+              ],
+              [
+                14.200114,
+                11.617058
+              ]
+            ]
+          ],
+          [
+            "foyer",
+            [
+              [
+                2.642516,
+                1.030496
+              ],
+              [
+                2.642516,
+                4.390781
+              ],
+              [
+                2.642516,
+                4.80076
+              ],
+              [
+                7.302094,
+                4.80076
+              ],
+              [
+                7.302094,
+                1.030496
+              ],
+              [
+                2.642516,
+                1.030496
+              ]
+            ]
+          ]
+        ],
+        "edited_partition": true,
+        "closed_pairs": [],
+        "opening_shifts": [
+          [
+            [
+              "east_high",
+              "east_low"
+            ],
+            0.16
+          ],
+          [
+            [
+              "left_core",
+              "left_inner"
+            ],
+            -0.16
+          ]
+        ]
+      },
+      "genome_hash": "9545597667c1dd165b733f668f9478d51a7aab4f3a828c112b6c43f229840577",
+      "edit": "full",
+      "edit_target": 1,
+      "operation": [
+        "rewrite_region",
+        "left_inner",
+        "left_low"
+      ],
+      "operations": [
+        {
+          "kind": "rewrite_region",
+          "operation": [
+            "rewrite_region",
+            "left_inner",
+            "left_low"
+          ],
+          "before_genome": "b1c04ef227bdcf940a7503140061b9f3b90930143642b1a593acbeab58be42f7",
+          "after_genome": "9545597667c1dd165b733f668f9478d51a7aab4f3a828c112b6c43f229840577",
+          "partitions": {
+            "left_inner": {
+              "before": [
+                [
+                  3.939679,
+                  11.552929
+                ],
+                [
+                  2.266847,
+                  11.552929
+                ],
+                [
+                  1.954673,
+                  11.552929
+                ],
+                [
+                  1.954673,
+                  13.600947
+                ],
+                [
+                  2.266847,
+                  13.600947
+                ],
+                [
+                  7.630501,
+                  13.600947
+                ],
+                [
+                  7.630501,
+                  7.825727
+                ],
+                [
+                  3.939679,
+                  7.825727
+                ],
+                [
+                  3.939679,
+                  11.552929
+                ]
+              ],
+              "after": [
+                [
+                  1.954673,
+                  7.825727
+                ],
+                [
+                  1.954673,
+                  11.552929
+                ],
+                [
+                  1.954673,
+                  13.600947
+                ],
+                [
+                  2.266847,
+                  13.600947
+                ],
+                [
+                  7.630501,
+                  13.600947
+                ],
+                [
+                  7.630501,
+                  11.561914531944254
+                ],
+                [
+                  5.533532748692854,
+                  11.561914531944254
+                ],
+                [
+                  5.533532748692854,
+                  7.825727
+                ],
+                [
+                  3.939679,
+                  7.825727
+                ],
+                [
+                  2.266847,
+                  7.825727
+                ],
+                [
+                  1.954673,
+                  7.825727
+                ]
+              ]
+            },
+            "left_low": {
+              "before": [
+                [
+                  2.266847,
+                  11.552929
+                ],
+                [
+                  3.939679,
+                  11.552929
+                ],
+                [
+                  3.939679,
+                  7.825727
+                ],
+                [
+                  2.266847,
+                  7.825727
+                ],
+                [
+                  1.954673,
+                  7.825727
+                ],
+                [
+                  1.954673,
+                  11.552929
+                ],
+                [
+                  2.266847,
+                  11.552929
+                ]
+              ],
+              "after": [
+                [
+                  7.630501,
+                  7.825727
+                ],
+                [
+                  5.533532748692854,
+                  7.825727
+                ],
+                [
+                  5.533532748692854,
+                  11.561914531944254
+                ],
+                [
+                  7.630501,
+                  11.561914531944254
+                ],
+                [
+                  7.630501,
+                  7.825727
+                ]
+              ]
+            }
+          },
+          "opening_shifts": [
+            [
+              [
+                [
+                  "east_high",
+                  "east_low"
+                ],
+                0.16
+              ],
+              [
+                [
+                  "left_core",
+                  "left_inner"
+                ],
+                -0.16
+              ]
+            ],
+            [
+              [
+                [
+                  "east_high",
+                  "east_low"
+                ],
+                0.16
+              ],
+              [
+                [
+                  "left_core",
+                  "left_inner"
+                ],
+                -0.16
+              ]
+            ]
+          ],
+          "closed_pairs": [
+            [],
+            []
+          ],
+          "adjacency_added": [],
+          "adjacency_removed": []
+        }
+      ],
+      "failures": [
+        {
+          "operation": [
+            "rewrite_region",
+            "east_high",
+            "east_low"
+          ],
+          "issue": "no_safe_window"
+        },
+        {
+          "operation": [
+            "rewrite_region",
+            "left_inner",
+            "left_low"
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "operation": [
+            "rewrite_region",
+            "east_high",
+            "east_low"
+          ],
+          "issue": "same_corner"
+        },
+        {
+          "operation": [
+            "rewrite_region",
+            "left_inner",
+            "left_low"
+          ],
+          "issue": "no_legal_corner_partition"
+        }
+      ],
+      "checks": 5,
+      "id": "single-8-03",
+      "seed": 1962154301,
+      "random_key": "913:single-parent-v3:8:3",
+      "parent_sample": {
+        "id": "single-2-00",
+        "layout_hash": "76f08e56b3a0a4b6355b701a86198e2851bc87543a21f2362db982bb23314e94",
+        "rank": 1,
+        "prior_requests": 0,
+        "weight": 1.0,
+        "source": "explore",
+        "fallback": false
+      },
+      "layout_hash": "4fec32712682504b8ac979979b0e40b29e51f8c54869e14dc30b854c51ba199c",
+      "topology_changed": false,
+      "shared_evaluation": false,
+      "evidence_origin": "evaluation",
+      "duplicate_layout": false,
+      "scores": {
+        "S": 82.52561390083092,
+        "F": 46.59126846340387,
+        "P": 58.49231561141572,
+        "D": 13.878630105241589
+      },
+      "outcomes": {
+        "death": 7,
+        "victory": 5
+      },
+      "phase2": 10,
+      "missing": [],
+      "violations": {},
+      "status": "COMPLETE_DRAFT"
+    },
+    {
+      "parents": [
+        "single-4-04"
+      ],
+      "parent_layout_hash": "495f313da1e645523e31d047441226c581445615e7fd065ac2e9a2675a07b462",
+      "genome": {
+        "schema": "shell-pilot-genome/1",
+        "seed": 943190636,
+        "door_attempt": 0,
+        "repair_reasons": [],
+        "partitions": [
+          [
+            "hall",
+            [
+              [
+                8.164913,
+                1.258332
+              ],
+              [
+                8.164913,
+                0.165415
+              ],
+              [
+                2.793101,
+                0.165415
+              ],
+              [
+                2.793101,
+                4.049439
+              ],
+              [
+                2.793101,
+                4.403827
+              ],
+              [
+                8.065331,
+                4.403827
+              ],
+              [
+                8.065331,
+                4.584255
+              ],
+              [
+                9.941602,
+                4.584255
+              ],
+              [
+                10.044587,
+                4.584255
+              ],
+              [
+                10.044587,
+                4.403827
+              ],
+              [
+                14.473464,
+                4.403827
+              ],
+              [
+                14.473464,
+                10.71394
+              ],
+              [
+                16.068092,
+                10.71394
+              ],
+              [
+                16.068092,
+                9.919739
+              ],
+              [
+                16.068092,
+                4.208945
+              ],
+              [
+                16.068092,
+                3.1681
+              ],
+              [
+                15.43553,
+                2.465034
+              ],
+              [
+                9.941602,
+                2.465034
+              ],
+              [
+                9.864843,
+                2.465034
+              ],
+              [
+                8.164913,
+                1.258332
+              ]
+            ]
+          ],
+          [
+            "east_end",
+            [
+              [
+                19.722899,
+                4.208945
+              ],
+              [
+                16.068092,
+                4.208945
+              ],
+              [
+                16.068092,
+                9.919739
+              ],
+              [
+                19.722899,
+                9.919739
+              ],
+              [
+                20.588299,
+                8.958021
+              ],
+              [
+                20.588299,
+                5.170663
+              ],
+              [
+                19.722899,
+                4.208945
+              ]
+            ]
+          ],
+          [
+            "left_core",
+            [
+              [
+                5.25179,
+                4.403827
+              ],
+              [
+                2.793101,
+                4.403827
+              ],
+              [
+                2.793101,
+                4.049439
+              ],
+              [
+                -2.35472,
+                4.049439
+              ],
+              [
+                -2.35472,
+                9.16608
+              ],
+              [
+                2.017718,
+                9.16608
+              ],
+              [
+                2.017718,
+                7.92743
+              ],
+              [
+                5.25179,
+                7.92743
+              ],
+              [
+                5.25179,
+                4.403827
+              ]
+            ]
+          ],
+          [
+            "left_inner",
+            [
+              [
+                8.065331,
+                4.584255
+              ],
+              [
+                8.065331,
+                4.403827
+              ],
+              [
+                5.25179,
+                4.403827
+              ],
+              [
+                5.25179,
+                7.92743
+              ],
+              [
+                2.017718,
+                7.92743
+              ],
+              [
+                2.017718,
+                9.16608
+              ],
+              [
+                2.017718,
+                12.035858
+              ],
+              [
+                8.065331,
+                12.035858
+              ],
+              [
+                8.065331,
+                7.92743
+              ],
+              [
+                8.065331,
+                4.584255
+              ]
+            ]
+          ],
+          [
+            "north",
+            [
+              [
+                2.793101,
+                -2.51958
+              ],
+              [
+                2.793101,
+                0.165415
+              ],
+              [
+                8.164913,
+                0.165415
+              ],
+              [
+                8.164913,
+                -2.51958
+              ],
+              [
+                2.793101,
+                -2.51958
+              ]
+            ]
+          ],
+          [
+            "east_high",
+            [
+              [
+                10.044587,
+                4.403827
+              ],
+              [
+                10.044587,
+                4.584255
+              ],
+              [
+                10.044587,
+                10.71394
+              ],
+              [
+                12.437627842060968,
+                10.71394
+              ],
+              [
+                12.437627842060968,
+                6.933533706490337
+              ],
+              [
+                14.473464,
+                6.933533706490337
+              ],
+              [
+                14.473464,
+                4.403827
+              ],
+              [
+                12.400117,
+                4.403827
+              ],
+              [
+                10.044587,
+                4.403827
+              ]
+            ]
+          ],
+          [
+            "east_low",
+            [
+              [
+                14.473464,
+                10.71394
+              ],
+              [
+                14.473464,
+                8.214787
+              ],
+              [
+                14.473464,
+                6.933533706490337
+              ],
+              [
+                12.437627842060968,
+                6.933533706490337
+              ],
+              [
+                12.437627842060968,
+                10.71394
+              ],
+              [
+                14.473464,
+                10.71394
+              ]
+            ]
+          ]
+        ],
+        "edited_partition": true,
+        "closed_pairs": [],
+        "opening_shifts": [
+          [
+            [
+              "left_core",
+              "left_inner"
+            ],
+            0.32
+          ]
+        ]
+      },
+      "genome_hash": "3b4b8d8b046932ae838c9e780b57cbd833a7b58feee2a7b79eca10082fc2ac71",
+      "edit": "archive_reference",
+      "edit_target": 1,
+      "archive_reference": {
+        "id": "single-1-01",
+        "layout_hash": "378ce64d5808d3a4e3bb363cc48842704f58d37bcedf5332602a089d8412096e",
+        "region": "east_high",
+        "corner": [
+          true,
+          true
+        ]
+      },
+      "operation": [
+        "archive_reference",
+        "east_high",
+        "east_low"
+      ],
+      "operations": [
+        {
+          "kind": "archive_reference",
+          "operation": [
+            "archive_reference",
+            "east_high",
+            "east_low"
+          ],
+          "before_genome": "b466bcff998aee5106d27e4cfdbfb82595f3c88968ccd5b71d4010da64922646",
+          "after_genome": "3b4b8d8b046932ae838c9e780b57cbd833a7b58feee2a7b79eca10082fc2ac71",
+          "partitions": {
+            "east_end": {
+              "before": [
+                [
+                  19.722899,
+                  4.208945
+                ],
+                [
+                  16.068092,
+                  4.208945
+                ],
+                [
+                  16.068092,
+                  9.919739
+                ],
+                [
+                  19.722899,
+                  9.919739
+                ],
+                [
+                  20.588299,
+                  8.958021
+                ],
+                [
+                  20.588299,
+                  5.170663
+                ],
+                [
+                  19.722899,
+                  4.208945
+                ]
+              ],
+              "after": [
+                [
+                  19.722899,
+                  4.208945
+                ],
+                [
+                  16.068092,
+                  4.208945
+                ],
+                [
+                  16.068092,
+                  9.919739
+                ],
+                [
+                  19.722899,
+                  9.919739
+                ],
+                [
+                  20.588299,
+                  8.958021
+                ],
+                [
+                  20.588299,
+                  5.170663
+                ],
+                [
+                  19.722899,
+                  4.208945
+                ]
+              ]
+            },
+            "east_high": {
+              "before": [
+                [
+                  10.044587,
+                  4.584255
+                ],
+                [
+                  10.044587,
+                  10.71394
+                ],
+                [
+                  14.473464,
+                  10.71394
+                ],
+                [
+                  14.473464,
+                  8.214787
+                ],
+                [
+                  12.400117,
+                  8.214787
+                ],
+                [
+                  12.400117,
+                  4.403827
+                ],
+                [
+                  10.044587,
+                  4.403827
+                ],
+                [
+                  10.044587,
+                  4.584255
+                ]
+              ],
+              "after": [
+                [
+                  10.044587,
+                  4.403827
+                ],
+                [
+                  10.044587,
+                  4.584255
+                ],
+                [
+                  10.044587,
+                  10.71394
+                ],
+                [
+                  12.437627842060968,
+                  10.71394
+                ],
+                [
+                  12.437627842060968,
+                  6.933533706490337
+                ],
+                [
+                  14.473464,
+                  6.933533706490337
+                ],
+                [
+                  14.473464,
+                  4.403827
+                ],
+                [
+                  12.400117,
+                  4.403827
+                ],
+                [
+                  10.044587,
+                  4.403827
+                ]
+              ]
+            },
+            "east_low": {
+              "before": [
+                [
+                  14.473464,
+                  4.403827
+                ],
+                [
+                  12.400117,
+                  4.403827
+                ],
+                [
+                  12.400117,
+                  8.214787
+                ],
+                [
+                  14.473464,
+                  8.214787
+                ],
+                [
+                  14.473464,
+                  4.403827
+                ]
+              ],
+              "after": [
+                [
+                  14.473464,
+                  10.71394
+                ],
+                [
+                  14.473464,
+                  8.214787
+                ],
+                [
+                  14.473464,
+                  6.933533706490337
+                ],
+                [
+                  12.437627842060968,
+                  6.933533706490337
+                ],
+                [
+                  12.437627842060968,
+                  10.71394
+                ],
+                [
+                  14.473464,
+                  10.71394
+                ]
+              ]
+            },
+            "hall": {
+              "before": [
+                [
+                  8.164913,
+                  1.258332
+                ],
+                [
+                  8.164913,
+                  0.165415
+                ],
+                [
+                  2.793101,
+                  0.165415
+                ],
+                [
+                  2.793101,
+                  4.049439
+                ],
+                [
+                  2.793101,
+                  4.403827
+                ],
+                [
+                  8.065331,
+                  4.403827
+                ],
+                [
+                  8.065331,
+                  4.584255
+                ],
+                [
+                  9.941602,
+                  4.584255
+                ],
+                [
+                  10.044587,
+                  4.584255
+                ],
+                [
+                  10.044587,
+                  4.403827
+                ],
+                [
+                  14.473464,
+                  4.403827
+                ],
+                [
+                  14.473464,
+                  10.71394
+                ],
+                [
+                  16.068092,
+                  10.71394
+                ],
+                [
+                  16.068092,
+                  9.919739
+                ],
+                [
+                  16.068092,
+                  4.208945
+                ],
+                [
+                  16.068092,
+                  3.1681
+                ],
+                [
+                  15.43553,
+                  2.465034
+                ],
+                [
+                  9.941602,
+                  2.465034
+                ],
+                [
+                  9.864843,
+                  2.465034
+                ],
+                [
+                  8.164913,
+                  1.258332
+                ]
+              ],
+              "after": [
+                [
+                  8.164913,
+                  1.258332
+                ],
+                [
+                  8.164913,
+                  0.165415
+                ],
+                [
+                  2.793101,
+                  0.165415
+                ],
+                [
+                  2.793101,
+                  4.049439
+                ],
+                [
+                  2.793101,
+                  4.403827
+                ],
+                [
+                  8.065331,
+                  4.403827
+                ],
+                [
+                  8.065331,
+                  4.584255
+                ],
+                [
+                  9.941602,
+                  4.584255
+                ],
+                [
+                  10.044587,
+                  4.584255
+                ],
+                [
+                  10.044587,
+                  4.403827
+                ],
+                [
+                  14.473464,
+                  4.403827
+                ],
+                [
+                  14.473464,
+                  10.71394
+                ],
+                [
+                  16.068092,
+                  10.71394
+                ],
+                [
+                  16.068092,
+                  9.919739
+                ],
+                [
+                  16.068092,
+                  4.208945
+                ],
+                [
+                  16.068092,
+                  3.1681
+                ],
+                [
+                  15.43553,
+                  2.465034
+                ],
+                [
+                  9.941602,
+                  2.465034
+                ],
+                [
+                  9.864843,
+                  2.465034
+                ],
+                [
+                  8.164913,
+                  1.258332
+                ]
+              ]
+            },
+            "left_core": {
+              "before": [
+                [
+                  5.25179,
+                  4.403827
+                ],
+                [
+                  2.793101,
+                  4.403827
+                ],
+                [
+                  2.793101,
+                  4.049439
+                ],
+                [
+                  -2.35472,
+                  4.049439
+                ],
+                [
+                  -2.35472,
+                  9.16608
+                ],
+                [
+                  2.017718,
+                  9.16608
+                ],
+                [
+                  2.017718,
+                  7.92743
+                ],
+                [
+                  5.25179,
+                  7.92743
+                ],
+                [
+                  5.25179,
+                  4.403827
+                ]
+              ],
+              "after": [
+                [
+                  5.25179,
+                  4.403827
+                ],
+                [
+                  2.793101,
+                  4.403827
+                ],
+                [
+                  2.793101,
+                  4.049439
+                ],
+                [
+                  -2.35472,
+                  4.049439
+                ],
+                [
+                  -2.35472,
+                  9.16608
+                ],
+                [
+                  2.017718,
+                  9.16608
+                ],
+                [
+                  2.017718,
+                  7.92743
+                ],
+                [
+                  5.25179,
+                  7.92743
+                ],
+                [
+                  5.25179,
+                  4.403827
+                ]
+              ]
+            },
+            "left_inner": {
+              "before": [
+                [
+                  8.065331,
+                  4.584255
+                ],
+                [
+                  8.065331,
+                  4.403827
+                ],
+                [
+                  5.25179,
+                  4.403827
+                ],
+                [
+                  5.25179,
+                  7.92743
+                ],
+                [
+                  2.017718,
+                  7.92743
+                ],
+                [
+                  2.017718,
+                  9.16608
+                ],
+                [
+                  2.017718,
+                  12.035858
+                ],
+                [
+                  8.065331,
+                  12.035858
+                ],
+                [
+                  8.065331,
+                  7.92743
+                ],
+                [
+                  8.065331,
+                  4.584255
+                ]
+              ],
+              "after": [
+                [
+                  8.065331,
+                  4.584255
+                ],
+                [
+                  8.065331,
+                  4.403827
+                ],
+                [
+                  5.25179,
+                  4.403827
+                ],
+                [
+                  5.25179,
+                  7.92743
+                ],
+                [
+                  2.017718,
+                  7.92743
+                ],
+                [
+                  2.017718,
+                  9.16608
+                ],
+                [
+                  2.017718,
+                  12.035858
+                ],
+                [
+                  8.065331,
+                  12.035858
+                ],
+                [
+                  8.065331,
+                  7.92743
+                ],
+                [
+                  8.065331,
+                  4.584255
+                ]
+              ]
+            },
+            "north": {
+              "before": [
+                [
+                  2.793101,
+                  -2.51958
+                ],
+                [
+                  2.793101,
+                  0.165415
+                ],
+                [
+                  8.164913,
+                  0.165415
+                ],
+                [
+                  8.164913,
+                  -2.51958
+                ],
+                [
+                  2.793101,
+                  -2.51958
+                ]
+              ],
+              "after": [
+                [
+                  2.793101,
+                  -2.51958
+                ],
+                [
+                  2.793101,
+                  0.165415
+                ],
+                [
+                  8.164913,
+                  0.165415
+                ],
+                [
+                  8.164913,
+                  -2.51958
+                ],
+                [
+                  2.793101,
+                  -2.51958
+                ]
+              ]
+            }
+          },
+          "opening_shifts": [
+            [
+              [
+                [
+                  "east_high",
+                  "east_low"
+                ],
+                -0.16
+              ],
+              [
+                [
+                  "left_core",
+                  "left_inner"
+                ],
+                0.32
+              ]
+            ],
+            [
+              [
+                [
+                  "left_core",
+                  "left_inner"
+                ],
+                0.32
+              ]
+            ]
+          ],
+          "closed_pairs": [
+            [],
+            []
+          ],
+          "adjacency_added": [],
+          "adjacency_removed": [],
+          "reference": {
+            "id": "single-1-01",
+            "layout_hash": "378ce64d5808d3a4e3bb363cc48842704f58d37bcedf5332602a089d8412096e",
+            "region": "east_high",
+            "corner": [
+              true,
+              true
+            ]
+          }
+        }
+      ],
+      "failures": [],
+      "checks": 1,
+      "id": "single-8-04",
+      "seed": 943190636,
+      "random_key": "913:single-parent-v3:8:4",
+      "parent_sample": {
+        "id": "single-4-04",
+        "layout_hash": "495f313da1e645523e31d047441226c581445615e7fd065ac2e9a2675a07b462",
+        "rank": 2,
+        "prior_requests": 0,
+        "weight": 0.5,
+        "source": "explore",
+        "fallback": false
+      },
+      "layout_hash": "8b288321eb4651732f258b370e62bbb93b07742ff271189ac07d1750b99cbe53",
+      "topology_changed": false,
+      "shared_evaluation": false,
+      "evidence_origin": "evaluation",
+      "duplicate_layout": false,
+      "scores": {
+        "S": 87.26685225384617,
+        "F": 45.809392529516956,
+        "P": 59.07183398483874,
+        "D": 18.429938193327857
+      },
+      "outcomes": {
+        "death": 8,
+        "victory": 4
+      },
+      "phase2": 10,
+      "missing": [],
+      "violations": {},
+      "status": "COMPLETE_DRAFT"
+    },
+    {
+      "parents": [
+        "single-6-00"
+      ],
+      "parent_layout_hash": "4a832dbbf0fb6669ff9a56f6089fdb1858f789e8fb526d6ce799159a2541485f",
+      "genome": {
+        "schema": "shell-pilot-genome/1",
+        "seed": 1962154301,
+        "door_attempt": 1,
+        "repair_reasons": [
+          "net_playable_area_ratio"
+        ],
+        "partitions": [
+          [
+            "hall",
+            [
+              [
+                16.000932,
+                4.350246
+              ],
+              [
+                16.000932,
+                3.435152
+              ],
+              [
+                15.361172,
+                2.672821
+              ],
+              [
+                9.624168,
+                2.672821
+              ],
+              [
+                9.542368,
+                2.672821
+              ],
+              [
+                7.730801,
+                1.364401
+              ],
+              [
+                7.730801,
+                1.030496
+              ],
+              [
+                7.302094,
+                1.030496
+              ],
+              [
+                7.302094,
+                4.80076
+              ],
+              [
+                7.630501,
+                4.80076
+              ],
+              [
+                7.630501,
+                4.970679
+              ],
+              [
+                9.624168,
+                4.970679
+              ],
+              [
+                9.733915,
+                4.970679
+              ],
+              [
+                9.733915,
+                4.80076
+              ],
+              [
+                14.200114,
+                4.80076
+              ],
+              [
+                14.200114,
+                11.617058
+              ],
+              [
+                16.000932,
+                11.617058
+              ],
+              [
+                16.000932,
+                10.469211
+              ],
+              [
+                16.000932,
+                4.350246
+              ]
+            ]
+          ],
+          [
+            "east_end",
+            [
+              [
+                16.000932,
+                10.469211
+              ],
+              [
+                20.057135,
+                10.469211
+              ],
+              [
+                20.418746,
+                9.97526
+              ],
+              [
+                20.418746,
+                4.844196
+              ],
+              [
+                20.057135,
+                4.350246
+              ],
+              [
+                16.000932,
+                4.350246
+              ],
+              [
+                16.000932,
+                10.469211
+              ]
+            ]
+          ],
+          [
+            "left_core",
+            [
+              [
+                2.266847,
+                4.390781
+              ],
+              [
+                -0.175343,
+                4.390781
+              ],
+              [
+                -0.175343,
+                9.938724
+              ],
+              [
+                1.954673,
+                9.938724
+              ],
+              [
+                1.954673,
+                7.825727
+              ],
+              [
+                2.266847,
+                7.825727
+              ],
+              [
+                7.630501,
+                7.825727
+              ],
+              [
+                7.630501,
+                4.970679
+              ],
+              [
+                7.630501,
+                4.80076
+              ],
+              [
+                2.642516,
+                4.80076
+              ],
+              [
+                2.642516,
+                4.390781
+              ],
+              [
+                2.266847,
+                4.390781
+              ]
+            ]
+          ],
+          [
+            "left_inner",
+            [
+              [
+                1.954673,
+                7.825727
+              ],
+              [
+                1.954673,
+                9.87479406681815
+              ],
+              [
+                4.0353185802767655,
+                9.87479406681815
+              ],
+              [
+                4.0353185802767655,
+                13.600947
+              ],
+              [
+                7.630501,
+                13.600947
+              ],
+              [
+                7.630501,
+                7.825727
+              ],
+              [
+                3.939679,
+                7.825727
+              ],
+              [
+                2.266847,
+                7.825727
+              ],
+              [
+                1.954673,
+                7.825727
+              ]
+            ]
+          ],
+          [
+            "left_low",
+            [
+              [
+                1.954673,
+                11.552929
+              ],
+              [
+                1.954673,
+                13.600947
+              ],
+              [
+                2.266847,
+                13.600947
+              ],
+              [
+                4.0353185802767655,
+                13.600947
+              ],
+              [
+                4.0353185802767655,
+                9.87479406681815
+              ],
+              [
+                1.954673,
+                9.87479406681815
+              ],
+              [
+                1.954673,
+                11.552929
+              ]
+            ]
+          ],
+          [
+            "north",
+            [
+              [
+                2.642516,
+                1.030496
+              ],
+              [
+                7.730801,
+                1.030496
+              ],
+              [
+                7.730801,
+                -1.905586
+              ],
+              [
+                2.642516,
+                -1.905586
+              ],
+              [
+                2.642516,
+                1.030496
+              ]
+            ]
+          ],
+          [
+            "east_high",
+            [
+              [
+                9.733915,
+                4.970679
+              ],
+              [
+                9.733915,
+                11.617058
+              ],
+              [
+                12.08936329523864,
+                11.617058
+              ],
+              [
+                14.200114,
+                11.617058
+              ],
+              [
+                14.200114,
+                8.576447083237172
+              ],
+              [
+                12.098488772398763,
+                8.576447083237172
+              ],
+              [
+                12.098488772398763,
+                4.80076
+              ],
+              [
+                9.733915,
+                4.80076
+              ],
+              [
+                9.733915,
+                4.970679
+              ]
+            ]
+          ],
+          [
+            "east_low",
+            [
+              [
+                14.200114,
+                8.554958
+              ],
+              [
+                14.200114,
+                7.835085272816093
+              ],
+              [
+                14.200114,
+                4.80076
+              ],
+              [
+                12.177522,
+                4.80076
+              ],
+              [
+                12.098488772398763,
+                4.80076
+              ],
+              [
+                12.098488772398763,
+                8.576447083237172
+              ],
+              [
+                14.200114,
+                8.576447083237172
+              ],
+              [
+                14.200114,
+                8.554958
+              ]
+            ]
+          ],
+          [
+            "foyer",
+            [
+              [
+                2.642516,
+                1.030496
+              ],
+              [
+                2.642516,
+                4.390781
+              ],
+              [
+                2.642516,
+                4.80076
+              ],
+              [
+                7.302094,
+                4.80076
+              ],
+              [
+                7.302094,
+                1.030496
+              ],
+              [
+                2.642516,
+                1.030496
+              ]
+            ]
+          ]
+        ],
+        "edited_partition": true,
+        "closed_pairs": [],
+        "opening_shifts": [
+          [
+            [
+              "east_high",
+              "east_low"
+            ],
+            -0.16
+          ],
+          [
+            [
+              "left_core",
+              "left_inner"
+            ],
+            0.16
+          ]
+        ]
+      },
+      "genome_hash": "568e560681ee2ae71de5a17e25e9aeb558ebff9b861309f673cc23fb39abcb46",
+      "edit": "diff",
+      "edit_target": 3,
+      "operation": [
+        "move_partition",
+        "left_inner",
+        "left_low"
+      ],
+      "operations": [
+        {
+          "kind": "move_partition",
+          "operation": [
+            "move_partition",
+            "left_inner",
+            "left_low"
+          ],
+          "before_genome": "a79db7e45658a53e3e723a3e95b20903049519abc200089622fbb0c23e705a03",
+          "after_genome": "c309691fe80200b1a62e3474721ba9dfd51faeb97bad7a9b1eb5d3a77c11d289",
+          "partitions": {
+            "left_inner": {
+              "before": [
+                [
+                  3.939679,
+                  11.552929
+                ],
+                [
+                  2.266847,
+                  11.552929
+                ],
+                [
+                  1.954673,
+                  11.552929
+                ],
+                [
+                  1.954673,
+                  13.600947
+                ],
+                [
+                  2.266847,
+                  13.600947
+                ],
+                [
+                  7.630501,
+                  13.600947
+                ],
+                [
+                  7.630501,
+                  7.825727
+                ],
+                [
+                  3.939679,
+                  7.825727
+                ],
+                [
+                  3.939679,
+                  11.552929
+                ]
+              ],
+              "after": [
+                [
+                  1.954673,
+                  7.825727
+                ],
+                [
+                  1.954673,
+                  9.87479406681815
+                ],
+                [
+                  4.0353185802767655,
+                  9.87479406681815
+                ],
+                [
+                  4.0353185802767655,
+                  13.600947
+                ],
+                [
+                  7.630501,
+                  13.600947
+                ],
+                [
+                  7.630501,
+                  7.825727
+                ],
+                [
+                  3.939679,
+                  7.825727
+                ],
+                [
+                  2.266847,
+                  7.825727
+                ],
+                [
+                  1.954673,
+                  7.825727
+                ]
+              ]
+            },
+            "left_low": {
+              "before": [
+                [
+                  2.266847,
+                  11.552929
+                ],
+                [
+                  3.939679,
+                  11.552929
+                ],
+                [
+                  3.939679,
+                  7.825727
+                ],
+                [
+                  2.266847,
+                  7.825727
+                ],
+                [
+                  1.954673,
+                  7.825727
+                ],
+                [
+                  1.954673,
+                  11.552929
+                ],
+                [
+                  2.266847,
+                  11.552929
+                ]
+              ],
+              "after": [
+                [
+                  1.954673,
+                  11.552929
+                ],
+                [
+                  1.954673,
+                  13.600947
+                ],
+                [
+                  2.266847,
+                  13.600947
+                ],
+                [
+                  4.0353185802767655,
+                  13.600947
+                ],
+                [
+                  4.0353185802767655,
+                  9.87479406681815
+                ],
+                [
+                  1.954673,
+                  9.87479406681815
+                ],
+                [
+                  1.954673,
+                  11.552929
+                ]
+              ]
+            }
+          },
+          "opening_shifts": [
+            [],
+            []
+          ],
+          "closed_pairs": [
+            [],
+            []
+          ],
+          "adjacency_added": [],
+          "adjacency_removed": [
+            [
+              "left_core",
+              "left_low"
+            ]
+          ]
+        },
+        {
+          "kind": "shift_opening",
+          "operation": [
+            "shift_opening",
+            "east_high",
+            "east_low"
+          ],
+          "before_genome": "c309691fe80200b1a62e3474721ba9dfd51faeb97bad7a9b1eb5d3a77c11d289",
+          "after_genome": "1e9fbf856ecfaa2a94df76764382ef5b3bf28c9dfcbdb2428dd1482a1209b82f",
+          "partitions": {},
+          "opening_shifts": [
+            [],
+            [
+              [
+                [
+                  "east_high",
+                  "east_low"
+                ],
+                -0.16
+              ]
+            ]
+          ],
+          "closed_pairs": [
+            [],
+            []
+          ],
+          "adjacency_added": [],
+          "adjacency_removed": []
+        },
+        {
+          "kind": "shift_opening",
+          "operation": [
+            "shift_opening",
+            "left_core",
+            "left_inner"
+          ],
+          "before_genome": "1e9fbf856ecfaa2a94df76764382ef5b3bf28c9dfcbdb2428dd1482a1209b82f",
+          "after_genome": "568e560681ee2ae71de5a17e25e9aeb558ebff9b861309f673cc23fb39abcb46",
+          "partitions": {},
+          "opening_shifts": [
+            [
+              [
+                [
+                  "east_high",
+                  "east_low"
+                ],
+                -0.16
+              ]
+            ],
+            [
+              [
+                [
+                  "east_high",
+                  "east_low"
+                ],
+                -0.16
+              ],
+              [
+                [
+                  "left_core",
+                  "left_inner"
+                ],
+                0.16
+              ]
+            ]
+          ],
+          "closed_pairs": [
+            [],
+            []
+          ],
+          "adjacency_added": [],
+          "adjacency_removed": []
+        }
+      ],
+      "failures": [],
+      "checks": 3,
+      "id": "single-8-05",
+      "seed": 1962154301,
+      "random_key": "913:single-parent-v3:8:5",
+      "parent_sample": {
+        "id": "single-6-00",
+        "layout_hash": "4a832dbbf0fb6669ff9a56f6089fdb1858f789e8fb526d6ce799159a2541485f",
+        "rank": 1,
+        "prior_requests": 1,
+        "weight": 0.5,
+        "source": "focused",
+        "fallback": false
+      },
+      "layout_hash": "fd4c9399a18381ad7a1dca3fb350b3c58dc2582edc75e085404aabaa9713318f",
+      "topology_changed": true,
+      "shared_evaluation": false,
+      "evidence_origin": "evaluation",
+      "duplicate_layout": false,
+      "scores": {
+        "S": 82.90356024756969,
+        "F": 60.126796660665285,
+        "P": 74.23020431521377,
+        "D": 25.695388063236283
+      },
+      "outcomes": {
+        "victory": 7,
+        "death": 5
+      },
+      "phase2": 10,
+      "missing": [],
+      "violations": {},
+      "status": "COMPLETE_DRAFT"
+    },
+    {
+      "parents": [
+        "single-7-00"
+      ],
+      "parent_layout_hash": "327e27561f9a41d7b8b0dda8c9501769313ba057cca99e1df5077cb58db4f980",
+      "genome": {
+        "schema": "shell-pilot-genome/1",
+        "seed": 107297707,
+        "door_attempt": 2,
+        "repair_reasons": [
+          "net_playable_area_ratio",
+          "all_open_boss_disconnected,boss_cannot_reach_smash_face"
+        ],
+        "partitions": [
+          [
+            "hall",
+            [
+              [
+                16.961579,
+                4.901744
+              ],
+              [
+                16.961579,
+                3.383147
+              ],
+              [
+                16.25826,
+                2.632358
+              ],
+              [
+                10.161692,
+                2.632358
+              ],
+              [
+                8.046158,
+                2.632358
+              ],
+              [
+                8.046158,
+                2.755081
+              ],
+              [
+                7.699862,
+                2.755081
+              ],
+              [
+                7.699862,
+                6.283518
+              ],
+              [
+                8.152291,
+                6.283518
+              ],
+              [
+                8.152291,
+                6.184041
+              ],
+              [
+                10.07488,
+                4.895429
+              ],
+              [
+                10.161692,
+                4.895429
+              ],
+              [
+                10.278166,
+                4.895429
+              ],
+              [
+                10.278166,
+                4.772705
+              ],
+              [
+                14.839638,
+                4.772705
+              ],
+              [
+                14.839638,
+                11.441189
+              ],
+              [
+                16.961579,
+                11.441189
+              ],
+              [
+                16.961579,
+                10.060133
+              ],
+              [
+                16.961579,
+                4.901744
+              ]
+            ]
+          ],
+          [
+            "east_end",
+            [
+              [
+                16.961579,
+                10.060133
+              ],
+              [
+                19.405532,
+                10.060133
+              ],
+              [
+                19.715463,
+                9.57366
+              ],
+              [
+                19.715463,
+                5.388216
+              ],
+              [
+                19.405532,
+                4.901744
+              ],
+              [
+                16.961579,
+                4.901744
+              ],
+              [
+                16.961579,
+                10.060133
+              ]
+            ]
+          ],
+          [
+            "left_core",
+            [
+              [
+                2.012922,
+                -2.260476
+              ],
+              [
+                -0.361518,
+                -2.260476
+              ],
+              [
+                -0.361518,
+                3.203477
+              ],
+              [
+                2.012922,
+                3.203477
+              ],
+              [
+                2.786461,
+                3.203477
+              ],
+              [
+                2.786461,
+                2.755081
+              ],
+              [
+                8.046158,
+                2.755081
+              ],
+              [
+                8.046158,
+                2.632358
+              ],
+              [
+                8.046158,
+                -1.088743
+              ],
+              [
+                2.012922,
+                -1.088743
+              ],
+              [
+                2.012922,
+                -2.260476
+              ]
+            ]
+          ],
+          [
+            "left_inner",
+            [
+              [
+                2.012922,
+                -4.322812
+              ],
+              [
+                2.012922,
+                -3.170265681683122
+              ],
+              [
+                5.801037521548729,
+                -3.170265681683122
+              ],
+              [
+                5.801037521548729,
+                -1.088743
+              ],
+              [
+                8.046158,
+                -1.088743
+              ],
+              [
+                8.046158,
+                -6.32222
+              ],
+              [
+                5.780465,
+                -6.32222
+              ],
+              [
+                2.012922,
+                -6.32222
+              ],
+              [
+                2.012922,
+                -4.322812
+              ]
+            ]
+          ],
+          [
+            "left_low",
+            [
+              [
+                2.012922,
+                -1.088743
+              ],
+              [
+                5.801037521548729,
+                -1.088743
+              ],
+              [
+                5.801037521548729,
+                -3.170265681683122
+              ],
+              [
+                2.012922,
+                -3.170265681683122
+              ],
+              [
+                2.012922,
+                -1.088743
+              ]
+            ]
+          ],
+          [
+            "north",
+            [
+              [
+                2.786461,
+                6.283518
+              ],
+              [
+                2.786461,
+                9.961141
+              ],
+              [
+                8.152291,
+                9.961141
+              ],
+              [
+                8.152291,
+                6.283518
+              ],
+              [
+                2.786461,
+                6.283518
+              ]
+            ]
+          ],
+          [
+            "east_high",
+            [
+              [
+                10.278166,
+                4.895429
+              ],
+              [
+                10.278166,
+                8.562762
+              ],
+              [
+                10.278166,
+                11.441189
+              ],
+              [
+                14.839638,
+                11.441189
+              ],
+              [
+                14.839638,
+                8.505364294031487
+              ],
+              [
+                12.822189918256214,
+                8.505364294031487
+              ],
+              [
+                12.822189918256214,
+                4.772705
+              ],
+              [
+                12.340074,
+                4.772705
+              ],
+              [
+                10.278166,
+                4.772705
+              ],
+              [
+                10.278166,
+                4.895429
+              ]
+            ]
+          ],
+          [
+            "east_low",
+            [
+              [
+                14.839638,
+                4.772705
+              ],
+              [
+                12.822189918256214,
+                4.772705
+              ],
+              [
+                12.822189918256214,
+                8.505364294031487
+              ],
+              [
+                14.839638,
+                8.505364294031487
+              ],
+              [
+                14.839638,
+                4.772705
+              ]
+            ]
+          ],
+          [
+            "foyer",
+            [
+              [
+                2.786461,
+                3.203477
+              ],
+              [
+                2.786461,
+                6.283518
+              ],
+              [
+                7.699862,
+                6.283518
+              ],
+              [
+                7.699862,
+                2.755081
+              ],
+              [
+                2.786461,
+                2.755081
+              ],
+              [
+                2.786461,
+                3.203477
+              ]
+            ]
+          ]
+        ],
+        "edited_partition": true,
+        "closed_pairs": [],
+        "opening_shifts": []
+      },
+      "genome_hash": "3e53dff27c273d8e63669e4a6017d86a6705cbcf912b3584cf0fe8daa9bed8cd",
+      "edit": "diff",
+      "edit_target": 1,
+      "operation": [
+        "move_partition",
+        "left_inner",
+        "left_low"
+      ],
+      "operations": [
+        {
+          "kind": "move_partition",
+          "operation": [
+            "move_partition",
+            "left_inner",
+            "left_low"
+          ],
+          "before_genome": "5f045552a28c6bd0552d929e2eee3cb419524fda52c265e22d8c8d7547fedc0f",
+          "after_genome": "3e53dff27c273d8e63669e4a6017d86a6705cbcf912b3584cf0fe8daa9bed8cd",
+          "partitions": {
+            "left_inner": {
+              "before": [
+                [
+                  8.046158,
+                  -1.088743
+                ],
+                [
+                  8.046158,
+                  -6.32222
+                ],
+                [
+                  5.780465,
+                  -6.32222
+                ],
+                [
+                  5.780465,
+                  -4.322812
+                ],
+                [
+                  2.012922,
+                  -4.322812
+                ],
+                [
+                  2.012922,
+                  -1.088743
+                ],
+                [
+                  8.046158,
+                  -1.088743
+                ]
+              ],
+              "after": [
+                [
+                  2.012922,
+                  -4.322812
+                ],
+                [
+                  2.012922,
+                  -3.170265681683122
+                ],
+                [
+                  5.801037521548729,
+                  -3.170265681683122
+                ],
+                [
+                  5.801037521548729,
+                  -1.088743
+                ],
+                [
+                  8.046158,
+                  -1.088743
+                ],
+                [
+                  8.046158,
+                  -6.32222
+                ],
+                [
+                  5.780465,
+                  -6.32222
+                ],
+                [
+                  2.012922,
+                  -6.32222
+                ],
+                [
+                  2.012922,
+                  -4.322812
+                ]
+              ]
+            },
+            "left_low": {
+              "before": [
+                [
+                  5.780465,
+                  -4.322812
+                ],
+                [
+                  5.780465,
+                  -6.32222
+                ],
+                [
+                  2.012922,
+                  -6.32222
+                ],
+                [
+                  2.012922,
+                  -4.322812
+                ],
+                [
+                  5.780465,
+                  -4.322812
+                ]
+              ],
+              "after": [
+                [
+                  2.012922,
+                  -1.088743
+                ],
+                [
+                  5.801037521548729,
+                  -1.088743
+                ],
+                [
+                  5.801037521548729,
+                  -3.170265681683122
+                ],
+                [
+                  2.012922,
+                  -3.170265681683122
+                ],
+                [
+                  2.012922,
+                  -1.088743
+                ]
+              ]
+            }
+          },
+          "opening_shifts": [
+            [],
+            []
+          ],
+          "closed_pairs": [
+            [],
+            []
+          ],
+          "adjacency_added": [
+            [
+              "left_core",
+              "left_low"
+            ]
+          ],
+          "adjacency_removed": []
+        }
+      ],
+      "failures": [
+        {
+          "operation": [
+            "merge",
+            "left_inner",
+            "left_low"
+          ],
+          "issue": "all_open_boss_disconnected,boss_cannot_reach_smash_face"
+        }
+      ],
+      "checks": 2,
+      "id": "single-8-06",
+      "seed": 107297707,
+      "random_key": "913:single-parent-v3:8:6",
+      "parent_sample": {
+        "id": "single-7-00",
+        "layout_hash": "327e27561f9a41d7b8b0dda8c9501769313ba057cca99e1df5077cb58db4f980",
+        "rank": 1,
+        "prior_requests": 0,
+        "weight": 1.0,
+        "source": "focused",
+        "fallback": false
+      },
+      "layout_hash": "7fe621b156e203499c743f24e8330a625d8042567e7f7be44eb1927ac100002c",
+      "topology_changed": true,
+      "shared_evaluation": false,
+      "evidence_origin": "evaluation",
+      "duplicate_layout": false,
+      "scores": {
+        "S": 85.18493271454832,
+        "F": 79.46732302548271,
+        "P": 60.473435792863626,
+        "D": 10.019508025630842
+      },
+      "outcomes": {
+        "victory": 6,
+        "death": 5,
+        "timeout": 1
+      },
+      "phase2": 12,
+      "missing": [],
+      "violations": {},
+      "status": "COMPLETE_DRAFT"
+    },
+    {
+      "parents": [
+        "single-7-06"
+      ],
+      "parent_layout_hash": "ceb0906278a135d554829ef3c447668ef0913693b77f20229cb8c1da2e65663a",
+      "genome": {
+        "schema": "shell-pilot-genome/1",
+        "seed": 1919576198,
+        "door_attempt": 0,
+        "repair_reasons": [],
+        "partitions": [
+          [
+            "hall",
+            [
+              [
+                8.087046,
+                1.213552
+              ],
+              [
+                8.087046,
+                1.171139
+              ],
+              [
+                7.641867,
+                1.171139
+              ],
+              [
+                7.641867,
+                4.258286
+              ],
+              [
+                7.985556,
+                4.258286
+              ],
+              [
+                7.985556,
+                4.421119
+              ],
+              [
+                9.947143,
+                4.421119
+              ],
+              [
+                10.054962,
+                4.421119
+              ],
+              [
+                10.054962,
+                4.258286
+              ],
+              [
+                14.481268,
+                4.258286
+              ],
+              [
+                14.481268,
+                10.332671
+              ],
+              [
+                16.297317,
+                10.332671
+              ],
+              [
+                16.297317,
+                8.923576
+              ],
+              [
+                16.297317,
+                3.907568
+              ],
+              [
+                16.297317,
+                3.05536
+              ],
+              [
+                15.645116,
+                2.377313
+              ],
+              [
+                9.947143,
+                2.377313
+              ],
+              [
+                9.866781,
+                2.377313
+              ],
+              [
+                8.087046,
+                1.213552
+              ]
+            ]
+          ],
+          [
+            "east_end",
+            [
+              [
+                20.329753,
+                3.907568
+              ],
+              [
+                16.297317,
+                3.907568
+              ],
+              [
+                16.297317,
+                8.923576
+              ],
+              [
+                20.329753,
+                8.923576
+              ],
+              [
+                21.222022,
+                7.996082
+              ],
+              [
+                21.222022,
+                4.835061
+              ],
+              [
+                20.329753,
+                3.907568
+              ]
+            ]
+          ],
+          [
+            "left_core",
+            [
+              [
+                2.765474,
+                4.258286
+              ],
+              [
+                2.765474,
+                3.905334
+              ],
+              [
+                -2.214497,
+                3.905334
+              ],
+              [
+                -2.214497,
+                8.839894
+              ],
+              [
+                1.997761,
+                8.839894
+              ],
+              [
+                1.997761,
+                7.678286
+              ],
+              [
+                7.985556,
+                7.678286
+              ],
+              [
+                7.985556,
+                4.421119
+              ],
+              [
+                7.985556,
+                4.258286
+              ],
+              [
+                2.765474,
+                4.258286
+              ]
+            ]
+          ],
+          [
+            "left_inner",
+            [
+              [
+                5.733147838765154,
+                7.678286
+              ],
+              [
+                5.733147838765154,
+                9.69863299252732
+              ],
+              [
+                1.997761,
+                9.69863299252732
+              ],
+              [
+                1.997761,
+                13.299809
+              ],
+              [
+                7.985556,
+                13.299809
+              ],
+              [
+                7.985556,
+                9.690448
+              ],
+              [
+                7.985556,
+                7.678286
+              ],
+              [
+                5.733147838765154,
+                7.678286
+              ]
+            ]
+          ],
+          [
+            "left_low",
+            [
+              [
+                4.240567,
+                7.678286
+              ],
+              [
+                1.997761,
+                7.678286
+              ],
+              [
+                1.997761,
+                9.69863299252732
+              ],
+              [
+                5.733147838765154,
+                9.69863299252732
+              ],
+              [
+                5.733147838765154,
+                7.678286
+              ],
+              [
+                4.240567,
+                7.678286
+              ]
+            ]
+          ],
+          [
+            "north",
+            [
+              [
+                2.765474,
+                -2.158127
+              ],
+              [
+                2.765474,
+                1.171139
+              ],
+              [
+                8.087046,
+                1.171139
+              ],
+              [
+                8.087046,
+                -2.158127
+              ],
+              [
+                2.765474,
+                -2.158127
+              ]
+            ]
+          ],
+          [
+            "east_high",
+            [
+              [
+                12.069557,
+                4.258286
+              ],
+              [
+                10.054962,
+                4.258286
+              ],
+              [
+                10.054962,
+                4.421119
+              ],
+              [
+                10.054962,
+                7.99262
+              ],
+              [
+                10.054962,
+                10.332671
+              ],
+              [
+                12.472225177878302,
+                10.332671
+              ],
+              [
+                12.472225177878302,
+                6.511951871841338
+              ],
+              [
+                14.481268,
+                6.511951871841338
+              ],
+              [
+                14.481268,
+                4.258286
+              ],
+              [
+                12.37630116650387,
+                4.258286
+              ],
+              [
+                12.069557,
+                4.258286
+              ]
+            ]
+          ],
+          [
+            "east_low",
+            [
+              [
+                14.481268,
+                10.332671
+              ],
+              [
+                14.481268,
+                8.065828940996198
+              ],
+              [
+                14.481268,
+                6.511951871841338
+              ],
+              [
+                12.472225177878302,
+                6.511951871841338
+              ],
+              [
+                12.472225177878302,
+                10.332671
+              ],
+              [
+                14.481268,
+                10.332671
+              ]
+            ]
+          ],
+          [
+            "foyer",
+            [
+              [
+                7.641867,
+                1.171139
+              ],
+              [
+                2.765474,
+                1.171139
+              ],
+              [
+                2.765474,
+                3.905334
+              ],
+              [
+                2.765474,
+                4.258286
+              ],
+              [
+                7.641867,
+                4.258286
+              ],
+              [
+                7.641867,
+                1.171139
+              ]
+            ]
+          ]
+        ],
+        "edited_partition": true,
+        "closed_pairs": [],
+        "opening_shifts": [
+          [
+            [
+              "left_inner",
+              "left_low"
+            ],
+            -0.16
+          ]
+        ]
+      },
+      "genome_hash": "73f86efc5e70740b3dba8c370d9afb5bfae05b58b7d3bff84cdac99d2a5f91c0",
+      "edit": "diff",
+      "edit_target": 2,
+      "operation": [
+        "shift_opening",
+        "left_inner",
+        "left_low"
+      ],
+      "operations": [
+        {
+          "kind": "shift_opening",
+          "operation": [
+            "shift_opening",
+            "left_inner",
+            "left_low"
+          ],
+          "before_genome": "152418431a7c5c0107bf8a60e5d63a5ed4b3b0c6d067af5500b376b4c41c95b5",
+          "after_genome": "7b9973c642fb98fbdce29589d96d91724eaacfe4bd708f1cff4df82c2c01c232",
+          "partitions": {},
+          "opening_shifts": [
+            [],
+            [
+              [
+                [
+                  "left_inner",
+                  "left_low"
+                ],
+                -0.16
+              ]
+            ]
+          ],
+          "closed_pairs": [
+            [],
+            []
+          ],
+          "adjacency_added": [],
+          "adjacency_removed": []
+        },
+        {
+          "kind": "move_partition",
+          "operation": [
+            "move_partition",
+            "left_inner",
+            "left_low"
+          ],
+          "before_genome": "7b9973c642fb98fbdce29589d96d91724eaacfe4bd708f1cff4df82c2c01c232",
+          "after_genome": "73f86efc5e70740b3dba8c370d9afb5bfae05b58b7d3bff84cdac99d2a5f91c0",
+          "partitions": {
+            "left_inner": {
+              "before": [
+                [
+                  7.985556,
+                  13.299809
+                ],
+                [
+                  7.985556,
+                  9.690448
+                ],
+                [
+                  4.240567,
+                  9.690448
+                ],
+                [
+                  4.240567,
+                  7.678286
+                ],
+                [
+                  1.997761,
+                  7.678286
+                ],
+                [
+                  1.997761,
+                  13.299809
+                ],
+                [
+                  7.985556,
+                  13.299809
+                ]
+              ],
+              "after": [
+                [
+                  5.733147838765154,
+                  7.678286
+                ],
+                [
+                  5.733147838765154,
+                  9.69863299252732
+                ],
+                [
+                  1.997761,
+                  9.69863299252732
+                ],
+                [
+                  1.997761,
+                  13.299809
+                ],
+                [
+                  7.985556,
+                  13.299809
+                ],
+                [
+                  7.985556,
+                  9.690448
+                ],
+                [
+                  7.985556,
+                  7.678286
+                ],
+                [
+                  5.733147838765154,
+                  7.678286
+                ]
+              ]
+            },
+            "left_low": {
+              "before": [
+                [
+                  7.985556,
+                  9.690448
+                ],
+                [
+                  7.985556,
+                  7.678286
+                ],
+                [
+                  4.240567,
+                  7.678286
+                ],
+                [
+                  4.240567,
+                  9.690448
+                ],
+                [
+                  7.985556,
+                  9.690448
+                ]
+              ],
+              "after": [
+                [
+                  4.240567,
+                  7.678286
+                ],
+                [
+                  1.997761,
+                  7.678286
+                ],
+                [
+                  1.997761,
+                  9.69863299252732
+                ],
+                [
+                  5.733147838765154,
+                  9.69863299252732
+                ],
+                [
+                  5.733147838765154,
+                  7.678286
+                ],
+                [
+                  4.240567,
+                  7.678286
+                ]
+              ]
+            }
+          },
+          "opening_shifts": [
+            [
+              [
+                [
+                  "left_inner",
+                  "left_low"
+                ],
+                -0.16
+              ]
+            ],
+            [
+              [
+                [
+                  "left_inner",
+                  "left_low"
+                ],
+                -0.16
+              ]
+            ]
+          ],
+          "closed_pairs": [
+            [],
+            []
+          ],
+          "adjacency_added": [],
+          "adjacency_removed": []
+        }
+      ],
+      "failures": [],
+      "checks": 2,
+      "id": "single-8-07",
+      "seed": 1919576198,
+      "random_key": "913:single-parent-v3:8:7",
+      "parent_sample": {
+        "id": "single-7-06",
+        "layout_hash": "ceb0906278a135d554829ef3c447668ef0913693b77f20229cb8c1da2e65663a",
+        "rank": 1,
+        "prior_requests": 0,
+        "weight": 1.0,
+        "source": "focused",
+        "fallback": false
+      },
+      "layout_hash": "6450bed76c866c458ba86eee9bc70f3b292b7d2a65c26bbed3d777844f0eafd6",
+      "topology_changed": false,
+      "shared_evaluation": false,
+      "evidence_origin": "evaluation",
+      "duplicate_layout": false,
+      "scores": {
+        "S": 86.59653574681973,
+        "F": 56.13906035665296,
+        "P": 85.4740450972898,
+        "D": 27.725955565875193
+      },
+      "outcomes": {
+        "victory": 11,
+        "death": 1
+      },
+      "phase2": 12,
+      "missing": [],
+      "violations": {},
+      "status": "COMPLETE_DRAFT"
+    }
+  ],
+  "selection": {
+    "initial-07": {
+      "retained": true,
+      "reason": "retained_scored",
+      "rank": 1
+    },
+    "single-2-07": {
+      "retained": true,
+      "reason": "retained_scored",
+      "rank": 1
+    },
+    "single-4-03": {
+      "retained": true,
+      "reason": "retained_scored",
+      "rank": 1
+    },
+    "single-6-00": {
+      "retained": true,
+      "reason": "retained_scored",
+      "rank": 1
+    },
+    "single-6-06": {
+      "retained": false,
+      "reason": "pareto_rank_or_crowding",
+      "rank": 1
+    },
+    "single-1-02": {
+      "retained": true,
+      "reason": "retained_scored",
+      "rank": 1
+    },
+    "single-7-00": {
+      "retained": false,
+      "reason": "pareto_rank_or_crowding",
+      "rank": 1
+    },
+    "single-7-06": {
+      "retained": true,
+      "reason": "retained_scored",
+      "rank": 1
+    },
+    "single-8-00": {
+      "retained": false,
+      "reason": "pareto_rank_or_crowding",
+      "rank": 1
+    },
+    "single-8-01": {
+      "retained": false,
+      "reason": "pareto_rank_or_crowding",
+      "rank": 2
+    },
+    "single-8-02": {
+      "retained": true,
+      "reason": "retained_scored",
+      "rank": 1
+    },
+    "single-8-03": {
+      "retained": false,
+      "reason": "pareto_rank_or_crowding",
+      "rank": 3
+    },
+    "single-8-04": {
+      "retained": false,
+      "reason": "pareto_rank_or_crowding",
+      "rank": 2
+    },
+    "single-8-05": {
+      "retained": false,
+      "reason": "pareto_rank_or_crowding",
+      "rank": 2
+    },
+    "single-8-06": {
+      "retained": false,
+      "reason": "pareto_rank_or_crowding",
+      "rank": 2
+    },
+    "single-8-07": {
+      "retained": true,
+      "reason": "retained_scored",
+      "rank": 1
+    }
+  },
+  "survivors": [
+    "initial-07",
+    "single-2-07",
+    "single-4-03",
+    "single-6-00",
+    "single-8-02",
+    "single-7-06",
+    "single-1-02",
+    "single-8-07"
+  ],
+  "current_pareto": [
+    "initial-07",
+    "single-1-02",
+    "single-2-07",
+    "single-4-03",
+    "single-6-00",
+    "single-7-06",
+    "single-8-02",
+    "single-8-07"
+  ],
+  "cumulative_pareto": [
+    "initial-01",
+    "initial-07",
+    "single-1-01",
+    "single-1-02",
+    "single-1-04",
+    "single-1-05",
+    "single-1-07",
+    "single-2-00",
+    "single-2-02",
+    "single-2-07",
+    "single-3-02",
+    "single-3-03",
+    "single-3-07",
+    "single-4-00",
+    "single-4-01",
+    "single-4-03",
+    "single-4-07",
+    "single-5-01",
+    "single-5-03",
+    "single-5-07",
+    "single-6-00",
+    "single-6-05",
+    "single-6-06",
+    "single-7-00",
+    "single-7-01",
+    "single-7-04",
+    "single-7-05",
+    "single-7-06",
+    "single-8-00",
+    "single-8-02",
+    "single-8-07"
+  ],
+  "representative": "single-2-07",
+  "best_by_objective": {
+    "S": "initial-07",
+    "F": "single-4-03",
+    "P": "single-6-00",
+    "D": "single-2-07"
+  },
+  "scored_count": 8,
+  "selection_fallback": false
+}

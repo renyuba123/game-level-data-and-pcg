@@ -1,0 +1,28 @@
+{
+  "schema": "phase6-edit-trial/1",
+  "run_id": "phase6_paired_edits_measured_v1",
+  "dataset_id": "phase6_b0_protocol_v1",
+  "dataset_manifest_sha256": "c2bd7403176430e746142e419dfbaf9f6d47b78219babb863def55235a04752c",
+  "seed": 63026,
+  "parents": {"train": 12, "validation": 4, "test": 8},
+  "maximum_parent_attempts": 96,
+  "arms": {
+    "opening": ["shift_opening"],
+    "partition": ["move_partition"],
+    "topology": ["split", "merge", "seal_connection", "restore_connection"]
+  },
+  "godot": "D:/steam/steamapps/common/Godot Engine/godot.windows.opt.tools.64.exe",
+  "depthmap": "../../.tools/depthmapXcli_win64.exe",
+  "coverage": 0.8,
+  "ridge_alphas": [3, 30, 300],
+  "bootstrap_repeats": 2000,
+  "random_repeats": 512,
+  "gate": {
+    "min_parent_groups": {"train": 10, "validation": 4, "test": 8},
+    "min_hv_advantage": 0.001,
+    "min_effective_advantage": 0.15,
+    "min_paired_win_rate": 0.6,
+    "max_completeness_drop": 0.1,
+    "min_topology_coverage_ratio": 0.8
+  }
+}

@@ -233,6 +233,14 @@ S表示对基准空间组织特征的适配，不自动表示更有趣或体验�
 4. **先验收单亲版两代。** 用独立运行 ID 和单列预算记录 G0–2，覆盖两类真实编辑、唯一亲代、历史有效个体可再抽、无效与合法未入选的区分，以及真实祖先回溯。用同一初始布局和锁定战斗参数核对固定种子、并行、缓存与恢复，报告实际拓扑变化、抽样分布与失败原因。
 5. **单种子正式验证。** 通过 §5.2 和本节工程检查后，完成 Generation 0–20。初始 32 张，加 20 轮各 32 次请求，共 **672 次候选评价请求**。核对房间增删、邻接变化和新的非同构拓扑，输出统一比例的逐代 PNG、父子差异图、射击／死亡／补给／视域分布、破坏和分裂前后状态，以及由真实快照生成的 GIF／MP4。标出样本量和分母。
 
+#### §5.4 扩展 · 动线证据引导的定向编辑
+
+沿用原 B 单亲重点抽样，工程对照保持 near_1_-1、Map Size 1.5 和现有评分。优先用重复战斗证据定位开口、补给路线与隔墙的瓶颈；以固定配额保留原编辑和探索。按 G0–G2 工程验收、三组等预算 G4 筛选、跨优化种子复验依次推进。该工程线不替代 §5.2 的独立胜率、协议冻结或正式门槛。分配、预算和提升判据见 [遗传改进计划](reports/combat_v3/PHASE4_EVOLUTION_IMPROVEMENT_PLAN.md)。
+
+区域收益版通过 G4 后完成预登记的三组 G8 对照，未通过重复性门槛。后续单探索位的拓扑编辑取得可复现的局部战斗改善，整代 G4 增益仍低于筛选线。开发布局的 144 局额外场景已分开验证，四组配对的整体胜局优势没有复现。现行工程基线为原 B，两个版本留作可选诊断。正式 G20 及 Phase 5 预算仍按原门槛执行。 [三种子复验](reports/combat_v3/PHASE4_REGIONAL_REPLICATION.md) · [拓扑探索](reports/combat_v3/PHASE4_TOPOLOGY_EXPLORATION.md) · [额外场景](reports/combat_v3/PHASE4_ADDITIONAL_SCENARIOS.md)
+
+战术亲代抽样和上一代前沿亲代抽样完成同协议 G4 筛选，分别较 B0 低 0.000018 和 0.004165 HV。保留原 B，两个可选试验均不进入 G8。对照确认原 B 的三个既有种子在 G4 到 G8 均拓展累计前沿，其中两组在等预算下领先随机。 [战术亲代试验](reports/combat_v3/PHASE4_TACTICAL_TRIAL.md) · [上一代前沿亲代试验](reports/combat_v3/PHASE4_FRESH_FRONT_TRIAL.md)
+
 ### 5.5 Phase 5 正式对照、消融与独立验证
 
 | 组别 | 方法 |
@@ -278,9 +286,14 @@ python -m full_pcg verify --run ...
 | 贡献与开发规则 | [AGENTS.md](AGENTS.md) |
 | 校准数据和锁定参数 | [Inspector 校准报告](reports/combat_v3/PHASE3_INSPECTOR_CALIBRATION.md) |
 | 两代试跑的历史方案、结果与回放 | [Phase 4 工程试跑报告](reports/combat_v3/PHASE4_SHELL_PILOT.md) |
+| 学习辅助 PCG 的草案路线与验收 | [Phase 6 计划](reports/combat_v3/PHASE6_LEARNING_ASSISTED_PCG_PLAN.md) |
 | 项目入口、文件整理及旧草案 | [README](README.md) · [整理记录](reports/maintenance/ORGANIZATION.md) · [现行战斗协议](reports/combat_v3/COMBAT_PROTOCOL.md) |
 
 历次计划变更保存在 Git 历史。执行以本计划和最新进度为准。
 
 
 2026-11-26 目录维护：按用户要求清理已被替代的 `drafts/` 及四批旧外形审阅输出。B 组 Viewer 为当前查看入口，各次有效 run 分别保留并登记于 RUNS.md。不改变研究协议、评分和预算。
+
+## 8. Phase 6 学习辅助工程扩展
+
+以原 B 为同协议基线。先完成 6.1 归档清理、可复现特征导出和谱系隔离，再按样本覆盖分别进入地图评分代理与单步编辑收益验证。Bandit 和 PCGRL 依赖前序证据。学习结果属于独立的工程草案，沿用原评价和 Pareto 选择，Phase 3–5 的准入、正式预算及历史档案照原计划执行。 [实施计划](reports/combat_v3/PHASE6_LEARNING_ASSISTED_PCG_PLAN.md) · [6.1 导出命令](learning_pcg/README.md)

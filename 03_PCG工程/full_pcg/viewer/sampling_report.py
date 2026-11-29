@@ -16,7 +16,7 @@ from full_pcg.shell_pilot import OBJECTIVES, eligible
 from full_pcg.viewer.archive import Archive, display_q, require, room_graph
 
 
-def generation_metrics(archive, arm):
+def generation_metrics(archive, arm, through=None):
     generations, rows = archive.arms[arm]
     hv = HV(ref_point=np.ones(len(OBJECTIVES)))
     topologies = {}
@@ -40,14 +40,16 @@ def generation_metrics(archive, arm):
         return topology_by_layout[key]
 
     for n, g in generations.items():
+        if through is not None and n > through:
+            break
         cohort = [rows[i] for i in g.requests]
         front = [rows[i] for i in g.cumulative_pareto]
         q_now = [display_q(rows[i]) for i in g.survivors if eligible(rows[i])]
         valid = [r for r in cohort if eligible(r)]
         unique_new = {r["layout_hash"] for r in valid} - seen_layouts
         seen_layouts.update(r["layout_hash"] for r in valid)
-        if valid:
-            best = max(map(display_q, valid))
+        best = max(map(display_q, valid), default=None)
+        if best is not None:
             history_q = best if history_q is None else max(history_q, best)
         types = {exact_topology(row) for row in cohort
                  if row.get("layout_hash") and row["status"] in {"COMPLETE_DRAFT", "UNCERTAIN"}}
@@ -62,7 +64,8 @@ def generation_metrics(archive, arm):
             "generation": n, "requests": len(cohort), "status": dict(Counter(r["status"] for r in cohort)),
             "historical_best": {m: max((r["scores"][m] for r in front), default=None) for m in OBJECTIVES},
             "q_survivor_max": max(q_now, default=None), "q_survivor_mean": mean(q_now) if q_now else None,
-            "q_historical_max": history_q,
+            "q_survivor_median": median(q_now) if q_now else None, "q_evaluated_max": best,
+            "q_historical_max": history_q, "survivors_with_scores": len(q_now),
             "cumulative_hv": float(hv(1 - scores / 100)) if len(front) else 0.0,
             "new_non_dominated": len(unique_new & {r["layout_hash"] for r in front}),
             "parent_score_pairs": len(parent_deltas),

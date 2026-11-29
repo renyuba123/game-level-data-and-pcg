@@ -1,0 +1,18 @@
+{
+  "schema": "regional-credit/1",
+  "source_run": "shell_sampling_focused_g20_v1",
+  "source_config_hash": "a13c9937c9dcfac24a90701c98f2fbc7f8aa8074ed1c2cf4b9ef215ff2b13a8d",
+  "source_evaluator": "c1d8406791ec4698d05e67295574fafbee0340b8be53874b28d5d34f29eb9f6c",
+  "regions": {
+    "left_inner": {
+      "n": 40,
+      "positive": 16,
+      "bounded_mean": 0.0006513116707020641
+    },
+    "east_high": {
+      "n": 27,
+      "positive": 15,
+      "bounded_mean": 0.0004710636372344915
+    }
+  }
+}

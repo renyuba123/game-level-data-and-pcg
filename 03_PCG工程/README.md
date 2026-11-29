@@ -2,9 +2,9 @@
 
 当前使用 **B 组重点抽样 + 单亲档案进化**。最新完整开发归档为 `shell_sampling_focused_g20_v1`，G0–G20、168 次请求。正式实验准入仍以 PROGRESS 和 PLANS 为准。
 
-## 查看最新 B 组
+## 打开实时 Viewer
 
-在项目目录执行 `& .\tools\open_viewer.ps1`，然后打开 <http://127.0.0.1:8503/>。Viewer 使用当前 `full_pcg/viewer/` 代码及已有未提交修正。
+双击项目根目录的 [`Open Viewer.cmd`](Open%20Viewer.cmd)，固定地址为 <http://127.0.0.1:8503/>。已经在运行时会直接打开该地址。Viewer 每 5 秒检查一次 `04_PCG实验输出/runs/`，默认跟随最近提交的遗传实验和最新代。手动选到旧代时会停在选中的档案与代数。要重新跟随，选择「跟随最新遗传实验」。
 
 ## 找每次 run 的输出
 
@@ -13,7 +13,7 @@
 - [逐次 run 输出总览](RUN_OUTPUTS.html)：汇总、逐代文件、日志和原始目录。
 - [简明 run 索引](RUNS.md)：每次 run 的范围和路径。
 - [实验输出索引](../04_PCG实验输出/实验索引.csv)：逐 run 的用途、状态、代次、结果与路径。
-- 查看其他历史 run：`& .\tools\open_viewer.ps1 -Run '实际run名称' -Port 8506`。
+- 查看历史 run，在网页「运行档案」中选择，或执行 `& .\tools\open_viewer.ps1 -Run '实际run名称'`。
 
 ## 项目入口
 

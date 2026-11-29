@@ -4,7 +4,6 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager, nullcontext
 from datetime import datetime, timezone
-from functools import partial
 from importlib.metadata import version
 import json
 import os
@@ -50,7 +49,9 @@ def settings(config, workers):
     document = read(config)
     required = {"schema", "purpose", "run_id", "optimizer_seed", "population", "reproductions",
                 "workers", "output_root", "godot", "depthmap"}
-    allowed = required | {"initial_seeds", "initial_archive", "sampling", "diff_operator"}
+    allowed = required | {"initial_seeds", "initial_archive", "sampling", "diff_operator", "targeting",
+                          "operator_credit_prior", "reference_cache", "topology_explore", "tactical_explore",
+                          "fresh_front"}
     require(required <= document.keys() <= allowed, "unexpected or missing experiment settings")
     require(document["schema"] == SCHEMA and document["purpose"] == "development_only",
             "the single-parent experiment entrance currently supports engineering runs")
@@ -73,13 +74,50 @@ def settings(config, workers):
     if "sampling" in document:
         require(document["sampling"] in ("archive", "focused", "independent"),
                 "unknown sampling strategy")
-        require(document["sampling"] != "focused" or spec["population"] == 8,
-                "focused sampling requires eight requests per generation")
+        require(document["sampling"] != "focused" or spec["population"] in (8, 32),
+                "focused sampling requires eight or 32 requests per generation")
         spec["sampling"] = document["sampling"]
     if "diff_operator" in document:
         require(document["diff_operator"] == "single_opening_or_partition" and spec.get("sampling") == "focused",
                 "the single-opening-or-partition trial requires focused sampling")
         spec["diff_operator"] = document["diff_operator"]
+    if "targeting" in document:
+        require(document["targeting"] in ("evidence_v1", "evidence_v2") and spec.get("sampling") == "focused"
+                and "diff_operator" not in spec, "evidence targeting requires standard focused sampling")
+        spec["targeting"] = document["targeting"]
+    if "operator_credit_prior" in document:
+        from full_pcg.single_parent.credit import PREFIX
+        from full_pcg.shell_genome import SIBLINGS
+
+        path = resolve(document["operator_credit_prior"], config.parent)
+        regional = read(path)
+        require(spec.get("sampling") == "focused" and not ({"diff_operator", "targeting"} & spec.keys()),
+                "operator credit requires a focused pool with standard edit settings")
+        require(regional["schema"] == PREFIX and regional["source_evaluator"] == digest(default_config())
+                and set(regional["regions"]) == {name for name, _ in SIBLINGS}
+                and all(0 <= val["positive"] <= val["n"] and 0 <= val["bounded_mean"] <= .006
+                        for val in regional["regions"].values()), "invalid operator credit prior")
+        spec["operator_credit"] = regional | {"sha256":file_hash(path)}
+    if "topology_explore" in document:
+        from full_pcg.single_parent.topology import MODE
+
+        require(document["topology_explore"] == MODE and spec.get("sampling") == "focused"
+                and not ({"diff_operator", "targeting", "operator_credit"} & spec.keys()),
+                "topology exploration requires standard focused sampling")
+        spec["topology_explore"] = MODE
+    if "tactical_explore" in document:
+        from full_pcg.single_parent.tactical_sampling import MODE
+
+        require(document["tactical_explore"] == MODE and spec.get("sampling") == "focused"
+                and not ({"diff_operator", "targeting", "operator_credit", "topology_explore"} & spec.keys()),
+                "tactical exploration requires standard focused sampling")
+        spec["tactical_explore"] = MODE
+    if "fresh_front" in document:
+        require(document["fresh_front"] == "fresh-front/1" and spec.get("sampling") == "focused"
+                and document.get("initial_archive")
+                and not ({"diff_operator", "targeting", "operator_credit", "topology_explore", "tactical_explore"}
+                         & spec.keys()), "fresh-front exploration requires an archived focused baseline")
+        spec["fresh_front"] = document["fresh_front"]
     seeds = document.get("initial_seeds")
     excluded = set(spec["excluded_layout_seeds"])
     if seeds is None:
@@ -98,6 +136,14 @@ def settings(config, workers):
     if source:
         require(not output.is_relative_to(source) and not source.is_relative_to(output),
                 "initial evidence and new output must use separate archives")
+    if "reference_cache" in document:
+        from full_pcg.single_parent.reference_cache import bind
+
+        reference = document["reference_cache"]
+        require(isinstance(reference, dict) and reference.keys() == {"archive", "seed", "layout_hash"},
+                "reference_cache must name an archive, seed and layout hash")
+        spec["reference_cache"] = bind(resolve(reference["archive"], config.parent), reference["seed"],
+                                       reference["layout_hash"], depthmap, spec["grid"])
     return spec, output, godot, depthmap, source, parallel
 
 
@@ -108,15 +154,47 @@ def source_identity(source, spec, tools, scoring):
     snapshot = source/"config_snapshot.json"
     generation = source/"genetic/generation_00.json"
     original = read(registration)
-    require(read(snapshot) == read(BASE) and original["config_sha256"] == file_hash(BASE)
-            and original["combat_hash"] == digest(spec["combat"])
-            and original["scoring_hash"] == digest(scoring), "initial evidence uses another protocol")
+    prior = read(snapshot)
+    bindings = {p.relative_to(source).as_posix(): file_hash(p) for p in (registration, snapshot, generation)}
+    if prior.get("schema") == SCHEMA:
+        fields = ("initial_seeds", "combat", "policies", "scenario_seeds", "decision_variant", "layout_scale", "grid")
+        # The new archive regenerates and checks each G0 Layout, then verifies
+        # every copied artifact against its certificate. Optimizer-only files
+        # may differ without invalidating the Godot/Depthmap/score evidence.
+        orchestration = {"full_pcg/single_parent/experiment.py", "full_pcg/single_parent/run.py",
+                         "full_pcg/single_parent/sampling.py",
+                         "full_pcg/single_parent/targeted.py", "full_pcg/single_parent/credit.py",
+                         "full_pcg/single_parent/reference_cache.py", "full_pcg/single_parent/topology.py",
+                         "full_pcg/single_parent/tactical_sampling.py"}
+        evaluated = [{k: v for k, v in p.items() if k not in orchestration}
+                     for p in (original["implementation"], implementation())]
+        require(original["config_hash"] == digest(prior) and evaluated[0] == evaluated[1]
+                and original["tools"] == tools and all(prior[k] == spec[k] for k in fields),
+                "shared G0 requires identical evaluator, tools and conditions")
+        bindings["kind"] = "same_protocol_g0"
+    else:
+        require(prior == read(BASE) and original["config_sha256"] == file_hash(BASE),
+                "initial evidence uses another protocol")
+    require(original["combat_hash"] == digest(spec["combat"]) and original["scoring_hash"] == digest(scoring),
+            "initial evidence uses another protocol")
     require(all(original["tools"][tool] == tools[tool] for tool in ("godot", "depthmap")),
             "initial evidence uses different engine executables")
     require(set(spec["initial_seeds"]) <= {row["seed"] for row in read(generation)["requests"]
                                             if row.get("layout_hash")},
             "requested seeds are missing certified initial layouts")
-    return {p.relative_to(source).as_posix(): file_hash(p) for p in (registration, snapshot, generation)}
+    if spec.get("fresh_front"):
+        from full_pcg.breeding.run import certificate
+
+        require(bindings["kind"] == "same_protocol_g0", "identical evaluator required for full certificate reuse")
+        catalog = {}
+        for path in sorted((source / "genetic").glob("generation_*.json")):
+            for row in read(path)["requests"]:
+                key = row.get("layout_hash")
+                if key and row.get("scores"):
+                    cert = certificate(source, row)
+                    catalog[key] = file_hash(cert)
+        bindings["exact_layout_certificates"] = catalog
+    return bindings
 
 
 @contextmanager
@@ -245,13 +323,39 @@ def independent_proposals(spec, generation):
 
 
 def verified_generations(output, spec, workers, through, godot=None, depthmap=None, source=None, log=None):
+    from full_pcg.single_parent.reference_cache import load, seed_reference
+
     records, packets, results, population, fingerprints = {}, {}, {}, [], {}
     arm = output/("random" if spec.get("sampling") == "independent" else "genetic")
     verify = log is None
     inherited = source if not verify else spec["initial_evidence"]
+    tables = load(spec.get("reference_cache")) if not verify else {}
+    hotspots, tactical_profiles = {}, {}
+
+    def evidence(parent, base):
+        from full_pcg.single_parent.targeted import parent_hotspots
+
+        key = parent["layout_hash"]
+        if key not in hotspots:
+            hotspots[key] = parent_hotspots(output, parent, base, spec)
+        return hotspots[key]
+
+    def tactical_profile(parent):
+        from full_pcg.single_parent.tactical_sampling import archived_profile
+
+        key = parent["layout_hash"]
+        if key not in tactical_profiles:
+            tactical_profiles[key] = archived_profile(output, parent, packets[key], spec)
+        return tactical_profiles[key]
 
     def trace(stage, **fields):
         return log.span(stage, **fields) if log else nullcontext()
+
+    def evaluate(root, engine, packet, protocol):
+        key = packet["layout"]["layout_hash"]
+        if seed_reference(root / "space" / key, tables):
+            log.event("reference_cache", "seeded", layout_hash=key)
+        return evaluate_packet(root, engine, packet, protocol, depthmap=depthmap, trace=trace if log else None)
 
     with ThreadPoolExecutor(max_workers=workers) as executor:
         for number in range(through+1):
@@ -272,13 +376,14 @@ def verified_generations(output, spec, workers, through, godot=None, depthmap=No
                     if spec.get("sampling") == "focused":
                         from full_pcg.single_parent.sampling import focused_pool
                         focus = focused_pool(records, population, pool)
-                    proposed = list(proposals(spec, number, (), records, pool, packets, None, focused=focus))
+                    proposed = list(proposals(spec, number, (), records, pool, packets, None,
+                                              focused=focus, evidence=evidence, survivors=population,
+                                              tactical=tactical_profile))
             with trace("evaluation", generation=number,
                        requests=[{"id": row["id"], "layout_hash": row["layout_hash"]} for row, _ in proposed]):
                 cohort = evaluate_cohort(proposed, output, inherited, spec, godot, executor, packets,
                                          results, cache_only=saved is not None,
-                                         evaluate=partial(evaluate_packet, depthmap=depthmap,
-                                                          trace=trace if log else None))
+                                         evaluate=evaluate)
             with trace("selection", generation=number):
                 current = generation_record(number, cohort, records, population, spec, pool)
                 fingerprints[str(number)] = digest(current)

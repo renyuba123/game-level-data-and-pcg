@@ -1,0 +1,26 @@
+{
+  "dataset_id": "phase6_b0_protocol_v1",
+  "baseline": "shell_sampling_focused_g20_v1",
+  "split_salt": "phase6-root-split/1",
+  "sources": {
+    "shell_sampling_focused_g20_v1": 20,
+    "shell_local_g20_pop8_20261125_143448_831": 20,
+    "shell_sampling_random_g20_v1": 20,
+    "shell_sampling_single_step_smoke_v1": 2,
+    "shell_sampling_focused_smoke_v1": 2,
+    "shell_draft_pilot_v1": 2,
+    "shell_breeding_v2": 2,
+    "shell_credit_repl_913_b0_v1": 8,
+    "shell_credit_repl_913_b1_v1": 8,
+    "shell_credit_repl_913_c_v1": 8,
+    "shell_credit_repl_1643_b0_v1": 8,
+    "shell_credit_repl_1643_b1_v1": 8,
+    "shell_credit_repl_1643_c_v1": 8,
+    "shell_credit_repl_2339_b0_v1": 8,
+    "shell_credit_repl_2339_b1_v1": 8,
+    "shell_credit_repl_2339_c_v1": 8,
+    "shell_topology_explore_g4_v1": 4,
+    "shell_tactical_177_v1": 4,
+    "shell_fresh_front_177_v1": 4
+  }
+}

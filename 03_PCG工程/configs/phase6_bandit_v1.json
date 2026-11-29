@@ -1,0 +1,23 @@
+{
+  "schema": "phase6-contextual-trial/1",
+  "run_id": "phase6_contextual_bandit_v1",
+  "seed": 64026,
+  "rounds": 4,
+  "parents_per_round": 4,
+  "maximum_parent_attempts": 64,
+  "source_trial": "phase6_paired_edits_measured_v1",
+  "source_registration_sha256": "45e82f8142364fe114eb8afc1a07bb61a346f4beac575b8a678e04084ad65c38",
+  "source_plan_sha256": "724e5c0728d12490a20beed052fe902dac5957520846632906e35dda91a99fa4",
+  "exploration": 0.25,
+  "ridge": 3.0,
+  "ucb": 0.35,
+  "reward_scale": 0.01,
+  "gate": {
+    "min_rankable_parents": 8,
+    "min_rankable_rounds": 3,
+    "min_mean_hv_advantage": 0.001,
+    "min_paired_win_rate": 0.6,
+    "max_completeness_drop": 0.1,
+    "min_topology_coverage_ratio": 0.8
+  }
+}
