@@ -81,3 +81,7 @@
 !/learning/phase68_fixed_input_diagnosis_v1/
 !/learning/phase68_fixed_input_diagnosis_v1/fixed_input_plan.json
 !/learning/phase68_fixed_input_diagnosis_v1/pair_evidence.json
+!/learning/phase68_navigation_fix_v1/
+!/learning/phase68_navigation_fix_v1/registration.json
+!/learning/phase68_navigation_fix_v1/probe_evidence.json
+!/learning/phase68_navigation_fix_v1/navigation_diff.json

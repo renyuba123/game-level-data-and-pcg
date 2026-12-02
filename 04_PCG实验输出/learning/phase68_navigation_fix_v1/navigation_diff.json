@@ -1,0 +1,1431 @@
+{
+  "schema": "phase68-navigation-offline-diff/1",
+  "candidate_source_sha256": "3bd0c9bb899b0fc7f34b19af59f19ad052b092704893230cc49d130377770fdf",
+  "navigation_implementation": "godot-boss-navigation/2",
+  "evaluation_admitted": false,
+  "training_admitted": false,
+  "source": "phase68_edit_tree_v1",
+  "scoring_hash": "c1d8406791ec4698d05e67295574fafbee0340b8be53874b28d5d34f29eb9f6c",
+  "layout_scale": 1.5,
+  "old_merge_factor": 0.1,
+  "candidate_boss_merge_factor": 0.01,
+  "effective_cell_size_m": 0.01,
+  "packages": 56,
+  "boss_packages_changed": 7,
+  "rows": [
+    {
+      "node": "root-00",
+      "package_sha256": "84ba1ea1f63f7dc6ddade86026bc393afbad48bc9f0b9f605930cea459524c47",
+      "old_battle_recipe_hash": "b17d9a59e36c42d69fefcacf67c177fa9ba86c1054d4ec51a04870c8530ef702",
+      "candidate_cache_key": "e7ba46163c771aa5288ee792fbfa2839db0da0b042be9ca1df17c725aa4f06b0",
+      "roles": {
+        "player": {
+          "triangle_count": 378,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 368,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-00.1",
+      "package_sha256": "603a99c715ea591dfadea63288461eec76e1cd9154e1583f17624ad06e8d77be",
+      "old_battle_recipe_hash": "00bc7ef41d1f8fb062899a64eaa6cc625fb772ce239e5e28d472a681e1991576",
+      "candidate_cache_key": "0ecc5a5275541076dbdab4be640ddede8aebd6854d2a2a436c3c35a487db4d84",
+      "roles": {
+        "player": {
+          "triangle_count": 378,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 368,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-00.2",
+      "package_sha256": "03717b6191db483fd4e9bd3c298725c0644052e7dd53f41f6e0310ab3813374c",
+      "old_battle_recipe_hash": "589b9a68e33f840435b008b78a60d71ccdbf3a7d4593cf3812128dba4030c65d",
+      "candidate_cache_key": "f940bb48259549f45b0781d91d48116843713ef4143926ed8d411389056fb84b",
+      "roles": {
+        "player": {
+          "triangle_count": 378,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 368,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-00.1.1",
+      "package_sha256": "8c4314219d80caf360a62bc4c83af206513a6903ee00a3d7d5cb37b81a8e12d6",
+      "old_battle_recipe_hash": "ed5405c615e3e2fe4b5473b60a84df4d51d3a60205f4cb265eceb37c3d7247f2",
+      "candidate_cache_key": "f21eb4bd90279813d4b082bb7f291b08956a9ad8d4693516c03ed9eedcaa604d",
+      "roles": {
+        "player": {
+          "triangle_count": 378,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 368,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-00.1.2",
+      "package_sha256": "bbc4c6842f3bfa69784b89ca7b500a5bcc94e200a91dd9666c4d7274555afb91",
+      "old_battle_recipe_hash": "5d1eb4e634a4e13a694b5704505068415ed2a0bd56347f2afd79aa67bc83e017",
+      "candidate_cache_key": "8139dddfefee8a7d29dbb9cecf1893bcb4ccd430363f3c20d6a10e39256dcc57",
+      "roles": {
+        "player": {
+          "triangle_count": 378,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 368,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-00.2.1",
+      "package_sha256": "e761043e22a95deb2efb708bf67ea624e753323edd65f275613f0ef2904add3a",
+      "old_battle_recipe_hash": "18de7e0ed29cf4b56f77405f18a86bab469d8469ae3c02e1a4fe574ef8200c53",
+      "candidate_cache_key": "4af10235db67f379316c27c6679966a7d4316f64896158f58f827dd1acb8844c",
+      "roles": {
+        "player": {
+          "triangle_count": 378,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 368,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-00.2.2",
+      "package_sha256": "c48339f4f497515d012d824a645c93ec8248cdbfca17c01b8f14a6c282dc568e",
+      "old_battle_recipe_hash": "d0302faaa978ec4b007dbfee9a38020b9e80ccafc094008aa12d6020d30fefad",
+      "candidate_cache_key": "0da954951a4c7cc3a3b91cd8c524f0097b761cffafc99bf6606c0ada656b7195",
+      "roles": {
+        "player": {
+          "triangle_count": 378,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 368,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-01",
+      "package_sha256": "8247fc94b06f60b895e99d78cf5695105a65e4879d5938c7b337c300c61b51a1",
+      "old_battle_recipe_hash": "2c658b784cb8ab1b75aa0b3ab40c07f1d60d269fb3a7f1fd754baf9345bc11e6",
+      "candidate_cache_key": "d07c6d122c13a2a1c2508480ee599ab70c216062cda41c784121a1140d15d18d",
+      "roles": {
+        "player": {
+          "triangle_count": 347,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 336,
+          "old_discarded_edges": 1,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [
+            [
+              107,
+              112
+            ]
+          ],
+          "removed_pairs": [
+            [
+              107,
+              107
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "node": "root-01.1",
+      "package_sha256": "73ac670f0464f901a58474924541806ca1fbff62dc55b3d32bde0353b2cd42b4",
+      "old_battle_recipe_hash": "02c90977bce9d53e993e37ac3ab9070ac6727eab89c3c9f6bbac17b8b763d4ce",
+      "candidate_cache_key": "8f3e5625b4e8275f29619a571ab6b709f272bb964ec85fc5f8318dc4fef99078",
+      "roles": {
+        "player": {
+          "triangle_count": 323,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 312,
+          "old_discarded_edges": 1,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [
+            [
+              107,
+              112
+            ]
+          ],
+          "removed_pairs": [
+            [
+              107,
+              107
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "node": "root-01.2",
+      "package_sha256": "63164da1ece29cde3811681ddb4c82152788b0c530ab59d9174c5d4445f4a3a6",
+      "old_battle_recipe_hash": "60c99048852e7a88f0614f2447e450907c0a8f3f003214f02a85ab15e12a5d85",
+      "candidate_cache_key": "e444330ce337d3a0e1b8ce67d7bfeb9d8282d22d35652b845d6b12a5c83a1fae",
+      "roles": {
+        "player": {
+          "triangle_count": 347,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 336,
+          "old_discarded_edges": 1,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [
+            [
+              107,
+              112
+            ]
+          ],
+          "removed_pairs": [
+            [
+              107,
+              107
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "node": "root-01.1.1",
+      "package_sha256": "8fbba6f27c5916c5c1253104e58c19f6401742b02a9a6706c7508ebab9447e0d",
+      "old_battle_recipe_hash": "8a27123032c377ff5987cba31fa036fac56e1a0fa7c6be5e68f882df8d28406b",
+      "candidate_cache_key": "92c7453bb50b4a8dda12bd3311d9d21e683388478f8da6088c283e68c89ca9ae",
+      "roles": {
+        "player": {
+          "triangle_count": 323,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 312,
+          "old_discarded_edges": 1,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [
+            [
+              107,
+              112
+            ]
+          ],
+          "removed_pairs": [
+            [
+              107,
+              107
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "node": "root-01.1.2",
+      "package_sha256": "e4f6c3893cb6fbd2a6dead08c60322ffd65b70f3b778e92624d32c5a4d8143eb",
+      "old_battle_recipe_hash": "6edd637fe8000d9e45029a5dc8901c20d9ef8925b3aab5a4995a94cd246327c7",
+      "candidate_cache_key": "cd48b2fd6b807b2550a406305f760c7d661092476d8786d29e3960cbee6ebb58",
+      "roles": {
+        "player": {
+          "triangle_count": 323,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 312,
+          "old_discarded_edges": 1,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [
+            [
+              107,
+              112
+            ]
+          ],
+          "removed_pairs": [
+            [
+              107,
+              107
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "node": "root-01.2.1",
+      "package_sha256": "fa03b22a605f3730244182a918be9ecb193533eb00404a0b949510c70a893b7c",
+      "old_battle_recipe_hash": "53c7912f1a551c97eec4d52d7516173b39d4c5b69ce7a8c87377f4fc7b2a52d4",
+      "candidate_cache_key": "351ab05f7f9c6d6fe14227dcb7c943d9206a807bb7814c01330ec3a8a6f7ef35",
+      "roles": {
+        "player": {
+          "triangle_count": 323,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 312,
+          "old_discarded_edges": 1,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [
+            [
+              107,
+              112
+            ]
+          ],
+          "removed_pairs": [
+            [
+              107,
+              107
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "node": "root-01.2.2",
+      "package_sha256": "66a45bf2812c13892918aa58a60c59cfb238a6769054f05eafe33c88d8120de4",
+      "old_battle_recipe_hash": "f8028f691c5302c443484016b943f5e5272c852bb42f9ab99ef0b97bd57312e1",
+      "candidate_cache_key": "c3d52926cf17d864b7d67503c88e514c3f1e8e088108c029e6220f93bdeb3777",
+      "roles": {
+        "player": {
+          "triangle_count": 347,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 335,
+          "old_discarded_edges": 1,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [
+            [
+              107,
+              112
+            ]
+          ],
+          "removed_pairs": [
+            [
+              107,
+              107
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "node": "root-02",
+      "package_sha256": "932ec86609f6e8d318f160aec383e564e007ea9ad9eaf8fcb90db66ac77c6d2a",
+      "old_battle_recipe_hash": "2373d36c3d5206e2d4aecde89e05ffff3e3b9cd29632714b83c6000f44ef8709",
+      "candidate_cache_key": "93359a9eac35e5d566ff0f60dcc92fa1453ff77972dfe56ea7651b4b14161a28",
+      "roles": {
+        "player": {
+          "triangle_count": 362,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 353,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-02.1",
+      "package_sha256": "646120337651917d2eb9139a6a49e22622233e160b7f2c1afd735488537c6244",
+      "old_battle_recipe_hash": "dfe8db221164426c78cd50f606fba219974a0c7520e224cb24d0c6b8776a5393",
+      "candidate_cache_key": "91a9a4498325b1f74d4e5106358fbcab7240aa8aeb0174a440fda996b9ba779b",
+      "roles": {
+        "player": {
+          "triangle_count": 362,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 353,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-02.2",
+      "package_sha256": "7672fe28412aa06538b106fec7e8277536d7028fe09199a8577094b6481105ad",
+      "old_battle_recipe_hash": "3c0ecab0fd03daddb0c1c481c12d1d700eba3a48965c420fbccb1088fd270a54",
+      "candidate_cache_key": "8db85acd90762b393745aec9fb5dbcb4e02ad8de72815ea67ee19b9ce19b24ad",
+      "roles": {
+        "player": {
+          "triangle_count": 362,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 352,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-02.1.1",
+      "package_sha256": "f1604a7fbc5b79cf752091c7eb20becec4a4f51895f76a1420df35776c167ae7",
+      "old_battle_recipe_hash": "6f423377e7f4c22dee37e36ac6b36212d1df66404314931e4094381531606bb8",
+      "candidate_cache_key": "c4a6406c7e33442eb445eba551a35eff74e6bc4acffdc326dcb545081093baf5",
+      "roles": {
+        "player": {
+          "triangle_count": 362,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 353,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-02.1.2",
+      "package_sha256": "806748e17ac9e1ec9e99362c54883fce00acb8e9af459e9d31bd39d941ac5806",
+      "old_battle_recipe_hash": "e7dda38e692934c55a29d5b722ac09d9a4004452319979354e785624d6568a66",
+      "candidate_cache_key": "67f4c719c14798c86434668111698988040594957f025582ee92336236ac2d24",
+      "roles": {
+        "player": {
+          "triangle_count": 362,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 353,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-02.2.1",
+      "package_sha256": "4da296da60348d065241c03642b6926d08b9f9bcca2835a0b51b5ac101cef2d5",
+      "old_battle_recipe_hash": "21d38468c5cc7d6686b471ed8997cc9de0327243d88fb0f8a85f56476253f568",
+      "candidate_cache_key": "b6cb6ef992ead5f95302ff17694fd51d53f642c358637e5bf5ceac609f202619",
+      "roles": {
+        "player": {
+          "triangle_count": 362,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 353,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-02.2.2",
+      "package_sha256": "920562629937b4eac523a9b6bfe26cd50d9630682b3d5b1a8344b7a536351248",
+      "old_battle_recipe_hash": "8bf43bc9f7a8b1e1f2c44f1bdda08e04405505631e2552cc220ef072b6241ce5",
+      "candidate_cache_key": "ef6d59bd1a75945e6d3f5efda84b0d39e45d8abdb60a59574765dab735d8796c",
+      "roles": {
+        "player": {
+          "triangle_count": 362,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 352,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-03",
+      "package_sha256": "f45fc9746f31e50c3cb78a91bfcd14c0c44a88034bdcb193f977c523bbb4d579",
+      "old_battle_recipe_hash": "b02e38dae90b75d69168ee826cb582a336c81bb8d94d1166202c9f7a0c4f359d",
+      "candidate_cache_key": "cdad980f08e376b126e9033736f4a2b80b30f14b6b00b2822f994399061ab0c7",
+      "roles": {
+        "player": {
+          "triangle_count": 360,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 352,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-03.1",
+      "package_sha256": "5bcf10d47c4610acff928a746dc008970770dfca63fa3cb3bcbb4814f1ab561f",
+      "old_battle_recipe_hash": "ecb1e05465fb5efa48fb9a2b4a4a3681418902fb45e02a44087be5c87511e373",
+      "candidate_cache_key": "90ed2a2da6b3632a3edd14aa32c9bffd52a23bad9a41120893ec95a258a2ebb8",
+      "roles": {
+        "player": {
+          "triangle_count": 360,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 352,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-03.2",
+      "package_sha256": "2c5f5ec32a31d3db51ec7953dc9e1b2e5f31448b87cff9545e87907ebac5be23",
+      "old_battle_recipe_hash": "7fbb402d699acc34101c8fff9e595040e977eeea0dedad31e6887ec818e89b7a",
+      "candidate_cache_key": "43b66407b8fca040730155f6b17af25606bfcf166b5ed9a8fa378e3ec663b40f",
+      "roles": {
+        "player": {
+          "triangle_count": 360,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 352,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-03.1.1",
+      "package_sha256": "38fb1cc7a19f0b3724c3e134afabf9f9d5189fe96ea7d3274de33195ba029387",
+      "old_battle_recipe_hash": "451a6ae4a4e9959f01cf8b4db7025e4e291db60182d240619f3faf9b9a840b69",
+      "candidate_cache_key": "feb500acec0973c008eeca4a14e9d3244a4c8f0e57f531a18e034a5948175cb3",
+      "roles": {
+        "player": {
+          "triangle_count": 336,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 328,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-03.1.2",
+      "package_sha256": "61a0012530cc057d4b01d4937cac27818a5d06e51fde071e392fde81a80cc2da",
+      "old_battle_recipe_hash": "0ba3392a07a0e659b8785d3486b6af6653a6c2864c67239e46d271b4739d6d1c",
+      "candidate_cache_key": "c84b7467d71d50ce58713f9a57261c889ea12b0dbdf5a32177b0836ce6a9cc63",
+      "roles": {
+        "player": {
+          "triangle_count": 360,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 352,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-03.2.1",
+      "package_sha256": "97af8e66d34734bf6057d863559d38311e3df176e90dd1fbb421c1d1603e789d",
+      "old_battle_recipe_hash": "86eea3383d8768439e2d2a2fc78155cbda9f04c8c9c57b24f813a679cdfbad48",
+      "candidate_cache_key": "d00a6e259e3691c88e862bffbd1fbe56ff2ac6520848c0ac8704286735f99e88",
+      "roles": {
+        "player": {
+          "triangle_count": 336,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 328,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-03.2.2",
+      "package_sha256": "0bca07abf2c9f5926880c008dae8f4c3a38161a38590297810b11a4eab09d26a",
+      "old_battle_recipe_hash": "3e8a091099b302c7ef2e51b014f6fbe40e1291f01a5e98c83bd1ed9b6c83b37c",
+      "candidate_cache_key": "cb3f9bfc9c416b367d2fecd3ff8031244a9c02ab34ef1dce446102e705b12764",
+      "roles": {
+        "player": {
+          "triangle_count": 360,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 352,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-04",
+      "package_sha256": "9e41fd459bd9fa66c1687131864c29b7b44fcc2b18dacdfe0670ce9f3c9af9e3",
+      "old_battle_recipe_hash": "3e1e98ff4db2d8b83f82684955353a099f24a9744846742455690c539ed3fae6",
+      "candidate_cache_key": "8a76843544f6a5ce84421a4e004748fefbb6c967530339c816dc2bc7c167c131",
+      "roles": {
+        "player": {
+          "triangle_count": 336,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 328,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-04.1",
+      "package_sha256": "b58176d1736252fe1a62567368e3a4d3922281889574c6d9741e1b549ebe2b5b",
+      "old_battle_recipe_hash": "8a185b2baab29b6844198bad1afcae029b49b14e04d94bcd2ca72f78444dce0e",
+      "candidate_cache_key": "23891a283f3689e136964f63660bdee0f6a92b6685478bf560a77d791063900f",
+      "roles": {
+        "player": {
+          "triangle_count": 334,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 304,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-04.2",
+      "package_sha256": "407202c26f4ff318d6140af97da41c6a2c1e8a2ce32ef0de8ee138b29da16e84",
+      "old_battle_recipe_hash": "e175b90b988d57c832384cb12d269c481aa3f3204fb2f65349b86b98988f3863",
+      "candidate_cache_key": "2cd4f85d20348e0a80861547e4e1b8274895e01bd811ba25b10e75cb871f0afa",
+      "roles": {
+        "player": {
+          "triangle_count": 336,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 328,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-04.1.1",
+      "package_sha256": "101c4eb0aa1bf0a3c5891ad80f0076d58accbc03a66e8905c81483307d982151",
+      "old_battle_recipe_hash": "bb2229cdc21a80360901bc4c0ce616af6924a6d11201ab0442d5fc02d4112e39",
+      "candidate_cache_key": "7a79d20a9713402f17e3f7d37ca37f4bc44ee753444bb02434c0dac4f3df23b0",
+      "roles": {
+        "player": {
+          "triangle_count": 334,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 304,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-04.1.2",
+      "package_sha256": "7b670dd2f55ecef50a410764eeb72f4917e1596a891eb4363ee4764ea7c23d37",
+      "old_battle_recipe_hash": "dc1208ccddab955619262b08b7037842e4d3ea34f5b67b5b758343338d64b858",
+      "candidate_cache_key": "a83c5c999df0ddf7d900afce112333b7991156843def9dccd6350ae89862d78c",
+      "roles": {
+        "player": {
+          "triangle_count": 334,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 304,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-04.2.1",
+      "package_sha256": "a37eb867f9c43e1d73ed6f50b1a4b84a22b7bb5c0fdc1432238178b161460bb2",
+      "old_battle_recipe_hash": "0a9e842391e88c09bfc99b14111d7d226fc87cb0f5e0cb8757b2c63c72752256",
+      "candidate_cache_key": "3957bbb5fe61542f4814cc8ef73f2fc94d3f48a2c85a342427b9d0881a533952",
+      "roles": {
+        "player": {
+          "triangle_count": 334,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 304,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-04.2.2",
+      "package_sha256": "a0cda2f776b3571bfd24d572b4b181e97fd02a00a0c7f31a977174635247a5ef",
+      "old_battle_recipe_hash": "1a20b37418878829d7775ce0cb04e523d5a9ea190f1c1b93ab1b5f3121890239",
+      "candidate_cache_key": "1c8011b288cfe26d407c12e4213822b314697fa016b18ce19d7873c85b14f54f",
+      "roles": {
+        "player": {
+          "triangle_count": 336,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 328,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-05",
+      "package_sha256": "ac11bb280bed39245e99c09e914b0d9b90e3786d7a7d09e25a35cf8765fe07bc",
+      "old_battle_recipe_hash": "29e3b8c99462c9dc81fc4ce387bcb297bb681b03e582e283febf54522037e3dc",
+      "candidate_cache_key": "1caf01c8c6a341255aa4f90aa9a22dc47041aba26eed08891c5a6cf86d807a18",
+      "roles": {
+        "player": {
+          "triangle_count": 372,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 352,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-05.1",
+      "package_sha256": "8f4812d91d030aa6d359d568d63f77ac3789ecaed2fb6712b3926acedc63cf56",
+      "old_battle_recipe_hash": "97bdb9bb05c9fc59b5ee066308c925706a9ec37db996aea1f85fd835eeeb270c",
+      "candidate_cache_key": "d3ebb810a9ed12b157aa0784cc17899e26664ed079b15fcd326ef4eff526d79a",
+      "roles": {
+        "player": {
+          "triangle_count": 372,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 352,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-05.2",
+      "package_sha256": "d02281c9fdca234bc2a733c78770c8bd7edd4bb1d133b37753ef00bb18fe54ac",
+      "old_battle_recipe_hash": "ebfaabcb4ad88e8959e48affabfdf9d99ebc1b18080ab4b2fcbf60fca2e80534",
+      "candidate_cache_key": "77944a32ff42b2a0bcbe0a86a5f1559d4c77ef825cafe01a78ec77953bf892b6",
+      "roles": {
+        "player": {
+          "triangle_count": 348,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 328,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-05.1.1",
+      "package_sha256": "3f231e2051370ba89dd72aa60f1538a631f6cc449926a074e94d59ebddfdc84a",
+      "old_battle_recipe_hash": "faa89d2b216ad2676be884aebd420dd42f89ec5eb32c0b7dd42d2b5f7d610414",
+      "candidate_cache_key": "202f9c19998c2932b9d2db046f3ac39d40fa411b25f30408b6577ac78b142d51",
+      "roles": {
+        "player": {
+          "triangle_count": 372,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 352,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-05.1.2",
+      "package_sha256": "febe29870d09d48c994826e6acf8dac58b33cfb82bd0aadab6c4b92876c3109a",
+      "old_battle_recipe_hash": "0f8cb1bc614437f4f78639e5f3786210a8bfb4af4d3bddd430efd84c61de2aac",
+      "candidate_cache_key": "dbba9c7ea08a3b237f600e580103af6c755ea9c5294ee3813692f11e9bcc81f8",
+      "roles": {
+        "player": {
+          "triangle_count": 372,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 352,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-05.2.1",
+      "package_sha256": "1307c5bf91eeeffd3585d6caaa4246caae20b362be89e6c30c59036bb26a335c",
+      "old_battle_recipe_hash": "de58578c65a7530a7dd938dca0a6b0f98f4b34691eec4eb32b888cb79224f608",
+      "candidate_cache_key": "c62aa72db477deb0564c4dac49de638261bf7d221e51df7e13b9520ad3f06ffa",
+      "roles": {
+        "player": {
+          "triangle_count": 348,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 328,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-05.2.2",
+      "package_sha256": "220353009a058801f7c0cd20105a9a58bbcd451a106773e9fed81f6f17b8c47d",
+      "old_battle_recipe_hash": "2279511af30b2b85de6cf42c0680e3bf1fa6b496eebdc01b975b9b3fd5fb2b61",
+      "candidate_cache_key": "be12027afff71be1f517ea478c8f78f8408df968ec5c8553dbf7fbb81ba94b2f",
+      "roles": {
+        "player": {
+          "triangle_count": 348,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 328,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-06",
+      "package_sha256": "5d8e1157faa84098c88d6357852df7a05eda42d1e17c50777275104460f3c265",
+      "old_battle_recipe_hash": "e0f9bea2ca51d4ac674d2decbd3d50633fbaa561796516f56853d3824c6843cf",
+      "candidate_cache_key": "b686a0aab4c8b6654aa2273d92ec37d3bd0c148b4042162f3ed726f48bd90884",
+      "roles": {
+        "player": {
+          "triangle_count": 351,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 339,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-06.1",
+      "package_sha256": "052d860523df22c5ef3ce0646a8137a5576fbde3b219eaa2dedc3ab40939c734",
+      "old_battle_recipe_hash": "96efcae0ed22ed89586295b315fa956af0e4e29b66ebca3a96f2583a8f5da262",
+      "candidate_cache_key": "e7456cdf28d39651a1c119d6b7bd46557e14f4ad63043515e7fc91ef6deb3a77",
+      "roles": {
+        "player": {
+          "triangle_count": 351,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 339,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-06.2",
+      "package_sha256": "41a693da3287f892ad231da8db766619f0c59251cc121ec5e29ac1357c5956af",
+      "old_battle_recipe_hash": "6ebe7cff45f4e4eff2184d53dc2696e86573fe08f5b61936a4238ebd27442850",
+      "candidate_cache_key": "2a397d1f517b387164dc11470ac155b5e2f6783cd533956ee450ef5d9cc3f5c0",
+      "roles": {
+        "player": {
+          "triangle_count": 351,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 339,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-06.1.1",
+      "package_sha256": "b6f3193e4d04f5f27a5b719232631a8145f8be542450cef9de4930cdccdb4b3a",
+      "old_battle_recipe_hash": "3e336c9515f3fc09253186bc133fce857a9a6de90bb163d6e5ed43da9c34041e",
+      "candidate_cache_key": "a627ac9d0bca7c40c90e57899b98b4b24f708e42161a6c7b37f96592f195bb75",
+      "roles": {
+        "player": {
+          "triangle_count": 351,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 339,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-06.1.2",
+      "package_sha256": "59cf703ff135bcf0396dba9b38eda375a9b712e201347386e89bb56e4be7154a",
+      "old_battle_recipe_hash": "f32f9a9812777a264ab74f127ba5e085904deeb3ebb89d976547159c17a04982",
+      "candidate_cache_key": "17115513cd783077afab05a3b5da7e5f34b6d6477d842ab6b415dd1bfe47cb91",
+      "roles": {
+        "player": {
+          "triangle_count": 351,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 339,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-06.2.1",
+      "package_sha256": "2dd2e6b4d9cc982f44f16eb2d0efbb965cf5d2bb90259d78e2a3e980c5400cf8",
+      "old_battle_recipe_hash": "8f59055f50d6833c0651e26ca0d76c13676aa788c06905c15260d71819734a3c",
+      "candidate_cache_key": "b374c5104a4bce31cc47635d3f7fbcc8ff8d192cc882c8ab077a74d5c47c1cc1",
+      "roles": {
+        "player": {
+          "triangle_count": 352,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 338,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-06.2.2",
+      "package_sha256": "45cc20d1679873bba35aa473d49da39e0871ca0750a8265928089ebff64f8983",
+      "old_battle_recipe_hash": "32fd06837926d1e6e1e5840c5c380e9826e7bc398bc72b02af307ab928a69fff",
+      "candidate_cache_key": "dcd98ffb136338494309ac5c7648d882dc388e455f67d8e2fe221f135cedc53a",
+      "roles": {
+        "player": {
+          "triangle_count": 351,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 339,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-07",
+      "package_sha256": "79d124b7d7aad129e59e451e7575288ab3455d045b59538d760d2a3073f8b16b",
+      "old_battle_recipe_hash": "b9d59e1c9068f68cc925132a8ec11bc31c13cadd5cc9c801f04db289594d27c2",
+      "candidate_cache_key": "fac8bb0c61083114f722d9bc521dfa8bd515b699153e62d5e423106d3767193b",
+      "roles": {
+        "player": {
+          "triangle_count": 340,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 330,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-07.1",
+      "package_sha256": "6f718d3bbc124afa2fe62f10d1564ac8bbd005d13514e233ff9aa0fd893ef851",
+      "old_battle_recipe_hash": "987ec64eb287c8e8e8eaa47964b7e9bbcabe0fa2825e81d4148cec7fac4c803c",
+      "candidate_cache_key": "77d855cd2ad977e7f977b497928798da10628121fbc09d6794368fb553e3597e",
+      "roles": {
+        "player": {
+          "triangle_count": 340,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 330,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-07.2",
+      "package_sha256": "b88dbc2abf616b733c0ab57ec2032656cea3505513d06a252b21b5cbdba40eaa",
+      "old_battle_recipe_hash": "a44e7fe97e77e4e81368a6dbf6097f363d229255bb9414a9f5ad40f5503aab40",
+      "candidate_cache_key": "429fe2b98a1e2ea63518b98bf744528170bdc6d0a368f10783b79a835a8162e0",
+      "roles": {
+        "player": {
+          "triangle_count": 340,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 330,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-07.1.1",
+      "package_sha256": "389ccd5f7b10123afb4489712f52f15132ea6408ec8527a39fdbd32944776516",
+      "old_battle_recipe_hash": "4726470c42953db37f3e6ac39cf409e0d8766b8f60ac89ff5b2c36cfce80f5ac",
+      "candidate_cache_key": "132f16bd75da359e858cd2c3c65927302b2cf85b6d794e128ea82c5db0b703a8",
+      "roles": {
+        "player": {
+          "triangle_count": 340,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 330,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-07.1.2",
+      "package_sha256": "e030dbf90faf007e0e99a5488d15d9caee550f2d3b1ab60b5bfd211f2ea9f012",
+      "old_battle_recipe_hash": "b40595e5c90802d962d688d3ad356ef98a7c3b63a6a968b44d687e818aba0bc0",
+      "candidate_cache_key": "a8c977a2627f69a206e5bd2392af4a03e5b27a97de4c923cc0a2e14b30e7e1e4",
+      "roles": {
+        "player": {
+          "triangle_count": 340,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 330,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-07.2.1",
+      "package_sha256": "aa7f5c0f0b8174f08671fff8cba849c5f9154ae7635eaa422526ca2ee093bbf9",
+      "old_battle_recipe_hash": "5c5471a37784741711b3a7e3a72e94360810bfca4db31ada374e6989abdbce45",
+      "candidate_cache_key": "98c1e59f6fbe30d116537457146e0e70a6944e57e6be78b81469276d8fdda40f",
+      "roles": {
+        "player": {
+          "triangle_count": 340,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 330,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    },
+    {
+      "node": "root-07.2.2",
+      "package_sha256": "1837879da00ecb7bef049ff2c46ebac6fe908a422dc3a37ac34d093b86c572a0",
+      "old_battle_recipe_hash": "d8204a87f4d1578c12e943b4c7f26e7908ec22419b64d0d8c99bf414956e0391",
+      "candidate_cache_key": "3051d06be6d07d2ebc4c40813e486a4abd59b50ef60604f772275232d10d643a",
+      "roles": {
+        "player": {
+          "triangle_count": 340,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        },
+        "boss": {
+          "triangle_count": 330,
+          "old_discarded_edges": 0,
+          "new_discarded_edges": 0,
+          "adjacency_matches_exact": true,
+          "added_pairs": [],
+          "removed_pairs": []
+        }
+      }
+    }
+  ]
+}
