@@ -18,6 +18,22 @@ func _initialize() -> void:
 	call_deferred("_run")
 
 
+func make_level() -> Level:
+	return Level.new()
+
+
+func expected_boss_merge_factor() -> float:
+	return 0.01
+
+
+func implementation_id() -> String:
+	return level.NAVIGATION_IMPLEMENTATION
+
+
+func chase_details() -> Dictionary:
+	return {}
+
+
 func _step() -> void:
 	await physics_frame
 	tick += 1
@@ -138,6 +154,7 @@ func boss_track(name: String, frames: int) -> void:
 			if body is Node:
 				collisions.append(str(body.name))
 		tracks[name][-1]["contacts"] = collisions
+		tracks[name][-1].merge(chase_details())
 
 
 func player_walk(name: String, from: Vector3, to: Vector3) -> void:
@@ -308,7 +325,7 @@ func save() -> void:
 		quit(2)
 		return
 	var doc := {"schema": spec.schema, "case": spec.case, "portal": gate_id, "package_hash": level.data.get("package_hash"),
-		"navigation_implementation": level.NAVIGATION_IMPLEMENTATION, "engine": Engine.get_version_info().string,
+		"navigation_implementation": implementation_id(), "engine": Engine.get_version_info().string,
 		"physics_hz": HZ, "physics_frames": tick, "checks": checks, "geometry": geometry, "tracks": tracks,
 		"events": level.event_log}
 	out.store_string(JSON.stringify(doc, "", true, true))
@@ -324,7 +341,7 @@ func _run() -> void:
 	spec = parsed
 	gate_id = spec.portal
 	Engine.physics_ticks_per_second = HZ
-	level = Level.new()
+	level = make_level()
 	level.package_path = spec.package
 	level.layout_scale = spec.layout_scale
 	level.protocol_override = spec.combat
@@ -353,7 +370,7 @@ func _run() -> void:
 			checks.navigation_ready = true
 			break
 	geometry["engine_settings"] = {"player": role_state("player", gate_id), "boss": role_state("boss", gate_id)}
-	checks["merge_factors"] = is_equal_approx(geometry.engine_settings.boss.merge_factor, 0.01) \
+	checks["merge_factors"] = is_equal_approx(geometry.engine_settings.boss.merge_factor, expected_boss_merge_factor()) \
 		and is_equal_approx(geometry.engine_settings.player.merge_factor, 0.1)
 	if checks.navigation_ready and checks.merge_factors:
 		match spec.mode:

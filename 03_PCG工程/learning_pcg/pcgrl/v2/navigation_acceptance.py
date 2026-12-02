@@ -126,7 +126,7 @@ def verify_case(plan, case, folder):
         return {'case': case['case'], 'passed': False, 'issues': ['missing_observation'],
                 'log_sha256': file_hash(log_file) if log_file.is_file() else None}
     result = read(result_file)
-    require(result['schema'] == SCHEMA and result['navigation_implementation'] == IMPLEMENTATION
+    require(result['schema'] == SCHEMA and result['navigation_implementation'] == plan['navigation_implementation']
             and result['case'] == case['case'] and result['portal'] == case['portal'] and result['physics_hz'] == HZ
             and result['package_hash'] == case['package_hash'] and 0 <= result['physics_frames'] <= MAX_FRAMES,
             'Godot fixture identity or budget differed from registration')
