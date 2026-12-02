@@ -151,7 +151,20 @@ def evidence(episode, packet, log):
     return result, {'trajectory': timeline, 'boss_hp': health_trace(start_hp, frames, hz), 'events': events_view}
 
 
-def produce(plan, attempts, raw):
+def check_mechanism(candidate, hz):
+    issues = []
+    if candidate['door_violations'] or any(candidate['wall_interior_frames'].values()) or candidate['overlong_boss_step_frames']:
+        issues.append('navigation_or_collision_violation')
+    if candidate['navigation_warnings']:
+        issues.append('navigation_warning')
+    if candidate['oscillation_s']:
+        issues.append('outside_range_waypoint_oscillation')
+    if candidate['new_route_telemetry']['stalled_with_reachable_route_ticks'] >= hz:
+        issues.append('reachable_route_stall')
+    return issues
+
+
+def produce(plan, attempts, raw, *, require_focal_gate=True):
     results, view = [], []
     layouts = {}
     for pair in plan['pairs']:
@@ -177,17 +190,10 @@ def produce(plan, attempts, raw):
     issues = []
     for item in results:
         candidate = item['nav3']
-        if item['node'] == 'root-01' and not any(row['portal'] == 'gate_5' and row['first_boss_cross_s'] is not None
-                                                 for row in candidate['open_to_cross']):
+        if require_focal_gate and item['node'] == 'root-01' and not any(
+                row['portal'] == 'gate_5' and row['first_boss_cross_s'] is not None for row in candidate['open_to_cross']):
             issues.append({'id': item['id'], 'kind': 'focal_gate_not_crossed_after_open'})
-        if candidate['door_violations'] or any(candidate['wall_interior_frames'].values()) or candidate['overlong_boss_step_frames']:
-            issues.append({'id': item['id'], 'kind': 'navigation_or_collision_violation'})
-        if candidate['navigation_warnings']:
-            issues.append({'id': item['id'], 'kind': 'navigation_warning'})
-        if candidate['oscillation_s']:
-            issues.append({'id': item['id'], 'kind': 'outside_range_waypoint_oscillation'})
-        if candidate['new_route_telemetry']['stalled_with_reachable_route_ticks'] >= plan['physics_hz']:
-            issues.append({'id': item['id'], 'kind': 'reachable_route_stall'})
+        issues.extend({'id': item['id'], 'kind': issue} for issue in check_mechanism(candidate, plan['physics_hz']))
     return ({'schema':'phase68-nav3-battle-evidence/1','battle_backend':plan['backend'], 'nav3_battles':len(raw),
              'historical_battles_reused':len(results),'godot_launches':len(attempts), 'launches': attempts,
              'depthmap_calls':0,'evolution_requests':0,'training_requests':0,

@@ -28,7 +28,7 @@ MAX_EPISODES = 9
 MAX_LAUNCHES = 13
 
 
-def register():
+def register(nodes_requested=NODES, seeds=(0,)):
     plan = mechanism.register()
     passed = read(mechanism.OUTPUT/'mechanism_check.json')
     registered = read(mechanism.OUTPUT/'candidate_registration.json')
@@ -40,22 +40,22 @@ def register():
     nodes = {row['id']: row for row in read(SOURCE_RUN/'edit_tree.json')['nodes']}
     implementation = {path: file_hash(ROOT/path) for path in (RUNNER, ADAPTER, mechanism.CANDIDATE)}
     pairs = []
-    for node in NODES:
+    for node in nodes_requested:
         evidence = verify_evidence(SOURCE_RUN, nodes[node], source_claim, config, None, full_episodes=True)
         package = SOURCE_RUN/evidence['packet']
         case_folder = (SOURCE_RUN/evidence['certificate']).parent/'episodes'
         manifest = read(case_folder/'manifest.json')
         recipe = manifest['recipe']
         require(recipe['backend'] == 'combat-batch/godot-1' and recipe['capture_controls'], 'unexpected historical backend')
-        for policy in POLICIES:
-            case_id = f'{policy}_0'
+        for policy, seed in ((policy, seed) for policy in POLICIES for seed in seeds):
+            case_id = f'{policy}_{seed}'
             path = case_folder/f'{case_id}.json'
             archived = read(path)
             old_hash = manifest['episode_hashes'][case_id]
             require(file_hash(path) == old_hash and archived['case_id'] == case_id
                     and archived['ability'] == recipe['ability'] and len(archived['inputs']) == len(archived['frames']),
                     'wrong historical controls or evidence')
-            case = {'id': case_id, 'policy': policy, 'seed': 0, 'decision_variant': recipe['decision_variant'],
+            case = {'id': case_id, 'policy': policy, 'seed': seed, 'decision_variant': recipe['decision_variant'],
                     'ability': archived['ability']}
             identity = {'backend': BACKEND, 'cache_namespace': registered['cache_namespace_sha256'],
                         'implementation_sha256': implementation, 'base_recipe_sha256': digest(recipe), 'case': case,
@@ -98,10 +98,10 @@ def validate_episode(plan, pair, path):
     return result
 
 
-def ledger(plan):
+def ledger(plan, output=OUTPUT):
     pairs = {pair['id']: pair for pair in plan['pairs']}
     attempts, episodes = [], {}
-    for filename in sorted(OUTPUT.glob('attempts/*/launch.json')):
+    for filename in sorted((output/'attempts').glob('*/launch.json'), key=lambda path: int(path.parent.name)):
         folder = filename.parent
         log = folder/'godot.log'
         row = read(filename)
@@ -120,13 +120,14 @@ def ledger(plan):
         row['status'] = ('battle_complete' if result.exists() else
                          'syntax_passed' if row['pair'] is None and row['returncode'] == 0 else 'launch_failed')
         attempts.append(row)
-    require(len(episodes) <= MAX_EPISODES and len(attempts) <= MAX_LAUNCHES, 'pilot budget exceeded')
+    require(len(episodes) <= plan['budget']['effective_battles'] and len(attempts) <= plan['budget']['godot_launches'],
+            'pilot budget exceeded')
     return attempts, episodes
 
 
-def launch(godot, plan, number, pair=None):
-    require(number <= MAX_LAUNCHES, 'Godot launch cap reached')
-    folder = OUTPUT/'attempts'/f'{number:02}'
+def launch(godot, plan, number, pair=None, output=OUTPUT):
+    require(number <= plan['budget']['godot_launches'], 'Godot launch cap reached')
+    folder = output/'attempts'/f'{number:02}'
     folder.mkdir(parents=True, exist_ok=False)
     env = dict(os.environ, APPDATA=str(folder/'appdata'), XDG_DATA_HOME=str(folder/'appdata'))
     command = [str(godot.resolve()), '--headless', '--fixed-fps', str(plan['physics_hz']), '--script', 'res://'+RUNNER]
