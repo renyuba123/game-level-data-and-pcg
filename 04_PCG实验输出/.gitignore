@@ -106,3 +106,6 @@
 !/learning/phase68_nav3_generalization_v1/registration.json
 !/learning/phase68_nav3_generalization_v1/generalization.json
 !/learning/phase68_nav3_generalization_v1/viewer.json
+!/learning/phase68_nav3_generalization_v1/nav3_evaluation_protocol.json
+!/learning/phase68_nav3_generalization_v1/completion_halt.json
+!/learning/phase68_nav3_generalization_v1/completion_diagnosis.json

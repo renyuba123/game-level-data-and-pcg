@@ -61,7 +61,7 @@ def gate(plan, attempts, raw):
     pairs = [pair for pair in plan['pairs'] if pair['id'] in ids]
     require(len(pairs) == 9 and set(ids) <= raw.keys(), 'generalization matrix incomplete')
     summary, view = metrics.produce(plan | {'pairs': pairs}, [a for a in attempts if a['pair'] in ids],
-                                    raw, require_focal_gate=False)
+                                    {case_id:raw[case_id] for case_id in ids}, require_focal_gate=False)
     summary['schema'] = 'phase68-nav3-generalization-gate/1'
     freeze_or_check(OUTPUT/'generalization.json', summary)
     freeze_or_check(OUTPUT/'viewer.json', view)
@@ -108,12 +108,23 @@ def run(command, godot):
         from .nav3_full_score import freeze_protocol, score_maps
 
         protocol = freeze_protocol(plan)
+        halt_path = OUTPUT/'completion_halt.json'
+        if halt_path.exists():
+            from .nav3_halt import publish_halt
+
+            report = publish_halt(plan, read(halt_path), attempts, prior, new)
+            print(f"Completion halted at {report['halt']['id']}: {len(new)} new battles, "
+                  f"{len(prior | new)}/72 available. Scores withheld.", flush=True)
+            return
         if command == 'complete':
-            require(not (OUTPUT/'completion_halt.json').exists(), 'a mechanism defect halted completion')
             pending = [pair for pair in plan['pairs'] if pair['id'] not in prior and pair['id'] not in plan['stage1_ids']]
             finding = execute(godot, plan, pending, new, len(attempts), stop_on_defect=True)
             if finding:
-                print(f'Completion stopped: {finding}', flush=True)
+                from .nav3_halt import publish_halt
+
+                attempts, new = pilot.ledger(plan, OUTPUT)
+                publish_halt(plan, finding, attempts, prior, new)
+                print(f'Completion stopped: {finding}. Scores withheld.', flush=True)
                 return
             attempts, new = pilot.ledger(plan, OUTPUT)
         combined = prior | new

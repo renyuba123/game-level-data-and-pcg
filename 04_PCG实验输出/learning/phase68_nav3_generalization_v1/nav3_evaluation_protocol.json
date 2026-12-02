@@ -1,0 +1,128 @@
+{
+  "schema": "phase68-nav3-frozen-evaluation/1",
+  "backend": "combat-batch/godot-nav3",
+  "navigation_implementation": "godot-boss-navigation/3",
+  "navigation_sha256": {
+    "full_pcg/godot/navigation_v3/run_battle_pilot.gd": "326b40f127c586cda8befa4d14ce5e9dd66e28c9c45ece7287dfef974385716c",
+    "full_pcg/godot/navigation_v3/auto_combat_level.gd": "02f97865dfd47f4f15ad3dac274f76a515fbd9c6f1410ffba1b7045f9c2dc3c0",
+    "full_pcg/godot/navigation_v3/combat_navigation_level.gd": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7"
+  },
+  "godot_sha256": "12310c74bdda7dcd43f28e971f33047dcecadd436b68169d61ce41009006df38",
+  "registration_sha256": "149cde90f66974dc5be3dfa7efa15a180ccd9cff656fc6f2f983c76ea4ef690e",
+  "gate_sha256": "283124d94b6916f5985ed266fbdce22208a2565396c0a84438e2168ce39980ce",
+  "combat_hash": "d72807e4097347d74a8f9115864274aa1c9f99a4dad082f43b8c5cb8effbec47",
+  "scoring_hash": "c1d8406791ec4698d05e67295574fafbee0340b8be53874b28d5d34f29eb9f6c",
+  "scoring_files": {
+    "combat_pcg/godot_measurements.py": "d0a3e3d915301418cc3834626ca1e831de69c4d1ffc7deee6aa9819bfb1df74f",
+    "combat_pcg/godot_batch.py": "298d64901f0d1ee54a5d4ecbe092883e331132c9f422a6c0a6fea09070187374",
+    "combat_pcg/battle_report.py": "697ea350a10e6954e4f262625aef017830c11b72796e4a4d2a2fa491fe7dcfa8",
+    "combat_pcg/scoring.py": "17108f106744bc433cb5360ec8097eb3cfe4b85ec91f7087f1695d09e45c445b",
+    "combat_pcg/tactical_routes.py": "e6c3f6da14a7190e34d194343bda5758deae13c7a54f84cd165eac0fb6f4042c",
+    "combat_pcg/contracts.py": "c0a1f8f80cc10234e57c35faa72ebfc426c04afd1744b2848ab091f7512d2014",
+    "evolution/metrics.py": "888aba1300c0e221ffd53f3e8bf90f80a579d45080234c83e6edb934ee3fa971"
+  },
+  "scoring_config_sha256": "365c1a0c01b2dfd625a70a0c057d58c71fdc25b72d380c3bf34569bff65cce90",
+  "scorer_adapter_sha256": "5e4cf9fef43493ea0d7606d42d2e0cae30e54f701a24bb4fbf51d7bcabdf1118",
+  "spatial_source": {
+    "layout_schema": 5,
+    "source_dxf": "73c11ed96449e98648236d5549c9e1a15796bfb5c978de993baca7a31b33bff1",
+    "source_graph": "103c65634720498ec2f71e42b5b4c21091d0c4a5e27ee728418733794790c049",
+    "grid": 400,
+    "initial_reference": "c0e95aaaeb23e400578f83440230f1e57342e1c83c44d2372f821f6b95f1402c",
+    "open_reference": "f8676783d821517c971bc0c9f23c997b430b6147d82fc10832bf0b555bb49e7a"
+  },
+  "spatial_evidence": {
+    "root-01.1": {
+      "path": "space/e65714a5498f407f326f6104c60faffc11b949e3d595522fbd9c563bb48415f8/comparison.json",
+      "sha256": "aa043b4d5958d29754ceb45cab8833847ec044f471c30a4d8a4404a4eccdbdab",
+      "layout_hash": "e65714a5498f407f326f6104c60faffc11b949e3d595522fbd9c563bb48415f8",
+      "historical_certificate_sha256": "5ae875e91a125207564748d7c36f1260b5a6a6d8735bc37fa56df23729e810ab"
+    },
+    "root-01.2": {
+      "path": "space/11824902d9db63fe4347a570183238dd01b9ecef16d0d1e8bc44fd1debb910ef/comparison.json",
+      "sha256": "d531ba8aeed8137568056c100228e242f9bb71b9fd63a2582168a5817414e245",
+      "layout_hash": "11824902d9db63fe4347a570183238dd01b9ecef16d0d1e8bc44fd1debb910ef",
+      "historical_certificate_sha256": "ac61c1d63d7ce5d6833171496eb1cae2faad8dfd9f8a594455d4b2254b071146"
+    },
+    "root-07.1": {
+      "path": "space/a8b354b3f7a040bbf3221b672cd2805ac247c620a21085f73300419aa3ab3edc/comparison.json",
+      "sha256": "e2ad1f0e9841494d9168a0d006309f439ac0be8c72454583be2e05af32b9cf73",
+      "layout_hash": "a8b354b3f7a040bbf3221b672cd2805ac247c620a21085f73300419aa3ab3edc",
+      "historical_certificate_sha256": "6795b1209edc46b47c68ece392ace0a333d657637ac5b6c2d80aa223f5b4bf4d"
+    },
+    "root-01": {
+      "path": "space/2ef920670aba806ef186625f84fa3f8a00dd081a0e2bf0126d6bba4fb85c90bc/comparison.json",
+      "sha256": "a51b6e37916b8b167b22c44b8a5e572a1d4e4a9a3e6b92accd9f648f131c1d20",
+      "layout_hash": "2ef920670aba806ef186625f84fa3f8a00dd081a0e2bf0126d6bba4fb85c90bc",
+      "historical_certificate_sha256": "3bee4ee71248cd51ad152858928b17d5e80499caf86e12213de917a53a06c902"
+    },
+    "root-02": {
+      "path": "space/eb91ad6127a95f89e32bd1f7fae4e72bf6c91e66cebba5a1bd260768406cc5fa/comparison.json",
+      "sha256": "11e9d30f10c693d1b8a93596e2f5409c5f2753bcbc496c072a87288b1a0c3ce7",
+      "layout_hash": "eb91ad6127a95f89e32bd1f7fae4e72bf6c91e66cebba5a1bd260768406cc5fa",
+      "historical_certificate_sha256": "41b8b2e35207e4dd125c90d1952b01d541bd1fd97a5db19b012bffc52b442bd9"
+    },
+    "root-03": {
+      "path": "space/de3d0d714d3865a475b95552dec6a77bb86ac8bc02aed36ceb04e980abc03257/comparison.json",
+      "sha256": "bc2c174a909f3eedf7b642e479705e768284b791397c7bbd1729af9e021488d2",
+      "layout_hash": "de3d0d714d3865a475b95552dec6a77bb86ac8bc02aed36ceb04e980abc03257",
+      "historical_certificate_sha256": "b37ab1c4e69bb76a6c8e68037ef38dba6217474339402f30fa77b6dbbba81786"
+    }
+  },
+  "historical_protocol": {
+    "root-01.1": {
+      "votes": 12,
+      "historical_status": "UNCERTAIN"
+    },
+    "root-01.2": {
+      "votes": 12,
+      "historical_status": "UNCERTAIN"
+    },
+    "root-07.1": {
+      "votes": 12,
+      "historical_status": "COMPLETE_DRAFT"
+    },
+    "root-01": {
+      "votes": 12,
+      "historical_status": "UNCERTAIN"
+    },
+    "root-02": {
+      "votes": 12,
+      "historical_status": "COMPLETE_DRAFT"
+    },
+    "root-03": {
+      "votes": 12,
+      "historical_status": "COMPLETE_DRAFT"
+    }
+  },
+  "episode_fields": {
+    "telemetry": "godot-score/1",
+    "controls_version": "direction-aim/2",
+    "battles_per_layout": 12,
+    "cases": [
+      "output_0",
+      "output_1",
+      "output_2",
+      "output_3",
+      "occlusion_0",
+      "occlusion_1",
+      "occlusion_2",
+      "occlusion_3",
+      "supply_0",
+      "supply_1",
+      "supply_2",
+      "supply_3"
+    ],
+    "layout_scale": 1.5,
+    "physics_hz": 60,
+    "minimum_winning_routes": 2
+  },
+  "display_weights": {
+    "S": 0.15,
+    "F": 0.35,
+    "P": 0.3,
+    "D": 0.2
+  },
+  "formal_selection_allowed": false,
+  "training_labels_generated": false
+}
