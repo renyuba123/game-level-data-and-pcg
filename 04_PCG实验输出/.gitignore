@@ -98,3 +98,7 @@
 !/learning/phase68_navigation_waypoints_v1/controls_diagnosis.json
 !/learning/phase68_navigation_waypoints_v1/candidate_registration.json
 !/learning/phase68_navigation_waypoints_v1/mechanism_check.json
+!/learning/phase68_nav3_battle_pilot_v1/
+!/learning/phase68_nav3_battle_pilot_v1/registration.json
+!/learning/phase68_nav3_battle_pilot_v1/pair_evidence.json
+!/learning/phase68_nav3_battle_pilot_v1/viewer.json

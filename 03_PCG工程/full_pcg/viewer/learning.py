@@ -17,7 +17,8 @@ PAGES = {'接入结果': 'phase6_comparison_v1', '6.2 评分预测': 'phase6_sur
          '6.5 多步编辑': 'phase6_pcgrl_two_step_v1', '6.8.1 V1 诊断': 'phase68_diagnosis_v1',
          '6.8.2 真实两步树': 'phase68_edit_tree_v1',
          '6.8.2b 战斗可评性审计': 'phase68_combat_feasibility_audit_v1',
-         '6.8.2c 固定输入辨因': 'phase68_fixed_input_diagnosis_v1'}
+         '6.8.2c 固定输入辨因': 'phase68_fixed_input_diagnosis_v1',
+         '6.8.2h 新旧导航战斗配对': 'phase68_nav3_battle_pilot_v1'}
 METHOD_NAMES = {'random': '随机', 'action_mean': '历史动作均值', 'bandit': 'Bandit',
                 'random_two_step': '随机多步', 'greedy_two_step': '贪心多步',
                 'historical_single_step': '历史均值单步', 'pcgrl': 'PCGRL'}
@@ -163,7 +164,11 @@ def render_learning(root=LEARNING):
         elif page.startswith('6.8'):
             # The service can reload this file while keeping its old package finder.
             invalidate_caches()
-            if page.startswith('6.8.2c'):
+            if page.startswith('6.8.2h'):
+                from full_pcg.viewer.nav3_battle import render
+
+                render(archive)
+            elif page.startswith('6.8.2c'):
                 from full_pcg.viewer.fixed_input import render
 
                 render(archive)
