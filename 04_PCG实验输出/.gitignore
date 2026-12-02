@@ -89,3 +89,7 @@
 !/learning/phase68_navigation_acceptance_v1/registration.json
 !/learning/phase68_navigation_acceptance_v1/mechanism_check.json
 !/learning/phase68_navigation_acceptance_v1/startup_failure.json
+!/learning/phase68_navigation_acceptance_v2/
+!/learning/phase68_navigation_acceptance_v2/registration.json
+!/learning/phase68_navigation_acceptance_v2/mechanism_check.json
+!/learning/phase68_navigation_acceptance_v2/failure_analysis.json
