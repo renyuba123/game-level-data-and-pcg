@@ -109,3 +109,12 @@
 !/learning/phase68_nav3_generalization_v1/nav3_evaluation_protocol.json
 !/learning/phase68_nav3_generalization_v1/completion_halt.json
 !/learning/phase68_nav3_generalization_v1/completion_diagnosis.json
+!/learning/phase68_path_stability_v1/
+!/learning/phase68_path_stability_v1/registration.json
+!/learning/phase68_path_stability_v1/diagnosis.json
+!/learning/phase68_path_stability_v1/window_check.json
+!/learning/phase68_path_stability_v1/candidate_protocol.json
+!/learning/phase68_path_stability_v1/mechanism_check.json
+!/learning/phase68_path_stability_v1/full_check.json
+!/learning/phase68_path_stability_v1/launch_ledger.json
+!/learning/phase68_path_stability_v1/reuse_assessment.json

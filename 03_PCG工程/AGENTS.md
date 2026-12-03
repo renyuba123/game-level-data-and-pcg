@@ -17,6 +17,8 @@
 
 ## Research and computation boundaries
 
+- Viewer updates follow the milestone policy in [the course AGENTS.md](../AGENTS.md#pcg-viewer-更新准入). Navigation and collision repairs, short probes, regressions and intermediate acceptance use raw evidence and reports. Prefer existing components at research milestones. Schedule the next major update after completing the full S/F/P/D evaluation.
+
 - Python Layout is the geometry source for Godot, Depthmap, and figures. Godot CombatLevel executes interactive, batch, and replay combat. Keep the archived Python proxy available for reproduction of earlier experiments.
 - Reuse existing project modules first, then tested open-source components, then minimal new code. Record version, license, changes and compatibility evidence for any imported module.
 - Python schedules candidate requests, validation, Godot batches, scoring, selection, caching, and resume. DepthmapX supplies spatial measurements. Godot executes navigation, collision, shooting, and state changes. **Codex does not score individual maps or select survivors.**

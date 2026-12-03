@@ -1,0 +1,142 @@
+{
+  "windows": [
+    {
+      "frames": {
+        "first": 1086,
+        "last": 1149
+      },
+      "seconds": [
+        18.083333333333332,
+        19.15
+      ],
+      "query": {
+        "native": {
+          "min_m": 4.308050724754594,
+          "max_m": 21.579693513815073,
+          "jumps": 21
+        },
+        "used": {
+          "min_m": 4.308050724754594,
+          "max_m": 21.579693513815073,
+          "jumps": 1
+        },
+        "fixed_start": {
+          "min_m": 4.477518513693212,
+          "max_m": 20.316057885891496,
+          "jumps": 21
+        },
+        "fixed_target": {
+          "min_m": 3.0442231743454613,
+          "max_m": 4.477518513693212,
+          "jumps": 0
+        },
+        "fixed_endpoints": {
+          "min_m": 4.477518513693212,
+          "max_m": 4.477518513693212,
+          "jumps": 0
+        }
+      },
+      "triangles": {
+        "from": {
+          "[8]": 64
+        },
+        "to": {
+          "short": {
+            "[8]": 32
+          },
+          "long": {
+            "[158]": 31,
+            "[161]": 1
+          }
+        }
+      },
+      "boss_links_held": true,
+      "iterations_held": true,
+      "travel_m": 2.1333330497145653,
+      "net_m": 0.7334918017793548,
+      "collision_frames": 0,
+      "choices": {
+        "nearest_projection": 53,
+        "continuous_offmesh_projection": 11
+      },
+      "physical_flags": {
+        "stalls": [],
+        "oscillations": []
+      },
+      "archived_prefix_equal": true,
+      "attempt": 4,
+      "raw_sha256": "eb075bd6a2215b805772610672c9a28fdf02b57d7bc85c413651eeeb92ba594d",
+      "mechanism_issues": [],
+      "passed": true
+    },
+    {
+      "frames": {
+        "first": 3090,
+        "last": 3153
+      },
+      "seconds": [
+        51.483333333333334,
+        52.55
+      ],
+      "query": {
+        "native": {
+          "min_m": 0.5175953507423401,
+          "max_m": 25.882371567189693,
+          "jumps": 45
+        },
+        "used": {
+          "min_m": 0.4968644082546234,
+          "max_m": 25.882371567189693,
+          "jumps": 1
+        },
+        "fixed_start": {
+          "min_m": 2.158828020095825,
+          "max_m": 24.21204636991024,
+          "jumps": 45
+        },
+        "fixed_target": {
+          "min_m": 0.3528641164302826,
+          "max_m": 2.242614269256592,
+          "jumps": 0
+        },
+        "fixed_endpoints": {
+          "min_m": 2.242614269256592,
+          "max_m": 2.242614269256592,
+          "jumps": 0
+        }
+      },
+      "triangles": {
+        "from": {
+          "[158]": 64
+        },
+        "to": {
+          "short": {
+            "[158]": 32
+          },
+          "long": {
+            "[8]": 32
+          }
+        }
+      },
+      "boss_links_held": true,
+      "iterations_held": true,
+      "travel_m": 2.133328802883625,
+      "net_m": 1.6568481243904696,
+      "collision_frames": 0,
+      "choices": {
+        "nearest_projection": 41,
+        "continuous_offmesh_projection": 23
+      },
+      "physical_flags": {
+        "stalls": [],
+        "oscillations": []
+      },
+      "archived_prefix_equal": true,
+      "attempt": 5,
+      "raw_sha256": "70e34d9674b72a32c650170427b9e33df3e83a82781a3ff78e6fa1fc5da95915",
+      "mechanism_issues": [],
+      "passed": true
+    }
+  ],
+  "passed": true
+}
