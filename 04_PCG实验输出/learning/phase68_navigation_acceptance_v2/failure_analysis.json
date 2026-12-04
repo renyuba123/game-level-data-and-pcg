@@ -1,0 +1,390 @@
+{
+  "schema": "phase68-navigation-passage-failures/1",
+  "cases": [
+    {
+      "case": "root-03_gate_5",
+      "observation_sha256": "f2651b94232bc5909fb6466938c344d8d0be5e5fd1b16c9206c43049dee2d835",
+      "native_chase_ticks": 49,
+      "signed_distance_range_m": [
+        -1.1250001258544908,
+        -1.091665870635985
+      ],
+      "net_displacement_m": 0.033334258710868744,
+      "collision_ticks": 0,
+      "waypoint_counts": [
+        {
+          "xz": [
+            17.606918334960938,
+            8.009492874145508
+          ],
+          "ticks": 25
+        },
+        {
+          "xz": [
+            17.606903076171875,
+            5.759493827819824
+          ],
+          "ticks": 24
+        }
+      ],
+      "first_track_samples": [
+        {
+          "tick": 22,
+          "xz": [
+            17.606918334960938,
+            5.759492874145508
+          ]
+        },
+        {
+          "contacts": [],
+          "tick": 23,
+          "waypoint": [
+            17.606918334960938,
+            8.009492874145508
+          ],
+          "xz": [
+            17.606918334960938,
+            5.792826175689697
+          ]
+        },
+        {
+          "contacts": [],
+          "tick": 24,
+          "waypoint": [
+            17.606903076171875,
+            5.759493827819824
+          ],
+          "xz": [
+            17.606903076171875,
+            5.759493827819824
+          ]
+        },
+        {
+          "contacts": [],
+          "tick": 25,
+          "waypoint": [
+            17.606918334960938,
+            8.009492874145508
+          ],
+          "xz": [
+            17.606903076171875,
+            5.792827129364014
+          ]
+        },
+        {
+          "contacts": [],
+          "tick": 26,
+          "waypoint": [
+            17.606903076171875,
+            5.759493827819824
+          ],
+          "xz": [
+            17.606903076171875,
+            5.759493827819824
+          ]
+        },
+        {
+          "contacts": [],
+          "tick": 27,
+          "waypoint": [
+            17.606918334960938,
+            8.009492874145508
+          ],
+          "xz": [
+            17.606903076171875,
+            5.792827129364014
+          ]
+        },
+        {
+          "contacts": [],
+          "tick": 28,
+          "waypoint": [
+            17.606903076171875,
+            5.759493827819824
+          ],
+          "xz": [
+            17.606903076171875,
+            5.759493827819824
+          ]
+        }
+      ],
+      "offline_boss_adjacency_changed": false,
+      "historical_episodes": [
+        {
+          "episode": "occlusion_0",
+          "sha256": "ed102376cb749fc1ef0951b893a75b167f512bf27e5fdcb2d204c98478067113",
+          "crossings": [],
+          "opened": []
+        },
+        {
+          "episode": "occlusion_1",
+          "sha256": "4d80b816e6def8f251f735946a8d10a56d14e4fdb54c8d4a00650fed851f8002",
+          "crossings": [],
+          "opened": []
+        },
+        {
+          "episode": "occlusion_2",
+          "sha256": "a84411a1de8b2e110e1905bb34fccda63f8e70955221bd9c344760590464082d",
+          "crossings": [],
+          "opened": []
+        },
+        {
+          "episode": "occlusion_3",
+          "sha256": "c79f6d572b6af0859c36e0c9f43303e7e1a0e634447ec0fcbe2c0cc5248233d9",
+          "crossings": [],
+          "opened": []
+        },
+        {
+          "episode": "output_0",
+          "sha256": "bc2fc018a3854ab500cf0313c923feb9d74947f41df29381d75f8cf1a0371522",
+          "crossings": [
+            9.409218385443499,
+            20.658036065757226
+          ],
+          "opened": []
+        },
+        {
+          "episode": "output_1",
+          "sha256": "5a1804fb2a7090ff7d14fca0f6cedf2dbeed33084f3c7110fd017972c167dde9",
+          "crossings": [
+            9.430737542111938,
+            132.72787063465202,
+            153.1742375009412,
+            164.00337227561494
+          ],
+          "opened": []
+        },
+        {
+          "episode": "output_2",
+          "sha256": "9892a89bad27d9dcf11bad5e4825433c99931e755131aa145769682bbf6c76fc",
+          "crossings": [
+            9.430737542111938,
+            132.72787063465202,
+            152.21598616355368,
+            154.9944228424975
+          ],
+          "opened": []
+        },
+        {
+          "episode": "output_3",
+          "sha256": "a6c7a31776037a414a0b2e45ad2afeb83f8b326f2fbd80ca3984709541dd3a49",
+          "crossings": [],
+          "opened": []
+        },
+        {
+          "episode": "supply_0",
+          "sha256": "c1489b2c75020a2d79fcdfb3fb4cda1a22302cdabda5d7f49b79995eef8e6a47",
+          "crossings": [
+            9.409218385443499
+          ],
+          "opened": []
+        },
+        {
+          "episode": "supply_1",
+          "sha256": "e380f22b01d2797ec86af683697c8c0db889673c52cd4e0c2ce06eb2599e0daf",
+          "crossings": [
+            9.430737542111938
+          ],
+          "opened": []
+        },
+        {
+          "episode": "supply_2",
+          "sha256": "bce3f403c34792b86135077febf8b3eff18fb1ed8b7d571e7704e41009ac3844",
+          "crossings": [
+            9.430737542111938
+          ],
+          "opened": []
+        },
+        {
+          "episode": "supply_3",
+          "sha256": "35c02752ce99c683092b4f6a3fa3f986271c9a9efac406adf82e225a07da4dd1",
+          "crossings": [],
+          "opened": []
+        }
+      ]
+    },
+    {
+      "case": "root-02_gate_2",
+      "observation_sha256": "2416599f5c7f0f68782ce03bedd29a51ff654bfe69831954e37ee128d70c4161",
+      "native_chase_ticks": 58,
+      "signed_distance_range_m": [
+        -1.124999909179687,
+        -1.0911783263854975
+      ],
+      "net_displacement_m": 0.0004915673074152858,
+      "collision_ticks": 0,
+      "waypoint_counts": [
+        {
+          "xz": [
+            5.807365894317627,
+            2.9308319091796875
+          ],
+          "ticks": 29
+        },
+        {
+          "xz": [
+            5.807422637939453,
+            5.1803436279296875
+          ],
+          "ticks": 29
+        }
+      ],
+      "first_track_samples": [
+        {
+          "tick": 122,
+          "xz": [
+            5.807365894317627,
+            5.1808319091796875
+          ]
+        },
+        {
+          "contacts": [],
+          "tick": 123,
+          "waypoint": [
+            5.807365894317627,
+            2.9308319091796875
+          ],
+          "xz": [
+            5.807365894317627,
+            5.147498607635498
+          ]
+        },
+        {
+          "contacts": [],
+          "tick": 124,
+          "waypoint": [
+            5.807422637939453,
+            5.1803436279296875
+          ],
+          "xz": [
+            5.807422637939453,
+            5.1803436279296875
+          ]
+        },
+        {
+          "contacts": [],
+          "tick": 125,
+          "waypoint": [
+            5.807365894317627,
+            2.9308319091796875
+          ],
+          "xz": [
+            5.807421684265137,
+            5.147010326385498
+          ]
+        },
+        {
+          "contacts": [],
+          "tick": 126,
+          "waypoint": [
+            5.807422637939453,
+            5.1803436279296875
+          ],
+          "xz": [
+            5.807422637939453,
+            5.1803436279296875
+          ]
+        },
+        {
+          "contacts": [],
+          "tick": 127,
+          "waypoint": [
+            5.807365894317627,
+            2.9308319091796875
+          ],
+          "xz": [
+            5.807421684265137,
+            5.147010326385498
+          ]
+        },
+        {
+          "contacts": [],
+          "tick": 128,
+          "waypoint": [
+            5.807422637939453,
+            5.1803436279296875
+          ],
+          "xz": [
+            5.807422637939453,
+            5.1803436279296875
+          ]
+        }
+      ],
+      "offline_boss_adjacency_changed": false,
+      "historical_episodes": [
+        {
+          "episode": "occlusion_0",
+          "sha256": "f7f7a6e226d6d5392de87a2d4e97b082df3be7ef9170725f1ae1ad06179e3339",
+          "crossings": [],
+          "opened": []
+        },
+        {
+          "episode": "occlusion_1",
+          "sha256": "88987ffe6457ff6d8081ed5db1cbf71bf548e00184dea1a6baa8eb2d275ad411",
+          "crossings": [],
+          "opened": []
+        },
+        {
+          "episode": "occlusion_2",
+          "sha256": "ca29b826b178aacf08aa51589fb3c5003a1f2c282d1df5c22e3af4e718021848",
+          "crossings": [],
+          "opened": []
+        },
+        {
+          "episode": "occlusion_3",
+          "sha256": "79127b0ca9ddd083268178d3ad55ecddd7037491e0cfba94efeabd2b3610a574",
+          "crossings": [],
+          "opened": []
+        },
+        {
+          "episode": "output_0",
+          "sha256": "7400633c141a76b792002c50ff763db9edd735f9f4fa571f12e4b0caa4f7ce07",
+          "crossings": [],
+          "opened": []
+        },
+        {
+          "episode": "output_1",
+          "sha256": "c58b52b1c825019da15f8d197ad8c7ab7316dd72da2cab3e6b92ee4390f4f51a",
+          "crossings": [],
+          "opened": []
+        },
+        {
+          "episode": "output_2",
+          "sha256": "13fb9a65fd8ceb14369bd230048ed10dfd45a4405f28a11f553f41df89bd0249",
+          "crossings": [],
+          "opened": []
+        },
+        {
+          "episode": "output_3",
+          "sha256": "916a7a618407c0a273c59f79177f6206371c44affe51952a1b9db60da9d0943f",
+          "crossings": [],
+          "opened": []
+        },
+        {
+          "episode": "supply_0",
+          "sha256": "bc008ca4cf3aaf346308ac604e04a4b940734b9bd00bc9168728ad722fefac23",
+          "crossings": [],
+          "opened": []
+        },
+        {
+          "episode": "supply_1",
+          "sha256": "1ff1261dad4ef4e7b315185707a6c9b31c5cfe06b7c3dc67e8b68ed545288460",
+          "crossings": [],
+          "opened": []
+        },
+        {
+          "episode": "supply_2",
+          "sha256": "5f661260b7c1303081a212ec7affa3c5c1b9ecf54a4d2fd55407e32f819a273a",
+          "crossings": [],
+          "opened": []
+        },
+        {
+          "episode": "supply_3",
+          "sha256": "94ca671454e1705a4fac13ca7cbb602d38a7f79179c405aec24b5b68a77237e5",
+          "crossings": [],
+          "opened": []
+        }
+      ]
+    }
+  ]
+}

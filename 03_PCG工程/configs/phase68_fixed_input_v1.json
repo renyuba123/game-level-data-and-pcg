@@ -1,0 +1,30 @@
+{
+  "schema": "phase68-fixed-input/1",
+  "godot_budget": 8,
+  "cases": [
+    {
+      "node": "root-00", "case": "output_0", "prefix_ticks": 0, "hypothesis": "withdraw",
+      "steps": [
+        {"ticks": 17, "move": "S"}, {"ticks": 70, "move": "D"}, {"ticks": 41, "move": "S"},
+        {"ticks": 22, "interact": true}, {"ticks": 60, "aim_at": [9.103, 6.507]},
+        {"ticks": 50, "move": "A"}, {"ticks": 48, "aim_at": [7.367, 9.405]}
+      ], "expected_portals": ["gate_2", "gate_10"]
+    },
+    {
+      "node": "root-00", "case": "occlusion_0", "prefix_ticks": 12, "hypothesis": "withdraw",
+      "steps": [
+        {"ticks": 5, "move": "S"}, {"ticks": 77, "move": "D"}, {"ticks": 42, "move": "S"},
+        {"ticks": 22, "interact": true}, {"ticks": 44, "move": "A"},
+        {"ticks": 70, "aim_at": [7.367, 9.405]}
+      ], "expected_portals": ["gate_2", "gate_10"]
+    },
+    {
+      "node": "root-01", "case": "output_0", "prefix_ticks": 9629, "hypothesis": "engage",
+      "steps": [{"ticks": 120, "aim_at": "visible_boss_at_branch"}]
+    },
+    {
+      "node": "root-01", "case": "occlusion_1", "prefix_ticks": 2212, "hypothesis": "engage",
+      "steps": [{"ticks": 120, "aim_at": "visible_boss_at_branch"}]
+    }
+  ]
+}

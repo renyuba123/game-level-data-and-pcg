@@ -1,0 +1,142 @@
+{
+  "schema": "phase68-path-diagnosis/1",
+  "case": "root-07.1/output_2",
+  "matched_archive_frames": 3153,
+  "windows": [
+    {
+      "frames": {
+        "first": 1086,
+        "last": 1149
+      },
+      "seconds": [
+        18.083333333333332,
+        19.15
+      ],
+      "query": {
+        "native": {
+          "min_m": 4.477518513693212,
+          "max_m": 20.85718074720353,
+          "jumps": 21
+        },
+        "used": {
+          "min_m": 4.477518513693212,
+          "max_m": 20.85718074720353,
+          "jumps": 21
+        },
+        "fixed_start": {
+          "min_m": 4.477518513693212,
+          "max_m": 20.316057885891496,
+          "jumps": 21
+        },
+        "fixed_target": {
+          "min_m": 3.744132876396179,
+          "max_m": 4.477518513693212,
+          "jumps": 0
+        },
+        "fixed_endpoints": {
+          "min_m": 4.477518513693212,
+          "max_m": 4.477518513693212,
+          "jumps": 0
+        }
+      },
+      "triangles": {
+        "from": {
+          "[8]": 64
+        },
+        "to": {
+          "short": {
+            "[8]": 32
+          },
+          "long": {
+            "[158]": 31,
+            "[161]": 1
+          }
+        }
+      },
+      "boss_links_held": true,
+      "iterations_held": true,
+      "travel_m": 2.1333332769572735,
+      "net_m": 0.023573276593277986,
+      "collision_frames": 0,
+      "choices": {},
+      "physical_flags": {
+        "stalls": [],
+        "oscillations": [
+          [
+            1085,
+            1149
+          ]
+        ]
+      },
+      "archived_prefix_equal": null
+    },
+    {
+      "frames": {
+        "first": 3090,
+        "last": 3153
+      },
+      "seconds": [
+        51.483333333333334,
+        52.55
+      ],
+      "query": {
+        "native": {
+          "min_m": 1.8902534246444702,
+          "max_m": 24.272034615278244,
+          "jumps": 45
+        },
+        "used": {
+          "min_m": 1.8902534246444702,
+          "max_m": 24.272034615278244,
+          "jumps": 45
+        },
+        "fixed_start": {
+          "min_m": 2.158828020095825,
+          "max_m": 24.21204636991024,
+          "jumps": 45
+        },
+        "fixed_target": {
+          "min_m": 1.9083298444747925,
+          "max_m": 2.242614269256592,
+          "jumps": 0
+        },
+        "fixed_endpoints": {
+          "min_m": 2.242614269256592,
+          "max_m": 2.242614269256592,
+          "jumps": 0
+        }
+      },
+      "triangles": {
+        "from": {
+          "[158]": 64
+        },
+        "to": {
+          "short": {
+            "[158]": 32
+          },
+          "long": {
+            "[8]": 32
+          }
+        }
+      },
+      "boss_links_held": true,
+      "iterations_held": true,
+      "travel_m": 2.133328467607498,
+      "net_m": 0.06267817043828579,
+      "collision_frames": 0,
+      "choices": {},
+      "physical_flags": {
+        "stalls": [],
+        "oscillations": [
+          [
+            3089,
+            3153
+          ]
+        ]
+      },
+      "archived_prefix_equal": null
+    }
+  ],
+  "raw_sha256": "77fdf79c15520ac128088f38c8890dd49a02d03a4364061ecdb0593bfe7e357f",
+  "attempt": 1
+}

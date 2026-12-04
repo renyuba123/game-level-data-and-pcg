@@ -1,0 +1,5949 @@
+{
+  "schema": "phase68-nav3-battle-evidence/1",
+  "battle_backend": "combat-batch/godot-nav3",
+  "nav3_battles": 9,
+  "historical_battles_reused": 9,
+  "godot_launches": 10,
+  "launches": [
+    {
+      "number": 1,
+      "pair": null,
+      "implementation_sha256": {
+        "full_pcg/godot/navigation_v3/run_battle_pilot.gd": "326b40f127c586cda8befa4d14ce5e9dd66e28c9c45ece7287dfef974385716c",
+        "full_pcg/godot/navigation_v3/auto_combat_level.gd": "02f97865dfd47f4f15ad3dac274f76a515fbd9c6f1410ffba1b7045f9c2dc3c0",
+        "full_pcg/godot/navigation_v3/combat_navigation_level.gd": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7"
+      },
+      "returncode": 0,
+      "godot_log_sha256": "0fb41bb7cc71b68a335c01d8f84a806304e1cc6bb173f34ca02cb913d0f62013",
+      "status": "syntax_passed"
+    },
+    {
+      "number": 2,
+      "pair": "root-01/output_0",
+      "implementation_sha256": {
+        "full_pcg/godot/navigation_v3/run_battle_pilot.gd": "326b40f127c586cda8befa4d14ce5e9dd66e28c9c45ece7287dfef974385716c",
+        "full_pcg/godot/navigation_v3/auto_combat_level.gd": "02f97865dfd47f4f15ad3dac274f76a515fbd9c6f1410ffba1b7045f9c2dc3c0",
+        "full_pcg/godot/navigation_v3/combat_navigation_level.gd": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7"
+      },
+      "request_sha256": "3f67cb681bd0438ff3d79da40353053a6681dd673c30ab3801e3da4f81526b87",
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "episode_sha256": "262917a2ac280dadf578ae4875026cd87340ae63733562edf29927e977dbdd0c",
+      "status": "battle_complete"
+    },
+    {
+      "number": 3,
+      "pair": "root-01/occlusion_0",
+      "implementation_sha256": {
+        "full_pcg/godot/navigation_v3/run_battle_pilot.gd": "326b40f127c586cda8befa4d14ce5e9dd66e28c9c45ece7287dfef974385716c",
+        "full_pcg/godot/navigation_v3/auto_combat_level.gd": "02f97865dfd47f4f15ad3dac274f76a515fbd9c6f1410ffba1b7045f9c2dc3c0",
+        "full_pcg/godot/navigation_v3/combat_navigation_level.gd": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7"
+      },
+      "request_sha256": "6002e48e65415259769a812a9cb102318c4220fc46e97259be7dc28417b4b516",
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "episode_sha256": "6713c59824928250300c4cf147d8808489ba8c7573c72e1118532b4a9be22034",
+      "status": "battle_complete"
+    },
+    {
+      "number": 4,
+      "pair": "root-01/supply_0",
+      "implementation_sha256": {
+        "full_pcg/godot/navigation_v3/run_battle_pilot.gd": "326b40f127c586cda8befa4d14ce5e9dd66e28c9c45ece7287dfef974385716c",
+        "full_pcg/godot/navigation_v3/auto_combat_level.gd": "02f97865dfd47f4f15ad3dac274f76a515fbd9c6f1410ffba1b7045f9c2dc3c0",
+        "full_pcg/godot/navigation_v3/combat_navigation_level.gd": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7"
+      },
+      "request_sha256": "b2bd316af8caa8d5fdf099b234565ad259e8ae795bdb4e6607bf675a39d404d0",
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "episode_sha256": "129fb26674f359bacb239176909f8c36b71f826f2df4a305c5c4ab7cc7709cd2",
+      "status": "battle_complete"
+    },
+    {
+      "number": 5,
+      "pair": "root-02/output_0",
+      "implementation_sha256": {
+        "full_pcg/godot/navigation_v3/run_battle_pilot.gd": "326b40f127c586cda8befa4d14ce5e9dd66e28c9c45ece7287dfef974385716c",
+        "full_pcg/godot/navigation_v3/auto_combat_level.gd": "02f97865dfd47f4f15ad3dac274f76a515fbd9c6f1410ffba1b7045f9c2dc3c0",
+        "full_pcg/godot/navigation_v3/combat_navigation_level.gd": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7"
+      },
+      "request_sha256": "91f29e5ec1e1d40651edd79d6a03c989173c97c231eada7178236db2a6ec7ff8",
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "episode_sha256": "abb79c0c7c64573084a3f53406646065a812d31dc7b29032f354aeebcc77bc70",
+      "status": "battle_complete"
+    },
+    {
+      "number": 6,
+      "pair": "root-02/occlusion_0",
+      "implementation_sha256": {
+        "full_pcg/godot/navigation_v3/run_battle_pilot.gd": "326b40f127c586cda8befa4d14ce5e9dd66e28c9c45ece7287dfef974385716c",
+        "full_pcg/godot/navigation_v3/auto_combat_level.gd": "02f97865dfd47f4f15ad3dac274f76a515fbd9c6f1410ffba1b7045f9c2dc3c0",
+        "full_pcg/godot/navigation_v3/combat_navigation_level.gd": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7"
+      },
+      "request_sha256": "5ba5d25db57da488ba452e2430bd2ea5e7c9c3611fc595dd31eb807b45039d15",
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "episode_sha256": "17086ef7f5a573dca04216e0a811ed5b6321130d591815ea59f9ce13639f49ed",
+      "status": "battle_complete"
+    },
+    {
+      "number": 7,
+      "pair": "root-02/supply_0",
+      "implementation_sha256": {
+        "full_pcg/godot/navigation_v3/run_battle_pilot.gd": "326b40f127c586cda8befa4d14ce5e9dd66e28c9c45ece7287dfef974385716c",
+        "full_pcg/godot/navigation_v3/auto_combat_level.gd": "02f97865dfd47f4f15ad3dac274f76a515fbd9c6f1410ffba1b7045f9c2dc3c0",
+        "full_pcg/godot/navigation_v3/combat_navigation_level.gd": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7"
+      },
+      "request_sha256": "28a4b8b4c689b6e1aaaea2985f55b41db2713284a6353f93c561669e4e1f81e0",
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "episode_sha256": "8514ae7bc167b4883551683c60dd0ee03fdfeabda995d4595abb18d2979db219",
+      "status": "battle_complete"
+    },
+    {
+      "number": 8,
+      "pair": "root-03/output_0",
+      "implementation_sha256": {
+        "full_pcg/godot/navigation_v3/run_battle_pilot.gd": "326b40f127c586cda8befa4d14ce5e9dd66e28c9c45ece7287dfef974385716c",
+        "full_pcg/godot/navigation_v3/auto_combat_level.gd": "02f97865dfd47f4f15ad3dac274f76a515fbd9c6f1410ffba1b7045f9c2dc3c0",
+        "full_pcg/godot/navigation_v3/combat_navigation_level.gd": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7"
+      },
+      "request_sha256": "78a02901b5c3cf40358db22ec8de06ffa6ae6879e3f4ad24703e797f0017d9da",
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "episode_sha256": "dd6da175c5498c702ade178f59b59a86ce7fb8858bb10455a17fbcae57d0403c",
+      "status": "battle_complete"
+    },
+    {
+      "number": 9,
+      "pair": "root-03/occlusion_0",
+      "implementation_sha256": {
+        "full_pcg/godot/navigation_v3/run_battle_pilot.gd": "326b40f127c586cda8befa4d14ce5e9dd66e28c9c45ece7287dfef974385716c",
+        "full_pcg/godot/navigation_v3/auto_combat_level.gd": "02f97865dfd47f4f15ad3dac274f76a515fbd9c6f1410ffba1b7045f9c2dc3c0",
+        "full_pcg/godot/navigation_v3/combat_navigation_level.gd": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7"
+      },
+      "request_sha256": "b01fdb0d0327a76c50dcdea7cbb4aee2ce6cc131cbb22a035109c346c932851a",
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "episode_sha256": "ddd9baf439a6b003e51bdafa90e972f5295769c96544cf10ef1b73b38f6229c1",
+      "status": "battle_complete"
+    },
+    {
+      "number": 10,
+      "pair": "root-03/supply_0",
+      "implementation_sha256": {
+        "full_pcg/godot/navigation_v3/run_battle_pilot.gd": "326b40f127c586cda8befa4d14ce5e9dd66e28c9c45ece7287dfef974385716c",
+        "full_pcg/godot/navigation_v3/auto_combat_level.gd": "02f97865dfd47f4f15ad3dac274f76a515fbd9c6f1410ffba1b7045f9c2dc3c0",
+        "full_pcg/godot/navigation_v3/combat_navigation_level.gd": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7"
+      },
+      "request_sha256": "38324950dcf0f12b4363d88612b3f4ff3cde5938c78936a7b651b971c9265e1e",
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "episode_sha256": "3abc1f666fd341564749ebb3ea7c8fc7bdcd023febfc760799455cd62d8f3739",
+      "status": "battle_complete"
+    }
+  ],
+  "depthmap_calls": 0,
+  "evolution_requests": 0,
+  "training_requests": 0,
+  "formal_score_generated": false,
+  "training_labels_generated": false,
+  "mechanism_pilot_passed": true,
+  "mechanism_issues": [],
+  "maps": [
+    {
+      "node": "root-01",
+      "historical": {
+        "outcomes": {
+          "timeout": 3
+        },
+        "phase2": 0,
+        "boss_crossings": 0,
+        "stall_s": 494.2,
+        "oscillation_s": 0,
+        "boss_travel_m": 97.64171097474674,
+        "boss_positive_closure_m": 29.96002366103741,
+        "boss_hp_depleted": 714.0
+      },
+      "nav3": {
+        "outcomes": {
+          "victory": 2,
+          "death": 1
+        },
+        "phase2": 3,
+        "boss_crossings": 30,
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "boss_travel_m": 278.1504203101962,
+        "boss_positive_closure_m": 212.42548378639026,
+        "boss_hp_depleted": 2806.0
+      }
+    },
+    {
+      "node": "root-02",
+      "historical": {
+        "outcomes": {
+          "victory": 1,
+          "death": 2
+        },
+        "phase2": 3,
+        "boss_crossings": 12,
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "boss_travel_m": 168.62091072827337,
+        "boss_positive_closure_m": 136.20553470980119,
+        "boss_hp_depleted": 2255.0
+      },
+      "nav3": {
+        "outcomes": {
+          "death": 3
+        },
+        "phase2": 2,
+        "boss_crossings": 8,
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "boss_travel_m": 170.9845417899462,
+        "boss_positive_closure_m": 142.7344493044868,
+        "boss_hp_depleted": 1765.0
+      }
+    },
+    {
+      "node": "root-03",
+      "historical": {
+        "outcomes": {
+          "victory": 1,
+          "death": 2
+        },
+        "phase2": 2,
+        "boss_crossings": 9,
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "boss_travel_m": 165.16032356302452,
+        "boss_positive_closure_m": 125.51567653930543,
+        "boss_hp_depleted": 1755.0
+      },
+      "nav3": {
+        "outcomes": {
+          "death": 2,
+          "victory": 1
+        },
+        "phase2": 2,
+        "boss_crossings": 15,
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "boss_travel_m": 177.9380069579098,
+        "boss_positive_closure_m": 143.65802184542724,
+        "boss_hp_depleted": 1857.0
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "id": "root-01/output_0",
+      "node": "root-01",
+      "case": "output_0",
+      "historical_sha256": "390a8af21dc41ed4456aa796fc3c6417b0e51631dcd7af43988d2f1ecdf562f1",
+      "nav3_sha256": "262917a2ac280dadf578ae4875026cd87340ae63733562edf29927e977dbdd0c",
+      "historical": {
+        "result": "timeout",
+        "duration_s": 180.0,
+        "end_phase": 1,
+        "boss_hp_end": 541.0,
+        "boss_hp_depleted": 459.0,
+        "player_hp_end": 100.0,
+        "shots": 10,
+        "boss_hits": 9,
+        "pickups": 4,
+        "reason": null,
+        "phase2_s": null,
+        "boss_travel_m": 47.83969553179429,
+        "boss_positive_closure_m": 12.203312563062013,
+        "boss_min_gap_m": 1.154588281620533,
+        "door_crossings": {
+          "player": [
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 2.1214324617158744,
+              "xz": [
+                11.9731425,
+                4.296861165285085
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 5.030829042276396,
+              "xz": [
+                6.188750054557207,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 7.7131168659911795,
+              "xz": [
+                6.204764366149902,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 8.996191066683405,
+              "xz": [
+                5.909997798980828,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 12.23764419002802,
+              "xz": [
+                6.23957633972168,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 13.170195367307965,
+              "xz": [
+                6.23957633972168,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 15.22358844341066,
+              "xz": [
+                6.182086944580078,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 16.76269596595595,
+              "xz": [
+                6.099633134807682,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 20.05697093539174,
+              "xz": [
+                6.147882461547852,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 20.365155953578373,
+              "xz": [
+                5.7349941526518275,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 23.18776103519151,
+              "xz": [
+                5.536856089098055,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 24.139737932871853,
+              "xz": [
+                6.199801445007324,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 26.464790012535957,
+              "xz": [
+                6.194356398974221,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 27.906266455354622,
+              "xz": [
+                5.735545087756856,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 30.92848025563306,
+              "xz": [
+                6.208118438720703,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 31.862166887745435,
+              "xz": [
+                6.208118438720703,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 34.115342021157204,
+              "xz": [
+                6.098558434514503,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 35.31568431297729,
+              "xz": [
+                5.547536059791508,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 38.95869775018282,
+              "xz": [
+                6.095740795135498,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 39.77963713357071,
+              "xz": [
+                5.761288497406005,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 42.78062855383157,
+              "xz": [
+                6.26431920775672,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 44.08971948995236,
+              "xz": [
+                5.713786256269627,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 47.149126591049395,
+              "xz": [
+                6.203305417070017,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 48.36800070313073,
+              "xz": [
+                5.746568600456239,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_upper"
+              ],
+              "t": 51.84574040506441,
+              "xz": [
+                8.238771,
+                9.37126350402832
+              ]
+            },
+            {
+              "portal": "gate_11",
+              "kind": "window",
+              "rooms": [
+                "left_low",
+                "left_upper"
+              ],
+              "t": 129.0736090923595,
+              "xz": [
+                10.675173443074186,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_11",
+              "kind": "window",
+              "rooms": [
+                "left_low",
+                "left_upper"
+              ],
+              "t": 130.96049922787523,
+              "xz": [
+                10.590609437081866,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "left_upper",
+                "foyer"
+              ],
+              "t": 132.12067778409542,
+              "xz": [
+                10.232336044311523,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 133.67116755852737,
+              "xz": [
+                6.15407946607524,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 135.52008016337578,
+              "xz": [
+                6.274803161621094,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 136.4475200991331,
+              "xz": [
+                6.0806884765625,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 137.53018259083325,
+              "xz": [
+                4.9292311668396,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_10",
+              "kind": "window",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 138.8772442687552,
+              "xz": [
+                6.817171500000001,
+                13.073961512479505
+              ]
+            },
+            {
+              "portal": "gate_9",
+              "kind": "normal",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 139.72581654771326,
+              "xz": [
+                9.632731437683105,
+                14.565856499999999
+              ]
+            },
+            {
+              "portal": "gate_9",
+              "kind": "normal",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 141.47132006031487,
+              "xz": [
+                9.451490702330597,
+                14.565856499999999
+              ]
+            },
+            {
+              "portal": "gate_11",
+              "kind": "window",
+              "rooms": [
+                "left_low",
+                "left_upper"
+              ],
+              "t": 142.37455659624413,
+              "xz": [
+                10.635331562194017,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "left_upper",
+                "foyer"
+              ],
+              "t": 143.53734445076208,
+              "xz": [
+                10.232336044311523,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 145.1314607828499,
+              "xz": [
+                6.12368106842041,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 147.24960519087736,
+              "xz": [
+                6.2428693771362305,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 148.78691724701275,
+              "xz": [
+                6.159823437846523,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 149.91152407239102,
+              "xz": [
+                4.2256622314453125,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 150.7021777999905,
+              "xz": [
+                4.746119677996767,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_upper"
+              ],
+              "t": 151.9649871520689,
+              "xz": [
+                8.238771,
+                9.355361938476562
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "left_upper",
+                "foyer"
+              ],
+              "t": 152.89401987214225,
+              "xz": [
+                10.194160461425781,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 154.56560135342343,
+              "xz": [
+                6.279622554779053,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 157.00931544161134,
+              "xz": [
+                6.165277177475857,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 157.9381416837935,
+              "xz": [
+                6.023812294006348,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 159.99655053748145,
+              "xz": [
+                6.254067897796631,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 160.86970471174658,
+              "xz": [
+                6.488003232465895,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 161.98791883839942,
+              "xz": [
+                4.58232941917943,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 162.65988580442072,
+              "xz": [
+                5.466406292231178,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_upper"
+              ],
+              "t": 163.43671061805313,
+              "xz": [
+                8.238771,
+                8.902771434692383
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "left_upper",
+                "foyer"
+              ],
+              "t": 164.06424816097362,
+              "xz": [
+                10.028491958681075,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 166.11051283175365,
+              "xz": [
+                6.0340817478251,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 168.4874181191498,
+              "xz": [
+                5.582165222246939,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 169.0125818808502,
+              "xz": [
+                5.582165222246939,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 171.99064802368292,
+              "xz": [
+                6.231014020713065,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 172.68928363199055,
+              "xz": [
+                5.719782074538315,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 175.9470710829921,
+              "xz": [
+                4.703953266143799,
+                11.5655385
+              ]
+            }
+          ],
+          "boss": []
+        },
+        "door_violations": [],
+        "open_to_cross": [
+          {
+            "portal": "gate_5",
+            "opened_s": 4.55,
+            "first_boss_cross_s": null,
+            "boss_latency_s": null
+          }
+        ],
+        "wall_interior_frames": {
+          "player": [],
+          "boss": []
+        },
+        "overlong_boss_step_frames": [],
+        "navigation_warnings": null,
+        "stall_s": 157.73333333333332,
+        "oscillation_s": 0,
+        "motion_intervals": {
+          "stalls": [
+            {
+              "start_s": 5.133333333333334,
+              "end_s": 8.133333333333333,
+              "duration_s": 3.0,
+              "boss_xz": [
+                13.013514518737793,
+                3.3471732139587402
+              ]
+            },
+            {
+              "start_s": 9.133333333333333,
+              "end_s": 12.483333333333333,
+              "duration_s": 3.35,
+              "boss_xz": [
+                13.015642166137695,
+                5.319365501403809
+              ]
+            },
+            {
+              "start_s": 13.483333333333333,
+              "end_s": 15.85,
+              "duration_s": 2.3666666666666667,
+              "boss_xz": [
+                13.015642166137695,
+                3.331942558288574
+              ]
+            },
+            {
+              "start_s": 16.866666666666667,
+              "end_s": 23.45,
+              "duration_s": 6.583333333333333,
+              "boss_xz": [
+                13.015642166137695,
+                5.341017723083496
+              ]
+            },
+            {
+              "start_s": 24.45,
+              "end_s": 27.033333333333335,
+              "duration_s": 2.5833333333333335,
+              "boss_xz": [
+                13.015642166137695,
+                3.331942558288574
+              ]
+            },
+            {
+              "start_s": 28.033333333333335,
+              "end_s": 31.166666666666668,
+              "duration_s": 3.1333333333333333,
+              "boss_xz": [
+                13.015642166137695,
+                5.339020252227783
+              ]
+            },
+            {
+              "start_s": 32.166666666666664,
+              "end_s": 34.516666666666666,
+              "duration_s": 2.35,
+              "boss_xz": [
+                13.015642166137695,
+                3.331942558288574
+              ]
+            },
+            {
+              "start_s": 35.516666666666666,
+              "end_s": 39.2,
+              "duration_s": 3.683333333333333,
+              "boss_xz": [
+                13.015642166137695,
+                5.3328399658203125
+              ]
+            },
+            {
+              "start_s": 39.61666666666667,
+              "end_s": 43.016666666666666,
+              "duration_s": 3.4,
+              "boss_xz": [
+                13.015642166137695,
+                5.3482584953308105
+              ]
+            },
+            {
+              "start_s": 43.95,
+              "end_s": 47.38333333333333,
+              "duration_s": 3.433333333333333,
+              "boss_xz": [
+                13.015642166137695,
+                5.321749210357666
+              ]
+            },
+            {
+              "start_s": 48.13333333333333,
+              "end_s": 132.38333333333333,
+              "duration_s": 84.25,
+              "boss_xz": [
+                13.015642166137695,
+                5.342563629150391
+              ]
+            },
+            {
+              "start_s": 133.38333333333333,
+              "end_s": 135.86666666666667,
+              "duration_s": 2.4833333333333334,
+              "boss_xz": [
+                13.015642166137695,
+                3.331942558288574
+              ]
+            },
+            {
+              "start_s": 136.86666666666667,
+              "end_s": 143.8,
+              "duration_s": 6.933333333333334,
+              "boss_xz": [
+                13.015642166137695,
+                5.32621431350708
+              ]
+            },
+            {
+              "start_s": 144.8,
+              "end_s": 147.9,
+              "duration_s": 3.1,
+              "boss_xz": [
+                13.015642166137695,
+                3.326216220855713
+              ]
+            },
+            {
+              "start_s": 148.9,
+              "end_s": 153.13333333333333,
+              "duration_s": 4.233333333333333,
+              "boss_xz": [
+                13.015642166137695,
+                5.327600955963135
+              ]
+            },
+            {
+              "start_s": 154.13333333333333,
+              "end_s": 157.36666666666667,
+              "duration_s": 3.2333333333333334,
+              "boss_xz": [
+                13.015642166137695,
+                3.3276028633117676
+              ]
+            },
+            {
+              "start_s": 158.36666666666667,
+              "end_s": 160.23333333333332,
+              "duration_s": 1.8666666666666667,
+              "boss_xz": [
+                13.015642166137695,
+                5.3328399658203125
+              ]
+            },
+            {
+              "start_s": 160.68333333333334,
+              "end_s": 164.33333333333334,
+              "duration_s": 3.65,
+              "boss_xz": [
+                13.015642166137695,
+                5.341675281524658
+              ]
+            },
+            {
+              "start_s": 165.65,
+              "end_s": 168.75,
+              "duration_s": 3.1,
+              "boss_xz": [
+                13.015642166137695,
+                5.324243068695068
+              ]
+            },
+            {
+              "start_s": 168.78333333333333,
+              "end_s": 172.23333333333332,
+              "duration_s": 3.45,
+              "boss_xz": [
+                13.015642166137695,
+                5.3344244956970215
+              ]
+            },
+            {
+              "start_s": 172.45,
+              "end_s": 180.0,
+              "duration_s": 7.55,
+              "boss_xz": [
+                13.015642166137695,
+                5.324166774749756
+              ]
+            }
+          ],
+          "oscillations": []
+        },
+        "new_route_telemetry": null
+      },
+      "nav3": {
+        "result": "victory",
+        "duration_s": 41.61666666666667,
+        "end_phase": 2,
+        "boss_hp_end": 0.0,
+        "boss_hp_depleted": 1000.0,
+        "player_hp_end": 100.0,
+        "shots": 23,
+        "boss_hits": 20,
+        "pickups": 3,
+        "reason": null,
+        "phase2_s": 27.349999999999728,
+        "boss_travel_m": 80.02622559567659,
+        "boss_positive_closure_m": 68.23004735674012,
+        "boss_min_gap_m": 0.927708988668821,
+        "door_crossings": {
+          "player": [
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 2.1214324617158744,
+              "xz": [
+                11.9731425,
+                4.296861165285085
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 5.030829042276396,
+              "xz": [
+                6.188750054557207,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 7.7131168659911795,
+              "xz": [
+                6.204764366149902,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "left_upper",
+                "foyer"
+              ],
+              "t": 9.4919604745749,
+              "xz": [
+                10.433523178100586,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_11",
+              "kind": "window",
+              "rooms": [
+                "left_low",
+                "left_upper"
+              ],
+              "t": 12.176581613370756,
+              "xz": [
+                10.601319616283002,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_9",
+              "kind": "normal",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 15.926687367920415,
+              "xz": [
+                10.008723779052733,
+                14.565856499999999
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 23.843219140282976,
+              "xz": [
+                4.208803653717041,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 31.24926268669684,
+              "xz": [
+                6.050790309906006,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 32.408213225675034,
+              "xz": [
+                5.838317041613364,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 40.356250762017744,
+              "xz": [
+                6.3455819759105765,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 41.49007639697769,
+              "xz": [
+                6.778332275335679,
+                6.354931500000001
+              ]
+            }
+          ],
+          "boss": [
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 5.11507745158737,
+              "xz": [
+                11.9731425,
+                4.413850148902099
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "left_upper",
+                "foyer"
+              ],
+              "t": 10.905109619267591,
+              "xz": [
+                10.086743807417752,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_upper"
+              ],
+              "t": 13.238116182808636,
+              "xz": [
+                8.238771,
+                9.262160530501603
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 15.296517517047075,
+              "xz": [
+                5.351134637834483,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 26.583310382292588,
+              "xz": [
+                4.650059062546733,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 32.921974582681564,
+              "xz": [
+                5.867882990504387,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 35.236392012718085,
+              "xz": [
+                6.209574519187278,
+                1.7432850000000002
+              ]
+            }
+          ]
+        },
+        "door_violations": [],
+        "open_to_cross": [
+          {
+            "portal": "gate_5",
+            "opened_s": 4.55,
+            "first_boss_cross_s": 5.11507745158737,
+            "boss_latency_s": 0.5650774515873698
+          }
+        ],
+        "wall_interior_frames": {
+          "player": [],
+          "boss": []
+        },
+        "overlong_boss_step_frames": [],
+        "navigation_warnings": [],
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "motion_intervals": {
+          "stalls": [],
+          "oscillations": []
+        },
+        "new_route_telemetry": {
+          "choices": {
+            "native_fallback": 25,
+            "clear_sweep": 1765,
+            "player_sweep_prefix": 619,
+            "hold": 70,
+            "player_contact_stop": 18
+          },
+          "colliders": {
+            "Player": 2,
+            "Obstacles": 5
+          },
+          "stalled_with_reachable_route_ticks": 0
+        }
+      }
+    },
+    {
+      "id": "root-01/occlusion_0",
+      "node": "root-01",
+      "case": "occlusion_0",
+      "historical_sha256": "84aec8812fcc3abc56d43af23d581ee7a069448c2db56a53d6928204688045b1",
+      "nav3_sha256": "6713c59824928250300c4cf147d8808489ba8c7573c72e1118532b4a9be22034",
+      "historical": {
+        "result": "timeout",
+        "duration_s": 180.0,
+        "end_phase": 1,
+        "boss_hp_end": 796.0,
+        "boss_hp_depleted": 204.0,
+        "player_hp_end": 100.0,
+        "shots": 5,
+        "boss_hits": 4,
+        "pickups": 4,
+        "reason": null,
+        "phase2_s": null,
+        "boss_travel_m": 33.96922961599773,
+        "boss_positive_closure_m": 9.884786757248307,
+        "boss_min_gap_m": 2.620040260739637,
+        "door_crossings": {
+          "player": [
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 2.1214324617158744,
+              "xz": [
+                11.9731425,
+                4.296861165285085
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 4.739657776583778,
+              "xz": [
+                6.162616729736328,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 7.37229122323274,
+              "xz": [
+                6.115631387975597,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 8.812828441228332,
+              "xz": [
+                5.6408902543171076,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 12.361885114403696,
+              "xz": [
+                6.146617412567139,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 13.067790262361386,
+              "xz": [
+                5.907286713159554,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 16.119992308313982,
+              "xz": [
+                6.210655438719043,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 16.880497206796655,
+              "xz": [
+                6.083317000567483,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 19.93463415625607,
+              "xz": [
+                6.564443603739119,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 20.648723363906694,
+              "xz": [
+                5.952444407897948,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 23.33358135445451,
+              "xz": [
+                6.220372676849365,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 24.317969549789606,
+              "xz": [
+                6.212836120086669,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 27.094252949700643,
+              "xz": [
+                6.2132568359375,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 27.9845569186767,
+              "xz": [
+                5.708706814454398,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 31.243108351969237,
+              "xz": [
+                6.116302013397217,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 31.837280608031765,
+              "xz": [
+                5.803532454925536,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 34.932384972306494,
+              "xz": [
+                6.0849761962890625,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 35.850240206970646,
+              "xz": [
+                5.793567480317062,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 38.931613104326814,
+              "xz": [
+                6.275565893128102,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 39.84005986937701,
+              "xz": [
+                5.662712428527831,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_upper"
+              ],
+              "t": 42.961458489348054,
+              "xz": [
+                8.238771,
+                9.177309714990367
+              ]
+            },
+            {
+              "portal": "gate_11",
+              "kind": "window",
+              "rooms": [
+                "left_low",
+                "left_upper"
+              ],
+              "t": 45.042571606331826,
+              "xz": [
+                10.644465687100428,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_11",
+              "kind": "window",
+              "rooms": [
+                "left_low",
+                "left_upper"
+              ],
+              "t": 47.41763800276265,
+              "xz": [
+                10.543720417469359,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "left_upper",
+                "foyer"
+              ],
+              "t": 48.582801059617125,
+              "xz": [
+                10.404882431030273,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 50.186094946404005,
+              "xz": [
+                6.227984428405762,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 52.49155947365977,
+              "xz": [
+                6.1239519119262695,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 53.42524583818161,
+              "xz": [
+                6.1239519119262695,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 54.51241270950893,
+              "xz": [
+                4.844554901123047,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_10",
+              "kind": "window",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 55.876020333616474,
+              "xz": [
+                6.817171500000001,
+                13.020060264081433
+              ]
+            },
+            {
+              "portal": "gate_9",
+              "kind": "normal",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 56.805204047466944,
+              "xz": [
+                9.345055279017204,
+                14.565856499999999
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 59.45215147873947,
+              "xz": [
+                4.71615743637085,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 60.55596843486246,
+              "xz": [
+                6.196536540985107,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 61.48965501092958,
+              "xz": [
+                6.196536540985107,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 63.525827192800904,
+              "xz": [
+                6.217325210571289,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 65.13743514493962,
+              "xz": [
+                6.060773742676667,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_upper"
+              ],
+              "t": 68.63890520442965,
+              "xz": [
+                8.238771,
+                9.309696197509766
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "left_upper",
+                "foyer"
+              ],
+              "t": 69.87430107201486,
+              "xz": [
+                10.383577346801758,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 72.12974141448679,
+              "xz": [
+                6.101801786233904,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 74.49767952244687,
+              "xz": [
+                6.189683155803229,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 76.18139325940795,
+              "xz": [
+                5.991087215414263,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 79.38933389374806,
+              "xz": [
+                4.793160915374756,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_9",
+              "kind": "normal",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 81.81441454752864,
+              "xz": [
+                9.59632396697998,
+                14.565856499999999
+              ]
+            }
+          ],
+          "boss": []
+        },
+        "door_violations": [],
+        "open_to_cross": [
+          {
+            "portal": "gate_5",
+            "opened_s": 4.55,
+            "first_boss_cross_s": null,
+            "boss_latency_s": null
+          }
+        ],
+        "wall_interior_frames": {
+          "player": [],
+          "boss": []
+        },
+        "overlong_boss_step_frames": [],
+        "navigation_warnings": null,
+        "stall_s": 164.5,
+        "oscillation_s": 0,
+        "motion_intervals": {
+          "stalls": [
+            {
+              "start_s": 5.116666666666666,
+              "end_s": 7.95,
+              "duration_s": 2.8333333333333335,
+              "boss_xz": [
+                13.013150215148926,
+                3.3487658500671387
+              ]
+            },
+            {
+              "start_s": 8.95,
+              "end_s": 12.6,
+              "duration_s": 3.65,
+              "boss_xz": [
+                13.015642166137695,
+                5.33612585067749
+              ]
+            },
+            {
+              "start_s": 12.866666666666667,
+              "end_s": 16.366666666666667,
+              "duration_s": 3.5,
+              "boss_xz": [
+                13.015642166137695,
+                5.331940650939941
+              ]
+            },
+            {
+              "start_s": 16.716666666666665,
+              "end_s": 23.583333333333332,
+              "duration_s": 6.866666666666666,
+              "boss_xz": [
+                13.015642166137695,
+                5.331940650939941
+              ]
+            },
+            {
+              "start_s": 24.05,
+              "end_s": 27.333333333333332,
+              "duration_s": 3.283333333333333,
+              "boss_xz": [
+                13.015642166137695,
+                5.319865703582764
+              ]
+            },
+            {
+              "start_s": 27.833333333333332,
+              "end_s": 31.5,
+              "duration_s": 3.6666666666666665,
+              "boss_xz": [
+                13.015642166137695,
+                5.331940650939941
+              ]
+            },
+            {
+              "start_s": 31.6,
+              "end_s": 35.166666666666664,
+              "duration_s": 3.566666666666667,
+              "boss_xz": [
+                13.015642166137695,
+                5.34251070022583
+              ]
+            },
+            {
+              "start_s": 35.666666666666664,
+              "end_s": 39.166666666666664,
+              "duration_s": 3.5,
+              "boss_xz": [
+                13.015642166137695,
+                5.333521366119385
+              ]
+            },
+            {
+              "start_s": 39.666666666666664,
+              "end_s": 48.86666666666667,
+              "duration_s": 9.2,
+              "boss_xz": [
+                13.015642166137695,
+                5.346992492675781
+              ]
+            },
+            {
+              "start_s": 50.25,
+              "end_s": 52.85,
+              "duration_s": 2.6,
+              "boss_xz": [
+                13.013248443603516,
+                3.3467838764190674
+              ]
+            },
+            {
+              "start_s": 53.85,
+              "end_s": 60.8,
+              "duration_s": 6.95,
+              "boss_xz": [
+                13.015642166137695,
+                5.3328399658203125
+              ]
+            },
+            {
+              "start_s": 61.8,
+              "end_s": 64.16666666666667,
+              "duration_s": 2.3666666666666667,
+              "boss_xz": [
+                13.015642166137695,
+                3.331942558288574
+              ]
+            },
+            {
+              "start_s": 65.18333333333334,
+              "end_s": 70.11666666666666,
+              "duration_s": 4.933333333333334,
+              "boss_xz": [
+                13.015642166137695,
+                5.339627265930176
+              ]
+            },
+            {
+              "start_s": 71.38333333333334,
+              "end_s": 75.11666666666666,
+              "duration_s": 3.7333333333333334,
+              "boss_xz": [
+                13.015642166137695,
+                3.3440914154052734
+              ]
+            },
+            {
+              "start_s": 76.15,
+              "end_s": 180.0,
+              "duration_s": 103.85,
+              "boss_xz": [
+                13.015642166137695,
+                5.343019962310791
+              ]
+            }
+          ],
+          "oscillations": []
+        },
+        "new_route_telemetry": null
+      },
+      "nav3": {
+        "result": "death",
+        "duration_s": 44.46666666666667,
+        "end_phase": 2,
+        "boss_hp_end": 194.0,
+        "boss_hp_depleted": 806.0,
+        "player_hp_end": 100.0,
+        "shots": 18,
+        "boss_hits": 16,
+        "pickups": 4,
+        "reason": "large_boss",
+        "phase2_s": 32.34999999999945,
+        "boss_travel_m": 85.7012536072074,
+        "boss_positive_closure_m": 65.69793641261444,
+        "boss_min_gap_m": 0.9195949730799969,
+        "door_crossings": {
+          "player": [
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 2.1214324617158744,
+              "xz": [
+                11.9731425,
+                4.296861165285085
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 4.739657776583778,
+              "xz": [
+                6.162616729736328,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 7.37229122323274,
+              "xz": [
+                6.115631387975597,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 7.494375443433926,
+              "xz": [
+                6.115631387975597,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 12.9468073064637,
+              "xz": [
+                6.802326835531996,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 13.966600187325101,
+              "xz": [
+                6.084390858707084,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_upper"
+              ],
+              "t": 14.989868281509281,
+              "xz": [
+                8.238771,
+                9.368115525479622
+              ]
+            },
+            {
+              "portal": "gate_11",
+              "kind": "window",
+              "rooms": [
+                "left_low",
+                "left_upper"
+              ],
+              "t": 18.04984526912437,
+              "xz": [
+                10.69355801509774,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_9",
+              "kind": "normal",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 18.99941339283065,
+              "xz": [
+                10.132580979127729,
+                14.565856499999999
+              ]
+            },
+            {
+              "portal": "gate_9",
+              "kind": "normal",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 21.09652019940919,
+              "xz": [
+                9.82433705309896,
+                14.565856499999999
+              ]
+            },
+            {
+              "portal": "gate_9",
+              "kind": "normal",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 21.85505116393419,
+              "xz": [
+                9.563148498535156,
+                14.565856499999999
+              ]
+            },
+            {
+              "portal": "gate_9",
+              "kind": "normal",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 23.12981621223639,
+              "xz": [
+                9.422364623409546,
+                14.565856499999999
+              ]
+            },
+            {
+              "portal": "gate_11",
+              "kind": "window",
+              "rooms": [
+                "left_low",
+                "left_upper"
+              ],
+              "t": 24.926797385572446,
+              "xz": [
+                10.471642101488689,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_11",
+              "kind": "window",
+              "rooms": [
+                "left_low",
+                "left_upper"
+              ],
+              "t": 25.558333370217756,
+              "xz": [
+                10.620565414428711,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_11",
+              "kind": "window",
+              "rooms": [
+                "left_low",
+                "left_upper"
+              ],
+              "t": 26.208333296448913,
+              "xz": [
+                10.620565414428711,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "left_upper",
+                "foyer"
+              ],
+              "t": 27.4442475883457,
+              "xz": [
+                9.839858738951952,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "left_upper",
+                "foyer"
+              ],
+              "t": 28.70803410828555,
+              "xz": [
+                9.653516734675557,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "left_upper",
+                "foyer"
+              ],
+              "t": 29.77349960564803,
+              "xz": [
+                10.354873657226562,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 30.45718367811952,
+              "xz": [
+                11.9731425,
+                4.268936599598946
+              ]
+            },
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 31.371851838485103,
+              "xz": [
+                11.9731425,
+                4.432186603546143
+              ]
+            },
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 32.64063876410216,
+              "xz": [
+                11.9731425,
+                3.8848233556382943
+              ]
+            },
+            {
+              "portal": "gate_3",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 34.39025419964178,
+              "xz": [
+                19.189229573486326,
+                3.6623520000000003
+              ]
+            },
+            {
+              "portal": "gate_15",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 35.15485675757991,
+              "xz": [
+                21.128058914489717,
+                0.3725115
+              ]
+            },
+            {
+              "portal": "gate_4",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 35.757937611841,
+              "xz": [
+                22.98093,
+                -1.974041689334594
+              ]
+            },
+            {
+              "portal": "gate_4",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 36.075395721492335,
+              "xz": [
+                22.98093,
+                -1.974041689334594
+              ]
+            },
+            {
+              "portal": "gate_15",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 36.66240213751916,
+              "xz": [
+                21.258958629243836,
+                0.3725115
+              ]
+            },
+            {
+              "portal": "gate_3",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 37.746347645280885,
+              "xz": [
+                19.69927215576172,
+                3.6623520000000003
+              ]
+            },
+            {
+              "portal": "gate_3",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 38.53165085702941,
+              "xz": [
+                19.599802579162596,
+                3.6623520000000003
+              ]
+            },
+            {
+              "portal": "gate_15",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 39.4065690470489,
+              "xz": [
+                20.991060194095102,
+                0.3725115
+              ]
+            }
+          ],
+          "boss": [
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 5.11507745158737,
+              "xz": [
+                11.9731425,
+                4.413850148902099
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 8.310664178610173,
+              "xz": [
+                6.681070455084337,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_13",
+              "kind": "normal",
+              "rooms": [
+                "north",
+                "foyer"
+              ],
+              "t": 14.849903739354687,
+              "xz": [
+                6.6841508893258,
+                1.7432850000000002
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "left_upper",
+                "foyer"
+              ],
+              "t": 17.827203119637787,
+              "xz": [
+                10.010398413633473,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_upper"
+              ],
+              "t": 19.58635602884693,
+              "xz": [
+                8.238771,
+                8.868218540073222
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 21.743663191577657,
+              "xz": [
+                5.348208451781045,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 29.34681791043264,
+              "xz": [
+                5.162247968685923,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 32.048370856332596,
+              "xz": [
+                6.071991456844453,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 35.55485395015702,
+              "xz": [
+                11.9731425,
+                4.482005797567026
+              ]
+            },
+            {
+              "portal": "gate_3",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 39.60029616194983,
+              "xz": [
+                19.399479704649764,
+                3.6623520000000003
+              ]
+            },
+            {
+              "portal": "gate_15",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 41.55454967439601,
+              "xz": [
+                21.228188867749033,
+                0.3725115
+              ]
+            }
+          ]
+        },
+        "door_violations": [],
+        "open_to_cross": [
+          {
+            "portal": "gate_5",
+            "opened_s": 4.55,
+            "first_boss_cross_s": 5.11507745158737,
+            "boss_latency_s": 0.5650774515873698
+          },
+          {
+            "portal": "gate_16",
+            "opened_s": 44.3,
+            "first_boss_cross_s": null,
+            "boss_latency_s": null
+          }
+        ],
+        "wall_interior_frames": {
+          "player": [],
+          "boss": []
+        },
+        "overlong_boss_step_frames": [],
+        "navigation_warnings": [],
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "motion_intervals": {
+          "stalls": [],
+          "oscillations": []
+        },
+        "new_route_telemetry": {
+          "choices": {
+            "native_fallback": 132,
+            "clear_sweep": 2125,
+            "player_sweep_prefix": 317,
+            "hold": 70,
+            "player_contact_stop": 24
+          },
+          "colliders": {
+            "Player": 4
+          },
+          "stalled_with_reachable_route_ticks": 0
+        }
+      }
+    },
+    {
+      "id": "root-01/supply_0",
+      "node": "root-01",
+      "case": "supply_0",
+      "historical_sha256": "6ef3fe04de090ca4eeaffb7c9a71ea3e9dcc3c2bef5f9843353df8bf5f677c4b",
+      "nav3_sha256": "129fb26674f359bacb239176909f8c36b71f826f2df4a305c5c4ab7cc7709cd2",
+      "historical": {
+        "result": "timeout",
+        "duration_s": 180.0,
+        "end_phase": 1,
+        "boss_hp_end": 949.0,
+        "boss_hp_depleted": 51.0,
+        "player_hp_end": 100.0,
+        "shots": 2,
+        "boss_hits": 1,
+        "pickups": 2,
+        "reason": null,
+        "phase2_s": null,
+        "boss_travel_m": 15.832785826954714,
+        "boss_positive_closure_m": 7.87192434072709,
+        "boss_min_gap_m": 3.013269982685738,
+        "door_crossings": {
+          "player": [
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 2.1214324617158744,
+              "xz": [
+                11.9731425,
+                4.296861165285085
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "left_upper",
+                "foyer"
+              ],
+              "t": 4.697213097442335,
+              "xz": [
+                10.35179972989923,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_upper"
+              ],
+              "t": 5.8166435931205624,
+              "xz": [
+                8.238771,
+                9.529571018127442
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_upper"
+              ],
+              "t": 6.816683557670253,
+              "xz": [
+                8.238771,
+                9.529630736907743
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_upper"
+              ],
+              "t": 7.144305485918754,
+              "xz": [
+                8.238771,
+                9.313969612121582
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 9.442494568349899,
+              "xz": [
+                6.260520935058594,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 10.292501911155453,
+              "xz": [
+                6.3067147398374175,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 11.42732040704548,
+              "xz": [
+                4.185963917213026,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 12.049927511694547,
+              "xz": [
+                4.587886463421854,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 13.152119984866362,
+              "xz": [
+                6.092867851257324,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 14.237626953600484,
+              "xz": [
+                5.997460219818114,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 17.168154652768987,
+              "xz": [
+                6.1570048332214355,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 17.92953072132237,
+              "xz": [
+                5.7821796869812,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 21.019636183801715,
+              "xz": [
+                6.221070751217293,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 22.106792942700643,
+              "xz": [
+                6.330632473198172,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 24.922065413372625,
+              "xz": [
+                6.11552709253063,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 26.652308202640913,
+              "xz": [
+                6.051426887512207,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 27.782611990054285,
+              "xz": [
+                4.829822540283203,
+                11.5655385
+              ]
+            }
+          ],
+          "boss": []
+        },
+        "door_violations": [],
+        "open_to_cross": [
+          {
+            "portal": "gate_5",
+            "opened_s": 4.55,
+            "first_boss_cross_s": null,
+            "boss_latency_s": null
+          }
+        ],
+        "wall_interior_frames": {
+          "player": [],
+          "boss": []
+        },
+        "overlong_boss_step_frames": [],
+        "navigation_warnings": null,
+        "stall_s": 171.96666666666667,
+        "oscillation_s": 0,
+        "motion_intervals": {
+          "stalls": [
+            {
+              "start_s": 5.066666666666666,
+              "end_s": 9.716666666666667,
+              "duration_s": 4.65,
+              "boss_xz": [
+                13.013672828674316,
+                5.346930980682373
+              ]
+            },
+            {
+              "start_s": 10.083333333333334,
+              "end_s": 13.4,
+              "duration_s": 3.316666666666667,
+              "boss_xz": [
+                13.015642166137695,
+                5.338062286376953
+              ]
+            },
+            {
+              "start_s": 13.95,
+              "end_s": 17.416666666666668,
+              "duration_s": 3.466666666666667,
+              "boss_xz": [
+                13.015642166137695,
+                5.343966007232666
+              ]
+            },
+            {
+              "start_s": 17.733333333333334,
+              "end_s": 21.266666666666666,
+              "duration_s": 3.533333333333333,
+              "boss_xz": [
+                13.015642166137695,
+                5.331940650939941
+              ]
+            },
+            {
+              "start_s": 21.8,
+              "end_s": 25.233333333333334,
+              "duration_s": 3.433333333333333,
+              "boss_xz": [
+                13.015642166137695,
+                5.317785263061523
+              ]
+            },
+            {
+              "start_s": 26.433333333333334,
+              "end_s": 180.0,
+              "duration_s": 153.56666666666666,
+              "boss_xz": [
+                13.015642166137695,
+                5.365273952484131
+              ]
+            }
+          ],
+          "oscillations": []
+        },
+        "new_route_telemetry": null
+      },
+      "nav3": {
+        "result": "victory",
+        "duration_s": 57.4,
+        "end_phase": 2,
+        "boss_hp_end": 0.0,
+        "boss_hp_depleted": 1000.0,
+        "player_hp_end": 100.0,
+        "shots": 21,
+        "boss_hits": 20,
+        "pickups": 3,
+        "reason": null,
+        "phase2_s": 25.5166666666665,
+        "boss_travel_m": 112.42294110731218,
+        "boss_positive_closure_m": 78.49750001703572,
+        "boss_min_gap_m": 1.0376134106569868,
+        "door_crossings": {
+          "player": [
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 2.1214324617158744,
+              "xz": [
+                11.9731425,
+                4.296861165285085
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "left_upper",
+                "foyer"
+              ],
+              "t": 4.697213097442335,
+              "xz": [
+                10.35179972989923,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_11",
+              "kind": "window",
+              "rooms": [
+                "left_low",
+                "left_upper"
+              ],
+              "t": 6.790478724856827,
+              "xz": [
+                10.727349754673092,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_9",
+              "kind": "normal",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 7.717910791223164,
+              "xz": [
+                10.17032644964045,
+                14.565856499999999
+              ]
+            },
+            {
+              "portal": "gate_9",
+              "kind": "normal",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 9.975968508482879,
+              "xz": [
+                10.094095796349023,
+                14.565856499999999
+              ]
+            },
+            {
+              "portal": "gate_9",
+              "kind": "normal",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 10.977512377851783,
+              "xz": [
+                9.409011840820312,
+                14.565856499999999
+              ]
+            },
+            {
+              "portal": "gate_9",
+              "kind": "normal",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 14.577770347709372,
+              "xz": [
+                9.8198790982666,
+                14.565856499999999
+              ]
+            },
+            {
+              "portal": "gate_11",
+              "kind": "window",
+              "rooms": [
+                "left_low",
+                "left_upper"
+              ],
+              "t": 16.57875712135945,
+              "xz": [
+                10.463617728764818,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "left_upper",
+                "foyer"
+              ],
+              "t": 17.88548176761831,
+              "xz": [
+                9.852505829376222,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "left_upper",
+                "foyer"
+              ],
+              "t": 19.36628722412966,
+              "xz": [
+                9.73119288117117,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "left_upper",
+                "foyer"
+              ],
+              "t": 19.843794519331134,
+              "xz": [
+                10.355716705322266,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 21.509204874835493,
+              "xz": [
+                11.9731425,
+                4.361074924468994
+              ]
+            },
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 22.757461791831176,
+              "xz": [
+                11.9731425,
+                4.361074924468994
+              ]
+            },
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 24.444086447586578,
+              "xz": [
+                11.9731425,
+                4.244650875374681
+              ]
+            },
+            {
+              "portal": "gate_3",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 26.384499036827,
+              "xz": [
+                19.5155101673584,
+                3.6623520000000003
+              ]
+            },
+            {
+              "portal": "gate_15",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 27.159332839744376,
+              "xz": [
+                21.53765593157378,
+                0.3725115
+              ]
+            },
+            {
+              "portal": "gate_4",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 27.73665127629511,
+              "xz": [
+                22.98093,
+                -2.1273510651394436
+              ]
+            },
+            {
+              "portal": "gate_4",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 28.196682057038224,
+              "xz": [
+                22.98093,
+                -2.1273510651394436
+              ]
+            },
+            {
+              "portal": "gate_15",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 28.77400047982385,
+              "xz": [
+                21.53765596598602,
+                0.3725115
+              ]
+            },
+            {
+              "portal": "gate_3",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 29.554238229379333,
+              "xz": [
+                19.746747119654255,
+                3.6623520000000003
+              ]
+            },
+            {
+              "portal": "gate_4",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 33.71263981999982,
+              "xz": [
+                22.98093,
+                -1.6160013657958867
+              ]
+            },
+            {
+              "portal": "gate_16",
+              "kind": "through",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 34.83043742748402,
+              "xz": [
+                19.974252,
+                -2.700640164168681
+              ]
+            },
+            {
+              "portal": "gate_3",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 36.3061864741677,
+              "xz": [
+                19.68994140625,
+                3.6623520000000003
+              ]
+            },
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 38.27550690461313,
+              "xz": [
+                11.9731425,
+                4.470675468444824
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "left_upper",
+                "foyer"
+              ],
+              "t": 38.92404875214129,
+              "xz": [
+                10.230821795182841,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_11",
+              "kind": "window",
+              "rooms": [
+                "left_low",
+                "left_upper"
+              ],
+              "t": 40.340091339822116,
+              "xz": [
+                10.685497583353607,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_9",
+              "kind": "normal",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 43.717118174759484,
+              "xz": [
+                10.242012670919072,
+                14.565856499999999
+              ]
+            },
+            {
+              "portal": "gate_9",
+              "kind": "normal",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 46.72416075416832,
+              "xz": [
+                9.570201444032591,
+                14.565856499999999
+              ]
+            },
+            {
+              "portal": "gate_9",
+              "kind": "normal",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 47.51241145965064,
+              "xz": [
+                9.630603790283203,
+                14.565856499999999
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 55.77203369149645,
+              "xz": [
+                4.15736595343301,
+                11.5655385
+              ]
+            }
+          ],
+          "boss": [
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 5.139312814130457,
+              "xz": [
+                11.9731425,
+                4.743076447947058
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "left_upper",
+                "foyer"
+              ],
+              "t": 6.264292082872097,
+              "xz": [
+                10.72485286880857,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_upper"
+              ],
+              "t": 8.335553899950435,
+              "xz": [
+                8.238771,
+                8.986686301963182
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 10.462909167444487,
+              "xz": [
+                5.3605924069693565,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_9",
+              "kind": "normal",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 15.321712052108271,
+              "xz": [
+                9.34884202827772,
+                14.565856499999999
+              ]
+            },
+            {
+              "portal": "gate_9",
+              "kind": "normal",
+              "rooms": [
+                "left_inner",
+                "left_low"
+              ],
+              "t": 17.477521907479403,
+              "xz": [
+                9.612262973431646,
+                14.565856499999999
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 21.323653050628955,
+              "xz": [
+                5.047253012986616,
+                11.5655385
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 23.986053173649122,
+              "xz": [
+                6.0345754037681,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 27.521358832326356,
+              "xz": [
+                11.9731425,
+                4.482174961369166
+              ]
+            },
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 42.7243226075295,
+              "xz": [
+                11.9731425,
+                4.433876459943001
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "foyer"
+              ],
+              "t": 45.90519761531895,
+              "xz": [
+                6.543060820395795,
+                6.354931500000001
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 48.65529989202492,
+              "xz": [
+                5.015088987834874,
+                11.5655385
+              ]
+            }
+          ]
+        },
+        "door_violations": [],
+        "open_to_cross": [
+          {
+            "portal": "gate_5",
+            "opened_s": 4.55,
+            "first_boss_cross_s": 5.139312814130457,
+            "boss_latency_s": 0.5893128141304569
+          },
+          {
+            "portal": "gate_2",
+            "opened_s": 36.0,
+            "first_boss_cross_s": null,
+            "boss_latency_s": null
+          }
+        ],
+        "wall_interior_frames": {
+          "player": [],
+          "boss": []
+        },
+        "overlong_boss_step_frames": [],
+        "navigation_warnings": [],
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "motion_intervals": {
+          "stalls": [],
+          "oscillations": []
+        },
+        "new_route_telemetry": {
+          "choices": {
+            "native_fallback": 435,
+            "clear_sweep": 2619,
+            "player_sweep_prefix": 320,
+            "hold": 70
+          },
+          "colliders": {
+            "Walls": 27
+          },
+          "stalled_with_reachable_route_ticks": 0
+        }
+      }
+    },
+    {
+      "id": "root-02/output_0",
+      "node": "root-02",
+      "case": "output_0",
+      "historical_sha256": "7400633c141a76b792002c50ff763db9edd735f9f4fa571f12e4b0caa4f7ce07",
+      "nav3_sha256": "abb79c0c7c64573084a3f53406646065a812d31dc7b29032f354aeebcc77bc70",
+      "historical": {
+        "result": "victory",
+        "duration_s": 40.31666666666666,
+        "end_phase": 2,
+        "boss_hp_end": 0.0,
+        "boss_hp_depleted": 1000.0,
+        "player_hp_end": 100.0,
+        "shots": 21,
+        "boss_hits": 20,
+        "pickups": 2,
+        "reason": null,
+        "phase2_s": 15.583333333333687,
+        "boss_travel_m": 80.14173038802036,
+        "boss_positive_closure_m": 59.914759502829895,
+        "boss_min_gap_m": 0.9124386137973278,
+        "door_crossings": {
+          "player": [
+            {
+              "portal": "gate_6",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 11.620403868467374,
+              "xz": [
+                22.4664435,
+                2.094348317170665
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 19.530397772995837,
+              "xz": [
+                19.4269095,
+                -2.590736335876464
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 20.879836041572293,
+              "xz": [
+                22.4664435,
+                -2.5953156944123372
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 21.508333160717132,
+              "xz": [
+                22.4664435,
+                -2.461946487426758
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 22.158333505949535,
+              "xz": [
+                22.4664435,
+                -2.461946487426758
+              ]
+            },
+            {
+              "portal": "gate_0",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_end"
+              ],
+              "t": 35.05534600205362,
+              "xz": [
+                25.63944,
+                2.2617233380762802
+              ]
+            },
+            {
+              "portal": "gate_1",
+              "kind": "break",
+              "rooms": [
+                "hall",
+                "east_end"
+              ],
+              "t": 39.05400782004013,
+              "xz": [
+                25.63944,
+                -2.0104811654265906
+              ]
+            }
+          ],
+          "boss": [
+            {
+              "portal": "gate_7",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 15.04794366565552,
+              "xz": [
+                18.235954529344898,
+                4.0558320000000005
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 20.620744330783072,
+              "xz": [
+                19.4269095,
+                -2.4221589487348543
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 21.116472818482464,
+              "xz": [
+                19.4269095,
+                -2.3595074078313916
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 21.730024870885295,
+              "xz": [
+                19.4269095,
+                -2.00062583725568
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 22.56491519041733,
+              "xz": [
+                19.4269095,
+                -2.1302773867841367
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 25.893075772428823,
+              "xz": [
+                18.317043825695283,
+                4.0558320000000005
+              ]
+            },
+            {
+              "portal": "gate_0",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_end"
+              ],
+              "t": 36.9130882243511,
+              "xz": [
+                25.63944,
+                1.3609536277319976
+              ]
+            },
+            {
+              "portal": "gate_1",
+              "kind": "break",
+              "rooms": [
+                "hall",
+                "east_end"
+              ],
+              "t": 40.18665092957189,
+              "xz": [
+                25.63944,
+                -1.5434397007655973
+              ]
+            }
+          ]
+        },
+        "door_violations": [],
+        "open_to_cross": [
+          {
+            "portal": "gate_7",
+            "opened_s": 11.283333333333333,
+            "first_boss_cross_s": 15.04794366565552,
+            "boss_latency_s": 3.764610332322187
+          },
+          {
+            "portal": "gate_6",
+            "opened_s": 31.216666666666665,
+            "first_boss_cross_s": null,
+            "boss_latency_s": null
+          },
+          {
+            "portal": "gate_1",
+            "opened_s": 36.4,
+            "first_boss_cross_s": 40.18665092957189,
+            "boss_latency_s": 3.7866509295718913
+          }
+        ],
+        "wall_interior_frames": {
+          "player": [],
+          "boss": []
+        },
+        "overlong_boss_step_frames": [],
+        "navigation_warnings": null,
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "motion_intervals": {
+          "stalls": [],
+          "oscillations": []
+        },
+        "new_route_telemetry": null
+      },
+      "nav3": {
+        "result": "death",
+        "duration_s": 20.966666666666665,
+        "end_phase": 2,
+        "boss_hp_end": 449.0,
+        "boss_hp_depleted": 551.0,
+        "player_hp_end": 100.0,
+        "shots": 12,
+        "boss_hits": 11,
+        "pickups": 2,
+        "reason": "large_boss",
+        "phase2_s": 16.100000000000367,
+        "boss_travel_m": 40.16972040628656,
+        "boss_positive_closure_m": 35.918765142981364,
+        "boss_min_gap_m": 0.9141890293144672,
+        "door_crossings": {
+          "player": [
+            {
+              "portal": "gate_6",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 11.620403868467374,
+              "xz": [
+                22.4664435,
+                2.094348317170665
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 18.11022800180718,
+              "xz": [
+                19.4269095,
+                -2.8374724286387187
+              ]
+            }
+          ],
+          "boss": [
+            {
+              "portal": "gate_7",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 13.86168842971456,
+              "xz": [
+                18.704946520898968,
+                4.0558320000000005
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 18.899235187548143,
+              "xz": [
+                19.4269095,
+                -2.4656104552881035
+              ]
+            }
+          ]
+        },
+        "door_violations": [],
+        "open_to_cross": [
+          {
+            "portal": "gate_7",
+            "opened_s": 11.266666666666667,
+            "first_boss_cross_s": 13.86168842971456,
+            "boss_latency_s": 2.5950217630478924
+          }
+        ],
+        "wall_interior_frames": {
+          "player": [],
+          "boss": []
+        },
+        "overlong_boss_step_frames": [],
+        "navigation_warnings": [],
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "motion_intervals": {
+          "stalls": [],
+          "oscillations": []
+        },
+        "new_route_telemetry": {
+          "choices": {
+            "clear_sweep": 647,
+            "player_sweep_prefix": 346,
+            "native_fallback": 219,
+            "player_contact_stop": 46
+          },
+          "colliders": {
+            "Obstacles": 1,
+            "Player": 15
+          },
+          "stalled_with_reachable_route_ticks": 0
+        }
+      }
+    },
+    {
+      "id": "root-02/occlusion_0",
+      "node": "root-02",
+      "case": "occlusion_0",
+      "historical_sha256": "f7f7a6e226d6d5392de87a2d4e97b082df3be7ef9170725f1ae1ad06179e3339",
+      "nav3_sha256": "17086ef7f5a573dca04216e0a811ed5b6321130d591815ea59f9ce13639f49ed",
+      "historical": {
+        "result": "death",
+        "duration_s": 22.5,
+        "end_phase": 2,
+        "boss_hp_end": 347.0,
+        "boss_hp_depleted": 653.0,
+        "player_hp_end": 100.0,
+        "shots": 14,
+        "boss_hits": 13,
+        "pickups": 2,
+        "reason": "large_boss",
+        "phase2_s": 15.600000000000355,
+        "boss_travel_m": 44.006517146277865,
+        "boss_positive_closure_m": 37.77060487447241,
+        "boss_min_gap_m": 0.9267957663770066,
+        "door_crossings": {
+          "player": [
+            {
+              "portal": "gate_6",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 11.91859879885464,
+              "xz": [
+                22.4664435,
+                2.1718840723614568
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 19.13574214302402,
+              "xz": [
+                19.4269095,
+                -2.731369674568545
+              ]
+            }
+          ],
+          "boss": [
+            {
+              "portal": "gate_7",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 15.03009368687007,
+              "xz": [
+                18.24051226780578,
+                4.0558320000000005
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 20.245841466330965,
+              "xz": [
+                19.4269095,
+                -2.140774726867676
+              ]
+            }
+          ]
+        },
+        "door_violations": [],
+        "open_to_cross": [
+          {
+            "portal": "gate_7",
+            "opened_s": 11.283333333333333,
+            "first_boss_cross_s": 15.03009368687007,
+            "boss_latency_s": 3.746760353536736
+          }
+        ],
+        "wall_interior_frames": {
+          "player": [],
+          "boss": []
+        },
+        "overlong_boss_step_frames": [],
+        "navigation_warnings": null,
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "motion_intervals": {
+          "stalls": [],
+          "oscillations": []
+        },
+        "new_route_telemetry": null
+      },
+      "nav3": {
+        "result": "death",
+        "duration_s": 32.71666666666667,
+        "end_phase": 1,
+        "boss_hp_end": 592.0,
+        "boss_hp_depleted": 408.0,
+        "player_hp_end": 100.0,
+        "shots": 8,
+        "boss_hits": 8,
+        "pickups": 3,
+        "reason": "large_boss",
+        "phase2_s": null,
+        "boss_travel_m": 63.69619037074066,
+        "boss_positive_closure_m": 55.41964961117426,
+        "boss_min_gap_m": 0.9172956340072501,
+        "door_crossings": {
+          "player": [
+            {
+              "portal": "gate_6",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 11.91859879885464,
+              "xz": [
+                22.4664435,
+                2.1718840723614568
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 14.321681455703521,
+              "xz": [
+                17.617512828701543,
+                4.0558320000000005
+              ]
+            },
+            {
+              "portal": "gate_5",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "north"
+              ],
+              "t": 18.870717816458434,
+              "xz": [
+                10.000922272546216,
+                10.6439175
+              ]
+            },
+            {
+              "portal": "gate_4",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "north"
+              ],
+              "t": 21.080660900035948,
+              "xz": [
+                6.0712332162184985,
+                10.6439175
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 24.6331532282767,
+              "xz": [
+                18.468506236417436,
+                4.0558320000000005
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 26.24711489992674,
+              "xz": [
+                22.4664435,
+                2.259282417898174
+              ]
+            },
+            {
+              "portal": "gate_0",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_end"
+              ],
+              "t": 26.893070166517894,
+              "xz": [
+                25.63944,
+                1.8275973796844482
+              ]
+            },
+            {
+              "portal": "gate_0",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_end"
+              ],
+              "t": 28.8237761710192,
+              "xz": [
+                25.63944,
+                1.8401589393615723
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 29.99729331219851,
+              "xz": [
+                22.4664435,
+                2.1979031536254197
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 31.92794478445571,
+              "xz": [
+                18.116586728367782,
+                4.0558320000000005
+              ]
+            }
+          ],
+          "boss": [
+            {
+              "portal": "gate_7",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 14.078834373085119,
+              "xz": [
+                18.719088143854734,
+                4.0558320000000005
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 14.42977790307159,
+              "xz": [
+                18.43290644344509,
+                4.0558320000000005
+              ]
+            }
+          ]
+        },
+        "door_violations": [],
+        "open_to_cross": [
+          {
+            "portal": "gate_7",
+            "opened_s": 11.266666666666667,
+            "first_boss_cross_s": 14.078834373085119,
+            "boss_latency_s": 2.8121677064184514
+          },
+          {
+            "portal": "gate_4",
+            "opened_s": 22.883333333333333,
+            "first_boss_cross_s": null,
+            "boss_latency_s": null
+          }
+        ],
+        "wall_interior_frames": {
+          "player": [],
+          "boss": []
+        },
+        "overlong_boss_step_frames": [],
+        "navigation_warnings": [],
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "motion_intervals": {
+          "stalls": [],
+          "oscillations": []
+        },
+        "new_route_telemetry": {
+          "choices": {
+            "clear_sweep": 1116,
+            "player_sweep_prefix": 401,
+            "native_fallback": 404,
+            "player_contact_stop": 42
+          },
+          "colliders": {
+            "Obstacles": 1,
+            "Player": 5
+          },
+          "stalled_with_reachable_route_ticks": 0
+        }
+      }
+    },
+    {
+      "id": "root-02/supply_0",
+      "node": "root-02",
+      "case": "supply_0",
+      "historical_sha256": "bc008ca4cf3aaf346308ac604e04a4b940734b9bd00bc9168728ad722fefac23",
+      "nav3_sha256": "8514ae7bc167b4883551683c60dd0ee03fdfeabda995d4595abb18d2979db219",
+      "historical": {
+        "result": "death",
+        "duration_s": 23.0,
+        "end_phase": 2,
+        "boss_hp_end": 398.0,
+        "boss_hp_depleted": 602.0,
+        "player_hp_end": 100.0,
+        "shots": 13,
+        "boss_hits": 12,
+        "pickups": 2,
+        "reason": "large_boss",
+        "phase2_s": 15.316666666667007,
+        "boss_travel_m": 44.47266319397514,
+        "boss_positive_closure_m": 38.520170332498886,
+        "boss_min_gap_m": 0.9184573509183724,
+        "door_crossings": {
+          "player": [
+            {
+              "portal": "gate_6",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 11.620403868467374,
+              "xz": [
+                22.4664435,
+                2.094348317170665
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 19.461832586108084,
+              "xz": [
+                19.4269095,
+                -2.7772375621364356
+              ]
+            }
+          ],
+          "boss": [
+            {
+              "portal": "gate_7",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 14.747560303111705,
+              "xz": [
+                18.244869657071423,
+                4.0558320000000005
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 20.70634153640312,
+              "xz": [
+                19.4269095,
+                -2.420169156641306
+              ]
+            }
+          ]
+        },
+        "door_violations": [],
+        "open_to_cross": [
+          {
+            "portal": "gate_7",
+            "opened_s": 11.283333333333333,
+            "first_boss_cross_s": 14.747560303111705,
+            "boss_latency_s": 3.4642269697783714
+          }
+        ],
+        "wall_interior_frames": {
+          "player": [],
+          "boss": []
+        },
+        "overlong_boss_step_frames": [],
+        "navigation_warnings": null,
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "motion_intervals": {
+          "stalls": [],
+          "oscillations": []
+        },
+        "new_route_telemetry": null
+      },
+      "nav3": {
+        "result": "death",
+        "duration_s": 34.65,
+        "end_phase": 2,
+        "boss_hp_end": 194.0,
+        "boss_hp_depleted": 806.0,
+        "player_hp_end": 83.0,
+        "shots": 18,
+        "boss_hits": 16,
+        "pickups": 2,
+        "reason": "large_boss",
+        "phase2_s": 15.816666666667032,
+        "boss_travel_m": 67.118631012919,
+        "boss_positive_closure_m": 51.39603455033117,
+        "boss_min_gap_m": 0.9274113066429485,
+        "door_crossings": {
+          "player": [
+            {
+              "portal": "gate_6",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 11.620403868467374,
+              "xz": [
+                22.4664435,
+                2.094348317170665
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 18.792494640039177,
+              "xz": [
+                19.4269095,
+                -2.661289189579428
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 21.64998003318836,
+              "xz": [
+                22.4664435,
+                -2.6079293738919005
+              ]
+            },
+            {
+              "portal": "gate_0",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_end"
+              ],
+              "t": 23.155879630737363,
+              "xz": [
+                25.63944,
+                1.3296086191558842
+              ]
+            },
+            {
+              "portal": "gate_0",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_end"
+              ],
+              "t": 25.55475013209433,
+              "xz": [
+                25.63944,
+                1.9160778522491455
+              ]
+            }
+          ],
+          "boss": [
+            {
+              "portal": "gate_7",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 13.988735787088455,
+              "xz": [
+                18.674422798329278,
+                4.0558320000000005
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 20.03555644993446,
+              "xz": [
+                19.4269095,
+                -2.3055326254002253
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 22.78197295099405,
+              "xz": [
+                19.4269095,
+                -2.3829411292436564
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 26.195091884152035,
+              "xz": [
+                18.31700599457692,
+                4.0558320000000005
+              ]
+            }
+          ]
+        },
+        "door_violations": [],
+        "open_to_cross": [
+          {
+            "portal": "gate_7",
+            "opened_s": 11.266666666666667,
+            "first_boss_cross_s": 13.988735787088455,
+            "boss_latency_s": 2.7220691204217875
+          },
+          {
+            "portal": "gate_6",
+            "opened_s": 31.516666666666666,
+            "first_boss_cross_s": null,
+            "boss_latency_s": null
+          }
+        ],
+        "wall_interior_frames": {
+          "player": [],
+          "boss": []
+        },
+        "overlong_boss_step_frames": [],
+        "navigation_warnings": [],
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "motion_intervals": {
+          "stalls": [],
+          "oscillations": []
+        },
+        "new_route_telemetry": {
+          "choices": {
+            "clear_sweep": 1128,
+            "player_sweep_prefix": 518,
+            "native_fallback": 376,
+            "player_contact_stop": 57
+          },
+          "colliders": {
+            "Obstacles": 1,
+            "Player": 15
+          },
+          "stalled_with_reachable_route_ticks": 0
+        }
+      }
+    },
+    {
+      "id": "root-03/output_0",
+      "node": "root-03",
+      "case": "output_0",
+      "historical_sha256": "bc2fc018a3854ab500cf0313c923feb9d74947f41df29381d75f8cf1a0371522",
+      "nav3_sha256": "dd6da175c5498c702ade178f59b59a86ce7fb8858bb10455a17fbcae57d0403c",
+      "historical": {
+        "result": "victory",
+        "duration_s": 52.766666666666666,
+        "end_phase": 2,
+        "boss_hp_end": 0.0,
+        "boss_hp_depleted": 1000.0,
+        "player_hp_end": 100.0,
+        "shots": 25,
+        "boss_hits": 20,
+        "pickups": 3,
+        "reason": null,
+        "phase2_s": 23.433333333333284,
+        "boss_travel_m": 105.02823329837564,
+        "boss_positive_closure_m": 88.37124218879555,
+        "boss_min_gap_m": 0.929937882844463,
+        "door_crossings": {
+          "player": [
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 10.836552075888509,
+              "xz": [
+                21.2319045,
+                14.344077055346592
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 11.941069447606388,
+              "xz": [
+                21.2319045,
+                14.300095288368675
+              ]
+            },
+            {
+              "portal": "gate_0",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_end"
+              ],
+              "t": 13.13060927625731,
+              "xz": [
+                23.8900815,
+                13.432520881836794
+              ]
+            },
+            {
+              "portal": "gate_1",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_end"
+              ],
+              "t": 16.113324438198685,
+              "xz": [
+                23.8900815,
+                9.441549504740935
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 16.759053830119093,
+              "xz": [
+                21.2319045,
+                9.090285301208496
+              ]
+            },
+            {
+              "portal": "gate_5",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 18.70356585944426,
+              "xz": [
+                17.50663826811932,
+                6.884492999999999
+              ]
+            },
+            {
+              "portal": "gate_3",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "north"
+              ],
+              "t": 20.817237429619297,
+              "xz": [
+                9.701179504394531,
+                1.7941664999999998
+              ]
+            },
+            {
+              "portal": "gate_4",
+              "kind": "break",
+              "rooms": [
+                "hall",
+                "north"
+              ],
+              "t": 32.63661571075177,
+              "xz": [
+                6.013229039207041,
+                1.7941664999999998
+              ]
+            },
+            {
+              "portal": "gate_0",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_end"
+              ],
+              "t": 38.279554160457145,
+              "xz": [
+                23.8900815,
+                12.734187126159668
+              ]
+            }
+          ],
+          "boss": [
+            {
+              "portal": "gate_5",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 9.409218385443499,
+              "xz": [
+                17.201717986832968,
+                6.884492999999999
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 13.641529337658488,
+              "xz": [
+                21.2319045,
+                9.2526257002365
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 18.390963990937244,
+              "xz": [
+                21.2319045,
+                9.583222535212398
+              ]
+            },
+            {
+              "portal": "gate_5",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 20.658036065757226,
+              "xz": [
+                18.032247056299735,
+                6.884492999999999
+              ]
+            },
+            {
+              "portal": "gate_3",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "north"
+              ],
+              "t": 25.877041417128005,
+              "xz": [
+                10.205177418712514,
+                1.7941664999999998
+              ]
+            },
+            {
+              "portal": "gate_3",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "north"
+              ],
+              "t": 36.35783143974897,
+              "xz": [
+                9.618352193623855,
+                1.7941664999999998
+              ]
+            },
+            {
+              "portal": "gate_0",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_end"
+              ],
+              "t": 46.83022126006096,
+              "xz": [
+                23.8900815,
+                12.849199255378696
+              ]
+            }
+          ]
+        },
+        "door_violations": [],
+        "open_to_cross": [
+          {
+            "portal": "gate_2",
+            "opened_s": 4.866666666666666,
+            "first_boss_cross_s": null,
+            "boss_latency_s": null
+          },
+          {
+            "portal": "gate_0",
+            "opened_s": 17.166666666666668,
+            "first_boss_cross_s": 46.83022126006096,
+            "boss_latency_s": 29.66355459339429
+          },
+          {
+            "portal": "gate_4",
+            "opened_s": 30.733333333333334,
+            "first_boss_cross_s": null,
+            "boss_latency_s": null
+          }
+        ],
+        "wall_interior_frames": {
+          "player": [],
+          "boss": []
+        },
+        "overlong_boss_step_frames": [],
+        "navigation_warnings": null,
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "motion_intervals": {
+          "stalls": [],
+          "oscillations": []
+        },
+        "new_route_telemetry": null
+      },
+      "nav3": {
+        "result": "death",
+        "duration_s": 31.416666666666668,
+        "end_phase": 2,
+        "boss_hp_end": 296.0,
+        "boss_hp_depleted": 704.0,
+        "player_hp_end": 100.0,
+        "shots": 14,
+        "boss_hits": 14,
+        "pickups": 1,
+        "reason": "large_boss",
+        "phase2_s": 14.266666666666955,
+        "boss_travel_m": 59.15595133787929,
+        "boss_positive_closure_m": 44.15431747751164,
+        "boss_min_gap_m": 0.9202002823796319,
+        "door_crossings": {
+          "player": [
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 10.859311016613452,
+              "xz": [
+                21.2319045,
+                14.239895188616014
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 14.90883910005607,
+              "xz": [
+                21.2319045,
+                14.235770902781873
+              ]
+            },
+            {
+              "portal": "gate_1",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_end"
+              ],
+              "t": 21.660473928696117,
+              "xz": [
+                23.8900815,
+                9.347187198016135
+              ]
+            },
+            {
+              "portal": "gate_1",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_end"
+              ],
+              "t": 22.274423938574504,
+              "xz": [
+                23.8900815,
+                9.432313035489438
+              ]
+            },
+            {
+              "portal": "gate_1",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_end"
+              ],
+              "t": 22.941666703837946,
+              "xz": [
+                23.8900815,
+                9.435378074645996
+              ]
+            }
+          ],
+          "boss": [
+            {
+              "portal": "gate_5",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 9.332947906723167,
+              "xz": [
+                17.212769661418097,
+                6.884492999999999
+              ]
+            },
+            {
+              "portal": "gate_11",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 14.056669410373225,
+              "xz": [
+                18.1343685,
+                13.60945453323139
+              ]
+            },
+            {
+              "portal": "gate_11",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 15.879080540085942,
+              "xz": [
+                18.1343685,
+                14.020316902608418
+              ]
+            },
+            {
+              "portal": "gate_5",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 19.79087120337437,
+              "xz": [
+                17.647320604951965,
+                6.884492999999999
+              ]
+            },
+            {
+              "portal": "gate_0",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_end"
+              ],
+              "t": 27.66229902683561,
+              "xz": [
+                23.8900815,
+                13.10801082227486
+              ]
+            }
+          ]
+        },
+        "door_violations": [],
+        "open_to_cross": [
+          {
+            "portal": "gate_2",
+            "opened_s": 4.866666666666666,
+            "first_boss_cross_s": null,
+            "boss_latency_s": null
+          },
+          {
+            "portal": "gate_0",
+            "opened_s": 27.083333333333332,
+            "first_boss_cross_s": 27.66229902683561,
+            "boss_latency_s": 0.5789656935022762
+          }
+        ],
+        "wall_interior_frames": {
+          "player": [],
+          "boss": []
+        },
+        "overlong_boss_step_frames": [],
+        "navigation_warnings": [],
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "motion_intervals": {
+          "stalls": [],
+          "oscillations": []
+        },
+        "new_route_telemetry": {
+          "choices": {
+            "clear_sweep": 1427,
+            "native_fallback": 27,
+            "player_sweep_prefix": 323,
+            "player_contact_stop": 38,
+            "hold": 70
+          },
+          "colliders": {
+            "Obstacles": 1,
+            "Player": 14
+          },
+          "stalled_with_reachable_route_ticks": 0
+        }
+      }
+    },
+    {
+      "id": "root-03/occlusion_0",
+      "node": "root-03",
+      "case": "occlusion_0",
+      "historical_sha256": "ed102376cb749fc1ef0951b893a75b167f512bf27e5fdcb2d204c98478067113",
+      "nav3_sha256": "ddd9baf439a6b003e51bdafa90e972f5295769c96544cf10ef1b73b38f6229c1",
+      "historical": {
+        "result": "death",
+        "duration_s": 3.8833333333333333,
+        "end_phase": 1,
+        "boss_hp_end": 847.0,
+        "boss_hp_depleted": 153.0,
+        "player_hp_end": 100.0,
+        "shots": 3,
+        "boss_hits": 3,
+        "pickups": 0,
+        "reason": "large_boss",
+        "phase2_s": null,
+        "boss_travel_m": 7.150513688006863,
+        "boss_positive_closure_m": 6.65343279844986,
+        "boss_min_gap_m": 0.9169947692064756,
+        "door_crossings": {
+          "player": [],
+          "boss": []
+        },
+        "door_violations": [],
+        "open_to_cross": [],
+        "wall_interior_frames": {
+          "player": [],
+          "boss": []
+        },
+        "overlong_boss_step_frames": [],
+        "navigation_warnings": null,
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "motion_intervals": {
+          "stalls": [],
+          "oscillations": []
+        },
+        "new_route_telemetry": null
+      },
+      "nav3": {
+        "result": "death",
+        "duration_s": 3.8833333333333333,
+        "end_phase": 1,
+        "boss_hp_end": 847.0,
+        "boss_hp_depleted": 153.0,
+        "player_hp_end": 100.0,
+        "shots": 3,
+        "boss_hits": 3,
+        "pickups": 0,
+        "reason": "large_boss",
+        "phase2_s": null,
+        "boss_travel_m": 7.083122650664754,
+        "boss_positive_closure_m": 6.67894416447975,
+        "boss_min_gap_m": 0.9223466049604817,
+        "door_crossings": {
+          "player": [],
+          "boss": []
+        },
+        "door_violations": [],
+        "open_to_cross": [],
+        "wall_interior_frames": {
+          "player": [],
+          "boss": []
+        },
+        "overlong_boss_step_frames": [],
+        "navigation_warnings": [],
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "motion_intervals": {
+          "stalls": [],
+          "oscillations": []
+        },
+        "new_route_telemetry": {
+          "choices": {
+            "clear_sweep": 136,
+            "native_fallback": 2,
+            "player_sweep_prefix": 77,
+            "player_contact_stop": 18
+          },
+          "colliders": {
+            "Obstacles": 1,
+            "Player": 1
+          },
+          "stalled_with_reachable_route_ticks": 0
+        }
+      }
+    },
+    {
+      "id": "root-03/supply_0",
+      "node": "root-03",
+      "case": "supply_0",
+      "historical_sha256": "c1489b2c75020a2d79fcdfb3fb4cda1a22302cdabda5d7f49b79995eef8e6a47",
+      "nav3_sha256": "3abc1f666fd341564749ebb3ea7c8fc7bdcd023febfc760799455cd62d8f3739",
+      "historical": {
+        "result": "death",
+        "duration_s": 27.216666666666665,
+        "end_phase": 2,
+        "boss_hp_end": 398.0,
+        "boss_hp_depleted": 602.0,
+        "player_hp_end": 100.0,
+        "shots": 12,
+        "boss_hits": 12,
+        "pickups": 1,
+        "reason": "large_boss",
+        "phase2_s": 23.99999999999992,
+        "boss_travel_m": 52.98157657664203,
+        "boss_positive_closure_m": 30.491001552060027,
+        "boss_min_gap_m": 0.929937882844463,
+        "door_crossings": {
+          "player": [
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 10.836552075888509,
+              "xz": [
+                21.2319045,
+                14.344077055346592
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 11.941069447606388,
+              "xz": [
+                21.2319045,
+                14.300095288368675
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 12.60771271821851,
+              "xz": [
+                21.2319045,
+                14.258428573608398
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 13.275000185215573,
+              "xz": [
+                21.2319045,
+                14.258428573608398
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 13.924999814784426,
+              "xz": [
+                21.2319045,
+                14.258428573608398
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 14.575000185215574,
+              "xz": [
+                21.2319045,
+                14.258428573608398
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 15.224379384885175,
+              "xz": [
+                21.2319045,
+                14.258428573608398
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 15.891046441682098,
+              "xz": [
+                21.2319045,
+                14.258428573608398
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 16.557712718218507,
+              "xz": [
+                21.2319045,
+                14.258428573608398
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 17.225000185215574,
+              "xz": [
+                21.2319045,
+                14.258428573608398
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 17.874999814784424,
+              "xz": [
+                21.2319045,
+                14.258428573608398
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 18.525000185215575,
+              "xz": [
+                21.2319045,
+                14.258428573608398
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 19.174999814784425,
+              "xz": [
+                21.2319045,
+                14.258428573608398
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 19.825000185215575,
+              "xz": [
+                21.2319045,
+                14.258428573608398
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 20.474379384885175,
+              "xz": [
+                21.2319045,
+                14.258428573608398
+              ]
+            },
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 21.141046441682096,
+              "xz": [
+                21.2319045,
+                14.258429527282715
+              ]
+            }
+          ],
+          "boss": [
+            {
+              "portal": "gate_5",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 9.409218385443499,
+              "xz": [
+                17.201717986832968,
+                6.884492999999999
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 22.84467636591019,
+              "xz": [
+                21.2319045,
+                9.295359026752667
+              ]
+            }
+          ]
+        },
+        "door_violations": [],
+        "open_to_cross": [
+          {
+            "portal": "gate_2",
+            "opened_s": 4.866666666666666,
+            "first_boss_cross_s": null,
+            "boss_latency_s": null
+          },
+          {
+            "portal": "gate_0",
+            "opened_s": 26.616666666666667,
+            "first_boss_cross_s": null,
+            "boss_latency_s": null
+          }
+        ],
+        "wall_interior_frames": {
+          "player": [],
+          "boss": []
+        },
+        "overlong_boss_step_frames": [],
+        "navigation_warnings": null,
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "motion_intervals": {
+          "stalls": [],
+          "oscillations": []
+        },
+        "new_route_telemetry": null
+      },
+      "nav3": {
+        "result": "victory",
+        "duration_s": 56.083333333333336,
+        "end_phase": 2,
+        "boss_hp_end": 0.0,
+        "boss_hp_depleted": 1000.0,
+        "player_hp_end": 100.0,
+        "shots": 24,
+        "boss_hits": 20,
+        "pickups": 3,
+        "reason": null,
+        "phase2_s": 25.299999999999844,
+        "boss_travel_m": 111.69893296936576,
+        "boss_positive_closure_m": 92.82476020343584,
+        "boss_min_gap_m": 0.9303962411769425,
+        "door_crossings": {
+          "player": [
+            {
+              "portal": "gate_7",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "east_low"
+              ],
+              "t": 10.859311016613452,
+              "xz": [
+                21.2319045,
+                14.239895188616014
+              ]
+            },
+            {
+              "portal": "gate_12",
+              "kind": "window",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 14.728798723784086,
+              "xz": [
+                19.674977714420102,
+                11.368060499999999
+              ]
+            },
+            {
+              "portal": "gate_5",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 17.247153149936022,
+              "xz": [
+                17.69389635244638,
+                6.884492999999999
+              ]
+            },
+            {
+              "portal": "gate_2",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "left_core"
+              ],
+              "t": 20.04010710351886,
+              "xz": [
+                6.777436256408691,
+                6.884492999999999
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "through",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 21.71386730601707,
+              "xz": [
+                5.545103161551421,
+                12.805178999999999
+              ]
+            },
+            {
+              "portal": "gate_8",
+              "kind": "through",
+              "rooms": [
+                "left_core",
+                "left_inner"
+              ],
+              "t": 22.778285797691602,
+              "xz": [
+                5.470716724823777,
+                12.805178999999999
+              ]
+            },
+            {
+              "portal": "gate_2",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "left_core"
+              ],
+              "t": 31.956560704352516,
+              "xz": [
+                6.43193995288086,
+                6.884492999999999
+              ]
+            },
+            {
+              "portal": "gate_3",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "north"
+              ],
+              "t": 33.269229136516934,
+              "xz": [
+                9.116142434204122,
+                1.7941664999999998
+              ]
+            },
+            {
+              "portal": "gate_4",
+              "kind": "break",
+              "rooms": [
+                "hall",
+                "north"
+              ],
+              "t": 44.18701133048547,
+              "xz": [
+                5.923652172088623,
+                1.7941664999999998
+              ]
+            },
+            {
+              "portal": "gate_5",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 47.49846633097325,
+              "xz": [
+                18.294205543973415,
+                6.884492999999999
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 48.36472440522216,
+              "xz": [
+                21.2319045,
+                8.697803013793944
+              ]
+            }
+          ],
+          "boss": [
+            {
+              "portal": "gate_5",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 9.332947906723167,
+              "xz": [
+                17.212769661418097,
+                6.884492999999999
+              ]
+            },
+            {
+              "portal": "gate_11",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 14.421604591374841,
+              "xz": [
+                18.1343685,
+                13.663816380506132
+              ]
+            },
+            {
+              "portal": "gate_11",
+              "kind": "normal",
+              "rooms": [
+                "east_high",
+                "east_low"
+              ],
+              "t": 14.961596716840797,
+              "xz": [
+                18.1343685,
+                13.478168840494183
+              ]
+            },
+            {
+              "portal": "gate_5",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 18.60559162442197,
+              "xz": [
+                17.546978020940298,
+                6.884492999999999
+              ]
+            },
+            {
+              "portal": "gate_2",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "left_core"
+              ],
+              "t": 25.193857524101894,
+              "xz": [
+                7.214338767095232,
+                6.884492999999999
+              ]
+            },
+            {
+              "portal": "gate_2",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "left_core"
+              ],
+              "t": 34.66791463158651,
+              "xz": [
+                6.415845402607064,
+                6.884492999999999
+              ]
+            },
+            {
+              "portal": "gate_3",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "north"
+              ],
+              "t": 37.68798575206462,
+              "xz": [
+                9.451302060006931,
+                1.7941664999999998
+              ]
+            },
+            {
+              "portal": "gate_3",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "north"
+              ],
+              "t": 47.89173444645866,
+              "xz": [
+                9.614752356051067,
+                1.7941664999999998
+              ]
+            },
+            {
+              "portal": "gate_5",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 52.70074175971558,
+              "xz": [
+                17.21025476888144,
+                6.884492999999999
+              ]
+            },
+            {
+              "portal": "gate_6",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 55.017496947473575,
+              "xz": [
+                21.2319045,
+                8.908459667575087
+              ]
+            }
+          ]
+        },
+        "door_violations": [],
+        "open_to_cross": [
+          {
+            "portal": "gate_2",
+            "opened_s": 4.866666666666666,
+            "first_boss_cross_s": 25.193857524101894,
+            "boss_latency_s": 20.327190857435227
+          },
+          {
+            "portal": "gate_4",
+            "opened_s": 42.13333333333333,
+            "first_boss_cross_s": null,
+            "boss_latency_s": null
+          }
+        ],
+        "wall_interior_frames": {
+          "player": [],
+          "boss": []
+        },
+        "overlong_boss_step_frames": [],
+        "navigation_warnings": [],
+        "stall_s": 0,
+        "oscillation_s": 0,
+        "motion_intervals": {
+          "stalls": [],
+          "oscillations": []
+        },
+        "new_route_telemetry": {
+          "choices": {
+            "clear_sweep": 2621,
+            "native_fallback": 151,
+            "player_sweep_prefix": 585,
+            "player_contact_stop": 8
+          },
+          "colliders": {
+            "Obstacles": 5,
+            "Player": 1
+          },
+          "stalled_with_reachable_route_ticks": 0
+        }
+      }
+    }
+  ]
+}

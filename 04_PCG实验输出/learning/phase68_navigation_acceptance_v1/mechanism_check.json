@@ -1,0 +1,21 @@
+{
+  "schema": "phase68-navigation-acceptance/1",
+  "mechanism_accepted": false,
+  "evaluation_admitted": false,
+  "training_admitted": false,
+  "cases": [
+    {
+      "case": "root-01_gate_5",
+      "passed": false,
+      "issues": [
+        "missing_observation"
+      ],
+      "log_sha256": "8f31a06a89dc39f7f5d0b6d938d576d3e2136918e6909d537b113fdd4dfa99f1"
+    }
+  ],
+  "godot_attempts": 1,
+  "depthmap_calls": 0,
+  "battle_evaluations": 0,
+  "evolution_requests": 0,
+  "training_requests": 0
+}

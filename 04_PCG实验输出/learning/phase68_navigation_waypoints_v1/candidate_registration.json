@@ -1,0 +1,12 @@
+{
+  "backend": "combat-batch/godot-nav3",
+  "implementation": "godot-boss-navigation/3",
+  "candidate_sha256": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7",
+  "base_navigation_sha256": "3bd0c9bb899b0fc7f34b19af59f19ad052b092704893230cc49d130377770fdf",
+  "scoring_hash": "c1d8406791ec4698d05e67295574fafbee0340b8be53874b28d5d34f29eb9f6c",
+  "merge_factor": 0.01,
+  "evaluator_scope": "mechanism_only",
+  "cache_namespace_sha256": "1a00eef05863d419be08c0b6a320a869f911844e22cc90a84e38756d4fd987a8",
+  "evaluation_admitted": false,
+  "training_admitted": false
+}

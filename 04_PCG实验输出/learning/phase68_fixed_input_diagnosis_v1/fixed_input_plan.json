@@ -1,0 +1,264 @@
+{
+  "schema": "phase68-fixed-input/1",
+  "source": "phase68_edit_tree_v1",
+  "source_config_sha256": "3e53cc81001d8cabc279f4ead7aeaf5ba873f8eb47dc9138d842be1d1a6d64f8",
+  "source_registration_sha256": "a6eceebab14df5c7a22b11484a26e7016ae8fde821ed49bae994f041a34b5a06",
+  "scoring_hash": "c1d8406791ec4698d05e67295574fafbee0340b8be53874b28d5d34f29eb9f6c",
+  "plan_config_sha256": "aee9e809fb8ab033f96b870b6b0cdc97f1a579a0207fd07c01bf31e2d3c1241c",
+  "engine_implementation": {
+    "full_pcg/godot/replay_combat.gd": "4253664bdad00296bbbe29ea75e5614d930d03631086e41aa294b8295041f19f",
+    "full_pcg/godot/replay_combat_level.gd": "532d914cf28745ea0704cf0de67fc5637c2bd1d82f1c5e0ffbf48a8f00a2dc15",
+    "full_pcg/godot/combat_level.gd": "ac2f34b08600c988161c4d44fcbcea067d85cbf7ab4ec04e583cb98b34c7e446",
+    "full_pcg/godot/layout_decoder.gd": "773eac2e8b08b776bc5f52536c735d3ec7324cf88887f406ccc75d1e710675a8",
+    "project.godot": "23ffb3612947585233ea8ad45f40e4c30038742bdd2b02fdfdaf384baa3abfd2"
+  },
+  "godot_sha256": "12310c74bdda7dcd43f28e971f33047dcecadd436b68169d61ce41009006df38",
+  "godot_budget": 8,
+  "depthmap_budget": 0,
+  "evolution_budget": 0,
+  "pairs": [
+    {
+      "node": "root-00",
+      "case": "output_0",
+      "prefix_ticks": 0,
+      "hypothesis": "withdraw",
+      "steps": [
+        {
+          "ticks": 17,
+          "move": "S"
+        },
+        {
+          "ticks": 70,
+          "move": "D"
+        },
+        {
+          "ticks": 41,
+          "move": "S"
+        },
+        {
+          "ticks": 22,
+          "interact": true
+        },
+        {
+          "ticks": 60,
+          "aim_at": [
+            9.103,
+            6.507
+          ]
+        },
+        {
+          "ticks": 50,
+          "move": "A"
+        },
+        {
+          "ticks": 48,
+          "aim_at": [
+            7.367,
+            9.405
+          ]
+        }
+      ],
+      "expected_portals": [
+        "gate_2",
+        "gate_10"
+      ],
+      "id": "root-00_output_0",
+      "layout_hash": "47a38edaed09b385c9e493b2bb683a15069dcf1115e03d79a1e4910034d75f67",
+      "package": "packages/47a38edaed09b385c9e493b2bb683a15069dcf1115e03d79a1e4910034d75f67/1887643503.json",
+      "package_sha256": "84ba1ea1f63f7dc6ddade86026bc393afbad48bc9f0b9f605930cea459524c47",
+      "original_episode": "evaluation/1887643503/47a38edaed09b385c9e493b2bb683a15069dcf1115e03d79a1e4910034d75f67/episodes/output_0.json",
+      "original_episode_sha256": "d6e333beed701e9669e953dd444cabde92be687e25060d553b0495e68874dba4",
+      "original_certificate_sha256": "9691d7c564c705f39145594b2f4d593dd0bd649f0679bbb8c0346e9a4240c02f",
+      "original_input_hash": "6a646f249df9031da60bbe20bf0dca517d81c7e5e99f69fb1904d15f96826ba3",
+      "alternative_input_hash": "73d379e9c33b7ec3d3dcf69c33409fb7512f5cbf10f8a20219c535cfe118a999",
+      "branch_end_ticks": 308,
+      "planned_centerline_clearance": [
+        {
+          "from": [
+            3.2660999298095703,
+            4.5154500007629395
+          ],
+          "to": [
+            3.2660999298095703,
+            5.932116667429606
+          ],
+          "minimum_wall_or_obstacle_clearance_m": 0.4398293325703948
+        },
+        {
+          "from": [
+            3.2660999298095703,
+            5.932116667429606
+          ],
+          "to": [
+            9.099433263142902,
+            5.932116667429606
+          ],
+          "minimum_wall_or_obstacle_clearance_m": 0.4398293325703948
+        },
+        {
+          "from": [
+            9.099433263142902,
+            5.932116667429606
+          ],
+          "to": [
+            9.099433263142902,
+            9.348783334096273
+          ],
+          "minimum_wall_or_obstacle_clearance_m": 1.1187079709038583
+        },
+        {
+          "from": [
+            9.099433263142902,
+            9.348783334096273
+          ],
+          "to": [
+            4.9327665964762355,
+            9.348783334096273
+          ],
+          "minimum_wall_or_obstacle_clearance_m": 1.0483374424191148
+        }
+      ]
+    },
+    {
+      "node": "root-00",
+      "case": "occlusion_0",
+      "prefix_ticks": 12,
+      "hypothesis": "withdraw",
+      "steps": [
+        {
+          "ticks": 5,
+          "move": "S"
+        },
+        {
+          "ticks": 77,
+          "move": "D"
+        },
+        {
+          "ticks": 42,
+          "move": "S"
+        },
+        {
+          "ticks": 22,
+          "interact": true
+        },
+        {
+          "ticks": 44,
+          "move": "A"
+        },
+        {
+          "ticks": 70,
+          "aim_at": [
+            7.367,
+            9.405
+          ]
+        }
+      ],
+      "expected_portals": [
+        "gate_2",
+        "gate_10"
+      ],
+      "id": "root-00_occlusion_0",
+      "layout_hash": "47a38edaed09b385c9e493b2bb683a15069dcf1115e03d79a1e4910034d75f67",
+      "package": "packages/47a38edaed09b385c9e493b2bb683a15069dcf1115e03d79a1e4910034d75f67/1887643503.json",
+      "package_sha256": "84ba1ea1f63f7dc6ddade86026bc393afbad48bc9f0b9f605930cea459524c47",
+      "original_episode": "evaluation/1887643503/47a38edaed09b385c9e493b2bb683a15069dcf1115e03d79a1e4910034d75f67/episodes/occlusion_0.json",
+      "original_episode_sha256": "a2b313fcd7d44536936fdac852996c6b03fa421a33f98121b44eb97111260e3a",
+      "original_certificate_sha256": "9691d7c564c705f39145594b2f4d593dd0bd649f0679bbb8c0346e9a4240c02f",
+      "original_input_hash": "bbe69e306019854e6ce5472d0576bed55839f9260e1ff9e36cc3c022ba905b58",
+      "alternative_input_hash": "8ce7dd2af6d709e9d9020545069b202b2635e5d211b2931ad65a998e3a9d353c",
+      "branch_end_ticks": 272,
+      "planned_centerline_clearance": [
+        {
+          "from": [
+            2.8263943195343018,
+            5.406451225280762
+          ],
+          "to": [
+            2.8263943195343018,
+            5.823117891947429
+          ],
+          "minimum_wall_or_obstacle_clearance_m": 0.47523281953430185
+        },
+        {
+          "from": [
+            2.8263943195343018,
+            5.823117891947429
+          ],
+          "to": [
+            9.24306098620097,
+            5.823117891947429
+          ],
+          "minimum_wall_or_obstacle_clearance_m": 0.47523281953430185
+        },
+        {
+          "from": [
+            9.24306098620097,
+            5.823117891947429
+          ],
+          "to": [
+            9.24306098620097,
+            9.32311789194743
+          ],
+          "minimum_wall_or_obstacle_clearance_m": 0.982697629399162
+        },
+        {
+          "from": [
+            9.24306098620097,
+            9.32311789194743
+          ],
+          "to": [
+            5.5763943195343035,
+            9.32311789194743
+          ],
+          "minimum_wall_or_obstacle_clearance_m": 1.022672000270271
+        }
+      ]
+    },
+    {
+      "node": "root-01",
+      "case": "output_0",
+      "prefix_ticks": 9629,
+      "hypothesis": "engage",
+      "steps": [
+        {
+          "ticks": 120,
+          "aim_at": "visible_boss_at_branch"
+        }
+      ],
+      "id": "root-01_output_0",
+      "layout_hash": "2ef920670aba806ef186625f84fa3f8a00dd081a0e2bf0126d6bba4fb85c90bc",
+      "package": "packages/2ef920670aba806ef186625f84fa3f8a00dd081a0e2bf0126d6bba4fb85c90bc/1412023969.json",
+      "package_sha256": "8247fc94b06f60b895e99d78cf5695105a65e4879d5938c7b337c300c61b51a1",
+      "original_episode": "evaluation/1412023969/2ef920670aba806ef186625f84fa3f8a00dd081a0e2bf0126d6bba4fb85c90bc/episodes/output_0.json",
+      "original_episode_sha256": "390a8af21dc41ed4456aa796fc3c6417b0e51631dcd7af43988d2f1ecdf562f1",
+      "original_certificate_sha256": "3bee4ee71248cd51ad152858928b17d5e80499caf86e12213de917a53a06c902",
+      "original_input_hash": "6dd0b6048fb30ff5723e6e59d2adb6bf8787f732c2de7e06f70b4edbbf3b6995",
+      "alternative_input_hash": "64759cb4175ac5bc81faab063cf908a28ed2bed230a2a16246089686d6d65c79",
+      "branch_end_ticks": 9749,
+      "planned_centerline_clearance": []
+    },
+    {
+      "node": "root-01",
+      "case": "occlusion_1",
+      "prefix_ticks": 2212,
+      "hypothesis": "engage",
+      "steps": [
+        {
+          "ticks": 120,
+          "aim_at": "visible_boss_at_branch"
+        }
+      ],
+      "id": "root-01_occlusion_1",
+      "layout_hash": "2ef920670aba806ef186625f84fa3f8a00dd081a0e2bf0126d6bba4fb85c90bc",
+      "package": "packages/2ef920670aba806ef186625f84fa3f8a00dd081a0e2bf0126d6bba4fb85c90bc/1412023969.json",
+      "package_sha256": "8247fc94b06f60b895e99d78cf5695105a65e4879d5938c7b337c300c61b51a1",
+      "original_episode": "evaluation/1412023969/2ef920670aba806ef186625f84fa3f8a00dd081a0e2bf0126d6bba4fb85c90bc/episodes/occlusion_1.json",
+      "original_episode_sha256": "39cb925d06bde04c6eabb6f6a851efc0391238a6e5aeeaed76a8a3831657bed8",
+      "original_certificate_sha256": "3bee4ee71248cd51ad152858928b17d5e80499caf86e12213de917a53a06c902",
+      "original_input_hash": "1c6f945cd1c5692f42aa0180c846df91cb0ee3f59750ac8d37a0ac8279c1f778",
+      "alternative_input_hash": "6fbf162817f2d3dc203813875c93cdf775a63ee1e275bcdfcf53eeec2b1f0b5d",
+      "branch_end_ticks": 2332,
+      "planned_centerline_clearance": []
+    }
+  ]
+}

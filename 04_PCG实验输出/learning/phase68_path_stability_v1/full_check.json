@@ -1,0 +1,122 @@
+{
+  "case": "root-07.1/output_2",
+  "passed": true,
+  "issues": [],
+  "attempt": 11,
+  "result": {
+    "result": "death",
+    "duration_s": 13.716666666666667,
+    "end_phase": 1,
+    "boss_hp_end": 643.0,
+    "boss_hp_depleted": 357.0,
+    "player_hp_end": 100.0,
+    "shots": 7,
+    "boss_hits": 7,
+    "pickups": 1,
+    "reason": "large_boss",
+    "phase2_s": null,
+    "boss_travel_m": 26.588725001283482,
+    "boss_positive_closure_m": 22.6056967942487,
+    "boss_min_gap_m": 0.9186590867399782,
+    "door_crossings": {
+      "player": [
+        {
+          "portal": "gate_7",
+          "kind": "normal",
+          "rooms": [
+            "hall",
+            "east_low"
+          ],
+          "t": 10.402449622031344,
+          "xz": [
+            21.2580315,
+            1.457996398023408
+          ]
+        },
+        {
+          "portal": "gate_7",
+          "kind": "normal",
+          "rooms": [
+            "hall",
+            "east_low"
+          ],
+          "t": 12.079523936688714,
+          "xz": [
+            21.2580315,
+            1.7322808504104614
+          ]
+        },
+        {
+          "portal": "gate_7",
+          "kind": "normal",
+          "rooms": [
+            "hall",
+            "east_low"
+          ],
+          "t": 12.810697036841855,
+          "xz": [
+            21.2580315,
+            0.9334581837644922
+          ]
+        },
+        {
+          "portal": "gate_7",
+          "kind": "normal",
+          "rooms": [
+            "hall",
+            "east_low"
+          ],
+          "t": 13.111864126298526,
+          "xz": [
+            21.2580315,
+            2.1141630536499036
+          ]
+        }
+      ],
+      "boss": []
+    },
+    "door_violations": [],
+    "open_to_cross": [
+      {
+        "portal": "gate_6",
+        "opened_s": 9.766666666666667,
+        "first_boss_cross_s": null,
+        "boss_latency_s": null
+      },
+      {
+        "portal": "gate_8",
+        "opened_s": 11.3,
+        "first_boss_cross_s": null,
+        "boss_latency_s": null
+      }
+    ],
+    "wall_interior_frames": {
+      "player": [],
+      "boss": []
+    },
+    "overlong_boss_step_frames": [],
+    "navigation_warnings": [],
+    "stall_s": 0,
+    "oscillation_s": 0,
+    "motion_intervals": {
+      "stalls": [],
+      "oscillations": []
+    },
+    "new_route_telemetry": {
+      "choices": {
+        "clear_sweep": 521,
+        "player_sweep_prefix": 180,
+        "native_fallback": 102,
+        "player_contact_stop": 20
+      },
+      "colliders": {
+        "Obstacles": 2,
+        "Player": 2
+      },
+      "stalled_with_reachable_route_ticks": 0
+    }
+  },
+  "archive_sha256": "2c595f091799a866b9f4c08bec3f08a87469beebd31e9a0983f781ee740c993f",
+  "nav4_sha256": "2a61bbbc40026353deaefe50609fbd4753be993750deb3c77aa0219a4d2b3a85",
+  "new_cache_key": "6e64de89c975641e553e54000c06d42809a9df3b5d912fac636b55d201ff3777"
+}
