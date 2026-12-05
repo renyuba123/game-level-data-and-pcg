@@ -53,11 +53,11 @@ def registration():
             'hz':frozen['physics_hz'], 'windows':list(WINDOWS), 'start_cap':MAX_STARTS}
 
 
-def launch(godot, runner, spec, kind, inputs):
-    launches = sorted(OUTPUT.glob('attempts/*/launch.json'))
-    require(len(launches) < MAX_STARTS, 'Godot startup cap reached')
+def launch(godot, runner, spec, kind, inputs, *, output=OUTPUT, start_cap=MAX_STARTS):
+    launches = sorted(output.glob('attempts/*/launch.json'))
+    require(len(launches) < start_cap, 'Godot startup cap reached')
     number = len(launches)+1
-    folder = OUTPUT/'attempts'/f'{number:02d}'
+    folder = output/'attempts'/f'{number:02d}'
     folder.mkdir(parents=True, exist_ok=False)
     request = folder/'request.json'
     mechanism = kind.startswith('mechanism:')
@@ -79,7 +79,7 @@ def launch(godot, runner, spec, kind, inputs):
     cmd = [str(godot), '--headless', '--fixed-fps', '60', '--script', 'res://'+runner]
     frames = matrix.MAX_FRAMES if mechanism else spec['last_step']+360 if spec['mode'] == 'fixed' else 12000
     cmd.extend(('--quit-after', str(frames)))
-    print(f'Godot {number}/{MAX_STARTS} {kind}', flush=True)
+    print(f'Godot {number}/{start_cap} {kind}', flush=True)
     with (folder/'godot.log').open('w', encoding='utf8') as log:
         try:
             code = subprocess.run(cmd, cwd=ROOT, env=env, stdout=log, stderr=subprocess.STDOUT, timeout=180).returncode
