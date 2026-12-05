@@ -118,7 +118,7 @@ def fit_outer_wings(shell,cells,target):
     return fit(shell),{k:fit(p) for k,p in cells.items()}
 
 
-def divide(seed, source, shape_attempt=0, partition_attempt=0):
+def divide(seed, source, shape_attempt=0, partition_attempt=0, *, trace=None):
     rng = random.Random(seed)
     original = shell_reference(source)
     # Piecewise affine horizontal scaling keeps the left, neck and right landmarks ordered.
@@ -139,13 +139,15 @@ def divide(seed, source, shape_attempt=0, partition_attempt=0):
     bevel=form.choice([0.,.45,.95])
     # A rectangular, chamfered, or stepped terminal changes the actual corner sequence.
     nose=[(east,upper),(east,lower)] if bevel==0 else [(east-bevel,upper),(east,upper-bevel),(east,lower+bevel),(east-bevel,lower)]
-    if form.random()<.33:
+    clipped_nose = form.random()<.33
+    if clipped_nose:
         nose=[(east-1.4,upper),(east,upper-.9),(east,lower)]
     # West wing facade sometimes extends continuously to the south projection.
     foot=form.choice([2.0391,2.0391,west])
     if shape_attempt == 8:
         west,foot,south,east = -.5,2.0391,-4.95,20.1
         nose=[(east,upper),(east,lower)]
+        bevel, clipped_nose = 0., False
     # In a broad north bay, there is room for a second, distinctly smaller room.
     broad_north = seed % 7 in (0,4)
     north_edge = 1.55 if broad_north else 2.8227
@@ -155,7 +157,7 @@ def divide(seed, source, shape_attempt=0, partition_attempt=0):
     if foot!=west: boundary.extend([(foot,-2.091),(west,-2.091)])
     shell=Polygon([(x(a),b*depth) for a,b in boundary])
     if shell.area>1.25*original.area and shape_attempt<8:
-        return divide(seed,source,shape_attempt+1,partition_attempt)
+        return divide(seed,source,shape_attempt+1,partition_attempt,trace=trace)
     # Boundaries are cut in world coordinates. Every piece belongs to the same envelope.
     def mask(x0,y0,x1,y1):
         return box(x(x0), depth*y0, x(x1), depth*y1)
@@ -175,8 +177,11 @@ def divide(seed, source, shape_attempt=0, partition_attempt=0):
     rooms = {"hall":hall, "east_end":end}
     def slice_part(poly, cutter):
         return poly.intersection(cutter),poly.difference(cutter)
-    low,upper = slice_part(left,mask(foot,-10,10,min(rng.uniform(-1.18,-.65),yhall-3.42/depth)))
-    core,inside = slice_part(upper,mask(-5,-10,rng.uniform(5.16,5.38),5))
+    low_cut = min(rng.uniform(-1.18,-.65),yhall-3.42/depth)
+    end_upper = upper
+    low,upper = slice_part(left,mask(foot,-10,10,low_cut))
+    core_cut = rng.uniform(5.16,5.38)
+    core,inside = slice_part(upper,mask(-5,-10,core_cut,5))
     rooms["left_core"] = core
     partition = random.Random(f"inner-walls:{seed}:{shape_attempt}:{partition_attempt}")
     # The west return wraps the core. Where the south bay is generous, take
@@ -243,6 +248,13 @@ def divide(seed, source, shape_attempt=0, partition_attempt=0):
     mid=(4.5284+2.435)*depth/2
     west_flip=form.random()<.50
     east_flip=form.random()<.50
+    if trace is not None:
+        trace.update(shape_attempt=shape_attempt, partition_attempt=partition_attempt, horizontal_scales=scales,
+                     depth_scale=depth, west=west, east=east, south=south, foot=foot,
+                     north_tip=north_tip, north_edge=north_edge, end_upper=end_upper, end_lower=lower,
+                     terminal_mode="single_clip" if clipped_nose else "chamfer" if bevel else "square",
+                     bevel=bevel, west_flip=west_flip, east_flip=east_flip, pivot_x=pivot, pivot_y=mid,
+                     hall_cut=yhall, turn=turn, north_cut=north, low_cut=low_cut, core_cut=core_cut)
     def orient(poly):
         pieces=[]
         for half,flip in ((box(-100,-100,pivot,100),west_flip),(box(pivot,-100,100,100),east_flip)):
@@ -266,41 +278,14 @@ def stable_cycles(graph):
     return sorted(result)
 
 
-def attempt(seed,repair,*,partition=None,closed_pairs=(),opening_shifts=None):
-    source=read(ROOT/"data/shell_source_v2.json")
-    cfg=read(ROOT/"configs/full_pcg_v2.json")
-    approved = read(ROOT/"data/reviewed_shell_partitions.json").get(str(seed))
-    variant = approved["partition_attempt"] if approved else repair
-    shell,cells,rng=divide(seed,source,partition_attempt=variant)
-    reference_net=reference_net_area(source)
-    if repair:
-        target=reference_net*1.25+10.
-        if shell.area>target:
-            shell,cells=fit_outer_wings(shell,cells,target)
-    if approved:
-        # Carry forward the signed-off floor outlines in their original coordinates.
-        locked = {k:Polygon(points) for k,points in approved["rooms"].items()}
-        existing = unary_union([cells[k] for k in locked])
-        if (approved["source_dxf_sha256"] != source["source_dxf_sha256"] or
-                existing.symmetric_difference(unary_union(list(locked.values()))).area > 1e-5):
-            raise ValueError("reviewed_partition_envelope_changed")
-        cells.update(locked)
-    if repair:
-        rng.seed(f"{seed}:doors:{repair}")
-    if partition is not None:
-        cells = {name:Polygon(coords) for name, coords in partition}
-    opening_shifts = opening_shifts or {}
-    if shell.geom_type!="Polygon" or not shell.is_valid or not .75<=shell.area/shell_reference(source).area<=1.25:
-        raise ValueError("shell_shape_or_area")
-    if any(p.geom_type!="Polygon" or not p.is_valid or p.area<2 for p in cells.values()):
-        raise ValueError("invalid_partition")
-    if unary_union(list(cells.values())).symmetric_difference(shell).area>1e-5 or abs(sum(p.area for p in cells.values())-shell.area)>1e-5:
-        raise ValueError("partition_coverage")
-    for host,pocket in (("east_high","east_low"),("left_inner","left_low")):
-        if pocket in cells and not corner_l(cells[host],cells[pocket]):
-            raise ValueError("invalid_corner_L:"+host)
-    sizes={n:measure(n,p) for n,p in cells.items() if n not in ("hall","foyer")}
-    if not all(sizes.values()): raise ValueError("small_room:"+",".join(n for n,v in sizes.items() if not v))
+def portal_graph(cells, portals, excluded):
+    result = nx.Graph()
+    result.add_nodes_from(cells)
+    result.add_edges_from((p["a"], p["b"]) for p in portals if p["kind"] not in excluded)
+    return result
+
+
+def seeded_openings(seed, cells, shell, rng, closed_pairs, opening_shifts):
     wall_lines = [shell.boundary]
     shared = []
     degree = dict.fromkeys(cells, 0)
@@ -373,18 +358,13 @@ def attempt(seed,repair,*,partition=None,closed_pairs=(),opening_shifts=None):
         wall_lines.append(LineString([jamb, line.coords[-1]]))
     # Keep a connected non-window backbone even after all breakable gates have opened.
     # Keep the player's eastern circuit intact in the initial state.
-    def graph(excluded):
-        result = nx.Graph()
-        result.add_nodes_from(cells)
-        result.add_edges_from((p["a"],p["b"]) for p in portals if p["kind"] not in excluded)
-        return result
     def assign(kind):
         order = rng.sample(secondary,len(secondary)) + rng.sample(portals,len(portals))
         for gate in order:
             if gate["kind"] != "normal": continue
             gate["kind"] = kind
-            initial = graph({"break"})
-            ordinary = graph({"break", "window"})
+            initial = portal_graph(cells, portals, {"break"})
+            ordinary = portal_graph(cells, portals, {"break", "window"})
             east = initial.subgraph([n for n in cells if n.startswith("east") or n=="hall"])
             if nx.is_connected(ordinary) and nx.cycle_basis(east):
                 return True
@@ -397,7 +377,64 @@ def attempt(seed,repair,*,partition=None,closed_pairs=(),opening_shifts=None):
     available = [p for p in portals if p["kind"]=="normal"]
     for gate in rng.sample(available,min(len(available),rng.randint(2,4))):
         gate["kind"]="through"
-    initial=graph({"break"})
+    return wall_lines, portals, net
+
+
+def attempt(seed,repair,*,partition=None,closed_pairs=(),opening_shifts=None,
+            trace=None, explicit_shell=None, explicit_portals=None, tactics=None):
+    source=read(ROOT/"data/shell_source_v2.json")
+    cfg=read(ROOT/"configs/full_pcg_v2.json")
+    approved = read(ROOT/"data/reviewed_shell_partitions.json").get(str(seed))
+    variant = approved["partition_attempt"] if approved else repair
+    reference_net=reference_net_area(source)
+    if explicit_shell is None:
+        shell,cells,rng=divide(seed,source,partition_attempt=variant,trace=trace)
+        if trace is not None:
+            trace.update(outer_fit=False, reviewed_partitions=sorted(approved["rooms"]) if approved else [])
+        if repair:
+            target=reference_net*1.25+10.
+            if shell.area>target:
+                shell,cells=fit_outer_wings(shell,cells,target)
+                if trace is not None:
+                    trace["outer_fit"] = True
+        if approved:
+            # Carry forward the signed-off floor outlines in their original coordinates.
+            locked = {k:Polygon(points) for k,points in approved["rooms"].items()}
+            existing = unary_union([cells[k] for k in locked])
+            if (approved["source_dxf_sha256"] != source["source_dxf_sha256"] or
+                    existing.symmetric_difference(unary_union(list(locked.values()))).area > 1e-5):
+                raise ValueError("reviewed_partition_envelope_changed")
+            cells.update(locked)
+        if repair:
+            rng.seed(f"{seed}:doors:{repair}")
+    else:
+        if partition is None or explicit_portals is None or tactics is None:
+            raise ValueError("incomplete_explicit_shell")
+        shell = explicit_shell
+    if partition is not None:
+        cells = {name:Polygon(coords) for name, coords in partition}
+    opening_shifts = opening_shifts or {}
+    if shell.geom_type!="Polygon" or not shell.is_valid or not .75<=shell.area/shell_reference(source).area<=1.25:
+        raise ValueError("shell_shape_or_area")
+    if any(p.geom_type!="Polygon" or not p.is_valid or p.area<2 for p in cells.values()):
+        raise ValueError("invalid_partition")
+    if unary_union(list(cells.values())).symmetric_difference(shell).area>1e-5 or abs(sum(p.area for p in cells.values())-shell.area)>1e-5:
+        raise ValueError("partition_coverage")
+    for host,pocket in (("east_high","east_low"),("left_inner","left_low")):
+        if pocket in cells and not corner_l(cells[host],cells[pocket]):
+            raise ValueError("invalid_corner_L:"+host)
+    sizes={n:measure(n,p) for n,p in cells.items() if n not in ("hall","foyer")}
+    if not all(sizes.values()): raise ValueError("small_room:"+",".join(n for n,v in sizes.items() if not v))
+    if explicit_portals is None:
+        wall_lines, portals, net = seeded_openings(seed, cells, shell, rng, closed_pairs, opening_shifts)
+    else:
+        from full_pcg.shell_openings import inherited_openings
+        wall_lines, portals, net = inherited_openings(cells, shell, explicit_portals)
+    initial = portal_graph(cells, portals, {"break"})
+    east = initial.subgraph(n for n in cells if n.startswith("east") or n == "hall")
+    if explicit_shell is not None and (not nx.is_connected(portal_graph(cells,portals,{"break","window"}))
+                                       or not nx.cycle_basis(east)):
+        raise ValueError("invalid_opening_backbone")
     access={}
     for zone in cells:
         gates=[p for p in portals if zone in (p["a"],p["b"])]
@@ -425,12 +462,28 @@ def attempt(seed,repair,*,partition=None,closed_pairs=(),opening_shifts=None):
         zone=max(spacious or choices,key=lambda n:(i==0 and n=="left_core",
                  (n not in ("hall","foyer")) if repair>=2 else True,net_areas[n]))
         if spacious: need=boss_clearance
+        previous = tactics["obstacles"][i] if tactics else None
+        if previous:
+            if previous["radius"] != radius or previous["room"] not in choices:
+                raise ValueError("inherited_block_room_not_eligible:"+previous["room"])
+            zone = previous["room"]
+            need = boss_clearance if zone in spacious else radius+.09+2*(cfg["player_radius"]+.04)
         center=centers[zone]
         limit=min(.50,center.distance(cells[zone].boundary)-need)
-        angle=block_rng.uniform(0,2*math.pi)
-        distance=limit*math.sqrt(block_rng.random())
-        offset=[distance*math.cos(angle),distance*math.sin(angle)]
-        pos=[center.x+offset[0],center.y+offset[1]]
+        if previous:
+            pos = previous["position"]
+            if math.dist(pos, center.coords[0]) > limit + 1e-6:
+                if zone not in tactics["changed_rooms"]:
+                    raise ValueError("unaffected_block_would_move:"+zone)
+                requested = previous["offset_m"]
+                amount = min(1., limit/max(math.hypot(*requested), 1e-9))
+                pos = [center.x + requested[0]*amount, center.y + requested[1]*amount]
+            offset = [pos[0]-center.x,pos[1]-center.y]
+        else:
+            angle=block_rng.uniform(0,2*math.pi)
+            distance=limit*math.sqrt(block_rng.random())
+            offset=[distance*math.cos(angle),distance*math.sin(angle)]
+            pos=[center.x+offset[0],center.y+offset[1]]
         blocks.append(dict(id=zone+"_block",room=zone,radius=radius,position=pos,
                            center_anchor=list(center.coords[0]),offset_m=offset,
                            offset_limit_m=limit,room_area_rank=ranked.index(zone)+1))
@@ -458,20 +511,34 @@ def attempt(seed,repair,*,partition=None,closed_pairs=(),opening_shifts=None):
     from combat_pcg.layouts import _candidates
     combat=default_combat()
     points=[]
+    spawn_regions=[]
     for role in ("player","boss"):
         region=shell.difference(solids.buffer(cfg[role+"_radius"]+.05))
         main=max(getattr(region,"geoms",[region]),key=lambda p:p.area)
+        spawn_regions.append(main.intersection(cells[core["id"]]))
         points.append(_candidates(cells[core["id"]],main,cfg[role+"_radius"]))
     pairs=((a,b) for a in points[0] for b in points[1] if math.dist(a,b)<=4.6)
     pair=max(pairs,key=lambda ab:math.dist(*ab),default=None)
+    if tactics:
+        actors = [tactics[k] for k in ("spawn","boss")]
+        original = [row["position"] for row in actors]
+        if (all(a["room"]==core["id"] and region.covers(Point(a["position"]))
+                for a,region in zip(actors,spawn_regions)) and 2 <= math.dist(*original) <= 4.6):
+            pair = original
+        elif not all(a["room"] in tactics["changed_rooms"] for a in actors):
+            raise ValueError("unaffected_spawn_would_move")
     if pair is None or math.dist(*pair)<2: raise ValueError("opening_clearance")
     for field,a,b in [("spawn",*pair),("boss",*pair[::-1])]:
         layout[field]=dict(room=core["id"],position=a,heading_rad=math.atan2(b[1]-a[1],b[0]-a[0]))
     layout["opening_reaction_margin_s"]=(math.dist(*pair)-combat["boss"]["grab_range_m"])/combat["boss"]["speed_mps"]+combat["boss"]["attack_warning_s"]-combat["player"]["reaction_s"]
     layout["exit"]=dict(room="east_end",position=next(r["center"] for r in rows if r["id"]=="east_end"),victory_condition=False)
-    targets=[r for r in rows if r!=core]
-    rng.shuffle(targets)
-    layout["supplies"]=[dict(id=f"supply_{i}",room_id=r["id"],position=r["center"]) for i,r in enumerate(targets[:6])]
+    if tactics:
+        from full_pcg.shell_openings import inherited_supplies
+        layout["supplies"] = inherited_supplies(tactics, cells, free, rows, core["id"])
+    else:
+        targets=[r for r in rows if r!=core]
+        rng.shuffle(targets)
+        layout["supplies"]=[dict(id=f"supply_{i}",room_id=r["id"],position=r["center"]) for i,r in enumerate(targets[:6])]
     # Physical route around the west pillar, sampled at capsule clearance.
     o=blocks[0]
     clearance=cfg["player_radius"]+.025

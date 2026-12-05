@@ -1,0 +1,23 @@
+{
+  "schema": "phase71-multiscale-geometry/1",
+  "run_id": "phase71_multiscale_geometry_v1",
+  "source_run": "phase68_edit_tree_v1",
+  "parent_ids": [
+    "root-00.2", "root-01.1", "root-01.2", "root-02", "root-03",
+    "root-04.1", "root-05", "root-06", "root-07", "root-07.1"
+  ],
+  "random_seed": 71012026,
+  "requests_per_operator_and_parent": 10,
+  "attempt_limit": 8,
+  "minimum_valid_rate": 0.8,
+  "layout_scale": 1.5,
+  "macro_min_delta_m2": 0.1,
+  "budgets": {
+    "A_local_requests": 300,
+    "B_multiscale_requests": 300,
+    "godot_battles": 0,
+    "depthmap_calls": 0,
+    "evolution_requests": 0,
+    "training_runs": 0
+  }
+}
