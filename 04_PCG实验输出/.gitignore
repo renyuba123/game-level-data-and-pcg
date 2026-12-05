@@ -134,3 +134,6 @@
 !/geometry/phase71_multiscale_geometry_v1/requests.csv
 !/geometry/phase71_multiscale_geometry_v1/examples.json
 !/geometry/phase71_multiscale_geometry_v1/verification.json
+!/geometry/phase72_mixed_shell_v1/
+!/geometry/phase72_mixed_shell_v1/registration.json
+!/geometry/phase72_mixed_shell_v1/compatibility.json

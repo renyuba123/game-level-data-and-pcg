@@ -1,0 +1,5101 @@
+{
+  "registration_sha256": "d136a63dfa3d72bd6067c33ada53c59409a4b753a5510d99696cbcfb30abd955",
+  "passed": true,
+  "rows": [
+    {
+      "id": "root-01.1/chain0-0/0",
+      "root": "root-01.1",
+      "chain": "chain0-0",
+      "step": 0,
+      "operator": "wing_resize",
+      "parent_id": "root-01.1",
+      "parent_package_hash": "d40e6faa8866e546daadcf9029b0f14f1302fa556149fea56c36001ae1b292e8",
+      "parameter_edit": {
+        "wing": "west",
+        "axis": "depth",
+        "amount_m": 0.4177840836754485,
+        "facade": [
+          0.053438,
+          2.888598,
+          3.836261
+        ],
+        "room": "left_core"
+      },
+      "affected_rooms": [
+        "left_core"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_inner",
+        "left_upper",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 1.1844847226732846,
+      "shell_iou": 0.993698669719243,
+      "random_key": "720260:root-01.1:chain0-0:0",
+      "attempts": 6,
+      "failures": [
+        {
+          "parameters": [
+            "length",
+            "west",
+            -0.4233384271952516,
+            null
+          ],
+          "issue": "small_room:left_core"
+        },
+        {
+          "parameters": [
+            "depth",
+            "east",
+            0.4834002535880034,
+            [
+              "east_end",
+              17.394071,
+              21.614469,
+              2.701195,
+              1
+            ]
+          ],
+          "issue": "net_playable_area_ratio"
+        },
+        {
+          "parameters": [
+            "depth",
+            "west",
+            0.8099779724056407,
+            [
+              "north",
+              2.888598,
+              8.449501,
+              -2.735637,
+              -1
+            ]
+          ],
+          "issue": "inherited_block_room_not_eligible:east_end"
+        },
+        {
+          "parameters": [
+            "depth",
+            "west",
+            0.7261149405053156,
+            [
+              "left_core",
+              0.053438,
+              2.086704,
+              8.683544,
+              1
+            ]
+          ],
+          "issue": "net_playable_area_ratio"
+        },
+        {
+          "parameters": [
+            "length",
+            "east",
+            0.31456470084984517,
+            null
+          ],
+          "issue": "net_playable_area_ratio"
+        }
+      ],
+      "parent_genome": "eb1fe0c4f14f8a1a64084e67c852575da71ad43305e0c5c930f5ba32b34f0f26",
+      "child_genome": "df4c0d438f66b86738cbc5893c4671c33560cff44230cdc878c1f6cd4e1b13fc",
+      "status": "valid",
+      "package_hash": "96502372caab5cf3250369b48f075a9cd9be0585d74525c47dcd4a4858365fd6",
+      "layout_hash": "ed640516d47f60b71d9d263a40e5e1dc4cea39f64040533ce943d586cf2b0ad3",
+      "shell_delta_m2": 1.1844847226732846,
+      "static": {
+        "player_triangles": 325,
+        "boss_triangles": 318,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain0-0/1",
+      "root": "root-01.1",
+      "chain": "chain0-0",
+      "step": 1,
+      "operator": "local",
+      "parent_id": "root-01.1/chain0-0/0",
+      "parent_package_hash": "96502372caab5cf3250369b48f075a9cd9be0585d74525c47dcd4a4858365fd6",
+      "operation": [
+        "shift_opening",
+        "left_core",
+        "left_inner"
+      ],
+      "affected_rooms": [],
+      "moved_or_remapped_portals": [
+        "gate_6"
+      ],
+      "removed_portals": [],
+      "added_portals": [],
+      "tactical_relocations": [],
+      "attempts": 1,
+      "failures": [],
+      "random_key": "720260:root-01.1:chain0-0:1",
+      "parent_genome": "df4c0d438f66b86738cbc5893c4671c33560cff44230cdc878c1f6cd4e1b13fc",
+      "child_genome": "59725172cff07f6e6f875f9d4e55b831b8754b9908b5e9bfc77deda0dcbd2d99",
+      "status": "valid",
+      "package_hash": "51c71600399b93b394f83181232a53a47dd8cd6dbdbd5dba85d7a0b7dfcef5e9",
+      "layout_hash": "90278d74e55f5e4adc1e6ac4a9db6509e646f72eff9ce3a867cb046db747fad4",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 325,
+        "boss_triangles": 318,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain0-1/0",
+      "root": "root-01.1",
+      "chain": "chain0-1",
+      "step": 0,
+      "operator": "wing_resize",
+      "parent_id": "root-01.1",
+      "parent_package_hash": "d40e6faa8866e546daadcf9029b0f14f1302fa556149fea56c36001ae1b292e8",
+      "parameter_edit": {
+        "wing": "west",
+        "axis": "depth",
+        "amount_m": -0.7445168292332971,
+        "facade": [
+          0.053438,
+          2.888598,
+          3.836261
+        ],
+        "room": "left_core"
+      },
+      "affected_rooms": [
+        "left_core"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_inner",
+        "left_upper",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 2.1108243335690733,
+      "shell_iou": 0.988699434846859,
+      "random_key": "720260:root-01.1:chain0-1:0",
+      "attempts": 2,
+      "failures": [
+        {
+          "parameters": [
+            "depth",
+            "east",
+            -0.8174179358272405,
+            [
+              "east_end",
+              17.394071,
+              21.614469,
+              -2.625005,
+              -1
+            ]
+          ],
+          "issue": "small_room:east_end"
+        }
+      ],
+      "parent_genome": "eb1fe0c4f14f8a1a64084e67c852575da71ad43305e0c5c930f5ba32b34f0f26",
+      "child_genome": "9299bf94dea61ee506aef816f3a3ac41a2c33da3c894e48c6dacbf3e5bace4b1",
+      "status": "valid",
+      "package_hash": "031e119fab584971d9970e8ba6347c2898cb734da719629f9086d4c46c6c3a85",
+      "layout_hash": "ef6b7e68a642dc9a23fd0bad206829993711e9972e3ba4df51276db15237770b",
+      "shell_delta_m2": 2.1108243335690733,
+      "static": {
+        "player_triangles": 320,
+        "boss_triangles": 309,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain0-1/1",
+      "root": "root-01.1",
+      "chain": "chain0-1",
+      "step": 1,
+      "operator": "local",
+      "parent_id": "root-01.1/chain0-1/0",
+      "parent_package_hash": "031e119fab584971d9970e8ba6347c2898cb734da719629f9086d4c46c6c3a85",
+      "operation": [
+        "shift_opening",
+        "left_inner",
+        "left_upper"
+      ],
+      "affected_rooms": [],
+      "moved_or_remapped_portals": [
+        "gate_9"
+      ],
+      "removed_portals": [],
+      "added_portals": [],
+      "tactical_relocations": [],
+      "attempts": 1,
+      "failures": [],
+      "random_key": "720260:root-01.1:chain0-1:1",
+      "parent_genome": "9299bf94dea61ee506aef816f3a3ac41a2c33da3c894e48c6dacbf3e5bace4b1",
+      "child_genome": "d0abb6875e9cceccc756353e6d333964e337410053e06c95221297f4aa67c9c5",
+      "status": "valid",
+      "package_hash": "0cb004eec3b17ef363c55b952fde98ed0af673b10c6313086f7c1eeb62204cb5",
+      "layout_hash": "01a9489ed02444525cc5176c004afc6c37756d8f54c6a0a2e5fb472bfd6298c5",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 320,
+        "boss_triangles": 309,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain1-0/0",
+      "root": "root-01.1",
+      "chain": "chain1-0",
+      "step": 0,
+      "operator": "local",
+      "parent_id": "root-01.1",
+      "parent_package_hash": "d40e6faa8866e546daadcf9029b0f14f1302fa556149fea56c36001ae1b292e8",
+      "operation": [
+        "shift_opening",
+        "left_core",
+        "left_inner"
+      ],
+      "affected_rooms": [],
+      "moved_or_remapped_portals": [
+        "gate_6"
+      ],
+      "removed_portals": [],
+      "added_portals": [],
+      "tactical_relocations": [],
+      "attempts": 1,
+      "failures": [],
+      "random_key": "720260:root-01.1:chain1-0:0",
+      "parent_genome": "eb1fe0c4f14f8a1a64084e67c852575da71ad43305e0c5c930f5ba32b34f0f26",
+      "child_genome": "518dcee3603c886f3de4da00ad957de14471635f994934b848147426952a732f",
+      "status": "valid",
+      "package_hash": "6043dec2799e80f4ad87adad091914eec6076b57a696b5808e91d1024bef812c",
+      "layout_hash": "ae3536f87a92c875957b0b91dc70372268ac77972d94bf8b5dca43a04ce27aa7",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 323,
+        "boss_triangles": 312,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain1-0/1",
+      "root": "root-01.1",
+      "chain": "chain1-0",
+      "step": 1,
+      "operator": "envelope_reshape",
+      "parent_id": "root-01.1/chain1-0/0",
+      "parent_package_hash": "6043dec2799e80f4ad87adad091914eec6076b57a696b5808e91d1024bef812c",
+      "parameter_edit": {
+        "wing": "west",
+        "room": "left_core",
+        "corner": [
+          0.053438,
+          8.683544
+        ],
+        "chamfer_m": 0.8473603328345493,
+        "profile": "chamfer"
+      },
+      "affected_rooms": [
+        "left_core"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_inner",
+        "left_upper",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 0.3590097668307391,
+      "shell_iou": 0.9980779957876338,
+      "random_key": "720260:root-01.1:chain1-0:1",
+      "attempts": 1,
+      "failures": [],
+      "parent_genome": "518dcee3603c886f3de4da00ad957de14471635f994934b848147426952a732f",
+      "child_genome": "6c63acd5d39a5df9ec88c59c4abe51724f364cfa3c23b8bc7c709fab46f1a190",
+      "status": "valid",
+      "package_hash": "2b93f035afec9165b8d812a574f80d1e4c6d5ce13c9783d120ff213d36205e9e",
+      "layout_hash": "e8a8a5614873915be71973155ed10f0a8f255b42990d0773935c444cf38be425",
+      "shell_delta_m2": 0.3590097668307391,
+      "static": {
+        "player_triangles": 324,
+        "boss_triangles": 313,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain1-1/0",
+      "root": "root-01.1",
+      "chain": "chain1-1",
+      "step": 0,
+      "operator": "local",
+      "parent_id": "root-01.1",
+      "parent_package_hash": "d40e6faa8866e546daadcf9029b0f14f1302fa556149fea56c36001ae1b292e8",
+      "operation": [
+        "shift_opening",
+        "left_inner",
+        "left_upper"
+      ],
+      "affected_rooms": [],
+      "moved_or_remapped_portals": [
+        "gate_9"
+      ],
+      "removed_portals": [],
+      "added_portals": [],
+      "tactical_relocations": [],
+      "attempts": 1,
+      "failures": [],
+      "random_key": "720260:root-01.1:chain1-1:0",
+      "parent_genome": "eb1fe0c4f14f8a1a64084e67c852575da71ad43305e0c5c930f5ba32b34f0f26",
+      "child_genome": "a2e03af5a22f9ff10f267a2193198aa3571493d59ae655cd1fa8f315d62b0141",
+      "status": "valid",
+      "package_hash": "326e69d85d8cfe3787ae9896aea32d9b23156d658e2927ab9c30a143fae465db",
+      "layout_hash": "6092eff0166622afdf1a865c3e18daa8dd70887199f898336b207ad1d9138a2e",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 323,
+        "boss_triangles": 312,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain1-1/1",
+      "root": "root-01.1",
+      "chain": "chain1-1",
+      "step": 1,
+      "operator": "envelope_reshape",
+      "parent_id": "root-01.1/chain1-1/0",
+      "parent_package_hash": "326e69d85d8cfe3787ae9896aea32d9b23156d658e2927ab9c30a143fae465db",
+      "parameter_edit": {
+        "wing": "west",
+        "room": "left_core",
+        "corner": [
+          0.053438,
+          3.836261
+        ],
+        "chamfer_m": 0.6442321864649163,
+        "profile": "chamfer"
+      },
+      "affected_rooms": [
+        "left_core"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_inner",
+        "left_upper",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 0.2075175550386834,
+      "shell_iou": 0.9988890285118278,
+      "random_key": "720260:root-01.1:chain1-1:1",
+      "attempts": 2,
+      "failures": [
+        {
+          "parameters": [
+            [
+              "east_high",
+              [
+                10.593912,
+                -3.47173
+              ],
+              [
+                6.800159000000001,
+                0.0
+              ],
+              [
+                0.0,
+                5.806996
+              ]
+            ],
+            0.6750486302140504
+          ],
+          "issue": "v2_invalid_corner_L:east_high"
+        }
+      ],
+      "parent_genome": "a2e03af5a22f9ff10f267a2193198aa3571493d59ae655cd1fa8f315d62b0141",
+      "child_genome": "abd974f535cbc3ec60e9ea1f8e12d5abb2e275ca0bd68e6a12c613b87af4c5a6",
+      "status": "valid",
+      "package_hash": "085452f781b46ec55690ba9de0f4cb7c437970cff7229203d851f605fe4eddb7",
+      "layout_hash": "e8dba7373431d5e128ca85ad693d6457277c231976f50e819f022452590e67ed",
+      "shell_delta_m2": 0.2075175550386834,
+      "static": {
+        "player_triangles": 324,
+        "boss_triangles": 313,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain2-0/0",
+      "root": "root-01.1",
+      "chain": "chain2-0",
+      "step": 0,
+      "operator": "wing_resize",
+      "parent_id": "root-01.1",
+      "parent_package_hash": "d40e6faa8866e546daadcf9029b0f14f1302fa556149fea56c36001ae1b292e8",
+      "parameter_edit": {
+        "wing": "west",
+        "axis": "depth",
+        "amount_m": -0.3383519808935342,
+        "facade": [
+          2.086704,
+          8.341085,
+          12.986026
+        ],
+        "room": "left_inner"
+      },
+      "affected_rooms": [
+        "left_inner"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_core",
+        "left_upper",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 2.116182200612886,
+      "shell_iou": 0.9886707508277067,
+      "random_key": "720260:root-01.1:chain2-0:0",
+      "attempts": 1,
+      "failures": [],
+      "parent_genome": "eb1fe0c4f14f8a1a64084e67c852575da71ad43305e0c5c930f5ba32b34f0f26",
+      "child_genome": "55c97876d658cf3518d97d714d0d0937f2365099d448fb83276997ad6c07a2de",
+      "status": "valid",
+      "package_hash": "f29c38a7c5f87c8232993caa086651b9447752fdfab76846c1321559f8570220",
+      "layout_hash": "8e2cb8b3688d867ce62ae295ddffd5ddfaf1efe6ace3a3a59130406bd8b1e8b2",
+      "shell_delta_m2": 2.116182200612886,
+      "static": {
+        "player_triangles": 323,
+        "boss_triangles": 312,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain2-0/1",
+      "root": "root-01.1",
+      "chain": "chain2-0",
+      "step": 1,
+      "operator": "region_repartition",
+      "parent_id": "root-01.1/chain2-0/0",
+      "parent_package_hash": "f29c38a7c5f87c8232993caa086651b9447752fdfab76846c1321559f8570220",
+      "parameter_edit": {
+        "mother": "left_core",
+        "pocket": "left_upper",
+        "method": "shift_divider",
+        "wall": [
+          [
+            5.492514,
+            7.710359
+          ],
+          [
+            5.492514,
+            4.236621
+          ]
+        ],
+        "offset_m": -0.20379847236646115
+      },
+      "affected_rooms": [
+        "left_core",
+        "left_upper"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_inner",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 0.0,
+      "shell_iou": 1.0,
+      "random_key": "720260:root-01.1:chain2-0:1",
+      "attempts": 6,
+      "failures": [
+        {
+          "parameters": [
+            [
+              "left_inner",
+              "left_low"
+            ],
+            "corner",
+            [
+              true,
+              true
+            ]
+          ],
+          "issue": "godot_link_endpoint_missing:boss:gate_6"
+        },
+        {
+          "parameters": [
+            [
+              "left_core",
+              "left_core_side"
+            ],
+            "strip",
+            [
+              "x",
+              true
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "parameters": [
+            [
+              "left_inner",
+              "left_upper"
+            ],
+            "shift_divider",
+            -0.34631419579110156
+          ],
+          "issue": "small_room:left_upper"
+        },
+        {
+          "parameters": [
+            [
+              "north",
+              "north_side"
+            ],
+            "corner",
+            [
+              true,
+              true
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "parameters": [
+            [
+              "east_end",
+              "east_end_side"
+            ],
+            "strip",
+            [
+              "y",
+              true
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        }
+      ],
+      "parent_genome": "55c97876d658cf3518d97d714d0d0937f2365099d448fb83276997ad6c07a2de",
+      "child_genome": "032ad05ec3b663820eee9744d1bb67d81283d891970bcd8dafe6c7aec4d69698",
+      "status": "valid",
+      "package_hash": "5349e013fd758f76379c0ce130d5f83b057e20b137181fdb2dd4ccd08c0cfb3e",
+      "layout_hash": "1350c27954c045fd4de583f8dc4f1ebb1a151d3ee4f232d1406e00b926275f43",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 323,
+        "boss_triangles": 312,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain2-0/2",
+      "root": "root-01.1",
+      "chain": "chain2-0",
+      "step": 2,
+      "operator": "local",
+      "parent_id": "root-01.1/chain2-0/1",
+      "parent_package_hash": "5349e013fd758f76379c0ce130d5f83b057e20b137181fdb2dd4ccd08c0cfb3e",
+      "operation": [
+        "shift_opening",
+        "left_core",
+        "left_upper"
+      ],
+      "affected_rooms": [],
+      "moved_or_remapped_portals": [
+        "gate_7"
+      ],
+      "removed_portals": [],
+      "added_portals": [],
+      "tactical_relocations": [],
+      "attempts": 1,
+      "failures": [],
+      "random_key": "720260:root-01.1:chain2-0:2",
+      "parent_genome": "032ad05ec3b663820eee9744d1bb67d81283d891970bcd8dafe6c7aec4d69698",
+      "child_genome": "6f836fb5d78af5a627fd2951ea241f45aa33731d03eb919af39db316900cc151",
+      "status": "valid",
+      "package_hash": "4400f3f9d5afeaf6bcd1667b189c240c57cfc13ed62fd82c3c4f4cd8832661d4",
+      "layout_hash": "85851209825e3107ca3e862689f1302986cc29f52106ca6ea753e2324a28d0e1",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 323,
+        "boss_triangles": 312,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain2-0/3",
+      "root": "root-01.1",
+      "chain": "chain2-0",
+      "step": 3,
+      "operator": "envelope_reshape",
+      "parent_id": "root-01.1/chain2-0/2",
+      "parent_package_hash": "4400f3f9d5afeaf6bcd1667b189c240c57cfc13ed62fd82c3c4f4cd8832661d4",
+      "parameter_edit": {
+        "wing": "west",
+        "room": "left_inner",
+        "corner": [
+          2.086704,
+          12.647674019106466
+        ],
+        "chamfer_m": 0.8569167365881846,
+        "profile": "chamfer"
+      },
+      "affected_rooms": [
+        "left_inner"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_core",
+        "left_upper",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 0.36715314672247196,
+      "shell_iou": 0.9980118752118886,
+      "random_key": "720260:root-01.1:chain2-0:3",
+      "attempts": 1,
+      "failures": [],
+      "parent_genome": "6f836fb5d78af5a627fd2951ea241f45aa33731d03eb919af39db316900cc151",
+      "child_genome": "7c9ddaa29c0d83018f3903d96dd828dde5aa2ae26f91cc3fbae81a1d5e21eb66",
+      "status": "valid",
+      "package_hash": "733239d8b3af409941bc83b99001374aa6300263a3ffd2b1d7b8296bf3163122",
+      "layout_hash": "9ca335334dce9b77ca033dffcc72423a81cd53d8ab8281351a07324aa1333a81",
+      "shell_delta_m2": 0.36715314672247196,
+      "static": {
+        "player_triangles": 324,
+        "boss_triangles": 313,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain2-1/0",
+      "root": "root-01.1",
+      "chain": "chain2-1",
+      "step": 0,
+      "operator": "wing_resize",
+      "parent_id": "root-01.1",
+      "parent_package_hash": "d40e6faa8866e546daadcf9029b0f14f1302fa556149fea56c36001ae1b292e8",
+      "parameter_edit": {
+        "wing": "west",
+        "axis": "depth",
+        "amount_m": -0.4901018861484077,
+        "facade": [
+          0.053438,
+          2.888598,
+          3.836261
+        ],
+        "room": "left_core"
+      },
+      "affected_rooms": [
+        "left_core"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_inner",
+        "left_upper",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 1.3895172635325195,
+      "shell_iou": 0.9925610435135482,
+      "random_key": "720260:root-01.1:chain2-1:0",
+      "attempts": 2,
+      "failures": [
+        {
+          "parameters": [
+            "length",
+            "east",
+            0.5594633614489821,
+            null
+          ],
+          "issue": "net_playable_area_ratio"
+        }
+      ],
+      "parent_genome": "eb1fe0c4f14f8a1a64084e67c852575da71ad43305e0c5c930f5ba32b34f0f26",
+      "child_genome": "5f6fbdaa03ff79215bb986ce389759b143feb930611bee39359804925b225566",
+      "status": "valid",
+      "package_hash": "c829138bcb7561c3fcd6d37462302e849aeae1d685c3aca0adbff62c3cf90e90",
+      "layout_hash": "058795d020dc259743811827db0ef69fb7b717a3c0386a71e4c960b37139ed6f",
+      "shell_delta_m2": 1.3895172635325195,
+      "static": {
+        "player_triangles": 312,
+        "boss_triangles": 303,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain2-1/1",
+      "root": "root-01.1",
+      "chain": "chain2-1",
+      "step": 1,
+      "operator": "region_repartition",
+      "parent_id": "root-01.1/chain2-1/0",
+      "parent_package_hash": "c829138bcb7561c3fcd6d37462302e849aeae1d685c3aca0adbff62c3cf90e90",
+      "parameter_edit": {
+        "mother": "left_core",
+        "pocket": "left_upper",
+        "method": "shift_divider",
+        "wall": [
+          [
+            5.492514,
+            7.710359
+          ],
+          [
+            5.492514,
+            4.236621
+          ]
+        ],
+        "offset_m": 0.368146195834459
+      },
+      "affected_rooms": [
+        "left_core",
+        "left_upper"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_inner",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 0.0,
+      "shell_iou": 1.0,
+      "random_key": "720260:root-01.1:chain2-1:1",
+      "attempts": 6,
+      "failures": [
+        {
+          "parameters": [
+            [
+              "east_high",
+              "east_low"
+            ],
+            "corner",
+            [
+              false,
+              false
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "parameters": [
+            [
+              "north",
+              "north_side"
+            ],
+            "strip",
+            [
+              "y",
+              false
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "parameters": [
+            [
+              "left_inner",
+              "left_upper"
+            ],
+            "shift_divider",
+            0.3411577588203082
+          ],
+          "issue": "divider_would_reassign_distant_area"
+        },
+        {
+          "parameters": [
+            [
+              "north",
+              "north_side"
+            ],
+            "corner",
+            [
+              false,
+              false
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "parameters": [
+            [
+              "east_end",
+              "east_end_side"
+            ],
+            "strip",
+            [
+              "y",
+              true
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        }
+      ],
+      "parent_genome": "5f6fbdaa03ff79215bb986ce389759b143feb930611bee39359804925b225566",
+      "child_genome": "1b1d5e58afa2437605dc58ac45f2db6ba0e759c8ae6d90cebf89c47e828ceb94",
+      "status": "valid",
+      "package_hash": "5d663c15a8769d71641c384d2af3f58ec9bcbdf64c423b7bded73908ddb93c6c",
+      "layout_hash": "07a722060f61c89a776b67e6ec8b3e460880e4150b00fdbb474863621102e659",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 312,
+        "boss_triangles": 303,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain2-1/2",
+      "root": "root-01.1",
+      "chain": "chain2-1",
+      "step": 2,
+      "operator": "local",
+      "parent_id": "root-01.1/chain2-1/1",
+      "parent_package_hash": "5d663c15a8769d71641c384d2af3f58ec9bcbdf64c423b7bded73908ddb93c6c",
+      "operation": [
+        "shift_opening",
+        "left_core",
+        "left_inner"
+      ],
+      "affected_rooms": [],
+      "moved_or_remapped_portals": [
+        "gate_6"
+      ],
+      "removed_portals": [],
+      "added_portals": [],
+      "tactical_relocations": [],
+      "attempts": 1,
+      "failures": [],
+      "random_key": "720260:root-01.1:chain2-1:2",
+      "parent_genome": "1b1d5e58afa2437605dc58ac45f2db6ba0e759c8ae6d90cebf89c47e828ceb94",
+      "child_genome": "4a4ccbe2204089606197aae9eba9bf805c2cc2a177b26a0b852e0d887f213650",
+      "status": "valid",
+      "package_hash": "83f56ddcd7e513f468a3938675f04df6544f4b6041b9ab362489983bc43fa082",
+      "layout_hash": "f954a93bfea8f603d6117be579878c13825eb614667cf1bbe9417502aba0d866",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 312,
+        "boss_triangles": 303,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain2-1/3",
+      "root": "root-01.1",
+      "chain": "chain2-1",
+      "step": 3,
+      "operator": "envelope_reshape",
+      "parent_id": "root-01.1/chain2-1/2",
+      "parent_package_hash": "83f56ddcd7e513f468a3938675f04df6544f4b6041b9ab362489983bc43fa082",
+      "parameter_edit": {
+        "wing": "west",
+        "room": "left_core",
+        "corner": [
+          0.053438,
+          8.683544
+        ],
+        "chamfer_m": 0.8889944707415942,
+        "profile": "chamfer"
+      },
+      "affected_rooms": [
+        "left_core"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_inner",
+        "left_upper",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 0.39515558450456373,
+      "shell_iou": 0.9978686294060687,
+      "random_key": "720260:root-01.1:chain2-1:3",
+      "attempts": 1,
+      "failures": [],
+      "parent_genome": "4a4ccbe2204089606197aae9eba9bf805c2cc2a177b26a0b852e0d887f213650",
+      "child_genome": "785e654740d8f445ca28f470ecab8efa43aedf19e8b5db9eedef2e13f9aad056",
+      "status": "valid",
+      "package_hash": "d65bf87127abbd7fe417c6f18c9b9f1d06caf9d2b27802882a4d32d87e3584a9",
+      "layout_hash": "9d8e3f6e669235e41bc16ded736ec5778f6ff8cbea76cbe6a49930247b53fed6",
+      "shell_delta_m2": 0.39515558450456373,
+      "static": {
+        "player_triangles": 313,
+        "boss_triangles": 304,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain3-0/0",
+      "root": "root-01.1",
+      "chain": "chain3-0",
+      "step": 0,
+      "operator": "envelope_reshape",
+      "parent_id": "root-01.1",
+      "parent_package_hash": "d40e6faa8866e546daadcf9029b0f14f1302fa556149fea56c36001ae1b292e8",
+      "parameter_edit": {
+        "wing": "west",
+        "room": "left_inner",
+        "corner": [
+          8.341085,
+          12.986026
+        ],
+        "chamfer_m": 0.7485556153247646,
+        "profile": "chamfer"
+      },
+      "affected_rooms": [
+        "left_inner"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_core",
+        "left_upper",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 0.2801677546171188,
+      "shell_iou": 0.9985000864759281,
+      "random_key": "720260:root-01.1:chain3-0:0",
+      "attempts": 1,
+      "failures": [],
+      "parent_genome": "eb1fe0c4f14f8a1a64084e67c852575da71ad43305e0c5c930f5ba32b34f0f26",
+      "child_genome": "82239ca780403e012bf930eb15bca03af74f12061847b2faba4cc83aaa8ba817",
+      "status": "valid",
+      "package_hash": "c062862a28bb41026b70e64c1d83259601c0efb13a80a37b88513697e6223694",
+      "layout_hash": "55eed1be7c2895409940e228c6410da44a645968f4ec89dcb4d6ca81e88a4d8f",
+      "shell_delta_m2": 0.2801677546171188,
+      "static": {
+        "player_triangles": 324,
+        "boss_triangles": 313,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain3-0/1",
+      "root": "root-01.1",
+      "chain": "chain3-0",
+      "step": 1,
+      "operator": "shift_opening",
+      "parent_id": "root-01.1/chain3-0/0",
+      "parent_package_hash": "c062862a28bb41026b70e64c1d83259601c0efb13a80a37b88513697e6223694",
+      "operation": [
+        "shift_opening",
+        "left_inner",
+        "left_upper"
+      ],
+      "affected_rooms": [],
+      "moved_or_remapped_portals": [
+        "gate_9"
+      ],
+      "removed_portals": [],
+      "added_portals": [],
+      "tactical_relocations": [],
+      "attempts": 1,
+      "failures": [],
+      "random_key": "720260:root-01.1:chain3-0:1",
+      "parent_genome": "82239ca780403e012bf930eb15bca03af74f12061847b2faba4cc83aaa8ba817",
+      "child_genome": "0d5e4f5383cc626d5e523ce970343ec9bbeccfa3ae5009d5e330f195198ca832",
+      "status": "valid",
+      "package_hash": "987baacf266b36c87405963152809ad4e61126fd22016472d12c05f229922df6",
+      "layout_hash": "2575575ccb615bff3ceff0733327514a02ad4a9d0d8f300634d8ed94a854fc7d",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 324,
+        "boss_triangles": 313,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain3-0/2",
+      "root": "root-01.1",
+      "chain": "chain3-0",
+      "step": 2,
+      "operator": "wing_resize",
+      "parent_id": "root-01.1/chain3-0/1",
+      "parent_package_hash": "987baacf266b36c87405963152809ad4e61126fd22016472d12c05f229922df6",
+      "parameter_edit": {
+        "wing": "west",
+        "axis": "depth",
+        "amount_m": -0.5284441758354845,
+        "facade": [
+          0.053438,
+          2.086704,
+          8.683544
+        ],
+        "room": "left_core"
+      },
+      "affected_rooms": [
+        "left_core"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_inner",
+        "left_upper",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 1.0744675756243138,
+      "shell_iou": 0.9942390609707566,
+      "random_key": "720260:root-01.1:chain3-0:2",
+      "attempts": 1,
+      "failures": [],
+      "parent_genome": "0d5e4f5383cc626d5e523ce970343ec9bbeccfa3ae5009d5e330f195198ca832",
+      "child_genome": "c2c4293b04578b3bd31a382476fb62438872cdf91f02f4cc3308146514128344",
+      "status": "valid",
+      "package_hash": "25a5cdc21fd0cde0a448f28f5567406b07b025df38c10fb935524e327ccd5cce",
+      "layout_hash": "006c992ec9e583d1f086c16ae60ee211447afe718133e91913640ace11081f56",
+      "shell_delta_m2": 1.0744675756243138,
+      "static": {
+        "player_triangles": 323,
+        "boss_triangles": 308,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain3-0/3",
+      "root": "root-01.1",
+      "chain": "chain3-0",
+      "step": 3,
+      "operator": "region_repartition",
+      "parent_id": "root-01.1/chain3-0/2",
+      "parent_package_hash": "25a5cdc21fd0cde0a448f28f5567406b07b025df38c10fb935524e327ccd5cce",
+      "parameter_edit": {
+        "mother": "left_core",
+        "pocket": "left_upper",
+        "method": "shift_divider",
+        "wall": [
+          [
+            5.492514,
+            7.710359
+          ],
+          [
+            5.492514,
+            4.236621
+          ]
+        ],
+        "offset_m": -0.31831941187091883
+      },
+      "affected_rooms": [
+        "left_core",
+        "left_upper"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_inner",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 0.0,
+      "shell_iou": 1.0,
+      "random_key": "720260:root-01.1:chain3-0:3",
+      "attempts": 6,
+      "failures": [
+        {
+          "parameters": [
+            [
+              "north",
+              "north_side"
+            ],
+            "corner",
+            [
+              true,
+              false
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "parameters": [
+            [
+              "left_core",
+              "left_core_side"
+            ],
+            "strip",
+            [
+              "x",
+              true
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "parameters": [
+            [
+              "left_inner",
+              "left_upper"
+            ],
+            "shift_divider",
+            -0.44293847600778613
+          ],
+          "issue": "explicit_internal_opening_edit_protected"
+        },
+        {
+          "parameters": [
+            [
+              "east_high",
+              "east_low"
+            ],
+            "corner",
+            [
+              false,
+              false
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "parameters": [
+            [
+              "north",
+              "north_side"
+            ],
+            "strip",
+            [
+              "y",
+              true
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        }
+      ],
+      "parent_genome": "c2c4293b04578b3bd31a382476fb62438872cdf91f02f4cc3308146514128344",
+      "child_genome": "de778f9cf86e3e2c8a32f2abfae17db8edb055e90a8242815b5df4f4c28acdcb",
+      "status": "valid",
+      "package_hash": "fb53444712d73f97d26adaf1935a69cbc2010eefcf119a0cc18e901d66670d61",
+      "layout_hash": "685ddd536b790fae6f8a1644d6e76444e2ebe1fa74cdcb1fbe34bc2285c2fc62",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 323,
+        "boss_triangles": 308,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain3-1/0",
+      "root": "root-01.1",
+      "chain": "chain3-1",
+      "step": 0,
+      "operator": "envelope_reshape",
+      "parent_id": "root-01.1",
+      "parent_package_hash": "d40e6faa8866e546daadcf9029b0f14f1302fa556149fea56c36001ae1b292e8",
+      "parameter_edit": {
+        "wing": "west",
+        "room": "left_core",
+        "corner": [
+          0.053438,
+          3.836261
+        ],
+        "chamfer_m": 0.6266035833065345,
+        "profile": "chamfer"
+      },
+      "affected_rooms": [
+        "left_core"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_inner",
+        "left_upper",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 0.19631602530629455,
+      "shell_iou": 0.9989489973185841,
+      "random_key": "720260:root-01.1:chain3-1:0",
+      "attempts": 1,
+      "failures": [],
+      "parent_genome": "eb1fe0c4f14f8a1a64084e67c852575da71ad43305e0c5c930f5ba32b34f0f26",
+      "child_genome": "8af5141c730e184d02060af199325d21041152a434537202e71d0508b657ec79",
+      "status": "valid",
+      "package_hash": "b2c931f161fa81dc94d983ada0f633491c8beec5ccb1441cb886a3c7fe0c2253",
+      "layout_hash": "ab56116a0407acb2d21dac1500847ec3d4e4ad2309840676061548e1d859e5be",
+      "shell_delta_m2": 0.19631602530629455,
+      "static": {
+        "player_triangles": 324,
+        "boss_triangles": 313,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain3-1/1",
+      "root": "root-01.1",
+      "chain": "chain3-1",
+      "step": 1,
+      "operator": "shift_opening",
+      "parent_id": "root-01.1/chain3-1/0",
+      "parent_package_hash": "b2c931f161fa81dc94d983ada0f633491c8beec5ccb1441cb886a3c7fe0c2253",
+      "operation": [
+        "shift_opening",
+        "left_inner",
+        "left_upper"
+      ],
+      "affected_rooms": [],
+      "moved_or_remapped_portals": [
+        "gate_9"
+      ],
+      "removed_portals": [],
+      "added_portals": [],
+      "tactical_relocations": [],
+      "attempts": 1,
+      "failures": [],
+      "random_key": "720260:root-01.1:chain3-1:1",
+      "parent_genome": "8af5141c730e184d02060af199325d21041152a434537202e71d0508b657ec79",
+      "child_genome": "ce28ed9e095495be734d75dd590d0349370efeb3c0118bfd9a5ae9d029dcf927",
+      "status": "valid",
+      "package_hash": "6ac36d60f0434e324bb3d40885fad2a88580272733890025be86645ffd056f91",
+      "layout_hash": "ebba72a6f1d622f8569a2c27a0ca45e86626562ea745e8efb3da598d8b45e91b",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 324,
+        "boss_triangles": 313,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain3-1/2",
+      "root": "root-01.1",
+      "chain": "chain3-1",
+      "step": 2,
+      "operator": "wing_resize",
+      "parent_id": "root-01.1/chain3-1/1",
+      "parent_package_hash": "6ac36d60f0434e324bb3d40885fad2a88580272733890025be86645ffd056f91",
+      "parameter_edit": {
+        "wing": "west",
+        "axis": "depth",
+        "amount_m": -0.34172020472205833,
+        "facade": [
+          2.888598,
+          8.449501,
+          -2.735637
+        ],
+        "room": "north"
+      },
+      "affected_rooms": [
+        "north"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_upper"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 1.900272911599509,
+      "shell_iou": 0.9898159450564685,
+      "random_key": "720260:root-01.1:chain3-1:2",
+      "attempts": 3,
+      "failures": [
+        {
+          "parameters": [
+            "depth",
+            "west",
+            0.8188415099001797,
+            [
+              "left_core",
+              0.053438,
+              2.086704,
+              8.683544,
+              1
+            ]
+          ],
+          "issue": "net_playable_area_ratio"
+        },
+        {
+          "parameters": [
+            "length",
+            "east",
+            0.3382193758812667,
+            null
+          ],
+          "issue": "net_playable_area_ratio"
+        }
+      ],
+      "parent_genome": "ce28ed9e095495be734d75dd590d0349370efeb3c0118bfd9a5ae9d029dcf927",
+      "child_genome": "6593cc83edd6b99c0aa5e74e9e64c815ab535b86af157a436c330f92c76d5da2",
+      "status": "valid",
+      "package_hash": "8eea1d220e00643867ebbb46bfc0aca712e04a50aa3b280cf29988809a5be949",
+      "layout_hash": "170da928e9c77273712c9617d3d6106b16d25d5e2b3b3ef8e4c0212f285d9309",
+      "shell_delta_m2": 1.900272911599509,
+      "static": {
+        "player_triangles": 324,
+        "boss_triangles": 313,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/chain3-1/3",
+      "root": "root-01.1",
+      "chain": "chain3-1",
+      "step": 3,
+      "operator": "region_repartition",
+      "parent_id": "root-01.1/chain3-1/2",
+      "parent_package_hash": "8eea1d220e00643867ebbb46bfc0aca712e04a50aa3b280cf29988809a5be949",
+      "parameter_edit": {
+        "mother": "left_core",
+        "pocket": "left_upper",
+        "method": "shift_divider",
+        "wall": [
+          [
+            5.492514,
+            7.710359
+          ],
+          [
+            5.492514,
+            4.236621
+          ]
+        ],
+        "offset_m": -0.3199709892191029
+      },
+      "affected_rooms": [
+        "left_core",
+        "left_upper"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_inner",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 0.0,
+      "shell_iou": 1.0,
+      "random_key": "720260:root-01.1:chain3-1:3",
+      "attempts": 6,
+      "failures": [
+        {
+          "parameters": [
+            [
+              "left_inner",
+              "left_low"
+            ],
+            "corner",
+            [
+              true,
+              false
+            ]
+          ],
+          "issue": "explicit_boundary_opening_edit_protected"
+        },
+        {
+          "parameters": [
+            [
+              "left_core",
+              "left_core_side"
+            ],
+            "strip",
+            [
+              "x",
+              false
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "parameters": [
+            [
+              "left_inner",
+              "left_upper"
+            ],
+            "shift_divider",
+            0.25348724969033665
+          ],
+          "issue": "divider_would_reassign_distant_area"
+        },
+        {
+          "parameters": [
+            [
+              "north",
+              "north_side"
+            ],
+            "corner",
+            [
+              false,
+              false
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "parameters": [
+            [
+              "north",
+              "north_side"
+            ],
+            "strip",
+            [
+              "y",
+              false
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        }
+      ],
+      "parent_genome": "6593cc83edd6b99c0aa5e74e9e64c815ab535b86af157a436c330f92c76d5da2",
+      "child_genome": "800afeea7461e4e558c5b104f0ee1e9cdd49849034f77bb6824fcdfd70deb15e",
+      "status": "valid",
+      "package_hash": "88ab8d30159da1a70ec31e76ba245f9adbdb5b591ce147e72cbcd8e238805931",
+      "layout_hash": "2b6283eaeac12c321e9d3ad9b989cc3a333cc2efcd144b62dc7282723ef8b81a",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 324,
+        "boss_triangles": 313,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/coverage/0",
+      "root": "root-01.1",
+      "chain": "coverage",
+      "step": 0,
+      "operator": "merge",
+      "parent_id": "root-01.1",
+      "parent_package_hash": "d40e6faa8866e546daadcf9029b0f14f1302fa556149fea56c36001ae1b292e8",
+      "attempts": 1,
+      "failures": [
+        {
+          "operation": [
+            "merge",
+            "east_high",
+            "east_low"
+          ],
+          "issue": "invalid_opening_backbone"
+        }
+      ],
+      "issue": "all_local_attempts_failed",
+      "random_key": "720260:root-01.1:coverage:0",
+      "parent_genome": "eb1fe0c4f14f8a1a64084e67c852575da71ad43305e0c5c930f5ba32b34f0f26",
+      "child_genome": null,
+      "status": "rejected"
+    },
+    {
+      "id": "root-01.1/coverage/1",
+      "root": "root-01.1",
+      "chain": "coverage",
+      "step": 1,
+      "operator": "split",
+      "parent_id": "root-01.1",
+      "parent_package_hash": "d40e6faa8866e546daadcf9029b0f14f1302fa556149fea56c36001ae1b292e8",
+      "operation": [
+        "split",
+        "left_inner",
+        "left_low"
+      ],
+      "affected_rooms": [
+        "left_inner",
+        "left_low"
+      ],
+      "moved_or_remapped_portals": [
+        "gate_9"
+      ],
+      "removed_portals": [],
+      "added_portals": [
+        "v2_left_inner_0",
+        "v2_left_inner_1"
+      ],
+      "tactical_relocations": [
+        {
+          "id": "left_inner_block",
+          "before": [
+            5.1095463989017835,
+            10.508942817305027
+          ],
+          "after": [
+            3.68032261569866,
+            11.449543084883153
+          ],
+          "room_before": "left_inner",
+          "room_after": "left_inner"
+        },
+        {
+          "id": "supply_2",
+          "before": [
+            6.791018027343752,
+            9.303110644531248
+          ],
+          "after": [
+            5.718062027417429,
+            8.713039330515777
+          ],
+          "room_before": "left_inner",
+          "room_after": "left_low"
+        }
+      ],
+      "attempts": 1,
+      "failures": [],
+      "random_key": "720260:root-01.1:coverage:1",
+      "parent_genome": "eb1fe0c4f14f8a1a64084e67c852575da71ad43305e0c5c930f5ba32b34f0f26",
+      "child_genome": "dc6154fc4de9dcd9c35cb618df7f8e6ad5f5b8db3d161325a483412b89e3d981",
+      "status": "valid",
+      "package_hash": "a7a3b0cef3454c6b545e5c1b814c7b21ad86aa6e4b0caaea2aa355532918ead6",
+      "layout_hash": "5a8ffeb25144c140d50794fe654a08f51d319e91c0cfe645622de3262462c70f",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 347,
+        "boss_triangles": 286,
+        "links": 34,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 10,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/coverage/2",
+      "root": "root-01.1",
+      "chain": "coverage",
+      "step": 2,
+      "operator": "move_partition",
+      "parent_id": "root-01.1",
+      "parent_package_hash": "d40e6faa8866e546daadcf9029b0f14f1302fa556149fea56c36001ae1b292e8",
+      "attempts": 1,
+      "failures": [
+        {
+          "operation": [
+            "move_partition",
+            "east_high",
+            "east_low"
+          ],
+          "issue": "region_boundary_opening_lost:gate_3"
+        }
+      ],
+      "issue": "all_local_attempts_failed",
+      "random_key": "720260:root-01.1:coverage:2",
+      "parent_genome": "eb1fe0c4f14f8a1a64084e67c852575da71ad43305e0c5c930f5ba32b34f0f26",
+      "child_genome": null,
+      "status": "rejected"
+    },
+    {
+      "id": "root-01.1/coverage/3",
+      "root": "root-01.1",
+      "chain": "coverage",
+      "step": 3,
+      "operator": "shift_opening",
+      "parent_id": "root-01.1",
+      "parent_package_hash": "d40e6faa8866e546daadcf9029b0f14f1302fa556149fea56c36001ae1b292e8",
+      "operation": [
+        "shift_opening",
+        "left_core",
+        "left_inner"
+      ],
+      "affected_rooms": [],
+      "moved_or_remapped_portals": [
+        "gate_6"
+      ],
+      "removed_portals": [],
+      "added_portals": [],
+      "tactical_relocations": [],
+      "attempts": 2,
+      "failures": [
+        {
+          "operation": [
+            "shift_opening",
+            "east_high",
+            "east_low"
+          ],
+          "issue": "local_shift_requires_single_opening"
+        }
+      ],
+      "random_key": "720260:root-01.1:coverage:3",
+      "parent_genome": "eb1fe0c4f14f8a1a64084e67c852575da71ad43305e0c5c930f5ba32b34f0f26",
+      "child_genome": "518dcee3603c886f3de4da00ad957de14471635f994934b848147426952a732f",
+      "status": "valid",
+      "package_hash": "6043dec2799e80f4ad87adad091914eec6076b57a696b5808e91d1024bef812c",
+      "layout_hash": "ae3536f87a92c875957b0b91dc70372268ac77972d94bf8b5dca43a04ce27aa7",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 323,
+        "boss_triangles": 312,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/coverage/4",
+      "root": "root-01.1",
+      "chain": "coverage",
+      "step": 4,
+      "operator": "seal_connection",
+      "parent_id": "root-01.1",
+      "parent_package_hash": "d40e6faa8866e546daadcf9029b0f14f1302fa556149fea56c36001ae1b292e8",
+      "operation": [
+        "seal_connection",
+        "left_core",
+        "left_upper"
+      ],
+      "affected_rooms": [],
+      "moved_or_remapped_portals": [],
+      "removed_portals": [
+        "gate_7"
+      ],
+      "added_portals": [],
+      "tactical_relocations": [],
+      "attempts": 1,
+      "failures": [],
+      "random_key": "720260:root-01.1:coverage:4",
+      "parent_genome": "eb1fe0c4f14f8a1a64084e67c852575da71ad43305e0c5c930f5ba32b34f0f26",
+      "child_genome": "c9298a051b0d66f5ad51ffa1097750f962014e1128e56bcdb00faf1d55a45ea0",
+      "status": "valid",
+      "package_hash": "cf1e14a5c5bd6dbe33e96787973a403245a1850bfe34c2e1e522d417709ca616",
+      "layout_hash": "f7b855f526636604d45b4797dc5cfbff793f73a5d24c3e55b74a290cf534e2d1",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 323,
+        "boss_triangles": 312,
+        "links": 28,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 1,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-01.1/coverage/5",
+      "root": "root-01.1",
+      "chain": "coverage",
+      "step": 5,
+      "operator": "restore_connection",
+      "parent_id": "root-01.1/coverage/4",
+      "parent_package_hash": "cf1e14a5c5bd6dbe33e96787973a403245a1850bfe34c2e1e522d417709ca616",
+      "operation": [
+        "restore_connection",
+        "left_core",
+        "left_upper"
+      ],
+      "affected_rooms": [],
+      "moved_or_remapped_portals": [],
+      "removed_portals": [],
+      "added_portals": [
+        "gate_7"
+      ],
+      "tactical_relocations": [],
+      "attempts": 1,
+      "failures": [],
+      "random_key": "720260:root-01.1:coverage:5",
+      "parent_genome": "c9298a051b0d66f5ad51ffa1097750f962014e1128e56bcdb00faf1d55a45ea0",
+      "child_genome": "c0f199c63cbaacdc48e558fbbae66ce4d008fa0e3b4a0c264519890fd04fa9f7",
+      "status": "valid",
+      "package_hash": "b413979d80e0480b03f50cfcf14b0d58e5737c0b32dd2860f7501e4ee9267992",
+      "layout_hash": "923f4e30bd72bb1e80a98672d49be12430229ddc44e63c4789285b5cce8ea0d0",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 323,
+        "boss_triangles": 312,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_12",
+          "gate_4",
+          "gate_7",
+          "gate_9"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 2,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain0-0/0",
+      "root": "root-07.1",
+      "chain": "chain0-0",
+      "step": 0,
+      "operator": "wing_resize",
+      "parent_id": "root-07.1",
+      "parent_package_hash": "31485e111d5b789537f94cd2c7ecf4fe10377f4930dd512c2ba923c8ebf18ff2",
+      "parameter_edit": {
+        "wing": "west",
+        "axis": "depth",
+        "amount_m": 0.6149377195287554,
+        "facade": [
+          2.681969,
+          7.79331,
+          10.637362
+        ],
+        "room": "north"
+      },
+      "affected_rooms": [
+        "north"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_15",
+        "gate_16",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 3.1431563782738308,
+      "shell_iou": 0.9832617836032519,
+      "random_key": "720260:root-07.1:chain0-0:0",
+      "attempts": 1,
+      "failures": [],
+      "parent_genome": "4dcde8bf1f5fde61cfd8a7595756c0d6c3df4a677e83ad244dba6821618d0bbd",
+      "child_genome": "f401469f49921f4c088394fe25803bc70209b34de2edcab9dfb72d6174ac6c62",
+      "status": "valid",
+      "package_hash": "f23484bd978f658d7483aaba2e02e9911cda9b08b9004eee85103b825a977ba7",
+      "layout_hash": "73aff25a0ac95ae24e3c4708f3e478386ea414ed12aa925f86524967583e8880",
+      "shell_delta_m2": 3.1431563782738308,
+      "static": {
+        "player_triangles": 340,
+        "boss_triangles": 330,
+        "links": 34,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain0-0/1",
+      "root": "root-07.1",
+      "chain": "chain0-0",
+      "step": 1,
+      "operator": "local",
+      "parent_id": "root-07.1/chain0-0/0",
+      "parent_package_hash": "f23484bd978f658d7483aaba2e02e9911cda9b08b9004eee85103b825a977ba7",
+      "operation": [
+        "move_partition",
+        "left_inner",
+        "left_low"
+      ],
+      "affected_rooms": [
+        "left_inner",
+        "left_low"
+      ],
+      "moved_or_remapped_portals": [
+        "gate_12",
+        "gate_13"
+      ],
+      "removed_portals": [],
+      "added_portals": [],
+      "tactical_relocations": [],
+      "attempts": 2,
+      "failures": [
+        {
+          "operation": [
+            "move_partition",
+            "east_high",
+            "east_low"
+          ],
+          "issue": "invalid_opening_backbone"
+        }
+      ],
+      "random_key": "720260:root-07.1:chain0-0:1",
+      "parent_genome": "f401469f49921f4c088394fe25803bc70209b34de2edcab9dfb72d6174ac6c62",
+      "child_genome": "3851decbc642a9f020baddbad4417a8fe89c86477568b7db992b39d121e4cdfa",
+      "status": "valid",
+      "package_hash": "3bec59c67aff7a6a0d6cdc1bc05107a8315c8bed5149d38dfa54607f8a4514f2",
+      "layout_hash": "095cb4abe666a79de05a3486a72ebfbd8ec0c6fa6cea53a8ffa46fac53ced73c",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 340,
+        "boss_triangles": 330,
+        "links": 34,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain0-1/0",
+      "root": "root-07.1",
+      "chain": "chain0-1",
+      "step": 0,
+      "operator": "wing_resize",
+      "parent_id": "root-07.1",
+      "parent_package_hash": "31485e111d5b789537f94cd2c7ecf4fe10377f4930dd512c2ba923c8ebf18ff2",
+      "parameter_edit": {
+        "wing": "west",
+        "axis": "depth",
+        "amount_m": -0.7197719732853625,
+        "facade": [
+          0.556631,
+          2.681969,
+          3.236907
+        ],
+        "room": "left_core"
+      },
+      "affected_rooms": [
+        "left_core"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_15",
+        "gate_16",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 1.5297587261583663,
+      "shell_iou": 0.9917149149861114,
+      "random_key": "720260:root-07.1:chain0-1:0",
+      "attempts": 4,
+      "failures": [
+        {
+          "parameters": [
+            "depth",
+            "east",
+            -0.3765666926268446,
+            [
+              "east_end",
+              16.066964,
+              18.224402,
+              -2.104668,
+              -1
+            ]
+          ],
+          "issue": "inherited_opening_does_not_fit:gate_1"
+        },
+        {
+          "parameters": [
+            "length",
+            "east",
+            -0.6631663856936351,
+            null
+          ],
+          "issue": "small_room:east_end"
+        },
+        {
+          "parameters": [
+            "length",
+            "west",
+            -0.5401071922820597,
+            null
+          ],
+          "issue": "morph_changed_unrelated_region:hall"
+        }
+      ],
+      "parent_genome": "4dcde8bf1f5fde61cfd8a7595756c0d6c3df4a677e83ad244dba6821618d0bbd",
+      "child_genome": "976b39732cf74a0db1eaa0507fe8fc01dd86f0dc8db6da0ba6861a0701290d1d",
+      "status": "valid",
+      "package_hash": "856e69fc53c331844f07dc1be30ea4dbaf85db59ff176a511a19ff7314b1a5be",
+      "layout_hash": "d82bdf9a4079730247c472d92d9fff2ff765e81e5bff34ed84343a619c3fcfe0",
+      "shell_delta_m2": 1.5297587261583663,
+      "static": {
+        "player_triangles": 335,
+        "boss_triangles": 325,
+        "links": 34,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain0-1/1",
+      "root": "root-07.1",
+      "chain": "chain0-1",
+      "step": 1,
+      "operator": "local",
+      "parent_id": "root-07.1/chain0-1/0",
+      "parent_package_hash": "856e69fc53c331844f07dc1be30ea4dbaf85db59ff176a511a19ff7314b1a5be",
+      "operation": [
+        "shift_opening",
+        "left_core",
+        "left_upper"
+      ],
+      "affected_rooms": [],
+      "moved_or_remapped_portals": [
+        "gate_11"
+      ],
+      "removed_portals": [],
+      "added_portals": [],
+      "tactical_relocations": [],
+      "attempts": 2,
+      "failures": [
+        {
+          "operation": [
+            "shift_opening",
+            "east_high",
+            "east_low"
+          ],
+          "issue": "local_shift_requires_single_opening"
+        }
+      ],
+      "random_key": "720260:root-07.1:chain0-1:1",
+      "parent_genome": "976b39732cf74a0db1eaa0507fe8fc01dd86f0dc8db6da0ba6861a0701290d1d",
+      "child_genome": "d1a2d56d1ead64d805770605ad130c48f99fc5d2925ae122c1186589ac4abcc3",
+      "status": "valid",
+      "package_hash": "158553ad475732667627d0472087d3538bca96958b971fbdbbeabc8a95deb4bb",
+      "layout_hash": "9fcb3ed622a6be9fafbca75a8a7749b9c7ca6ae21bddc971c529167ec4745614",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 335,
+        "boss_triangles": 325,
+        "links": 34,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain1-0/0",
+      "root": "root-07.1",
+      "chain": "chain1-0",
+      "step": 0,
+      "operator": "local",
+      "parent_id": "root-07.1",
+      "parent_package_hash": "31485e111d5b789537f94cd2c7ecf4fe10377f4930dd512c2ba923c8ebf18ff2",
+      "operation": [
+        "move_partition",
+        "left_inner",
+        "left_low"
+      ],
+      "affected_rooms": [
+        "left_inner",
+        "left_low"
+      ],
+      "moved_or_remapped_portals": [
+        "gate_12",
+        "gate_13"
+      ],
+      "removed_portals": [],
+      "added_portals": [],
+      "tactical_relocations": [],
+      "attempts": 4,
+      "failures": [
+        {
+          "operation": [
+            "shift_opening",
+            "left_inner",
+            "left_low"
+          ],
+          "issue": "local_shift_requires_single_opening"
+        },
+        {
+          "operation": [
+            "shift_opening",
+            "left_core",
+            "left_inner"
+          ],
+          "issue": "local_shift_requires_single_opening"
+        },
+        {
+          "operation": [
+            "merge",
+            "east_high",
+            "east_low"
+          ],
+          "issue": "invalid_opening_backbone"
+        }
+      ],
+      "random_key": "720260:root-07.1:chain1-0:0",
+      "parent_genome": "4dcde8bf1f5fde61cfd8a7595756c0d6c3df4a677e83ad244dba6821618d0bbd",
+      "child_genome": "7b307f99709b8ac0667b8f582c36af285f9a6792074e5ca954fed0750323aad3",
+      "status": "valid",
+      "package_hash": "da032fbc92d6e3f49ee4db2de21357b8da245302728061b65da99db088de93fb",
+      "layout_hash": "691099074fc9b557d9a96b5ac5ace4cae85a11acd8c3d4fe6d78cedbd7e6087f",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 340,
+        "boss_triangles": 330,
+        "links": 34,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain1-0/1",
+      "root": "root-07.1",
+      "chain": "chain1-0",
+      "step": 1,
+      "operator": "envelope_reshape",
+      "parent_id": "root-07.1/chain1-0/0",
+      "parent_package_hash": "da032fbc92d6e3f49ee4db2de21357b8da245302728061b65da99db088de93fb",
+      "parameter_edit": {
+        "wing": "west",
+        "room": "north",
+        "corner": [
+          2.681969,
+          10.637362
+        ],
+        "chamfer_m": 0.8051884260303521,
+        "profile": "chamfer"
+      },
+      "affected_rooms": [
+        "north"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_15",
+        "gate_16",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 0.3241642007066177,
+      "shell_iou": 0.9982443453889893,
+      "random_key": "720260:root-07.1:chain1-0:1",
+      "attempts": 1,
+      "failures": [],
+      "parent_genome": "7b307f99709b8ac0667b8f582c36af285f9a6792074e5ca954fed0750323aad3",
+      "child_genome": "d0c5f303f73aac5d57ef948dcb8f7f62e12481f9a2213746d975c37d4b0e9229",
+      "status": "valid",
+      "package_hash": "47c775d011449cf02c3292fe317cf2b8ba177f07ffa4600716e9d20c8a15d477",
+      "layout_hash": "b93a24713601983099a112ee7786540b8a0a8d1137e47beed4545128763e4332",
+      "shell_delta_m2": 0.3241642007066177,
+      "static": {
+        "player_triangles": 341,
+        "boss_triangles": 331,
+        "links": 34,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain1-1/0",
+      "root": "root-07.1",
+      "chain": "chain1-1",
+      "step": 0,
+      "operator": "local",
+      "parent_id": "root-07.1",
+      "parent_package_hash": "31485e111d5b789537f94cd2c7ecf4fe10377f4930dd512c2ba923c8ebf18ff2",
+      "operation": [
+        "seal_connection",
+        "left_core",
+        "left_inner"
+      ],
+      "affected_rooms": [],
+      "moved_or_remapped_portals": [],
+      "removed_portals": [
+        "gate_10",
+        "gate_9"
+      ],
+      "added_portals": [],
+      "tactical_relocations": [],
+      "attempts": 1,
+      "failures": [],
+      "random_key": "720260:root-07.1:chain1-1:0",
+      "parent_genome": "4dcde8bf1f5fde61cfd8a7595756c0d6c3df4a677e83ad244dba6821618d0bbd",
+      "child_genome": "8b9846abaa1035c39ee80a232573cc94b41e984723ee9a1558e130bd8c659088",
+      "status": "valid",
+      "package_hash": "6fdf985d3eb30c4b21bebf38a7d6f526788f65851a1a7cf35dc9567dd11c5c72",
+      "layout_hash": "e170b51cab3e418ed47176727b3d9a3999f5c64532a7492ec5e8c91463d198c7",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 340,
+        "boss_triangles": 330,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 6,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain1-1/1",
+      "root": "root-07.1",
+      "chain": "chain1-1",
+      "step": 1,
+      "operator": "envelope_reshape",
+      "parent_id": "root-07.1/chain1-1/0",
+      "parent_package_hash": "6fdf985d3eb30c4b21bebf38a7d6f526788f65851a1a7cf35dc9567dd11c5c72",
+      "parameter_edit": {
+        "wing": "west",
+        "room": "north",
+        "corner": [
+          7.79331,
+          10.637362
+        ],
+        "chamfer_m": 0.6539853804969133,
+        "profile": "chamfer"
+      },
+      "affected_rooms": [
+        "north"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_15",
+        "gate_16",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 0.21384843895184613,
+      "shell_iou": 0.9988418091908827,
+      "random_key": "720260:root-07.1:chain1-1:1",
+      "attempts": 2,
+      "failures": [
+        {
+          "parameters": [
+            [
+              "left_low",
+              [
+                7.695055,
+                -6.968547
+              ],
+              [
+                0.0,
+                9.628375
+              ],
+              [
+                -7.138424,
+                0.0
+              ]
+            ],
+            0.986117139047112
+          ],
+          "issue": "v2_sibling_clearance_or_ratio:left_inner"
+        }
+      ],
+      "parent_genome": "8b9846abaa1035c39ee80a232573cc94b41e984723ee9a1558e130bd8c659088",
+      "child_genome": "08fa3b3024c7573e214364239b4d6268749757bd3ae10cb5c629a356dada71e5",
+      "status": "valid",
+      "package_hash": "4878c1b9e8b29d34733abbc023bfb86eec0dd124b7e02841e29db7c08983e507",
+      "layout_hash": "2da4c9b4243da11c410ba04bac54635dad20670cc02515aab7a30bfb065c39ff",
+      "shell_delta_m2": 0.21384843895184613,
+      "static": {
+        "player_triangles": 341,
+        "boss_triangles": 331,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 6,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain2-0/0",
+      "root": "root-07.1",
+      "chain": "chain2-0",
+      "step": 0,
+      "operator": "wing_resize",
+      "parent_id": "root-07.1",
+      "parent_package_hash": "31485e111d5b789537f94cd2c7ecf4fe10377f4930dd512c2ba923c8ebf18ff2",
+      "parameter_edit": {
+        "wing": "west",
+        "axis": "depth",
+        "amount_m": 0.42417229971616754,
+        "facade": [
+          0.556631,
+          2.681969,
+          3.236907
+        ],
+        "room": "left_core"
+      },
+      "affected_rooms": [
+        "left_core"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_15",
+        "gate_16",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 0.9015095071341599,
+      "shell_iou": 0.995141199721091,
+      "random_key": "720260:root-07.1:chain2-0:0",
+      "attempts": 1,
+      "failures": [],
+      "parent_genome": "4dcde8bf1f5fde61cfd8a7595756c0d6c3df4a677e83ad244dba6821618d0bbd",
+      "child_genome": "c91542bc5ea71b76f43d6f5ac2a5ab7112b481959df3140cd3ab047f76dfc36b",
+      "status": "valid",
+      "package_hash": "681b2efe1ab88fc103fd28e289d99f71c65e5608a086b078eaa3e5b7eabe1777",
+      "layout_hash": "0b10680085d9f814317061d57abf1f87b3859f2c48fbc323208c90a051b76ff4",
+      "shell_delta_m2": 0.9015095071341599,
+      "static": {
+        "player_triangles": 342,
+        "boss_triangles": 335,
+        "links": 34,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain2-0/1",
+      "root": "root-07.1",
+      "chain": "chain2-0",
+      "step": 1,
+      "operator": "region_repartition",
+      "parent_id": "root-07.1/chain2-0/0",
+      "parent_package_hash": "681b2efe1ab88fc103fd28e289d99f71c65e5608a086b078eaa3e5b7eabe1777",
+      "random_key": "720260:root-07.1:chain2-0:1",
+      "attempts": 8,
+      "failures": [
+        {
+          "parameters": [
+            [
+              "east_high",
+              "east_low"
+            ],
+            "corner",
+            [
+              false,
+              true
+            ]
+          ],
+          "issue": "invalid_opening_backbone"
+        },
+        {
+          "parameters": [
+            [
+              "east_end",
+              "east_end_side"
+            ],
+            "strip",
+            [
+              "y",
+              false
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "parameters": [
+            [
+              "left_core",
+              "left_upper"
+            ],
+            "shift_divider",
+            -0.32875879248553347
+          ],
+          "issue": "region_boundary_opening_lost:gate_2"
+        },
+        {
+          "parameters": [
+            [
+              "left_core",
+              "left_core_side"
+            ],
+            "corner",
+            [
+              true,
+              true
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "parameters": [
+            [
+              "east_end",
+              "east_end_side"
+            ],
+            "strip",
+            [
+              "x",
+              true
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "parameters": [
+            [
+              "left_core",
+              "left_inner"
+            ],
+            "shift_divider",
+            0.32776574000019254
+          ],
+          "issue": "v2_invalid_corner_L:left_inner"
+        },
+        {
+          "parameters": [
+            [
+              "left_inner",
+              "left_low"
+            ],
+            "corner",
+            [
+              false,
+              true
+            ]
+          ],
+          "issue": "region_boundary_opening_lost:gate_9"
+        },
+        {
+          "parameters": [
+            [
+              "north",
+              "north_side"
+            ],
+            "strip",
+            [
+              "y",
+              true
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        }
+      ],
+      "issue": "all_geometry_attempts_failed",
+      "parent_genome": "c91542bc5ea71b76f43d6f5ac2a5ab7112b481959df3140cd3ab047f76dfc36b",
+      "child_genome": null,
+      "status": "rejected"
+    },
+    {
+      "id": "root-07.1/chain2-0/2",
+      "root": "root-07.1",
+      "chain": "chain2-0",
+      "step": 2,
+      "operator": "local",
+      "status": "blocked_dependency",
+      "attempts": 0
+    },
+    {
+      "id": "root-07.1/chain2-0/3",
+      "root": "root-07.1",
+      "chain": "chain2-0",
+      "step": 3,
+      "operator": "envelope_reshape",
+      "status": "blocked_dependency",
+      "attempts": 0
+    },
+    {
+      "id": "root-07.1/chain2-1/0",
+      "root": "root-07.1",
+      "chain": "chain2-1",
+      "step": 0,
+      "operator": "wing_resize",
+      "parent_id": "root-07.1",
+      "parent_package_hash": "31485e111d5b789537f94cd2c7ecf4fe10377f4930dd512c2ba923c8ebf18ff2",
+      "parameter_edit": {
+        "wing": "west",
+        "axis": "depth",
+        "amount_m": -0.4905770278011915,
+        "facade": [
+          2.681969,
+          7.79331,
+          10.637362
+        ],
+        "room": "north"
+      },
+      "affected_rooms": [
+        "north"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_15",
+        "gate_16",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 2.507506475858366,
+      "shell_iou": 0.9864194895769386,
+      "random_key": "720260:root-07.1:chain2-1:0",
+      "attempts": 1,
+      "failures": [],
+      "parent_genome": "4dcde8bf1f5fde61cfd8a7595756c0d6c3df4a677e83ad244dba6821618d0bbd",
+      "child_genome": "38ec86721c0a736409ea198250957e7d7ace9702f7fa66b68d7d77c643badc7b",
+      "status": "valid",
+      "package_hash": "389b4d17aaf938a3f0b731e5dcbbfb7e6f0b1b75b8ad0dbd43d240552ae1821e",
+      "layout_hash": "c607b9ff2a7e02e2916b80f115cccfd04f03d657022a2b1bd418ddd9261d6349",
+      "shell_delta_m2": 2.507506475858366,
+      "static": {
+        "player_triangles": 340,
+        "boss_triangles": 330,
+        "links": 34,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain2-1/1",
+      "root": "root-07.1",
+      "chain": "chain2-1",
+      "step": 1,
+      "operator": "region_repartition",
+      "parent_id": "root-07.1/chain2-1/0",
+      "parent_package_hash": "389b4d17aaf938a3f0b731e5dcbbfb7e6f0b1b75b8ad0dbd43d240552ae1821e",
+      "parameter_edit": {
+        "mother": "left_core",
+        "pocket": "left_upper",
+        "method": "shift_divider",
+        "wall": [
+          [
+            4.982486,
+            2.810993
+          ],
+          [
+            4.982486,
+            -1.199978
+          ]
+        ],
+        "offset_m": 0.26185335237447277
+      },
+      "affected_rooms": [
+        "left_core",
+        "left_upper"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_inner",
+        "left_low",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_15",
+        "gate_16",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [
+        "v2_left_core_0"
+      ],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 0.0,
+      "shell_iou": 1.0,
+      "random_key": "720260:root-07.1:chain2-1:1",
+      "attempts": 3,
+      "failures": [
+        {
+          "parameters": [
+            [
+              "east_end",
+              "east_end_side"
+            ],
+            "corner",
+            [
+              true,
+              false
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "parameters": [
+            [
+              "left_core",
+              "left_core_side"
+            ],
+            "strip",
+            [
+              "x",
+              false
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        }
+      ],
+      "parent_genome": "38ec86721c0a736409ea198250957e7d7ace9702f7fa66b68d7d77c643badc7b",
+      "child_genome": "53c4353fc77a4c840cdf0fb02f9952b1fb03e13b594a8368770ab58454215635",
+      "status": "valid",
+      "package_hash": "04c3dbcce823eaddf3bfa315ca84973836a885e8042c30b3aa9ffc144448da65",
+      "layout_hash": "4a6ec01e625d91c34f154ccf914b1453df8ace14f9e8deefaf399284d635e21e",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 340,
+        "boss_triangles": 330,
+        "links": 36,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 9,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain2-1/2",
+      "root": "root-07.1",
+      "chain": "chain2-1",
+      "step": 2,
+      "operator": "local",
+      "parent_id": "root-07.1/chain2-1/1",
+      "parent_package_hash": "04c3dbcce823eaddf3bfa315ca84973836a885e8042c30b3aa9ffc144448da65",
+      "operation": [
+        "merge",
+        "left_inner",
+        "left_low"
+      ],
+      "affected_rooms": [
+        "left_inner",
+        "left_low"
+      ],
+      "moved_or_remapped_portals": [],
+      "removed_portals": [
+        "gate_12",
+        "gate_13"
+      ],
+      "added_portals": [],
+      "tactical_relocations": [
+        {
+          "id": "left_inner_block",
+          "before": [
+            2.888635439785368,
+            -3.983862555614235
+          ],
+          "after": [
+            3.934303017910368,
+            -3.9699203212392344
+          ],
+          "room_before": "left_inner",
+          "room_after": "left_inner"
+        },
+        {
+          "id": "supply_1",
+          "before": [
+            6.6623090000000005,
+            -4.7352325
+          ],
+          "after": [
+            6.6623090000000005,
+            -4.7352325
+          ],
+          "room_before": "left_low",
+          "room_after": "left_inner"
+        }
+      ],
+      "attempts": 4,
+      "failures": [
+        {
+          "operation": [
+            "shift_opening",
+            "left_core",
+            "left_inner"
+          ],
+          "issue": "local_shift_requires_single_opening"
+        },
+        {
+          "operation": [
+            "shift_opening",
+            "east_high",
+            "east_low"
+          ],
+          "issue": "local_shift_requires_single_opening"
+        },
+        {
+          "operation": [
+            "move_partition",
+            "east_high",
+            "east_low"
+          ],
+          "issue": "invalid_opening_backbone"
+        }
+      ],
+      "random_key": "720260:root-07.1:chain2-1:2",
+      "parent_genome": "53c4353fc77a4c840cdf0fb02f9952b1fb03e13b594a8368770ab58454215635",
+      "child_genome": "66ebc92e579585fb3836e491c0c8dfbc3c9e6b608222898b1c19a04857209903",
+      "status": "valid",
+      "package_hash": "be28b232bab5880202c3259b424c8e8fba24a09e057d92ce83ac68090e4ddcf0",
+      "layout_hash": "1f4f197ed52901978758b964126e71c9e5544e510778c5b43b3d94437c48709c",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 316,
+        "boss_triangles": 306,
+        "links": 32,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 2,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain2-1/3",
+      "root": "root-07.1",
+      "chain": "chain2-1",
+      "step": 3,
+      "operator": "envelope_reshape",
+      "parent_id": "root-07.1/chain2-1/2",
+      "parent_package_hash": "be28b232bab5880202c3259b424c8e8fba24a09e057d92ce83ac68090e4ddcf0",
+      "parameter_edit": {
+        "wing": "west",
+        "room": "left_inner",
+        "corner": [
+          0.556631,
+          -6.968547
+        ],
+        "chamfer_m": 0.8135348108198382,
+        "profile": "chamfer"
+      },
+      "affected_rooms": [
+        "left_inner"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_upper",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_14",
+        "gate_15",
+        "gate_16",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9",
+        "v2_left_core_0"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 0.33091944420783515,
+      "shell_iou": 0.9981830847432943,
+      "random_key": "720260:root-07.1:chain2-1:3",
+      "attempts": 2,
+      "failures": [
+        {
+          "parameters": [
+            [
+              "east_high",
+              [
+                9.70652,
+                -3.954242
+              ],
+              [
+                6.360443999999999,
+                0.0
+              ],
+              [
+                0.0,
+                6.61407
+              ]
+            ],
+            0.6196982455450083
+          ],
+          "issue": "v2_invalid_corner_L:east_high"
+        }
+      ],
+      "parent_genome": "66ebc92e579585fb3836e491c0c8dfbc3c9e6b608222898b1c19a04857209903",
+      "child_genome": "214f99c78db091c48016c8f176e62f15ab5d102546c9d28f3668a7caf87b4612",
+      "status": "valid",
+      "package_hash": "b8781b602bed32ccb7dab50c6c1cb8f882d18bf67375ad6d82deb8b29f77fc3f",
+      "layout_hash": "ee4ab345fbdf5b05d9bf44bce6d284beb4c88e9c009d59e29099f74ee26a13f9",
+      "shell_delta_m2": 0.33091944420783515,
+      "static": {
+        "player_triangles": 317,
+        "boss_triangles": 307,
+        "links": 32,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 2,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain3-0/0",
+      "root": "root-07.1",
+      "chain": "chain3-0",
+      "step": 0,
+      "operator": "envelope_reshape",
+      "parent_id": "root-07.1",
+      "parent_package_hash": "31485e111d5b789537f94cd2c7ecf4fe10377f4930dd512c2ba923c8ebf18ff2",
+      "parameter_edit": {
+        "wing": "west",
+        "room": "north",
+        "corner": [
+          7.79331,
+          10.637362
+        ],
+        "chamfer_m": 0.7193969610309944,
+        "profile": "chamfer"
+      },
+      "affected_rooms": [
+        "north"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_15",
+        "gate_16",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 0.2587659937703151,
+      "shell_iou": 0.9985985383051388,
+      "random_key": "720260:root-07.1:chain3-0:0",
+      "attempts": 1,
+      "failures": [],
+      "parent_genome": "4dcde8bf1f5fde61cfd8a7595756c0d6c3df4a677e83ad244dba6821618d0bbd",
+      "child_genome": "ea3384ee6de6302d13a2b6453c4ed5ecd4af09d35b286713effe56e1cc472883",
+      "status": "valid",
+      "package_hash": "21d4a9916b62e876223a0a5920d57191ecb3a388086b1da3316f6bc12d8471db",
+      "layout_hash": "8c7352bdefe3db0cd705f9cdebc5e4e25ebcd1c7e1d8e3ec355b1aa69db8f7f0",
+      "shell_delta_m2": 0.2587659937703151,
+      "static": {
+        "player_triangles": 341,
+        "boss_triangles": 331,
+        "links": 34,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain3-0/1",
+      "root": "root-07.1",
+      "chain": "chain3-0",
+      "step": 1,
+      "operator": "shift_opening",
+      "parent_id": "root-07.1/chain3-0/0",
+      "parent_package_hash": "21d4a9916b62e876223a0a5920d57191ecb3a388086b1da3316f6bc12d8471db",
+      "operation": [
+        "shift_opening",
+        "left_core",
+        "left_upper"
+      ],
+      "affected_rooms": [],
+      "moved_or_remapped_portals": [
+        "gate_11"
+      ],
+      "removed_portals": [],
+      "added_portals": [],
+      "tactical_relocations": [],
+      "attempts": 2,
+      "failures": [
+        {
+          "operation": [
+            "shift_opening",
+            "east_high",
+            "east_low"
+          ],
+          "issue": "local_shift_requires_single_opening"
+        }
+      ],
+      "random_key": "720260:root-07.1:chain3-0:1",
+      "parent_genome": "ea3384ee6de6302d13a2b6453c4ed5ecd4af09d35b286713effe56e1cc472883",
+      "child_genome": "90e92b23deb56f2851d8125f397c6c460a9271c76097c7e1d3614dfd0b4a4cf1",
+      "status": "valid",
+      "package_hash": "77ef2f9571594e993eacee3d4f5b740a880310147af1d7589037fd30a589ddba",
+      "layout_hash": "2370e7d4a983cdbeb05a4c9692f158fe1f9527e447f78660e9dd19ae20c153f2",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 341,
+        "boss_triangles": 331,
+        "links": 34,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain3-0/2",
+      "root": "root-07.1",
+      "chain": "chain3-0",
+      "step": 2,
+      "operator": "wing_resize",
+      "parent_id": "root-07.1/chain3-0/1",
+      "parent_package_hash": "77ef2f9571594e993eacee3d4f5b740a880310147af1d7589037fd30a589ddba",
+      "parameter_edit": {
+        "wing": "east",
+        "axis": "depth",
+        "amount_m": 0.7364742033018215,
+        "facade": [
+          16.066964,
+          18.224402,
+          -2.104668
+        ],
+        "room": "east_end"
+      },
+      "affected_rooms": [
+        "east_end"
+      ],
+      "unchanged_rooms": [
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_15",
+        "gate_16",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 1.588897432223077,
+      "shell_iou": 0.9914561721762012,
+      "random_key": "720260:root-07.1:chain3-0:2",
+      "attempts": 1,
+      "failures": [],
+      "parent_genome": "90e92b23deb56f2851d8125f397c6c460a9271c76097c7e1d3614dfd0b4a4cf1",
+      "child_genome": "f5590141a45347e5b91ec1ef913189c73c1df4d2990ab49cef6bff35002c9fd4",
+      "status": "valid",
+      "package_hash": "0652f6ecc0b6bf3e27e0aea1caef6f2a417b1b04452334c237ae57024a2a1ca0",
+      "layout_hash": "180e6625058b5defd3023aa55b2152533a88998452f1e7dc1f5166795394510c",
+      "shell_delta_m2": 1.588897432223077,
+      "static": {
+        "player_triangles": 349,
+        "boss_triangles": 339,
+        "links": 34,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain3-0/3",
+      "root": "root-07.1",
+      "chain": "chain3-0",
+      "step": 3,
+      "operator": "region_repartition",
+      "parent_id": "root-07.1/chain3-0/2",
+      "parent_package_hash": "0652f6ecc0b6bf3e27e0aea1caef6f2a417b1b04452334c237ae57024a2a1ca0",
+      "random_key": "720260:root-07.1:chain3-0:3",
+      "attempts": 8,
+      "failures": [
+        {
+          "parameters": [
+            [
+              "north",
+              "north_side"
+            ],
+            "corner",
+            [
+              true,
+              true
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "parameters": [
+            [
+              "north",
+              "north_side"
+            ],
+            "strip",
+            [
+              "y",
+              false
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "parameters": [
+            [
+              "left_inner",
+              "left_upper"
+            ],
+            "shift_divider",
+            0.21207274442766427
+          ],
+          "issue": "v2_invalid_corner_L:left_inner"
+        },
+        {
+          "parameters": [
+            [
+              "east_end",
+              "east_end_side"
+            ],
+            "corner",
+            [
+              false,
+              true
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "parameters": [
+            [
+              "north",
+              "north_side"
+            ],
+            "strip",
+            [
+              "y",
+              true
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "parameters": [
+            [
+              "left_core",
+              "left_upper"
+            ],
+            "shift_divider",
+            0.28360540848291343
+          ],
+          "issue": "explicit_internal_opening_edit_protected"
+        },
+        {
+          "parameters": [
+            [
+              "north",
+              "north_side"
+            ],
+            "corner",
+            [
+              false,
+              false
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        },
+        {
+          "parameters": [
+            [
+              "left_core",
+              "left_core_side"
+            ],
+            "strip",
+            [
+              "y",
+              true
+            ]
+          ],
+          "issue": "no_legal_corner_partition"
+        }
+      ],
+      "issue": "all_geometry_attempts_failed",
+      "parent_genome": "f5590141a45347e5b91ec1ef913189c73c1df4d2990ab49cef6bff35002c9fd4",
+      "child_genome": null,
+      "status": "rejected"
+    },
+    {
+      "id": "root-07.1/chain3-1/0",
+      "root": "root-07.1",
+      "chain": "chain3-1",
+      "step": 0,
+      "operator": "envelope_reshape",
+      "parent_id": "root-07.1",
+      "parent_package_hash": "31485e111d5b789537f94cd2c7ecf4fe10377f4930dd512c2ba923c8ebf18ff2",
+      "parameter_edit": {
+        "wing": "west",
+        "room": "north",
+        "corner": [
+          2.681969,
+          10.637362
+        ],
+        "chamfer_m": 0.7621579418462165,
+        "profile": "chamfer"
+      },
+      "affected_rooms": [
+        "north"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_15",
+        "gate_16",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 0.29044236415963076,
+      "shell_iou": 0.9984269809104208,
+      "random_key": "720260:root-07.1:chain3-1:0",
+      "attempts": 1,
+      "failures": [],
+      "parent_genome": "4dcde8bf1f5fde61cfd8a7595756c0d6c3df4a677e83ad244dba6821618d0bbd",
+      "child_genome": "054b52971ee93e6e83e65a3b353077b7657ca4b3c423006c76f5535eda1266da",
+      "status": "valid",
+      "package_hash": "bf75ecbb089822d7e76e2dad3e55ee1aa40527ea7708a94f0a8002af0465d0eb",
+      "layout_hash": "a4cbfa8de40fd7a1194590f89510adfc42bb862a5f265f304dfcc513a45f0eb0",
+      "shell_delta_m2": 0.29044236415963076,
+      "static": {
+        "player_triangles": 341,
+        "boss_triangles": 331,
+        "links": 34,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain3-1/1",
+      "root": "root-07.1",
+      "chain": "chain3-1",
+      "step": 1,
+      "operator": "shift_opening",
+      "parent_id": "root-07.1/chain3-1/0",
+      "parent_package_hash": "bf75ecbb089822d7e76e2dad3e55ee1aa40527ea7708a94f0a8002af0465d0eb",
+      "operation": [
+        "shift_opening",
+        "left_core",
+        "left_upper"
+      ],
+      "affected_rooms": [],
+      "moved_or_remapped_portals": [
+        "gate_11"
+      ],
+      "removed_portals": [],
+      "added_portals": [],
+      "tactical_relocations": [],
+      "attempts": 1,
+      "failures": [],
+      "random_key": "720260:root-07.1:chain3-1:1",
+      "parent_genome": "054b52971ee93e6e83e65a3b353077b7657ca4b3c423006c76f5535eda1266da",
+      "child_genome": "15c36ad47065a554f74da8e565dc90be6588a074e797e3841f43a2238d742f02",
+      "status": "valid",
+      "package_hash": "8af22ebbd2054002ad31e1f073566f3b02555bcd02e73c941cfd750bef2300d0",
+      "layout_hash": "9921c7a0a6923a211df6b5eeb42ddffb208d9ca7f3330c0429b9485a3bc811d7",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 341,
+        "boss_triangles": 331,
+        "links": 34,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain3-1/2",
+      "root": "root-07.1",
+      "chain": "chain3-1",
+      "step": 2,
+      "operator": "wing_resize",
+      "parent_id": "root-07.1/chain3-1/1",
+      "parent_package_hash": "8af22ebbd2054002ad31e1f073566f3b02555bcd02e73c941cfd750bef2300d0",
+      "parameter_edit": {
+        "wing": "west",
+        "axis": "depth",
+        "amount_m": -0.35228487726390667,
+        "facade": [
+          0.556631,
+          2.681969,
+          3.236907
+        ],
+        "room": "left_core"
+      },
+      "affected_rooms": [
+        "left_core"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_15",
+        "gate_16",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 0.7487244364743164,
+      "shell_iou": 0.9959385629255714,
+      "random_key": "720260:root-07.1:chain3-1:2",
+      "attempts": 1,
+      "failures": [],
+      "parent_genome": "15c36ad47065a554f74da8e565dc90be6588a074e797e3841f43a2238d742f02",
+      "child_genome": "22ff86118c7cb66ecc95f969af85348628b57f4e40f02dbc1ff6a6290c043aff",
+      "status": "valid",
+      "package_hash": "453c9f1ec862b62bbc65f31ecd7034f33968a0047d62c8b3dff2eaa09de2b621",
+      "layout_hash": "e6190e342c8a6db240acc318227cfb5e33b94f65cc49ae653d37cafe4dd8a891",
+      "shell_delta_m2": 0.7487244364743164,
+      "static": {
+        "player_triangles": 329,
+        "boss_triangles": 321,
+        "links": 34,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/chain3-1/3",
+      "root": "root-07.1",
+      "chain": "chain3-1",
+      "step": 3,
+      "operator": "region_repartition",
+      "parent_id": "root-07.1/chain3-1/2",
+      "parent_package_hash": "453c9f1ec862b62bbc65f31ecd7034f33968a0047d62c8b3dff2eaa09de2b621",
+      "parameter_edit": {
+        "mother": "east_high",
+        "pocket": "east_low",
+        "method": "corner",
+        "placement": [
+          true,
+          true
+        ]
+      },
+      "affected_rooms": [
+        "east_high",
+        "east_low"
+      ],
+      "unchanged_rooms": [
+        "east_end",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "inherited_portals": [
+        "gate_0",
+        "gate_1",
+        "gate_10",
+        "gate_11",
+        "gate_12",
+        "gate_13",
+        "gate_14",
+        "gate_15",
+        "gate_16",
+        "gate_2",
+        "gate_3",
+        "gate_4",
+        "gate_5",
+        "gate_6",
+        "gate_7",
+        "gate_8",
+        "gate_9"
+      ],
+      "new_portals": [],
+      "adjacency_added": [],
+      "adjacency_removed": [],
+      "tactical_relocations": [],
+      "shell_symmetric_difference_m2": 0.0,
+      "shell_iou": 1.0,
+      "random_key": "720260:root-07.1:chain3-1:3",
+      "attempts": 1,
+      "failures": [],
+      "parent_genome": "22ff86118c7cb66ecc95f969af85348628b57f4e40f02dbc1ff6a6290c043aff",
+      "child_genome": "dd4b6e07d7903b85265eb074b1a6108ffb7b4b1c06ab385c963894ff00519838",
+      "status": "valid",
+      "package_hash": "8db21d1f7abc909283786d71b32de5cef9224f274c558e69362100da9ca7176b",
+      "layout_hash": "92f025ef51103eceaef7c30b04a3129ecb6e7c18468bbd3adf10e11d61fde1ba",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 329,
+        "boss_triangles": 321,
+        "links": 34,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/coverage/0",
+      "root": "root-07.1",
+      "chain": "coverage",
+      "step": 0,
+      "operator": "merge",
+      "parent_id": "root-07.1",
+      "parent_package_hash": "31485e111d5b789537f94cd2c7ecf4fe10377f4930dd512c2ba923c8ebf18ff2",
+      "operation": [
+        "merge",
+        "left_inner",
+        "left_low"
+      ],
+      "affected_rooms": [
+        "left_inner",
+        "left_low"
+      ],
+      "moved_or_remapped_portals": [],
+      "removed_portals": [
+        "gate_12",
+        "gate_13"
+      ],
+      "added_portals": [],
+      "tactical_relocations": [
+        {
+          "id": "left_inner_block",
+          "before": [
+            2.888635439785368,
+            -3.983862555614235
+          ],
+          "after": [
+            3.934303017910368,
+            -3.9699203212392344
+          ],
+          "room_before": "left_inner",
+          "room_after": "left_inner"
+        },
+        {
+          "id": "supply_1",
+          "before": [
+            6.6623090000000005,
+            -4.7352325
+          ],
+          "after": [
+            6.6623090000000005,
+            -4.7352325
+          ],
+          "room_before": "left_low",
+          "room_after": "left_inner"
+        }
+      ],
+      "attempts": 1,
+      "failures": [],
+      "random_key": "720260:root-07.1:coverage:0",
+      "parent_genome": "4dcde8bf1f5fde61cfd8a7595756c0d6c3df4a677e83ad244dba6821618d0bbd",
+      "child_genome": "d0dea509b3a87839bfdedad7fdc825dc219238f975e650c7d8c1e25cab141b96",
+      "status": "valid",
+      "package_hash": "4bade0b7266710832896257e7fdac3ba5e14ba41cb0656c849dcacf55888a36c",
+      "layout_hash": "51a4fc1fd9aed0f64a9cb085fa3ecddd42af4f39a8264dcbca20c2e5b9b56261",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 316,
+        "boss_triangles": 306,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 7,
+          "window": 2,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/coverage/1",
+      "root": "root-07.1",
+      "chain": "coverage",
+      "step": 1,
+      "operator": "split",
+      "parent_id": "root-07.1",
+      "parent_package_hash": "31485e111d5b789537f94cd2c7ecf4fe10377f4930dd512c2ba923c8ebf18ff2",
+      "attempts": 0,
+      "failures": [],
+      "issue": "no_applicable_local_edit",
+      "random_key": "720260:root-07.1:coverage:1",
+      "parent_genome": "4dcde8bf1f5fde61cfd8a7595756c0d6c3df4a677e83ad244dba6821618d0bbd",
+      "child_genome": null,
+      "status": "rejected"
+    },
+    {
+      "id": "root-07.1/coverage/2",
+      "root": "root-07.1",
+      "chain": "coverage",
+      "step": 2,
+      "operator": "move_partition",
+      "parent_id": "root-07.1",
+      "parent_package_hash": "31485e111d5b789537f94cd2c7ecf4fe10377f4930dd512c2ba923c8ebf18ff2",
+      "operation": [
+        "move_partition",
+        "east_high",
+        "east_low"
+      ],
+      "affected_rooms": [
+        "east_high",
+        "east_low"
+      ],
+      "moved_or_remapped_portals": [
+        "gate_15",
+        "gate_16"
+      ],
+      "removed_portals": [],
+      "added_portals": [],
+      "tactical_relocations": [],
+      "attempts": 1,
+      "failures": [],
+      "random_key": "720260:root-07.1:coverage:2",
+      "parent_genome": "4dcde8bf1f5fde61cfd8a7595756c0d6c3df4a677e83ad244dba6821618d0bbd",
+      "child_genome": "df69873eb56a808b1f9c7c518134e92a63ddd423e3f3e40af8d5523bc6f2076e",
+      "status": "valid",
+      "package_hash": "93306b29079d14d508feb618f9d62e78eefb81c2efb0446b318c1c380966103e",
+      "layout_hash": "37be649cae19362e09d3693f7c0c7cb247779ea676ed707fd12672138987f827",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 340,
+        "boss_triangles": 330,
+        "links": 34,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/coverage/3",
+      "root": "root-07.1",
+      "chain": "coverage",
+      "step": 3,
+      "operator": "shift_opening",
+      "parent_id": "root-07.1",
+      "parent_package_hash": "31485e111d5b789537f94cd2c7ecf4fe10377f4930dd512c2ba923c8ebf18ff2",
+      "operation": [
+        "shift_opening",
+        "left_core",
+        "left_upper"
+      ],
+      "affected_rooms": [],
+      "moved_or_remapped_portals": [
+        "gate_11"
+      ],
+      "removed_portals": [],
+      "added_portals": [],
+      "tactical_relocations": [],
+      "attempts": 3,
+      "failures": [
+        {
+          "operation": [
+            "shift_opening",
+            "left_inner",
+            "left_low"
+          ],
+          "issue": "local_shift_requires_single_opening"
+        },
+        {
+          "operation": [
+            "shift_opening",
+            "left_core",
+            "left_inner"
+          ],
+          "issue": "local_shift_requires_single_opening"
+        }
+      ],
+      "random_key": "720260:root-07.1:coverage:3",
+      "parent_genome": "4dcde8bf1f5fde61cfd8a7595756c0d6c3df4a677e83ad244dba6821618d0bbd",
+      "child_genome": "cdf8b21c7687c78a7fc768af9616776ca5772096fcd89a4433d7522e59049f3d",
+      "status": "valid",
+      "package_hash": "dfc19870bb9de6284db0366ab901f56165947d9399877fbe90e8bf601f995ee1",
+      "layout_hash": "74f3d8008f18bce7ad09a3adf47d84a02525e1298ebb740d5116838692ca9d22",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 340,
+        "boss_triangles": 330,
+        "links": 34,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/coverage/4",
+      "root": "root-07.1",
+      "chain": "coverage",
+      "step": 4,
+      "operator": "seal_connection",
+      "parent_id": "root-07.1",
+      "parent_package_hash": "31485e111d5b789537f94cd2c7ecf4fe10377f4930dd512c2ba923c8ebf18ff2",
+      "operation": [
+        "seal_connection",
+        "left_core",
+        "left_inner"
+      ],
+      "affected_rooms": [],
+      "moved_or_remapped_portals": [],
+      "removed_portals": [
+        "gate_10",
+        "gate_9"
+      ],
+      "added_portals": [],
+      "tactical_relocations": [],
+      "attempts": 1,
+      "failures": [],
+      "random_key": "720260:root-07.1:coverage:4",
+      "parent_genome": "4dcde8bf1f5fde61cfd8a7595756c0d6c3df4a677e83ad244dba6821618d0bbd",
+      "child_genome": "8b9846abaa1035c39ee80a232573cc94b41e984723ee9a1558e130bd8c659088",
+      "status": "valid",
+      "package_hash": "6fdf985d3eb30c4b21bebf38a7d6f526788f65851a1a7cf35dc9567dd11c5c72",
+      "layout_hash": "e170b51cab3e418ed47176727b3d9a3999f5c64532a7492ec5e8c91463d198c7",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 340,
+        "boss_triangles": 330,
+        "links": 30,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 6,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root-07.1/coverage/5",
+      "root": "root-07.1",
+      "chain": "coverage",
+      "step": 5,
+      "operator": "restore_connection",
+      "parent_id": "root-07.1/coverage/4",
+      "parent_package_hash": "6fdf985d3eb30c4b21bebf38a7d6f526788f65851a1a7cf35dc9567dd11c5c72",
+      "operation": [
+        "restore_connection",
+        "left_core",
+        "left_inner"
+      ],
+      "affected_rooms": [],
+      "moved_or_remapped_portals": [],
+      "removed_portals": [],
+      "added_portals": [
+        "gate_10",
+        "gate_9"
+      ],
+      "tactical_relocations": [],
+      "attempts": 1,
+      "failures": [],
+      "random_key": "720260:root-07.1:coverage:5",
+      "parent_genome": "8b9846abaa1035c39ee80a232573cc94b41e984723ee9a1558e130bd8c659088",
+      "child_genome": "119c19ad99fec30ee0a6c1d999b8b9c5c75e313cafaf1cab240ecbb2b0060f33",
+      "status": "valid",
+      "package_hash": "6645f24303fc8c3ef6047d017714ce195d74ac2153c736ec82247c8a0e7d6cba",
+      "layout_hash": "4296e6bdb57adceedb5709e59940abf362ed74340908598bc7be232c28d6a0b9",
+      "shell_delta_m2": 0.0,
+      "static": {
+        "player_triangles": 340,
+        "boss_triangles": 330,
+        "links": 34,
+        "boss_smash_schedule": [
+          "gate_16",
+          "gate_3",
+          "gate_4",
+          "gate_5",
+          "gate_6",
+          "gate_8"
+        ],
+        "portal_types": {
+          "normal": 8,
+          "window": 3,
+          "through": 4,
+          "break": 2
+        },
+        "left_ring_vertices": 97,
+        "east_cycles": [
+          [
+            "east_high",
+            "east_low",
+            "hall"
+          ]
+        ]
+      }
+    }
+  ],
+  "requests": 60,
+  "completed_chains": {
+    "0": 4,
+    "1": 4,
+    "2": 3,
+    "3": 3
+  },
+  "status": {
+    "valid": 53,
+    "rejected": 5,
+    "blocked_dependency": 2
+  },
+  "covered_local": [
+    "merge",
+    "move_partition",
+    "restore_connection",
+    "seal_connection",
+    "shift_opening",
+    "split"
+  ],
+  "rebuilds": 53
+}

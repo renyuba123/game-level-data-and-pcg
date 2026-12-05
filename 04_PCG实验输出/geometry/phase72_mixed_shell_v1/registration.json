@@ -1,0 +1,11 @@
+{
+  "config_sha256": "1e5e10cd20fc2539e751fe7cb8d71535f9e2b9f1a272f479e4b648b6f756576c",
+  "geometry_registration_sha256": "28292169a6bbb9ec8a360912ec9af527f5b3eb543aaa922c2a568ce60afbe387",
+  "source_sha256": {
+    "mixed_shell.py": "e693e46e6081e7368102aaa6c10bda44f2bb747e379b24981b9f046634eea6af",
+    "mixed_shell_audit.py": "df628c3e563d067cb22c846360a659cbb9cac57595bd3199b5d05a16e14de68e",
+    "shell_genome_v2.py": "7ed711ec617eeafbf0c562a98b79a44a7df5f1c2fdd920f0526bf0c4c3fdd8ab"
+  },
+  "max_requests": 60,
+  "max_attempts": 8
+}
