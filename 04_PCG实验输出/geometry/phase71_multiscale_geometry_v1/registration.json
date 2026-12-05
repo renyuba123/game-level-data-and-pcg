@@ -1,0 +1,183 @@
+{
+  "spec": {
+    "schema": "phase71-multiscale-geometry/1",
+    "run_id": "phase71_multiscale_geometry_v1",
+    "source_run": "phase68_edit_tree_v1",
+    "parent_ids": [
+      "root-00.2",
+      "root-01.1",
+      "root-01.2",
+      "root-02",
+      "root-03",
+      "root-04.1",
+      "root-05",
+      "root-06",
+      "root-07",
+      "root-07.1"
+    ],
+    "random_seed": 71012026,
+    "requests_per_operator_and_parent": 10,
+    "attempt_limit": 8,
+    "minimum_valid_rate": 0.8,
+    "layout_scale": 1.5,
+    "macro_min_delta_m2": 0.1,
+    "budgets": {
+      "A_local_requests": 300,
+      "B_multiscale_requests": 300,
+      "godot_battles": 0,
+      "depthmap_calls": 0,
+      "evolution_requests": 0,
+      "training_runs": 0
+    }
+  },
+  "control": {
+    "max_repairs": 8,
+    "full_edit_probability": 0.5,
+    "diff_edits": [
+      1,
+      3
+    ],
+    "full_edit_regions": [
+      "left_inner",
+      "east_high"
+    ]
+  },
+  "parents": {
+    "root-00.2": {
+      "seed": 1887643503,
+      "layout_hash": "19118bd6057f3c6065c1b589920d951f0df2e2ac991e7f5cb69303a3a2939f15",
+      "genome_hash": "44377bf0c93a83483f940b7ac6613db4588d87efe13c14a8ca9fa0af88e0d36c",
+      "parent_id": "root-00",
+      "action": [
+        "seal_connection",
+        "left_inner",
+        "left_upper"
+      ],
+      "package_sha256": "03717b6191db483fd4e9bd3c298725c0644052e7dd53f41f6e0310ab3813374c",
+      "package_hash": "00375d05e34a3c920ef2f6dd1dd72c445442ec844afcab858a2db730e2d970d4"
+    },
+    "root-01.1": {
+      "seed": 1412023969,
+      "layout_hash": "e65714a5498f407f326f6104c60faffc11b949e3d595522fbd9c563bb48415f8",
+      "genome_hash": "2cc76f41f4f53c4724b1a53736008529f8d0968784501cc78e70cc153353f65c",
+      "parent_id": "root-01",
+      "action": [
+        "merge",
+        "left_inner",
+        "left_low"
+      ],
+      "package_sha256": "73ac670f0464f901a58474924541806ca1fbff62dc55b3d32bde0353b2cd42b4",
+      "package_hash": "d40e6faa8866e546daadcf9029b0f14f1302fa556149fea56c36001ae1b292e8"
+    },
+    "root-01.2": {
+      "seed": 1412023969,
+      "layout_hash": "11824902d9db63fe4347a570183238dd01b9ecef16d0d1e8bc44fd1debb910ef",
+      "genome_hash": "85c484eb7cd7eee256708adc911b6be38865e16dbf207d1cd1a1fae8ba415e60",
+      "parent_id": "root-01",
+      "action": [
+        "shift_opening",
+        "east_high",
+        "east_low"
+      ],
+      "package_sha256": "63164da1ece29cde3811681ddb4c82152788b0c530ab59d9174c5d4445f4a3a6",
+      "package_hash": "cbc8b070c9ab18d8861113e15e075d2215f507bbe85e43f7152c24f1c3c469a5"
+    },
+    "root-02": {
+      "seed": 1598117340,
+      "layout_hash": "eb91ad6127a95f89e32bd1f7fae4e72bf6c91e66cebba5a1bd260768406cc5fa",
+      "genome_hash": "545f581449f4d856096173b2de7f3d22ee2000f43630a1785fc6c8e83f58a5c4",
+      "parent_id": null,
+      "action": null,
+      "package_sha256": "932ec86609f6e8d318f160aec383e564e007ea9ad9eaf8fcb90db66ac77c6d2a",
+      "package_hash": "16ebcdab4e13e95396a15f140dc1679b873f92e1b7a83039c537718ba8b4dee6"
+    },
+    "root-03": {
+      "seed": 1960062414,
+      "layout_hash": "de3d0d714d3865a475b95552dec6a77bb86ac8bc02aed36ceb04e980abc03257",
+      "genome_hash": "ee26cc097446d862c0ea24d0e1b8a9f5708008b0c753bec39a4667cc0232db39",
+      "parent_id": null,
+      "action": null,
+      "package_sha256": "f45fc9746f31e50c3cb78a91bfcd14c0c44a88034bdcb193f977c523bbb4d579",
+      "package_hash": "89a830a037acb9c894e12460f046a9727a30dc41d82077b7e288e909309e5ac2"
+    },
+    "root-04.1": {
+      "seed": 909543862,
+      "layout_hash": "b200ca1cc45d90bdd0a0009026d7ea2c87442f6e06dc4a20d753b2fb8548d639",
+      "genome_hash": "f12cb259a87497950c290b2edd96d250410eb44c43a87b472b9da6a550e02586",
+      "parent_id": "root-04",
+      "action": [
+        "merge",
+        "left_inner",
+        "left_low"
+      ],
+      "package_sha256": "b58176d1736252fe1a62567368e3a4d3922281889574c6d9741e1b549ebe2b5b",
+      "package_hash": "59847377dc2e4ef4e61e8f704ad65db1155dde17066fd6fe96a8582f4df1a123"
+    },
+    "root-05": {
+      "seed": 699192270,
+      "layout_hash": "d76f34232aa1ed236aae065dc5d7fb207d5aeff24597b478f5c29b927ba33e26",
+      "genome_hash": "c419d655d7cd198de120831e98827203ca1f373cdbb50d817beec547deb67d9a",
+      "parent_id": null,
+      "action": null,
+      "package_sha256": "ac11bb280bed39245e99c09e914b0d9b90e3786d7a7d09e25a35cf8765fe07bc",
+      "package_hash": "d6422fd75426516dd61a9a93d6b4b618394901fa7d031ad4f57c8b492d9963e7"
+    },
+    "root-06": {
+      "seed": 2066004344,
+      "layout_hash": "141d74f5d62b3b9074d72b747180a8adb183500853ec64e30990cfd1ccc5f0c0",
+      "genome_hash": "de2b1e1b571c8eb60312d0c04c9caee841737f59d512fa09ac4bae90d671ff8d",
+      "parent_id": null,
+      "action": null,
+      "package_sha256": "5d8e1157faa84098c88d6357852df7a05eda42d1e17c50777275104460f3c265",
+      "package_hash": "b085a4a6bd2fe84ba5af514641be101e0dce7ab53de149f14c168067aea2c88b"
+    },
+    "root-07": {
+      "seed": 1860723489,
+      "layout_hash": "a23ddff4486283bd09d26cdbd6db54e8deaccc5921f68887a8a6556d8919d933",
+      "genome_hash": "3c1725899f8a2c8cb0125ad7e7bdc318a9ca156c51ffb28e9370e95c535fb03e",
+      "parent_id": null,
+      "action": null,
+      "package_sha256": "79d124b7d7aad129e59e451e7575288ab3455d045b59538d760d2a3073f8b16b",
+      "package_hash": "92b65b709e68ee438b6f46326eb87857614d810baf333fba70a37796e2a059f9"
+    },
+    "root-07.1": {
+      "seed": 1860723489,
+      "layout_hash": "a8b354b3f7a040bbf3221b672cd2805ac247c620a21085f73300419aa3ab3edc",
+      "genome_hash": "110e8dbdf844b54378cea2cdfd82cbb8406174f4ba2aa02b1f7f87636d00982f",
+      "parent_id": "root-07",
+      "action": [
+        "move_partition",
+        "east_high",
+        "east_low"
+      ],
+      "package_sha256": "6f718d3bbc124afa2fe62f10d1564ac8bbd005d13514e233ff9aa0fd893ef851",
+      "package_hash": "31485e111d5b789537f94cd2c7ecf4fe10377f4930dd512c2ba923c8ebf18ff2"
+    }
+  },
+  "source_tree_sha256": "8c816c126902fb770123698f85b6d89625952df58883afc86d9ee237f868b849",
+  "baseline_config_sha256": "78378a3c9d75efc55daa6aeedcb16e8a7730425ea98f5a29550c4611b8239d0d",
+  "config_sha256": "f8a9b2076b2fffc6cb02fb03bd78b048aee84b8fed69322df610b2780d4b6dd4",
+  "shapely_version": "2.2.0",
+  "geos_version": "3.14.1",
+  "networkx_version": "3.7",
+  "sources": {
+    "shell_layout.py": "a6a8929cfa1482da2771963d8b4e9c66b2734eaa9546db8bcaef1f8ef16172c4",
+    "shell_genome.py": "b3b6f2964b5afea0e8601bff22f77033042e7c144ed6abfb956cfca01fd9da50",
+    "shell_genome_v2.py": "7ed711ec617eeafbf0c562a98b79a44a7df5f1c2fdd920f0526bf0c4c3fdd8ab",
+    "shell_openings.py": "fb3988e5ece88741cb5afb9438dcf2b6f13bf56acaa5ce494f3bb449ba0474d7",
+    "room_limits.py": "417d8993feef0b10fccf6085c62c6eda5d91a26e91c48900553c394c5bc0274e",
+    "multiscale_operators.py": "3b374aae4816039c4a7d02d3596b1f56da8aa4f9ee33e49443d3fc9b4ce48978",
+    "multiscale_audit.py": "62a0eb6a1d7dedbd8c1ebf3687d932da526d7678ac18364e395d7991aefb68fe",
+    "godot_export.py": "513ad844cc2d0265c896985df064b5da10e2c070d59943c71a5b6c055c25515e",
+    "navigation.py": "651d38501ab345eaac2f1e5cfa86491bb68148600be3338496040c58a119d6d4",
+    "validation.py": "57bc9f843b4690f3c7f5ee9dd4c6ee4ba252ea52afa3173f895789c6374e9840",
+    "single_parent/operators.py": "fd9a14f4bd24b43bb85f038de8bb709c58a5095aabbfc03b8b6bb703870b2613",
+    "single_parent/run.py": "e325d30afef592efb7ddb427301a23f44628c860bcda73c711f7e564cc09a798"
+  },
+  "inputs": {
+    "configs/full_pcg_v2.json": "10a6bcf145fd3a9ea8d5aa08308bdaa1603ab5b15b37efa7b8c1d6a6f67900f1",
+    "data/shell_source_v2.json": "28a645bf478e50b7efaac4f1f1af25e5349e0dcb126efb136ea00e757778c482",
+    "data/reviewed_shell_partitions.json": "377db9e08ac00b7807d281c7434a46692c5eae3e1266ee25096e5286e7cc6f76",
+    "combat_pcg/window_v1.json": "5c1fb2ed799809ad450dda513094a2850e7910617b79985015de23f60b3fe22b"
+  }
+}

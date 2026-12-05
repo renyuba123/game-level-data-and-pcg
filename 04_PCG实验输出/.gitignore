@@ -125,3 +125,12 @@
 !/learning/phase68_nav4_single_tree_v1/
 !/learning/phase68_nav4_single_tree_v1/evaluation_protocol.json
 !/learning/phase68_nav4_single_tree_v1/analysis.json
+
+# Phase 7.1 geometry comparison. Full request genomes stay local.
+!/geometry/
+!/geometry/phase71_multiscale_geometry_v1/
+!/geometry/phase71_multiscale_geometry_v1/registration.json
+!/geometry/phase71_multiscale_geometry_v1/summary.json
+!/geometry/phase71_multiscale_geometry_v1/requests.csv
+!/geometry/phase71_multiscale_geometry_v1/examples.json
+!/geometry/phase71_multiscale_geometry_v1/verification.json

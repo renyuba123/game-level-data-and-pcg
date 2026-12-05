@@ -1,0 +1,491 @@
+{
+  "schema": "phase71-multiscale-geometry/1",
+  "registration_sha256": "28292169a6bbb9ec8a360912ec9af527f5b3eb543aaa922c2a568ce60afbe387",
+  "arms": {
+    "A": {
+      "requests": 300,
+      "valid": 294,
+      "invalid": 6,
+      "valid_rate": 0.98,
+      "repaired_valid": 153,
+      "requests_with_failed_attempts": 159,
+      "rejected_attempts": 343,
+      "mean_attempts": 2.6233333333333335,
+      "failure_reasons": {
+        "no_legal_corner_partition": 83,
+        "shared_wall_too_short_for_two_clear_openings:left_inner": 4,
+        "no_safe_window": 74,
+        "same_corner": 103,
+        "region_interface_changed": 1,
+        "layout_unchanged_or_reverted": 13,
+        "all_open_boss_disconnected,boss_cannot_reach_smash_face": 3,
+        "godot_link_endpoint_missing:player:gate_10": 7,
+        "godot_link_crosses_wall:player:gate_3": 2,
+        "godot_link_endpoint_missing:player:gate_12": 2,
+        "godot_link_endpoint_missing:player:gate_11": 7,
+        "all_open_boss_disconnected,all_open_player_disconnected,initial_player_disconnected": 1,
+        "all_open_boss_disconnected": 8,
+        "initial_player_disconnected": 2,
+        "all_open_boss_disconnected,initial_player_disconnected": 1,
+        "godot_link_endpoint_missing:player:gate_13": 2,
+        "godot_link_endpoint_missing:player:gate_14": 1,
+        "godot_link_crosses_wall:boss:gate_6": 4,
+        "outside_adjacency_changed": 20,
+        "godot_link_crosses_wall:player:gate_8": 4,
+        "godot_link_crosses_wall:boss:gate_11": 1
+      },
+      "seconds_total": 701.9276925000049,
+      "seconds_median": 1.4958524499988926,
+      "valid_rigid_shape_changes": 0,
+      "geometry_signatures_2cm": 280,
+      "repeat_signatures_2cm": 14,
+      "topology_classes": 17,
+      "unchanged_rooms_fraction": 0.8322130439477378,
+      "inherited_id_fraction": 0.9947089947089948,
+      "realized_methods": {
+        "legacy_local": 294
+      },
+      "distribution": {
+        "rooms": [
+          7,
+          9.0,
+          10
+        ],
+        "cycles": [
+          1,
+          2.0,
+          3
+        ],
+        "shell_area": [
+          167.37134744093598,
+          184.64007594297001,
+          186.78927159517596
+        ],
+        "net_area": [
+          154.51162310862804,
+          171.06035590637686,
+          173.66345503167753
+        ],
+        "hall_aspect": [
+          4.048797789122879,
+          4.759287407188055,
+          5.043095582621693
+        ],
+        "aspect": [
+          1.047330132173238,
+          1.3595536709542995,
+          1.5159558324330378
+        ],
+        "turns": [
+          20,
+          21.0,
+          22
+        ],
+        "symmetric_difference_m2": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "shell_iou": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "opening_count": [
+          12,
+          16.0,
+          18
+        ]
+      }
+    },
+    "B": {
+      "requests": 300,
+      "valid": 262,
+      "invalid": 38,
+      "valid_rate": 0.8733333333333333,
+      "repaired_valid": 114,
+      "requests_with_failed_attempts": 152,
+      "rejected_attempts": 585,
+      "mean_attempts": 2.8233333333333333,
+      "failure_reasons": {
+        "inherited_opening_does_not_fit:gate_1": 7,
+        "inherited_block_room_not_eligible:north": 2,
+        "v2_invalid_corner_L:left_inner": 33,
+        "v2_invalid_corner_L:east_high": 23,
+        "no_legal_corner_partition": 368,
+        "small_room:left_upper": 10,
+        "region_boundary_opening_lost:gate_8": 3,
+        "region_boundary_opening_lost:gate_2": 10,
+        "divider_would_reassign_distant_area": 25,
+        "region_boundary_opening_lost:gate_9": 2,
+        "invalid_opening_backbone": 6,
+        "shared_wall_too_short_for_two_clear_openings:left_core": 1,
+        "small_room:east_end": 7,
+        "net_playable_area_ratio": 13,
+        "inherited_opening_does_not_fit:gate_0": 9,
+        "inherited_block_room_not_eligible:east_end": 6,
+        "godot_link_endpoint_missing:player:v2_left_inner_1": 2,
+        "small_room:left_core": 2,
+        "inherited_block_room_not_eligible:left_inner": 1,
+        "explicit_internal_opening_edit_protected": 2,
+        "region_boundary_opening_lost:gate_7": 9,
+        "region_boundary_opening_lost:gate_5": 1,
+        "initial_player_disconnected": 1,
+        "region_boundary_opening_lost:gate_6": 2,
+        "morph_changed_unrelated_region:foyer": 2,
+        "inherited_block_room_not_eligible:left_core": 19,
+        "v2_sibling_clearance_or_ratio:left_inner": 8,
+        "small_room:north": 1,
+        "region_boundary_opening_lost:gate_3": 1,
+        "morph_changed_unrelated_region:hall": 4,
+        "godot_link_crosses_wall:player:gate_8": 1,
+        "all_open_boss_disconnected,boss_cannot_reach_smash_face": 2,
+        "region_boundary_opening_lost:gate_13": 2
+      },
+      "seconds_total": 345.76018979999753,
+      "seconds_median": 1.2713507999997091,
+      "valid_rigid_shape_changes": 200,
+      "geometry_signatures_2cm": 256,
+      "repeat_signatures_2cm": 6,
+      "topology_classes": 10,
+      "unchanged_rooms_fraction": 0.8603659275415001,
+      "inherited_id_fraction": 1.0,
+      "realized_methods": {
+        "length": 28,
+        "depth": 72,
+        "envelope_reshape": 100,
+        "shift_divider": 32,
+        "corner": 30
+      },
+      "distribution": {
+        "rooms": [
+          7,
+          9.0,
+          10
+        ],
+        "cycles": [
+          1,
+          2.0,
+          3
+        ],
+        "shell_area": [
+          165.14966919308327,
+          184.3578547598829,
+          188.88542020270202
+        ],
+        "net_area": [
+          152.79510472190034,
+          170.68908593660572,
+          174.63665876441428
+        ],
+        "hall_aspect": [
+          4.048797789122879,
+          4.764701433011524,
+          5.043095582621693
+        ],
+        "aspect": [
+          1.0123580747264789,
+          1.3388417594719475,
+          1.5679106637778146
+        ],
+        "turns": [
+          20,
+          21.5,
+          23
+        ],
+        "symmetric_difference_m2": [
+          0.0,
+          0.38651973276903806,
+          4.472553983155376
+        ],
+        "shell_iou": [
+          0.9760056036565552,
+          0.9978937521918261,
+          1.0
+        ],
+        "opening_count": [
+          13,
+          15.0,
+          18
+        ]
+      }
+    }
+  },
+  "operators": {
+    "wing_resize": {
+      "requests": 100,
+      "valid": 100,
+      "invalid": 0,
+      "valid_rate": 1.0,
+      "repaired_valid": 35,
+      "requests_with_failed_attempts": 35,
+      "rejected_attempts": 58,
+      "mean_attempts": 1.58,
+      "failure_reasons": {
+        "inherited_opening_does_not_fit:gate_1": 7,
+        "inherited_block_room_not_eligible:north": 2,
+        "small_room:east_end": 7,
+        "net_playable_area_ratio": 13,
+        "inherited_opening_does_not_fit:gate_0": 9,
+        "inherited_block_room_not_eligible:east_end": 6,
+        "small_room:left_core": 2,
+        "inherited_block_room_not_eligible:left_inner": 1,
+        "morph_changed_unrelated_region:foyer": 2,
+        "inherited_block_room_not_eligible:left_core": 4,
+        "small_room:north": 1,
+        "morph_changed_unrelated_region:hall": 4
+      },
+      "seconds_total": 130.05331279999518,
+      "seconds_median": 1.2953465500004313,
+      "valid_rigid_shape_changes": 100,
+      "geometry_signatures_2cm": 98,
+      "repeat_signatures_2cm": 2,
+      "topology_classes": 8,
+      "unchanged_rooms_fraction": 0.8814087301587301,
+      "inherited_id_fraction": 1.0,
+      "realized_methods": {
+        "length": 28,
+        "depth": 72
+      },
+      "distribution": {
+        "rooms": [
+          7,
+          9.0,
+          10
+        ],
+        "cycles": [
+          1,
+          2.0,
+          3
+        ],
+        "shell_area": [
+          165.14966919308327,
+          183.24277936559554,
+          188.88542020270202
+        ],
+        "net_area": [
+          152.79510472190034,
+          170.15615898897988,
+          174.63665876441428
+        ],
+        "hall_aspect": [
+          4.048797789122879,
+          4.761994420099788,
+          5.043095582621693
+        ],
+        "aspect": [
+          1.0123580747264789,
+          1.3595536709542995,
+          1.5679106637778146
+        ],
+        "turns": [
+          20,
+          21.0,
+          23
+        ],
+        "symmetric_difference_m2": [
+          0.6388243970132272,
+          1.8627711007320256,
+          4.472553983155376
+        ],
+        "shell_iou": [
+          0.9760056036565552,
+          0.9897943962855125,
+          0.9965520931102191
+        ],
+        "opening_count": [
+          13,
+          15.0,
+          17
+        ]
+      }
+    },
+    "envelope_reshape": {
+      "requests": 100,
+      "valid": 100,
+      "invalid": 0,
+      "valid_rate": 1.0,
+      "repaired_valid": 32,
+      "requests_with_failed_attempts": 32,
+      "rejected_attempts": 51,
+      "mean_attempts": 1.51,
+      "failure_reasons": {
+        "v2_invalid_corner_L:left_inner": 14,
+        "v2_invalid_corner_L:east_high": 23,
+        "v2_sibling_clearance_or_ratio:left_inner": 8,
+        "inherited_block_room_not_eligible:left_core": 6
+      },
+      "seconds_total": 127.86700429999837,
+      "seconds_median": 1.2693911500000468,
+      "valid_rigid_shape_changes": 100,
+      "geometry_signatures_2cm": 99,
+      "repeat_signatures_2cm": 1,
+      "topology_classes": 8,
+      "unchanged_rooms_fraction": 0.8851587301587301,
+      "inherited_id_fraction": 1.0,
+      "realized_methods": {
+        "envelope_reshape": 100
+      },
+      "distribution": {
+        "rooms": [
+          7,
+          9.0,
+          10
+        ],
+        "cycles": [
+          1,
+          2.0,
+          3
+        ],
+        "shell_area": [
+          166.8670086774858,
+          184.27609613644796,
+          186.62154600026415
+        ],
+        "net_area": [
+          154.524906954301,
+          170.61644781426793,
+          173.22982830732403
+        ],
+        "hall_aspect": [
+          4.048797789122879,
+          4.761994420099788,
+          5.043095582621693
+        ],
+        "aspect": [
+          1.047330132173238,
+          1.3491977152131236,
+          1.5159558324330378
+        ],
+        "turns": [
+          21,
+          22.0,
+          23
+        ],
+        "symmetric_difference_m2": [
+          0.15464650445138808,
+          0.29855522408534885,
+          0.5175736102210573
+        ],
+        "shell_iou": [
+          0.996986707873472,
+          0.9983886720647248,
+          0.9991400164127142
+        ],
+        "opening_count": [
+          13,
+          15.0,
+          17
+        ]
+      }
+    },
+    "region_repartition": {
+      "requests": 100,
+      "valid": 62,
+      "invalid": 38,
+      "valid_rate": 0.62,
+      "repaired_valid": 47,
+      "requests_with_failed_attempts": 85,
+      "rejected_attempts": 476,
+      "mean_attempts": 5.38,
+      "failure_reasons": {
+        "no_legal_corner_partition": 368,
+        "v2_invalid_corner_L:left_inner": 19,
+        "small_room:left_upper": 10,
+        "region_boundary_opening_lost:gate_8": 3,
+        "region_boundary_opening_lost:gate_2": 10,
+        "divider_would_reassign_distant_area": 25,
+        "region_boundary_opening_lost:gate_9": 2,
+        "invalid_opening_backbone": 6,
+        "shared_wall_too_short_for_two_clear_openings:left_core": 1,
+        "godot_link_endpoint_missing:player:v2_left_inner_1": 2,
+        "explicit_internal_opening_edit_protected": 2,
+        "region_boundary_opening_lost:gate_7": 9,
+        "region_boundary_opening_lost:gate_5": 1,
+        "initial_player_disconnected": 1,
+        "region_boundary_opening_lost:gate_6": 2,
+        "inherited_block_room_not_eligible:left_core": 9,
+        "region_boundary_opening_lost:gate_3": 1,
+        "godot_link_crosses_wall:player:gate_8": 1,
+        "all_open_boss_disconnected,boss_cannot_reach_smash_face": 2,
+        "region_boundary_opening_lost:gate_13": 2
+      },
+      "seconds_total": 87.83987270000398,
+      "seconds_median": 1.2410937499998909,
+      "valid_rigid_shape_changes": 0,
+      "geometry_signatures_2cm": 59,
+      "repeat_signatures_2cm": 3,
+      "topology_classes": 10,
+      "unchanged_rooms_fraction": 0.7864375320020481,
+      "inherited_id_fraction": 1.0,
+      "realized_methods": {
+        "shift_divider": 32,
+        "corner": 30
+      },
+      "distribution": {
+        "rooms": [
+          7,
+          9.0,
+          10
+        ],
+        "cycles": [
+          1,
+          3.0,
+          3
+        ],
+        "shell_area": [
+          167.37134744093598,
+          184.64007594297001,
+          186.78927159517596
+        ],
+        "net_area": [
+          154.51816599931666,
+          171.59438961777974,
+          173.39872435160925
+        ],
+        "hall_aspect": [
+          4.048797789122879,
+          4.770419506429812,
+          5.043095582621693
+        ],
+        "aspect": [
+          1.047330132173238,
+          1.3388417594719475,
+          1.5159558324330378
+        ],
+        "turns": [
+          20,
+          21.0,
+          22
+        ],
+        "symmetric_difference_m2": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "shell_iou": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "opening_count": [
+          13,
+          16.0,
+          18
+        ]
+      }
+    }
+  },
+  "threshold": 0.8,
+  "validity_gate_passed": true,
+  "representative_rebuilds": 3,
+  "requests": 600,
+  "budgets": {
+    "A_local_requests": 300,
+    "B_multiscale_requests": 300,
+    "godot_battles": 0,
+    "depthmap_calls": 0,
+    "evolution_requests": 0,
+    "training_runs": 0
+  }
+}
