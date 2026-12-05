@@ -89,35 +89,51 @@ def outcome_counts(counts):
     return '／'.join(str(counts.get(k, 0)) for k in OUTCOME)
 
 
-def render_scores(comparison):
+def render_scores(comparison, current='nav3'):
     st.subheader('六张布局的完整评价')
     counts = comparison['complete_axes']
-    st.caption(f"每图 12 局 · 四轴齐全 {counts['historical']}/6 → {counts['nav3']}/6 · "
-               f"新跑 {comparison['new_battles']} 局 · 复用 Nav3 {comparison['reused_nav3_battles']} 局 · DepthmapX 0 次")
+    versions = {'historical':'历史版', current:current.upper()}
+    st.caption(f"每图 12 局 · 四轴齐全 {counts['historical']}/6 → {counts[current]}/6 · "
+               f"新跑 {comparison['new_battles']} 局 · 复用 {current.upper()} "
+               f"{comparison[f'reused_{current}_battles']} 局 · DepthmapX 0 次")
     ranks, common = comparison['q_ranks'], comparison['q_ranks_common']
     st.dataframe([
-        {'地图':item['node'], '版本':VERSION[version],
+        {'地图':item['node'], '版本':label,
          '击杀／死亡／超时':outcome_counts(row['outcomes']), '进入二阶段':row['phase2'],
          **{axis:row['axes'][axis] for axis in SCORE_AXES}, 'Q':row['Q'],
          '本版本 Q 名次':ranks[version].get(item['node']), '共同样本 Q 名次':common[version].get(item['node']),
          '缺证项':', '.join(row['missing_measurements'])}
-        for item in comparison['maps'] for version in VERSION for row in [item[version]]
+        for item in comparison['maps'] for version,label in versions.items() for row in [item[version]]
     ], hide_index=True, width='stretch')
     st.caption('Q 名次只使用符合评分规则的布局。共同样本名次仅比较两版都有 Q 的布局。缺证分数留空。')
     choices = {row['node']:row for row in comparison['maps']}
-    selected = st.selectbox('12 局战斗对照地图', list(choices), key='nav3-score-map')
+    selected = st.selectbox('12 局战斗对照地图', list(choices), key=f'{current}-score-map')
     item = choices[selected]
     st.dataframe([
-        {'场景':row['case'], '旧结局':OUTCOME[row['historical_result']], '新结局':OUTCOME[row['nav3_result']],
-         '旧阶段':row['historical_phase'], '新阶段':row['nav3_phase'],
-         '旧 Boss HP':row['historical_boss_hp'], '新 Boss HP':row['nav3_boss_hp'],
-         '旧时长（秒）':round(row['historical_duration_s'],2), '新时长（秒）':round(row['nav3_duration_s'],2),
-         '新 Boss 过门':row['nav3_boss_passages'], '新 Boss 停滞（秒）':round(row['nav3_stall_s'],2)}
+        {'场景':row['case'], '旧结局':OUTCOME[row['historical_result']], '新结局':OUTCOME[row[f'{current}_result']],
+         '旧阶段':row['historical_phase'], '新阶段':row[f'{current}_phase'],
+         '旧 Boss HP':row['historical_boss_hp'], '新 Boss HP':row[f'{current}_boss_hp'],
+         '旧时长（秒）':round(row['historical_duration_s'],2), '新时长（秒）':round(row[f'{current}_duration_s'],2),
+         '新 Boss 过门':row[f'{current}_boss_passages'], '新 Boss 停滞（秒）':round(row[f'{current}_stall_s'],2),
+         **({'Nav3 配对结局':OUTCOME.get(row.get('nav3_result'))} if current == 'nav4' else {})}
         for row in item['episodes']
     ], hide_index=True, width='stretch')
 
 
 def render_generalization(root):
+    nav4_file = root.with_name('phase68_nav4_evaluation_v1')/'comparison.json'
+    comparison = read(nav4_file) if nav4_file.exists() else {}
+    if comparison.get('six_layout_evaluation_complete'):
+        current, historical = st.tabs(['Nav4 六图评分', 'Nav3 历史诊断'])
+        with current:
+            render_scores(comparison, 'nav4')
+        with historical:
+            render_nav3_generalization(root)
+        return
+    render_nav3_generalization(root)
+
+
+def render_nav3_generalization(root):
     score_file = root/'score_comparison.json'
     if score_file.exists():
         scoring, generalization = st.tabs(['评分与排序', '泛化配对回放'])

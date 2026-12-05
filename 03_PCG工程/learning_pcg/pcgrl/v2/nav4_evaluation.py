@@ -93,12 +93,12 @@ def check_case(protocol, pair, path, key):
 
 
 def admit_previous(protocol, nav_plan):
-    proof = read(nav4.OUTPUT/'full_check.json')
-    receipt = read(ORIGINAL.parent/'launch.json')
     pair = next(p for p in protocol['pairs'] if p['id'] == nav4.CASE)
     candidate = read(nav4.OUTPUT/'candidate_protocol.json')
     key = nav4.candidate_spec(nav_plan,candidate,nav4.CASE)['cache_key']
     try:
+        proof = read(nav4.OUTPUT/'full_check.json')
+        receipt = read(ORIGINAL.parent/'launch.json')
         require(proof['passed'] and proof['nav4_sha256'] == file_hash(ORIGINAL)
                 and receipt['godot_sha256'] == protocol['godot_sha256']
                 and receipt['request_sha256'] == file_hash(ORIGINAL.parent/'request.json'),
