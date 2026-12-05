@@ -112,14 +112,14 @@ def admit_previous(protocol, nav_plan):
             'candidate_receipt_sha256':file_hash(ORIGINAL.parent/'launch.json')}
 
 
-def engine_spec(protocol, pair):
+def engine_spec(protocol, pair, *, output=OUTPUT):
     # The accepted runner uses the certified old case as its combat and setup
     # envelope. In auto mode it chooses all control input live under Nav4.
     envelope = read(SOURCE_RUN/pair['historical'])
     fields = ('combat','layout_scale','case_id','ability','controls_version','telemetry','package_hash')
     require(envelope['case_id'] == pair['case']['id'] and envelope['ability'] == pair['case']['ability'],
             f'{pair["id"]}: historical envelope mismatches the registered case')
-    virtual_input = OUTPUT/'inputs'/pair['node']/f'{envelope["case_id"]}.json'
+    virtual_input = output/'inputs'/pair['node']/f'{envelope["case_id"]}.json'
     publish(virtual_input,{k:envelope[k] for k in fields} | {'case':pair['case']})
     return {'mode':'auto','windows':[],'replay':str(virtual_input),'envelope_sha256':file_hash(virtual_input),
             'package':str(SOURCE_RUN/pair['package']),'implementation':protocol['navigation_implementation'],
@@ -128,22 +128,24 @@ def engine_spec(protocol, pair):
                                 'inputs':pair['historical_sha256']})}
 
 
-def collect(protocol):
+def collect(protocol, *, output=OUTPUT, nodes=None):
     pairs = {p['id']:p for p in protocol['pairs']}
     results = {}
-    for i,record in enumerate(sorted(OUTPUT.glob('attempts/*/launch.json')),1):
+    for i,record in enumerate(sorted((output/'attempts').glob('*/launch.json')),1):
         row = read(record)
         case = row['kind']
         require(row['number'] == i and row['godot_sha256'] == protocol['godot_sha256']
                 and row['request_sha256'] == file_hash(record.parent/'request.json')
                 and case in pairs, 'launch ledger or inputs changed')
+        if nodes is not None and pairs[case]['node'] not in nodes:
+            continue
         path = record.parent/'result.json'
         if not path.is_file():
             continue
         require(case not in results and case != (protocol['initial_reuse']['case'] if protocol['initial_reuse']['eligible'] else None),
                 'duplicate complete battle')
         saved = read(record.parent/'request.json')
-        require(saved == engine_spec(protocol,pairs[case]) | {'output':str(path)}, 'archived request differs')
+        require(saved == engine_spec(protocol,pairs[case],output=output) | {'output':str(path)}, 'archived request differs')
         nav4.check_candidate_sources(path,ENGINE)
         require(read(record.parent/'exit.json')['returncode'] == 0, 'battle process exited unsuccessfully')
         diag = check_case(protocol,pairs[case],path,saved['cache_key'])
@@ -151,21 +153,22 @@ def collect(protocol):
         results[case] = (path,diag)
     require(len(results) <= protocol['budget']['max_new_effective_battles'], 'effective battle budget exceeded')
     reuse = protocol['initial_reuse']
-    if reuse['eligible']:
+    if reuse['eligible'] and (nodes is None or pairs[reuse['case']]['node'] in nodes):
         diag = check_case(protocol,pairs[reuse['case']],ORIGINAL,reuse['original_cache_key'])
         require(diag['sha256'] == reuse['sha256'], 'reused battle changed')
         results[reuse['case']] = (ORIGINAL,diag)
     return results
 
 
-def fill(protocol, pairs, results, godot):
+def fill(protocol, pairs, results, godot, *, output=OUTPUT):
     for pair in pairs:
         if pair['id'] in results:
             continue
         require(len(results)-int(protocol['initial_reuse']['eligible']) < protocol['budget']['max_new_effective_battles'],
                 'effective battle budget exhausted')
-        spec = engine_spec(protocol,pair)
-        path = nav4.launch(godot,nav4.RUNNER,spec,pair['id'],ENGINE,output=OUTPUT,start_cap=LAUNCH_CAP)
+        spec = engine_spec(protocol,pair,output=output)
+        path = nav4.launch(godot,nav4.RUNNER,spec,pair['id'],ENGINE,output=output,
+                           start_cap=protocol['budget']['max_starts_including_retries'])
         report = check_case(protocol,pair,path,spec['cache_key'])
         publish(path.parent/'case_evidence.json',report)
         results[pair['id']] = (path,report)

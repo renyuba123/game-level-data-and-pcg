@@ -122,3 +122,6 @@
 !/learning/phase68_nav4_evaluation_v1/evaluation_protocol.json
 !/learning/phase68_nav4_evaluation_v1/first_gate.json
 !/learning/phase68_nav4_evaluation_v1/comparison.json
+!/learning/phase68_nav4_single_tree_v1/
+!/learning/phase68_nav4_single_tree_v1/evaluation_protocol.json
+!/learning/phase68_nav4_single_tree_v1/analysis.json

@@ -1,5 +1,7 @@
 # 鼠王关 PCG 开发进度
 
+**Phase 6.8.3a Nav4 单树多步验证完成。** 接续 `dedc1b4`，原 `root-01` 树完成 48 局新战斗和 36 局证书复用，84 局通过本批机制检查，DepthmapX、进化、训练和新布局均为 0。六节点四轴齐全，`root-01.2.2` 缺获胜路线差异。最佳两步较最佳单步根边际 HV 增加 0.000025305，变化仅来自 S；贪心分支强制第二步的最佳终点下降 0.041407440。六个完整节点仅准入研究对照。48 项离线测试、`nav4_edit_tree verify`、独立 HV 与 Pareto 复算通过。下一项优先用已归档亲代检验单步排序和停止规则，正式训练及多亲代重测另行登记。Viewer 沿用现有版本。[报告与证据](reports/combat_v3/PHASE68_NAV4_SINGLE_TREE.md)
+
 **Phase 6.8.2k 六图评价完成。** 72 局机制全通过，实际新增 71 局及复用 1 局 Nav4，DepthmapX、进化和训练均 0。四轴完整率 3/6→6/6，六图 S 恒定。历史完整样本的 Boss 实际过门 144→476，38 局 Nav3 匹配子集振荡 2.13→0 秒且击杀从 18 局降到 13 局。`root-01.1` 相对亲代 ΔQ +25.49，`root-01.2` 为 −0.32。六图评分归入现有 Viewer 对照。下一步待独立批准一棵树的 48 局两步价值验证。[完整评分和对照](reports/combat_v3/PHASE68_NAV4_EVALUATION.md)
 
 **Phase 6.8.2k 已完成首图机制验收和评分。** `root-07.1` 新增 11 局并复用原 Nav4 候选完整局，12 局全部通过机制检查，6 局获胜。S/F/P/D 为 88.18／58.79／66.54／23.44，Q 为 58.45。其余五图接续补测。38 局 Nav3 留作历史对照，空间指标沿用原认证文件。[冻结协议](../04_PCG实验输出/learning/phase68_nav4_evaluation_v1/evaluation_protocol.json) · [首图机制验收](../04_PCG实验输出/learning/phase68_nav4_evaluation_v1/first_gate.json)

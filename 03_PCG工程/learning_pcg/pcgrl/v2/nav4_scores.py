@@ -14,7 +14,7 @@ from . import nav3_generalization as prior
 from .nav4_evaluation import OUTPUT, PROTOCOL, SOURCE_RUN
 
 
-def layout_score(protocol, node, results):
+def layout_score(protocol, node, results, *, output=OUTPUT):
     pairs = [p for p in protocol['pairs'] if p['node'] == node]
     require(len(pairs) == 12 and all(p['id'] in results and not results[p['id']][1]['mechanism_issues'] for p in pairs),
             'layout must pass all twelve battles before scoring')
@@ -29,7 +29,7 @@ def layout_score(protocol, node, results):
     # values. Use the certified case identity checked against each raw result.
     new = [read(results[p['id']][0]) | {'case':p['case']} for p in pairs]
     recipe['combat'] = new[0]['combat']
-    key = file_hash(OUTPUT/'evaluation_protocol.json')
+    key = file_hash(output/'evaluation_protocol.json')
     score = scoring.calculate(packet,space_path,new,recipe,key)
     del score['nav3_protocol_sha256']
     score.update(nav4_protocol_sha256=key,episode_sha256=recipe['cases'])
@@ -43,8 +43,8 @@ def layout_score(protocol, node, results):
     if new_summary['wins'] < minimum:
         new_summary['axes'] = new_summary['axes'] | {'D':None}
         new_summary['complete_axes'] = False
-    publish(OUTPUT/'scoring'/node/'score.json',score)
-    publish(OUTPUT/'scoring'/node/'summary.json',new_summary)
+    publish(output/'scoring'/node/'score.json',score)
+    publish(output/'scoring'/node/'summary.json',new_summary)
     return new_summary
 
 

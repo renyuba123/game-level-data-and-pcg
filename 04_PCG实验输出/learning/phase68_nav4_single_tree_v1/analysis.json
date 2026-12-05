@@ -1,0 +1,1173 @@
+{
+  "schema": "phase68-nav4-single-tree/analysis-1",
+  "protocol_sha256": "264674c001235b51e98f3d88bcb9a2db1a5afd68b75d9e2effe0f3de560e4693",
+  "budget": {
+    "max_new_effective_battles": 48,
+    "max_starts_including_retries": 52,
+    "reused_nav4_battles": 36,
+    "depthmap_calls": 0,
+    "evolution_requests": 0,
+    "training_requests": 0,
+    "new_layouts": 0
+  },
+  "new_battles": 48,
+  "reused_battles": 36,
+  "nodes": [
+    {
+      "id": "root-01",
+      "layout_hash": "2ef920670aba806ef186625f84fa3f8a00dd081a0e2bf0126d6bba4fb85c90bc",
+      "seed": 1412023969,
+      "depth": 0,
+      "parent_id": null,
+      "action": null,
+      "root_id": "root-01",
+      "scores": {
+        "S": 84.27796938007872,
+        "F": 24.463485403806576,
+        "P": 52.38248739767878,
+        "D": 13.177904412678517
+      },
+      "Q": 39.55424240018345,
+      "behavior": {
+        "battles": 12,
+        "outcomes": {
+          "death": 10,
+          "victory": 2
+        },
+        "phase2": 9,
+        "boss_crossings": 114,
+        "boss_hp_depleted": 7999.0,
+        "duration_s": 428.43333333333334,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "mechanism_passed": true,
+      "mechanism_findings": {},
+      "research_comparable": true,
+      "formal_selection_allowed": false,
+      "score_status": "UNCERTAIN",
+      "score_reasons": [
+        "upstream_uncertain"
+      ],
+      "missing_measurements": [],
+      "input_checks": {
+        "geometry": "VALID",
+        "topology": "VALID",
+        "combat_rules": "UNCERTAIN"
+      },
+      "status": "COMPLETE_DRAFT",
+      "episodes": [
+        {
+          "id": "root-01/occlusion_0",
+          "sha256": "26f8a46d53a48aa9f1af410355b08edd0ff6db2fb3723fe3ef9d9cfc0a7b6b5d",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 42.46666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01/occlusion_1",
+          "sha256": "5d769e167e6b274d5618af4fae116f4c1f8bbf73f7a2ef9011984358d5cdba09",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 42.46666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01/occlusion_2",
+          "sha256": "39b77f49e4dcfd21b8452c55838f40ea4f5d15974f09883e89f9049241ff3561",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 43.71666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01/occlusion_3",
+          "sha256": "5b5d6c961797c7c43d13b94a094cec6fe504d4900c9f371f17124f87e28c3e17",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 41.6,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01/output_0",
+          "sha256": "9d124eaeaf5af48f00d426a3faede1043f647f395e3c52088924344f588fa280",
+          "result": "death",
+          "phase": 1,
+          "duration_s": 33.333333333333336,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01/output_1",
+          "sha256": "2383cbbae01c7f66c0abc8d803d43a67e1c69ff99ccca0bd90c1c924dadd834b",
+          "result": "death",
+          "phase": 1,
+          "duration_s": 20.183333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01/output_2",
+          "sha256": "660f4c87c48dbbeadcfc561aaa1aea2695b73b789e6cf03c2416f9259e94383c",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 44.35,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01/output_3",
+          "sha256": "aa9f92a6a29bcb3b19f03eda164d5b790902d374b4e4e223585f69c768472a8c",
+          "result": "death",
+          "phase": 1,
+          "duration_s": 20.78333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01/supply_0",
+          "sha256": "7809f341c2ba9e2caf4e040ca83f5d6c81918636d3a9339d9fe3965989ea9b0d",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 28.583333333333332,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01/supply_1",
+          "sha256": "9863e9b8863a9af1e8352b01eb20d457639d8e89b1ffecef635e809b4f976370",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 28.599999999999998,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01/supply_2",
+          "sha256": "99abeba847d430303727c246c3f9d2923a9600093b77d5ce490bdf453d984a84",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 38.18333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01/supply_3",
+          "sha256": "e4c0239bed1b381023f9446533fe6ce28f0f5cce387032547a640a651c2ea10f",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 44.166666666666664,
+          "mechanism_issues": []
+        }
+      ],
+      "marginal_hv": 0.0,
+      "dominates": [],
+      "dominated_by": [
+        "root-01.1.2"
+      ],
+      "pareto_front": false,
+      "signed_hv_from_parent": null,
+      "add_hv_to_parent_front": null,
+      "axis_deltas_from_parent": {
+        "S": null,
+        "F": null,
+        "P": null,
+        "D": null
+      }
+    },
+    {
+      "id": "root-01.1",
+      "layout_hash": "e65714a5498f407f326f6104c60faffc11b949e3d595522fbd9c563bb48415f8",
+      "seed": 1412023969,
+      "depth": 1,
+      "parent_id": "root-01",
+      "action": [
+        "merge",
+        "left_inner",
+        "left_low"
+      ],
+      "root_id": "root-01",
+      "scores": {
+        "S": 84.02866391592454,
+        "F": 65.73477366255143,
+        "P": 81.94618732948814,
+        "D": 24.26108008830028
+      },
+      "Q": 65.04754258578818,
+      "behavior": {
+        "battles": 12,
+        "outcomes": {
+          "victory": 8,
+          "death": 4
+        },
+        "phase2": 12,
+        "boss_crossings": 79,
+        "boss_hp_depleted": 11173.0,
+        "duration_s": 437.25,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "mechanism_passed": true,
+      "mechanism_findings": {},
+      "research_comparable": true,
+      "formal_selection_allowed": false,
+      "score_status": "UNCERTAIN",
+      "score_reasons": [
+        "upstream_uncertain"
+      ],
+      "missing_measurements": [],
+      "input_checks": {
+        "geometry": "VALID",
+        "topology": "VALID",
+        "combat_rules": "UNCERTAIN"
+      },
+      "status": "COMPLETE_DRAFT",
+      "episodes": [
+        {
+          "id": "root-01.1/occlusion_0",
+          "sha256": "ed3cc9af1c6d70b2170a01117b93d3e9cab864ffc6a803bdef445d47b1e60481",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 34.78333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/occlusion_1",
+          "sha256": "1bd75e57416583c80bf084d7e8466764c9c8727004c521fd7aadf4651455ff40",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 31.266666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/occlusion_2",
+          "sha256": "ea44e9d8f7976ccfba0c6290fc51a66f462636ee5842f940f5aa0231276a50af",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 31.5,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/occlusion_3",
+          "sha256": "05e9721dfeff333a42ff8370e9a20ddde54abcfeb0edc2208906dda17c6a1368",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 31.7,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/output_0",
+          "sha256": "dd55820e7eff3f8b18bc4cb8bfdd842360ef519c08f627eaf0bfe1339f715390",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 33.483333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/output_1",
+          "sha256": "83c718bc5e685fb1009095a5bbe37799ab0d5ff4ebd24db52d94a12e8d02706d",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 34.9,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/output_2",
+          "sha256": "373c1d90f7523c1d446fc37973c131fc176e983b6eadb03b388d2a58a34b2fea",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 30.53333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/output_3",
+          "sha256": "4702e2aee0a03bcb5ed3bca7e57633fa3f7c4888e0f34442244a79b9e3fc5b6e",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 39.11666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/supply_0",
+          "sha256": "e2fb5bdcd4a6907f2dd1b201388d011bea399c376f0f55f8540fabc2f265265f",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 52.983333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/supply_1",
+          "sha256": "be0a4e12fbdca812cb9f940478c00440a8fcd91b8512537cb77f54f53728dfbd",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 29.849999999999998,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/supply_2",
+          "sha256": "09aabf2ef4731f8778781514667d69f4d795e61a60081596b2a6c9afd8b1db8d",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 52.983333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/supply_3",
+          "sha256": "04a494be6a042bc186c82d2375384a0059643a6c15aa5178967907d3fae431b2",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 34.15,
+          "mechanism_issues": []
+        }
+      ],
+      "marginal_hv": 0.09562509660732083,
+      "dominates": [
+        "root-01.1.1"
+      ],
+      "dominated_by": [
+        "root-01.2.1"
+      ],
+      "pareto_front": false,
+      "signed_hv_from_parent": 0.09562509660732083,
+      "add_hv_to_parent_front": 0.09562509660732083,
+      "axis_deltas_from_parent": {
+        "S": -0.2493054641541761,
+        "F": 41.27128825874486,
+        "P": 29.56369993180936,
+        "D": 11.083175675621762
+      }
+    },
+    {
+      "id": "root-01.2",
+      "layout_hash": "11824902d9db63fe4347a570183238dd01b9ecef16d0d1e8bc44fd1debb910ef",
+      "seed": 1412023969,
+      "depth": 1,
+      "parent_id": "root-01",
+      "action": [
+        "shift_opening",
+        "east_high",
+        "east_low"
+      ],
+      "root_id": "root-01",
+      "scores": {
+        "S": 84.30464947921064,
+        "F": 24.40628938400205,
+        "P": 51.39850914108537,
+        "D": 13.14974617685532
+      },
+      "Q": 39.23740068397898,
+      "behavior": {
+        "battles": 12,
+        "outcomes": {
+          "death": 10,
+          "victory": 2
+        },
+        "phase2": 9,
+        "boss_crossings": 111,
+        "boss_hp_depleted": 7591.0,
+        "duration_s": 427.5,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "mechanism_passed": true,
+      "mechanism_findings": {},
+      "research_comparable": true,
+      "formal_selection_allowed": false,
+      "score_status": "UNCERTAIN",
+      "score_reasons": [
+        "upstream_uncertain"
+      ],
+      "missing_measurements": [],
+      "input_checks": {
+        "geometry": "VALID",
+        "topology": "VALID",
+        "combat_rules": "UNCERTAIN"
+      },
+      "status": "COMPLETE_DRAFT",
+      "episodes": [
+        {
+          "id": "root-01.2/occlusion_0",
+          "sha256": "90158248db207e6648096ba024e3625bf79d3d4a282903386b2c63e517f282a6",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 42.21666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2/occlusion_1",
+          "sha256": "075c1beff072d6e8b4469210dcad44ce873a05dc0025ef364af63869b65d5513",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 42.21666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2/occlusion_2",
+          "sha256": "cceb1b1c5e4d9d088e4b056176fad1d04373f2b2fc1e5295ead9f0031462a2cf",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 43.71666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2/occlusion_3",
+          "sha256": "3f1647bad953e85f5b1cc3b763a3fb2bafa233bfe8a37248ff0bf97754214f95",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 41.766666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2/output_0",
+          "sha256": "dc95f471e16801df96a2ddd51bd0a9f751c89da0e854625bbdfc504f7d23efa6",
+          "result": "death",
+          "phase": 1,
+          "duration_s": 33.333333333333336,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2/output_1",
+          "sha256": "bcbe76b118cb85198753dbbce18acc7d60c3394c40787834ec4e6f976ae53b9f",
+          "result": "death",
+          "phase": 1,
+          "duration_s": 20.233333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2/output_2",
+          "sha256": "85492477920894ef0e286d23eb16b27b92d10d967af97cf2d1999c6cb944c3d2",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 44.35,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2/output_3",
+          "sha256": "5fbdd1721236554f163f8e02c2a540f258a81d6ac26073f4dc5275fce7b93b88",
+          "result": "death",
+          "phase": 1,
+          "duration_s": 19.9,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2/supply_0",
+          "sha256": "50852004e296c6df077331db23f936b4839dd5f6c76e364d036f4aead16161e8",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 28.78333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2/supply_1",
+          "sha256": "8970c602ec4206eef20ba04bb507375c8a2bd419d823e4d3faa65f33bf44b3cd",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 28.65,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2/supply_2",
+          "sha256": "4ad965a55e9298bf714962147855dfd4d178c3d2e3cb45b16e951c0430660afc",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 38.166666666666664,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2/supply_3",
+          "sha256": "826671c6c895500498d42930acdeb7ae200a91767af862b0769672af8d8d2fe8",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 44.166666666666664,
+          "mechanism_issues": []
+        }
+      ],
+      "marginal_hv": 4.401057952107754e-06,
+      "dominates": [],
+      "dominated_by": [
+        "root-01.1.2"
+      ],
+      "pareto_front": false,
+      "signed_hv_from_parent": 4.401057952107754e-06,
+      "add_hv_to_parent_front": 4.401057952107754e-06,
+      "axis_deltas_from_parent": {
+        "S": 0.02668009913192293,
+        "F": -0.05719601980452538,
+        "P": -0.9839782565934101,
+        "D": -0.028158235823196875
+      }
+    },
+    {
+      "id": "root-01.1.1",
+      "layout_hash": "30c0aa761f0039f39b6b51fb4482e661689a6544213bbd4e1b6dbabb4e7d895f",
+      "seed": 1412023969,
+      "depth": 2,
+      "parent_id": "root-01.1",
+      "action": [
+        "shift_opening",
+        "left_core",
+        "left_upper"
+      ],
+      "root_id": "root-01",
+      "scores": {
+        "S": 84.00038764508997,
+        "F": 61.24837656770526,
+        "P": 62.36073823897731,
+        "D": 18.199301499192277
+      },
+      "Q": 56.38507171699199,
+      "behavior": {
+        "battles": 12,
+        "outcomes": {
+          "victory": 6,
+          "death": 6
+        },
+        "phase2": 10,
+        "boss_crossings": 67,
+        "boss_hp_depleted": 9428.0,
+        "duration_s": 321.3666666666667,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "mechanism_passed": true,
+      "mechanism_findings": {},
+      "research_comparable": true,
+      "formal_selection_allowed": false,
+      "score_status": "UNCERTAIN",
+      "score_reasons": [
+        "upstream_uncertain"
+      ],
+      "missing_measurements": [],
+      "input_checks": {
+        "geometry": "VALID",
+        "topology": "VALID",
+        "combat_rules": "UNCERTAIN"
+      },
+      "status": "COMPLETE_DRAFT",
+      "episodes": [
+        {
+          "id": "root-01.1.1/occlusion_0",
+          "sha256": "45ab6a1c3f4cf9fa16cd1746b82e524887315005d01a127497b09fddd95a1617",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 31.75,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.1/occlusion_1",
+          "sha256": "45ee253e3e3be6f1ac216f0585faa56086fbd59acf74645ea6744e436a689a7d",
+          "result": "death",
+          "phase": 1,
+          "duration_s": 6.783333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.1/occlusion_2",
+          "sha256": "a6f6f0a2168757ba72462eddb164f0693d53261e9960c07361226c4af7d61110",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 23.75,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.1/occlusion_3",
+          "sha256": "e1214cb7e7745b426426abd2f32047dbf8ecaf936fff729f002333e51fdb465b",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 33.28333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.1/output_0",
+          "sha256": "7f86728eda99c43c8738eb2653533e6c6ba988518f13300b9ead59fb7280926a",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 31.183333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.1/output_1",
+          "sha256": "b5714ba4f3055355f331e623ab1fc56a8a65d6dafe14930b64b639215bf9d86d",
+          "result": "death",
+          "phase": 1,
+          "duration_s": 6.783333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.1/output_2",
+          "sha256": "d3bde52622646edb3f9e798b8f5cb1c08c939ae41f43587c6bfa96eb9b4ebe3a",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 24.883333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.1/output_3",
+          "sha256": "ef571eb9d37b5b0b15815d0e4b334e17019d690b1d30041c212d6d820512f671",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 33.15,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.1/supply_0",
+          "sha256": "9be7514efa1b748ecce1017884d1160140586df1c15af9261b13187b78138add",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 32.25,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.1/supply_1",
+          "sha256": "69e2ee8078137773247fc3d68e4e5131f49b0bbb6b1eded1f2f5e7bd76c5243c",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 32.833333333333336,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.1/supply_2",
+          "sha256": "80d89c30c8dff1538df9a9da42c9164958fe5ceb97c603455a5f8117d97859fd",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 32.833333333333336,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.1/supply_3",
+          "sha256": "e4454af4769e352c60dd60383df05e94a352e4b5f6e9c398354085407ad43406",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 31.883333333333333,
+          "mechanism_issues": []
+        }
+      ],
+      "marginal_hv": 0.04420536243570755,
+      "dominates": [],
+      "dominated_by": [
+        "root-01.1",
+        "root-01.2.1"
+      ],
+      "pareto_front": false,
+      "signed_hv_from_parent": -0.051419734171613274,
+      "add_hv_to_parent_front": 0.0,
+      "axis_deltas_from_parent": {
+        "S": -0.028276270834567185,
+        "F": -4.4863970948461755,
+        "P": -19.585449090510828,
+        "D": -6.061778589108002
+      }
+    },
+    {
+      "id": "root-01.1.2",
+      "layout_hash": "64260acf515c3b7fce8f10bcef760c9066980435a3dcd7a5fcc224fd1f4f110f",
+      "seed": 1412023969,
+      "depth": 2,
+      "parent_id": "root-01.1",
+      "action": [
+        "move_partition",
+        "east_high",
+        "east_low"
+      ],
+      "root_id": "root-01",
+      "scores": {
+        "S": 84.40838793625647,
+        "F": 52.10814364711935,
+        "P": 69.3027770768374,
+        "D": 22.4558348213078
+      },
+      "Q": 56.18110855424302,
+      "behavior": {
+        "battles": 12,
+        "outcomes": {
+          "victory": 5,
+          "death": 7
+        },
+        "phase2": 12,
+        "boss_crossings": 92,
+        "boss_hp_depleted": 10642.0,
+        "duration_s": 518.1166666666667,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "mechanism_passed": true,
+      "mechanism_findings": {},
+      "research_comparable": true,
+      "formal_selection_allowed": false,
+      "score_status": "UNCERTAIN",
+      "score_reasons": [
+        "upstream_uncertain"
+      ],
+      "missing_measurements": [],
+      "input_checks": {
+        "geometry": "VALID",
+        "topology": "VALID",
+        "combat_rules": "UNCERTAIN"
+      },
+      "status": "COMPLETE_DRAFT",
+      "episodes": [
+        {
+          "id": "root-01.1.2/occlusion_0",
+          "sha256": "cd955b14e0b84afac56bbee1da0e488f856ab4f3bd7e07b06498ef4acc97a420",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 57.166666666666664,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.2/occlusion_1",
+          "sha256": "c0b4a7e145b1ead6c2247020ea0b6cf2b6b22d253b21d0aadcb6b7cb28e04824",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 28.516666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.2/occlusion_2",
+          "sha256": "a781ec1079ffe179b0b8b1ef153d61926922d1bddf508e88a3b3e3eb0440b415",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 35.5,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.2/occlusion_3",
+          "sha256": "03e5319c549f6530b4af62ed05307276d320eb57d56e6819882f596798a9c414",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 28.516666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.2/output_0",
+          "sha256": "e2b738e791d21abc923645dab9fd12a5faf1cc78110ecb62559f10a764c4fe26",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 59.483333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.2/output_1",
+          "sha256": "2acb3f41dd056a2efdcf8f3b4bacfa06c00851af9b915718da14c179e1ce2825",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 28.516666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.2/output_2",
+          "sha256": "8f0865df5bb44de277166595530cab374d5d4b72fbc573364a1be9114fe1758d",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 35.983333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.2/output_3",
+          "sha256": "3cdc194d208f42c841ec75ae25eba7f7e5a699a68e8d5610bf7113e0968ec553",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 28.516666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.2/supply_0",
+          "sha256": "ef9a4a39abba9f95e6628f63a38be7c30fe2cd9cf4517030dce6516ea8ea933c",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 64.08333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.2/supply_1",
+          "sha256": "974a7255e6f7931ad0ccd6d231fe1d47faac78229300e261a7798dcae2414dc5",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 76.81666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.2/supply_2",
+          "sha256": "38489ed06a3316d643d2d0376a287b181b1dac71207e76d76b207a02e8efe126",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 36.53333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1.2/supply_3",
+          "sha256": "9d012418bfd647311be3ddf257ba1050b513411834022f058d0dac6823118ab6",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 38.483333333333334,
+          "mechanism_issues": []
+        }
+      ],
+      "marginal_hv": 0.05421765648708393,
+      "dominates": [
+        "root-01",
+        "root-01.2"
+      ],
+      "dominated_by": [],
+      "pareto_front": true,
+      "signed_hv_from_parent": -0.041407440120236894,
+      "add_hv_to_parent_front": 0.00026583102387400803,
+      "axis_deltas_from_parent": {
+        "S": 0.37972402033193475,
+        "F": -13.626630015432085,
+        "P": -12.643410252650739,
+        "D": -1.805245266992479
+      }
+    },
+    {
+      "id": "root-01.2.1",
+      "layout_hash": "24c47e886323551b477d3b4ce53d4257943af14465794d6acd91e9e4bdc235ba",
+      "seed": 1412023969,
+      "depth": 2,
+      "parent_id": "root-01.2",
+      "action": [
+        "merge",
+        "left_inner",
+        "left_low"
+      ],
+      "root_id": "root-01",
+      "scores": {
+        "S": 84.05090043719508,
+        "F": 65.73477366255143,
+        "P": 81.94618732948814,
+        "D": 24.26108008830028
+      },
+      "Q": 65.05087806397876,
+      "behavior": {
+        "battles": 12,
+        "outcomes": {
+          "victory": 8,
+          "death": 4
+        },
+        "phase2": 12,
+        "boss_crossings": 79,
+        "boss_hp_depleted": 11173.0,
+        "duration_s": 437.25,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "mechanism_passed": true,
+      "mechanism_findings": {},
+      "research_comparable": true,
+      "formal_selection_allowed": false,
+      "score_status": "UNCERTAIN",
+      "score_reasons": [
+        "upstream_uncertain"
+      ],
+      "missing_measurements": [],
+      "input_checks": {
+        "geometry": "VALID",
+        "topology": "VALID",
+        "combat_rules": "UNCERTAIN"
+      },
+      "status": "COMPLETE_DRAFT",
+      "episodes": [
+        {
+          "id": "root-01.2.1/occlusion_0",
+          "sha256": "6f782677e5f8dfd70ac80d941f8832ddd8ec9b84cc6c39e4e48722816523cbe0",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 34.78333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.1/occlusion_1",
+          "sha256": "f127739a31600f0b1f742fcc79342cbb0fd1555f8fb2d119e7404a6329f2af74",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 31.266666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.1/occlusion_2",
+          "sha256": "7cb47c5560eec184138d43c4e7196619eb02a330371bd42fb7fd5956a5630345",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 31.5,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.1/occlusion_3",
+          "sha256": "0c7f0b48d31d7faea45ffb205a62e7ae43d09088db2a114950153ccee582239a",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 31.7,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.1/output_0",
+          "sha256": "4cd0f4459455124e85bcfd661e6e2258f7d9270fe9a1664d0a1c3758af5e21df",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 33.483333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.1/output_1",
+          "sha256": "1eafc37eadc1bffe63f296846d8f0ab92cf2301e2acb979f628207075fa1bd60",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 34.9,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.1/output_2",
+          "sha256": "0f7c23735170df3cbb59c565e60423e0ca417162c7e463c5c038a9a13d72a15c",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 30.53333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.1/output_3",
+          "sha256": "91ca72882c7c9a72d3a24f822bdf33c0481c48a682c6ca62b8cf63a814cc1c3c",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 39.11666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.1/supply_0",
+          "sha256": "6ac9fe27a6fc5eea84c4f41297762655a8abc724793d3fc86ec38ef44d02afb1",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 52.983333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.1/supply_1",
+          "sha256": "1e1beadb71bb0ff62222f5d2f153d485131f84abb47b793e9b08b654f9984bff",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 29.849999999999998,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.1/supply_2",
+          "sha256": "951694d22bae04ea63122ff1507fdeee0dab21d7d8007f7d85cc8ec4eba82410",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 52.983333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.1/supply_3",
+          "sha256": "6ac5fcee45f11cfd31cb13c3ea5ef74e752bac149cae19dcd7eac9f2b7ea7608",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 34.15,
+          "mechanism_issues": []
+        }
+      ],
+      "marginal_hv": 0.09565040189477411,
+      "dominates": [
+        "root-01.1",
+        "root-01.1.1"
+      ],
+      "dominated_by": [],
+      "pareto_front": true,
+      "signed_hv_from_parent": 0.09564600083682201,
+      "add_hv_to_parent_front": 0.09565040189477411,
+      "axis_deltas_from_parent": {
+        "S": -0.25374904201555637,
+        "F": 41.32848427854938,
+        "P": 30.54767818840277,
+        "D": 11.111333911444959
+      }
+    },
+    {
+      "id": "root-01.2.2",
+      "layout_hash": "6aed1eb406d622c7a9bb3a0383e1fcbe769c1f28a0635fc8c8f44f464c9a1879",
+      "seed": 1412023969,
+      "depth": 2,
+      "parent_id": "root-01.2",
+      "action": [
+        "shift_opening",
+        "left_inner",
+        "left_low"
+      ],
+      "root_id": "root-01",
+      "scores": {
+        "S": 84.30828631792687,
+        "F": 13.71766024198389,
+        "P": 49.02984425102614,
+        "D": null
+      },
+      "Q": null,
+      "behavior": {
+        "battles": 12,
+        "outcomes": {
+          "death": 11,
+          "victory": 1
+        },
+        "phase2": 8,
+        "boss_crossings": 102,
+        "boss_hp_depleted": 7305.0,
+        "duration_s": 435.51666666666665,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "mechanism_passed": true,
+      "mechanism_findings": {},
+      "research_comparable": false,
+      "formal_selection_allowed": false,
+      "score_status": "UNCERTAIN",
+      "score_reasons": [
+        "missing_required_measurements"
+      ],
+      "missing_measurements": [
+        "route_difference"
+      ],
+      "input_checks": {
+        "geometry": "VALID",
+        "topology": "VALID",
+        "combat_rules": "UNCERTAIN"
+      },
+      "status": "UNCERTAIN",
+      "episodes": [
+        {
+          "id": "root-01.2.2/occlusion_0",
+          "sha256": "5388b203ba0b1584be3bee8fde52c5ae377985abea8993dd412a90f4e35ea585",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 37.3,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.2/occlusion_1",
+          "sha256": "c0062ab462a87dfb15467d8b3d42bec6d9873b80423abd658a10eb4dcdf10b2e",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 37.3,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.2/occlusion_2",
+          "sha256": "1dbcd5f8a78a9722138d799f143883a5ac8cf6a17b96e0374168c48b49316223",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 37.266666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.2/occlusion_3",
+          "sha256": "3418e12bbd94e5688e4d56453ca3a3c4725c311b566ae4f1fa8080d0c40d43ab",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 37.3,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.2/output_0",
+          "sha256": "a25b01ded26fb74a276cb52d667aa6fd531464baa90072ed60a38bb4d8ad2a3d",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 40.78333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.2/output_1",
+          "sha256": "8f19ff3bfe4f433ac1788cfec9ac933a54ade0579eefec3b6af5ff56a6339974",
+          "result": "death",
+          "phase": 1,
+          "duration_s": 20.233333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.2/output_2",
+          "sha256": "7b9840d3c0d5696cc987dd02f789d24a8b200d8866ad61825c1e448cca6f860c",
+          "result": "death",
+          "phase": 1,
+          "duration_s": 49.733333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.2/output_3",
+          "sha256": "acb7d71c24cb751014d12572ae677fc5bf013a4e5987312a6016252f2cd0e522",
+          "result": "death",
+          "phase": 1,
+          "duration_s": 19.9,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.2/supply_0",
+          "sha256": "853eaaf8673d20dc529a30b3508fac9422891e6d497ca8e28191dd24b369c391",
+          "result": "death",
+          "phase": 1,
+          "duration_s": 28.433333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.2/supply_1",
+          "sha256": "752ccc5aa688ef939a8d8040068ace815733e2a96c86ff020f35d87cb0e85860",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 39.75,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.2/supply_2",
+          "sha256": "2c4695500fd9f4d9b0b30fee2a0f9531816d36065faa05d7c0ed589d6d1b0186",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 56.06666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.2.2/supply_3",
+          "sha256": "2261749000f100a2a08123d5e4626024d538a4bbebd3368ed58ec4eae07ecd17",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 31.45,
+          "mechanism_issues": []
+        }
+      ],
+      "marginal_hv": null,
+      "dominates": [],
+      "dominated_by": [],
+      "pareto_front": null,
+      "signed_hv_from_parent": null,
+      "add_hv_to_parent_front": null,
+      "axis_deltas_from_parent": {
+        "S": 0.00363683871623266,
+        "F": -10.688629142018161,
+        "P": -2.368664890059229,
+        "D": null
+      }
+    }
+  ],
+  "comparison": {
+    "best_single": {
+      "id": "root-01.1",
+      "hv": 0.09562509660732083
+    },
+    "best_greedy_two": {
+      "id": "root-01.1.2",
+      "hv": 0.05421765648708393
+    },
+    "best_nongreedy_two": {
+      "id": "root-01.2.1",
+      "hv": 0.09565040189477411
+    },
+    "best_forced_two": {
+      "id": "root-01.2.1",
+      "hv": 0.09565040189477411
+    },
+    "best_with_stop": {
+      "id": "root-01.2.1",
+      "hv": 0.09565040189477411
+    },
+    "forced_two_minus_single": 2.530528745328664e-05,
+    "with_stop_minus_single": 2.530528745328664e-05,
+    "non_greedy_minus_best_single": 2.530528745328664e-05,
+    "non_greedy_minus_greedy_two": 0.04143274540769018,
+    "greedy_minus_best_single": -0.041407440120236894,
+    "any_observed_two_step_uplift": true,
+    "comparable_single_count": 2,
+    "comparable_two_count": 3,
+    "pareto_ids": [
+      "root-01.1.2",
+      "root-01.2.1"
+    ]
+  },
+  "godot_launches": 48
+}
