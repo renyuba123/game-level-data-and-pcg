@@ -154,7 +154,7 @@ def draw_layout(layout, scale, extent, *, topology=False, reference=None,
     return fig
 
 
-def draw_episode(fig, episode, layout, scale):
+def draw_episode(fig, episode, layout, scale, *, event_styles=EVENTS):
     frames = episode["frames"]
     stride = max(1, len(frames)//1000)
     lines(fig, [[f["b"] for f in frames[::stride]]], name="Boss 轨迹", hoverinfo="skip",
@@ -165,13 +165,13 @@ def draw_episode(fig, episode, layout, scale):
         lines(fig, [points], name=f"玩家阶段 {phase}", hoverinfo="skip",
               line={"color": color, "width": 2.2})
     gates = {gate["id"]: gate["center"] for gate in layout["portals"]}
-    for kind, (label, color, symbol) in EVENTS.items():
+    for kind, (label, color, symbol) in event_styles.items():
         events = [e for e in episode["events"] if e["kind"] == kind]
         if not events:
             continue
         points = []
         for event in events:
-            frame = frames[max(0, min(len(frames)-1, event["step"]-1))]
+            frame = frames[max(0, min(len(frames)-1, int(event["step"])-1))]
             gate = gates.get(event["data"].get("id")) if kind == "portal_open" else None
             points.append([v*scale for v in gate] if gate else frame["b" if kind == "split" else "p"])
         fig.add_scatter(x=[p[0] for p in points], y=[p[1] for p in points],

@@ -137,6 +137,7 @@
 !/geometry/phase72_mixed_shell_v1/
 !/geometry/phase72_mixed_shell_v1/registration.json
 !/geometry/phase72_mixed_shell_v1/compatibility.json
+!/geometry/phase72_mixed_shell_v1/viewer_layouts.json.gz
 !/geometry/phase72_multiscale_nav4_v1/
 !/geometry/phase72_multiscale_nav4_v1/evaluation_protocol.json
 !/geometry/phase72_multiscale_nav4_v1/comparison.json

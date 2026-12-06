@@ -23,8 +23,9 @@ class DepthmapGrid:
     source_run: str
 
 
-def read_depthmap_grid(archive_root, layout_hash, state, comparison):
-    directory = archive_root / "space" / layout_hash / "candidate" / state
+def read_depthmap_grid(archive_root, layout_hash, state, comparison, *, directory=None):
+    if directory is None:
+        directory = archive_root / "space" / layout_hash / "candidate" / state
     csv_path = directory / "metrics.csv"
     manifest_path = directory / "complete.json"
     if not csv_path.is_file() or not manifest_path.is_file():
