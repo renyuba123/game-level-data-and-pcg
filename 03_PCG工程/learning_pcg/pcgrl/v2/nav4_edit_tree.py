@@ -82,13 +82,13 @@ def register_tree():
     return protocol,frozen
 
 
-def reuse_root_tree(frozen):
-    results = nav4.collect(frozen,nodes=REUSED)
-    require(len(results) == 36 and all(not row['mechanism_issues'] for _,row in results.values()),
+def reuse_root_tree(frozen, nodes=REUSED):
+    results = nav4.collect(frozen,nodes=nodes)
+    require(len(results) == 12*len(nodes) and all(not row['mechanism_issues'] for _,row in results.values()),
             'frozen root and first-step battle matrices must each pass')
     comparison = {r['node']:r for r in read(nav4.OUTPUT/'comparison.json')['maps']}
     summaries = {}
-    for node in REUSED:
+    for node in nodes:
         expected = {p['id']:p for p in frozen['pairs'] if p['node'] == node}
         score_path = nav4.OUTPUT/'scoring'/node/'score.json'
         score = read(score_path)

@@ -1,0 +1,2608 @@
+{
+  "schema": "phase72-multiscale-nav4/1",
+  "protocol_sha256": "813eeba740e873c3be5646457174845479e82d3fa8c9447bc4ee2b144b068ba5",
+  "nodes": [
+    {
+      "id": "root-01.1",
+      "arm": "parent",
+      "layout_hash": "e65714a5498f407f326f6104c60faffc11b949e3d595522fbd9c563bb48415f8",
+      "scores": {
+        "S": 84.02866391592454,
+        "F": 65.73477366255143,
+        "P": 81.94618732948814,
+        "D": 24.26108008830028
+      },
+      "Q": 65.04754258578818,
+      "behavior": {
+        "battles": 12,
+        "outcomes": {
+          "victory": 8,
+          "death": 4
+        },
+        "phase2": 12,
+        "boss_crossings": 79,
+        "boss_hp_depleted": 11173.0,
+        "duration_s": 437.25,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "mechanism_passed": true,
+      "mechanism_findings": {},
+      "research_comparable": true,
+      "formal_selection_allowed": false,
+      "score_status": "UNCERTAIN",
+      "score_reasons": [
+        "upstream_uncertain"
+      ],
+      "missing_measurements": [],
+      "input_checks": {
+        "geometry": "VALID",
+        "topology": "VALID",
+        "combat_rules": "UNCERTAIN"
+      },
+      "status": "COMPLETE_DRAFT",
+      "episodes": [
+        {
+          "id": "root-01.1/occlusion_0",
+          "sha256": "ed3cc9af1c6d70b2170a01117b93d3e9cab864ffc6a803bdef445d47b1e60481",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 34.78333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/occlusion_1",
+          "sha256": "1bd75e57416583c80bf084d7e8466764c9c8727004c521fd7aadf4651455ff40",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 31.266666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/occlusion_2",
+          "sha256": "ea44e9d8f7976ccfba0c6290fc51a66f462636ee5842f940f5aa0231276a50af",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 31.5,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/occlusion_3",
+          "sha256": "05e9721dfeff333a42ff8370e9a20ddde54abcfeb0edc2208906dda17c6a1368",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 31.7,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/output_0",
+          "sha256": "dd55820e7eff3f8b18bc4cb8bfdd842360ef519c08f627eaf0bfe1339f715390",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 33.483333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/output_1",
+          "sha256": "83c718bc5e685fb1009095a5bbe37799ab0d5ff4ebd24db52d94a12e8d02706d",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 34.9,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/output_2",
+          "sha256": "373c1d90f7523c1d446fc37973c131fc176e983b6eadb03b388d2a58a34b2fea",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 30.53333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/output_3",
+          "sha256": "4702e2aee0a03bcb5ed3bca7e57633fa3f7c4888e0f34442244a79b9e3fc5b6e",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 39.11666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/supply_0",
+          "sha256": "e2fb5bdcd4a6907f2dd1b201388d011bea399c376f0f55f8540fabc2f265265f",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 52.983333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/supply_1",
+          "sha256": "be0a4e12fbdca812cb9f940478c00440a8fcd91b8512537cb77f54f53728dfbd",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 29.849999999999998,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/supply_2",
+          "sha256": "09aabf2ef4731f8778781514667d69f4d795e61a60081596b2a6c9afd8b1db8d",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 52.983333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1/supply_3",
+          "sha256": "04a494be6a042bc186c82d2375384a0059643a6c15aa5178967907d3fae431b2",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 34.15,
+          "mechanism_issues": []
+        }
+      ]
+    },
+    {
+      "id": "root-01.1-A",
+      "arm": "A",
+      "parent": "root-01.1",
+      "geometry_request": "root-01.1-wing_resize-00-A",
+      "selection_journal": [
+        {
+          "id": "root-01.1-wing_resize-00-A",
+          "sha256": "68a22d2846f56ae3b0b41ac76b2161d0d573764690a66d7ce504a40a4fb30537",
+          "status": "valid",
+          "attempts": 1,
+          "failures": [],
+          "generation_seconds": 1.5062529999995604
+        }
+      ],
+      "layout_hash": "298140ec3e8b1f9b35f8e1cc6bdeab0eece247a0bfc631ec1907563bd515461e",
+      "package_hash": "2fa7f33540bc0ab4c3cf3cf4e72eb34c239c8210ed075fd4a3b1af9731064d77",
+      "geometry": {
+        "symmetric_difference_m2": 0.0,
+        "shell_iou": 1.0,
+        "shell_area": 186.78927159517596,
+        "net_area": 173.66345503167753,
+        "aspect": 1.3388417594719475,
+        "hall_aspect": 4.94822163518471,
+        "turns": 22,
+        "rigid_shape_changed": false,
+        "rooms": 9,
+        "cycles": 3,
+        "inherited_ids": 9,
+        "original_rooms": 9,
+        "unchanged_ids": [
+          "east_end",
+          "foyer",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_upper",
+          "north"
+        ],
+        "edges": [
+          [
+            "east_end",
+            "hall"
+          ],
+          [
+            "east_high",
+            "east_low"
+          ],
+          [
+            "east_high",
+            "hall"
+          ],
+          [
+            "east_low",
+            "hall"
+          ],
+          [
+            "foyer",
+            "hall"
+          ],
+          [
+            "foyer",
+            "left_core"
+          ],
+          [
+            "foyer",
+            "left_upper"
+          ],
+          [
+            "foyer",
+            "north"
+          ],
+          [
+            "left_core",
+            "left_inner"
+          ],
+          [
+            "left_core",
+            "left_upper"
+          ],
+          [
+            "left_inner",
+            "left_upper"
+          ]
+        ],
+        "nodes": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "foyer",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_upper",
+          "north"
+        ],
+        "opening_count": 16,
+        "signature_2cm": "98ce49a99e495556d3e12a74370584dfb28a9f9382bb9a9af51b7b40f8a77c68",
+        "static": {
+          "player_triangles": 323,
+          "boss_triangles": 312,
+          "links": 32,
+          "boss_smash_schedule": [
+            "gate_12",
+            "gate_13",
+            "gate_2",
+            "gate_3",
+            "gate_4"
+          ],
+          "portal_types": {
+            "normal": 8,
+            "window": 3,
+            "through": 3,
+            "break": 2
+          },
+          "left_ring_vertices": 97,
+          "east_cycles": [
+            [
+              "east_high",
+              "east_low",
+              "hall"
+            ]
+          ]
+        }
+      },
+      "topology_changed": false,
+      "generation_seconds": 1.5062529999995604,
+      "scores": {
+        "S": 84.53161339967033,
+        "F": 62.0078470614712,
+        "P": 72.08037001357711,
+        "D": 25.718690721188555
+      },
+      "Q": 61.15033762977632,
+      "behavior": {
+        "battles": 12,
+        "outcomes": {
+          "victory": 7,
+          "death": 5
+        },
+        "phase2": 12,
+        "boss_crossings": 100,
+        "boss_hp_depleted": 10979.0,
+        "duration_s": 543.0666666666666,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "mechanism_passed": true,
+      "mechanism_findings": {},
+      "research_comparable": true,
+      "formal_selection_allowed": false,
+      "score_status": "UNCERTAIN",
+      "score_reasons": [
+        "upstream_uncertain"
+      ],
+      "missing_measurements": [],
+      "input_checks": {
+        "geometry": "VALID",
+        "topology": "VALID",
+        "combat_rules": "UNCERTAIN"
+      },
+      "status": "COMPLETE_DRAFT",
+      "episodes": [
+        {
+          "id": "root-01.1-A/occlusion_0",
+          "sha256": "0aabe200615f76172845acb32f0a2ae1e16d1af689caefdb80bc723f21f33ea0",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 72.65,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-A/occlusion_1",
+          "sha256": "baf384448384f8cf26af3c51570d9d9bd62110c6537579ae868f4179c8c55289",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 28.516666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-A/occlusion_2",
+          "sha256": "2db03ae10248d98b52bfb123524cc34d53154d8e3246e33f3aa9dfb8df980eba",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 37.56666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-A/occlusion_3",
+          "sha256": "dbafbc518701acfa65aa7d7f5a71d6d8e324fc0ff061a3824484db72a6ea3126",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 28.516666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-A/output_0",
+          "sha256": "7b5dfb6c841d53b008d1380d5fd4e2a3156e230bc89b15de748f42496dc88c72",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 59.31666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-A/output_1",
+          "sha256": "3ea8870524810869121702bb958d721e1611212941c913fde7507527b8644ae7",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 28.516666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-A/output_2",
+          "sha256": "fe17579e94efb22beb9d60eb2f52c8904530ee62ecf1ef2ee701d6f336ec5da3",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 39.43333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-A/output_3",
+          "sha256": "7de6dbe1fda639a8d8adaf484157a4f53101ee5fbf9ca36872618efc8cf7beb2",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 28.516666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-A/supply_0",
+          "sha256": "0c2eca988868434d35c8dae3149332649e727ae2581e5c47359a37e3a279f2e9",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 53.666666666666664,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-A/supply_1",
+          "sha256": "f74fa5ac7dc298f870ca9c27ff2290fc530ea4bdba604a66f68173c657cacc23",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 72.01666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-A/supply_2",
+          "sha256": "e643188a99dd5278ce32ef0dac0278f791011eab0da477a22826a70e43d4ac9b",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 37.43333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-A/supply_3",
+          "sha256": "f55af3de66b8fd6e15142a92c0cbb264d0177a6f3a782d77a5f1641e245c17f5",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 56.916666666666664,
+          "mechanism_issues": []
+        }
+      ],
+      "marginal_hv": 0.006052496223356463,
+      "signed_hv_replacement": -0.01264507979233119,
+      "dominated_by": [],
+      "dominates": [],
+      "deltas": {
+        "S": 0.5029494837457946,
+        "F": -3.7269266010802298,
+        "P": -9.86581731591103,
+        "D": 1.4576106328882759
+      },
+      "delta_Q": -3.897204956011862
+    },
+    {
+      "id": "root-01.1-B",
+      "arm": "B",
+      "parent": "root-01.1",
+      "geometry_request": "root-01.1-wing_resize-00-B",
+      "selection_journal": [
+        {
+          "id": "root-01.1-wing_resize-00-B",
+          "sha256": "51ff9f8cb0c7dbb7d0c99e0b7b2ce82d391bd41fae8808ee26c9b3ea4546b317",
+          "status": "valid",
+          "attempts": 1,
+          "failures": [],
+          "generation_seconds": 1.2454080999996222
+        }
+      ],
+      "layout_hash": "896129b08768f36a30a293451cce9531e4e27b0eccafc6fa429871f0166a76f1",
+      "package_hash": "480999a0574dab697f992a2757f7281146acc3f584828b700094e8f747f5cf66",
+      "geometry": {
+        "symmetric_difference_m2": 2.5265004596288256,
+        "shell_iou": 0.9864740601103451,
+        "shell_area": 184.26277113554718,
+        "net_area": 170.94493613684256,
+        "aspect": 1.37253063181938,
+        "hall_aspect": 4.94822163518471,
+        "turns": 22,
+        "rigid_shape_changed": true,
+        "rooms": 9,
+        "cycles": 3,
+        "inherited_ids": 9,
+        "original_rooms": 9,
+        "unchanged_ids": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "foyer",
+          "hall",
+          "left_core",
+          "left_upper",
+          "north"
+        ],
+        "edges": [
+          [
+            "east_end",
+            "hall"
+          ],
+          [
+            "east_high",
+            "east_low"
+          ],
+          [
+            "east_high",
+            "hall"
+          ],
+          [
+            "east_low",
+            "hall"
+          ],
+          [
+            "foyer",
+            "hall"
+          ],
+          [
+            "foyer",
+            "left_core"
+          ],
+          [
+            "foyer",
+            "left_upper"
+          ],
+          [
+            "foyer",
+            "north"
+          ],
+          [
+            "left_core",
+            "left_inner"
+          ],
+          [
+            "left_core",
+            "left_upper"
+          ],
+          [
+            "left_inner",
+            "left_upper"
+          ]
+        ],
+        "nodes": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "foyer",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_upper",
+          "north"
+        ],
+        "opening_count": 15,
+        "signature_2cm": "0fab853d8b2b4db7e11ec2f6e034aeecd0a0c9ab06ebde575918335061c8ead7",
+        "static": {
+          "player_triangles": 323,
+          "boss_triangles": 312,
+          "links": 30,
+          "boss_smash_schedule": [
+            "gate_12",
+            "gate_4",
+            "gate_7",
+            "gate_9"
+          ],
+          "portal_types": {
+            "normal": 8,
+            "window": 3,
+            "through": 2,
+            "break": 2
+          },
+          "left_ring_vertices": 97,
+          "east_cycles": [
+            [
+              "east_high",
+              "east_low",
+              "hall"
+            ]
+          ]
+        }
+      },
+      "topology_changed": false,
+      "generation_seconds": 1.2454080999996222,
+      "scores": {
+        "S": 83.99422484338226,
+        "F": 63.51596257716048,
+        "P": 81.78182048117,
+        "D": 22.690177344477302
+      },
+      "Q": 63.90230224175997,
+      "behavior": {
+        "battles": 12,
+        "outcomes": {
+          "death": 2,
+          "victory": 10
+        },
+        "phase2": 12,
+        "boss_crossings": 75,
+        "boss_hp_depleted": 11714.0,
+        "duration_s": 396.53333333333336,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "mechanism_passed": true,
+      "mechanism_findings": {},
+      "research_comparable": true,
+      "formal_selection_allowed": false,
+      "score_status": "UNCERTAIN",
+      "score_reasons": [
+        "upstream_uncertain"
+      ],
+      "missing_measurements": [],
+      "input_checks": {
+        "geometry": "VALID",
+        "topology": "VALID",
+        "combat_rules": "UNCERTAIN"
+      },
+      "status": "COMPLETE_DRAFT",
+      "episodes": [
+        {
+          "id": "root-01.1-B/occlusion_0",
+          "sha256": "4643c49fd63f2c4bc22529330e7d0dc9a07d21df0949d0a1f9d5cac99128078a",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 27.833333333333332,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-B/occlusion_1",
+          "sha256": "d39f933c1dda7e1071e87d17ea5623e23d5b97211f5d4f3072357c0ca698735d",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 31.166666666666668,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-B/occlusion_2",
+          "sha256": "4cc00881f667ce610ffd9dae535b01aa84e41e345af3891e6b69678d8d8ab3ae",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 33.166666666666664,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-B/occlusion_3",
+          "sha256": "52b7676fc5437293764d78c307402d7c919cac53c714c6736fc8268df8d63c7b",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 31.53333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-B/output_0",
+          "sha256": "c300c50bf36ef4751e9e70a8ce49192f4f91797902430fa2ebbbd8715d187fc6",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 30.05,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-B/output_1",
+          "sha256": "c2b789c7f64111aa6a4cf40d24071d5b7d7ba9acf11bea958d843447c992ba21",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 34.75,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-B/output_2",
+          "sha256": "08b705417a345eaafbd601f767b72f07c2fbea2f00c6d2cbe3445a28dd82bd35",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 34.733333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-B/output_3",
+          "sha256": "ce8d756e0f782cbddb196b6aed4b608dfc24d9fc9d6a6e09969ae3e26be01ff4",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 34.75,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-B/supply_0",
+          "sha256": "61bf0e4527184f21a3986b6f5f9dff5b9290abe4b533124b26eb2e827f697964",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 34.7,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-B/supply_1",
+          "sha256": "086c41b1813a5eb50eef7e62d983198476fd5603a80f7adfcde59f887a94195a",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 34.7,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-B/supply_2",
+          "sha256": "44af70fd6aa2f0d02930f0da7bff1f3fb072eb67a407dda0e89aa2117fcc0db2",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 35.46666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-B/supply_3",
+          "sha256": "26a52b0706fa36b30b201064b2c0d691cd802b0d855c12581c6479893b5d25b0",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 33.68333333333333,
+          "mechanism_issues": []
+        }
+      ],
+      "marginal_hv": 0.0,
+      "signed_hv_replacement": -0.010816835263843291,
+      "dominated_by": [
+        "root-01.1"
+      ],
+      "dominates": [],
+      "deltas": {
+        "S": -0.034439072542284066,
+        "F": -2.2188110853909535,
+        "P": -0.16436684831813864,
+        "D": -1.5709027438229768
+      },
+      "delta_Q": -1.1452403440282097
+    },
+    {
+      "id": "root-01.1-C",
+      "arm": "C",
+      "parent": "root-01.1",
+      "geometry_request": "root-01.1-envelope_reshape-00-B",
+      "selection_journal": [
+        {
+          "id": "root-01.1-envelope_reshape-00-B",
+          "sha256": "59485edd444a022bacbf2f97b45037ccd751da106fa1b46ea2c329d6ff719e31",
+          "status": "valid",
+          "attempts": 1,
+          "failures": [],
+          "generation_seconds": 1.2643294999998034
+        }
+      ],
+      "layout_hash": "1b46c0feaaa2e58ebcb2b95edc0db97866b8f9948a043f0cb5673d81848b5001",
+      "package_hash": "e9449208c2f318a92beb572b924ee0f63502ad2244c2ef7d896722b8f1bdcde5",
+      "geometry": {
+        "symmetric_difference_m2": 0.3959304744665606,
+        "shell_iou": 0.9978803361077146,
+        "shell_area": 186.39334112070938,
+        "net_area": 173.04831854965872,
+        "aspect": 1.3388417594719475,
+        "hall_aspect": 4.94822163518471,
+        "turns": 23,
+        "rigid_shape_changed": true,
+        "rooms": 9,
+        "cycles": 3,
+        "inherited_ids": 9,
+        "original_rooms": 9,
+        "unchanged_ids": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "foyer",
+          "hall",
+          "left_inner",
+          "left_upper",
+          "north"
+        ],
+        "edges": [
+          [
+            "east_end",
+            "hall"
+          ],
+          [
+            "east_high",
+            "east_low"
+          ],
+          [
+            "east_high",
+            "hall"
+          ],
+          [
+            "east_low",
+            "hall"
+          ],
+          [
+            "foyer",
+            "hall"
+          ],
+          [
+            "foyer",
+            "left_core"
+          ],
+          [
+            "foyer",
+            "left_upper"
+          ],
+          [
+            "foyer",
+            "north"
+          ],
+          [
+            "left_core",
+            "left_inner"
+          ],
+          [
+            "left_core",
+            "left_upper"
+          ],
+          [
+            "left_inner",
+            "left_upper"
+          ]
+        ],
+        "nodes": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "foyer",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_upper",
+          "north"
+        ],
+        "opening_count": 15,
+        "signature_2cm": "81d728ff6ededaaf508a0151cc4baadbfb256d0b5325e0f48e706f43ad383679",
+        "static": {
+          "player_triangles": 324,
+          "boss_triangles": 313,
+          "links": 30,
+          "boss_smash_schedule": [
+            "gate_12",
+            "gate_4",
+            "gate_7",
+            "gate_9"
+          ],
+          "portal_types": {
+            "normal": 8,
+            "window": 3,
+            "through": 2,
+            "break": 2
+          },
+          "left_ring_vertices": 97,
+          "east_cycles": [
+            [
+              "east_high",
+              "east_low",
+              "hall"
+            ]
+          ]
+        }
+      },
+      "topology_changed": false,
+      "generation_seconds": 1.2643294999998034,
+      "scores": {
+        "S": 84.02503918882392,
+        "F": 65.62204218106994,
+        "P": 76.98093924866032,
+        "D": 23.90248636958913
+      },
+      "Q": 63.44624969021399,
+      "behavior": {
+        "battles": 12,
+        "outcomes": {
+          "victory": 8,
+          "death": 4
+        },
+        "phase2": 12,
+        "boss_crossings": 82,
+        "boss_hp_depleted": 11479.0,
+        "duration_s": 394.4,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "mechanism_passed": true,
+      "mechanism_findings": {},
+      "research_comparable": true,
+      "formal_selection_allowed": false,
+      "score_status": "UNCERTAIN",
+      "score_reasons": [
+        "upstream_uncertain"
+      ],
+      "missing_measurements": [],
+      "input_checks": {
+        "geometry": "VALID",
+        "topology": "VALID",
+        "combat_rules": "UNCERTAIN"
+      },
+      "status": "COMPLETE_DRAFT",
+      "episodes": [
+        {
+          "id": "root-01.1-C/occlusion_0",
+          "sha256": "c5f093b504fe82a432fe15fdecad8961070c0c7f43fc69e5004f180b33207001",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 31.266666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-C/occlusion_1",
+          "sha256": "1eb2668e9949235c8c4ab9c3b263e9e383e1581471f211ac5a2f9e6e12a47506",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 31.8,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-C/occlusion_2",
+          "sha256": "f6c3743e73300908372e524fd6d5f0350af9200deba7135378669ff5340f3cc8",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 28.316666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-C/occlusion_3",
+          "sha256": "7db46d541cfa744b80df510d7b7a7b2b46caf379862667049415e9607344c272",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 32.016666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-C/output_0",
+          "sha256": "250af98aaa929d018fea319b0f14e05c043130cdc07dde6f7100db85927416eb",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 28.78333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-C/output_1",
+          "sha256": "cdd8c7b248fa4792ea72c0ee2d194e7f0d2eec6e24890672a6370ec9e302ceb7",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 33.35,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-C/output_2",
+          "sha256": "6e6582faeb23ce5751c6656956bbc34b4cebe6e17ae2d8199aa61ff6f99a293b",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 29.166666666666668,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-C/output_3",
+          "sha256": "302d900ef1e10169578480552f95d50b1b5a0b5de1b81a37f1ee362d0be33d96",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 39.11666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-C/supply_0",
+          "sha256": "dd939dff8f08bf6ea11bc39392034d4061205d623c058ef951cf2bb98b6f7665",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 36.083333333333336,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-C/supply_1",
+          "sha256": "6cd466f3e129f795755fceae228ff8a4bacb7b850a97955ae1c9eec5b52c6de4",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 33.2,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-C/supply_2",
+          "sha256": "0b6bb19628438c51cc2f716e60ae2d074548472cbbb375022a72d5d73f983d57",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 36.36666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-C/supply_3",
+          "sha256": "ca29202c09c3bb5b924c767e15b6ebfa7e5fb122f557d9f93b87464766db4040",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 34.93333333333333,
+          "mechanism_issues": []
+        }
+      ],
+      "marginal_hv": 0.0,
+      "signed_hv_replacement": -0.008357322875755066,
+      "dominated_by": [
+        "root-01.1"
+      ],
+      "dominates": [],
+      "deltas": {
+        "S": -0.0036247271006146775,
+        "F": -0.11273148148148948,
+        "P": -4.96524808082782,
+        "D": -0.3585937187111483
+      },
+      "delta_Q": -1.6012928955741899
+    },
+    {
+      "id": "root-01.1-D",
+      "arm": "D",
+      "parent": "root-01.1",
+      "geometry_request": "root-01.1-region_repartition-00-B",
+      "selection_journal": [
+        {
+          "id": "root-01.1-region_repartition-00-B",
+          "sha256": "dd4da696fe7616fdb9bb0b600c4bd919655c2a996354cee2266582d770aaa5b9",
+          "status": "valid",
+          "attempts": 3,
+          "failures": [
+            {
+              "parameters": [
+                [
+                  "east_end",
+                  "east_end_side"
+                ],
+                "corner",
+                [
+                  true,
+                  true
+                ]
+              ],
+              "issue": "no_legal_corner_partition"
+            },
+            {
+              "parameters": [
+                [
+                  "east_end",
+                  "east_end_side"
+                ],
+                "strip",
+                [
+                  "x",
+                  true
+                ]
+              ],
+              "issue": "no_legal_corner_partition"
+            }
+          ],
+          "generation_seconds": 1.314744500001325
+        }
+      ],
+      "layout_hash": "727b936b4612fd9ef5adc3782b1e1521f33d8f6ced3b4acaff80ea73f1ad181c",
+      "package_hash": "b8d02b85e1831a6231c049b3966900420d66736f50165208e39ca7dab3c11aee",
+      "geometry": {
+        "symmetric_difference_m2": 0.0,
+        "shell_iou": 1.0,
+        "shell_area": 186.78927159517596,
+        "net_area": 173.39872435160925,
+        "aspect": 1.3388417594719475,
+        "hall_aspect": 4.94822163518471,
+        "turns": 22,
+        "rigid_shape_changed": false,
+        "rooms": 9,
+        "cycles": 3,
+        "inherited_ids": 9,
+        "original_rooms": 9,
+        "unchanged_ids": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "foyer",
+          "hall",
+          "left_inner",
+          "north"
+        ],
+        "edges": [
+          [
+            "east_end",
+            "hall"
+          ],
+          [
+            "east_high",
+            "east_low"
+          ],
+          [
+            "east_high",
+            "hall"
+          ],
+          [
+            "east_low",
+            "hall"
+          ],
+          [
+            "foyer",
+            "hall"
+          ],
+          [
+            "foyer",
+            "left_core"
+          ],
+          [
+            "foyer",
+            "left_upper"
+          ],
+          [
+            "foyer",
+            "north"
+          ],
+          [
+            "left_core",
+            "left_inner"
+          ],
+          [
+            "left_core",
+            "left_upper"
+          ],
+          [
+            "left_inner",
+            "left_upper"
+          ]
+        ],
+        "nodes": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "foyer",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_upper",
+          "north"
+        ],
+        "opening_count": 15,
+        "signature_2cm": "47eab734d5882c8721bf12ded1a88475f25cb2d46a6f21e97638b147e23cecbe",
+        "static": {
+          "player_triangles": 323,
+          "boss_triangles": 312,
+          "links": 30,
+          "boss_smash_schedule": [
+            "gate_12",
+            "gate_4",
+            "gate_7",
+            "gate_9"
+          ],
+          "portal_types": {
+            "normal": 8,
+            "window": 3,
+            "through": 2,
+            "break": 2
+          },
+          "left_ring_vertices": 97,
+          "east_cycles": [
+            [
+              "east_high",
+              "east_low",
+              "hall"
+            ]
+          ]
+        }
+      },
+      "topology_changed": false,
+      "generation_seconds": 1.314744500001325,
+      "scores": {
+        "S": 84.05237786385642,
+        "F": 63.160195519179865,
+        "P": 75.79974935766082,
+        "D": 21.61535607410233
+      },
+      "Q": 61.77692113341013,
+      "behavior": {
+        "battles": 12,
+        "outcomes": {
+          "death": 6,
+          "victory": 6
+        },
+        "phase2": 12,
+        "boss_crossings": 68,
+        "boss_hp_depleted": 10581.0,
+        "duration_s": 410.96666666666664,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "mechanism_passed": true,
+      "mechanism_findings": {},
+      "research_comparable": true,
+      "formal_selection_allowed": false,
+      "score_status": "UNCERTAIN",
+      "score_reasons": [
+        "upstream_uncertain"
+      ],
+      "missing_measurements": [],
+      "input_checks": {
+        "geometry": "VALID",
+        "topology": "VALID",
+        "combat_rules": "UNCERTAIN"
+      },
+      "status": "COMPLETE_DRAFT",
+      "episodes": [
+        {
+          "id": "root-01.1-D/occlusion_0",
+          "sha256": "4fdbab6f54fc439daf43da95361faeb9e21d2394641cecf060de1ed983049f75",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 46.78333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-D/occlusion_1",
+          "sha256": "8f8aa0225198fa2b30ef8e134249aff01ef396ded95a85da4d57dbd6fe78dab6",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 28.416666666666668,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-D/occlusion_2",
+          "sha256": "9c6482c8c93a98d3315d54e9d97afd3a75b16fbcc090a96f3c7ce68398ec798a",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 34.483333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-D/occlusion_3",
+          "sha256": "e9fa460282b07a24ef828e985bab6d7de3952a0cbf299c9320d589394e33bc2f",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 36.93333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-D/output_0",
+          "sha256": "d20fe3163ca224e8701c3e0de8017735d34153c52d4fd0bea33af760e435f171",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 46.78333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-D/output_1",
+          "sha256": "82067f217936f46def268ce826f346847d2ccee7acf439512e31cd9b4e423260",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 32.21666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-D/output_2",
+          "sha256": "515b9acc1996947b1e9d14a7370665508510898720d49b22f689f0a03392cfc6",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 29.333333333333332,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-D/output_3",
+          "sha256": "10fa215454e932e889fdb5679266a12b4bd64fe5935111dd46ea03c001d447b6",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 32.8,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-D/supply_0",
+          "sha256": "383d9f4764a6434bbeac8e9d2e825d3b92c5b9583a84f3d0a53bbcdaea7a9a7a",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 33.3,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-D/supply_1",
+          "sha256": "ea1054631237ead9640ec39a6b351f15965a513e254e8b4007dab8d4288bb988",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 24.05,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-D/supply_2",
+          "sha256": "be1ee058ac324cc15d22d32cb2ddbc761d2ee756f23af37446eff92db020d7c3",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 33.3,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-01.1-D/supply_3",
+          "sha256": "9a96f430bdeb9468fdf8dcbf58f9fe68b323ba76f2b822cb165e78ecb9295a31",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 32.56666666666666,
+          "mechanism_issues": []
+        }
+      ],
+      "marginal_hv": 2.4540165733458186e-05,
+      "signed_hv_replacement": -0.02283411425777794,
+      "dominated_by": [],
+      "dominates": [],
+      "deltas": {
+        "S": 0.023713947931881307,
+        "F": -2.5745781433715678,
+        "P": -6.146437971827325,
+        "D": -2.645724014197949
+      },
+      "delta_Q": -3.2706214523780517
+    },
+    {
+      "id": "root-07.1",
+      "arm": "parent",
+      "layout_hash": "a8b354b3f7a040bbf3221b672cd2805ac247c620a21085f73300419aa3ab3edc",
+      "scores": {
+        "S": 88.18102130294679,
+        "F": 58.791268999240636,
+        "P": 66.537260219512,
+        "D": 23.435373823836606
+      },
+      "Q": 58.452350175797164,
+      "behavior": {
+        "battles": 12,
+        "outcomes": {
+          "death": 6,
+          "victory": 6
+        },
+        "phase2": 11,
+        "boss_crossings": 81,
+        "boss_hp_depleted": 9928.0,
+        "duration_s": 506.5833333333333,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "mechanism_passed": true,
+      "mechanism_findings": {},
+      "research_comparable": true,
+      "formal_selection_allowed": false,
+      "score_status": "UNCERTAIN",
+      "score_reasons": [
+        "upstream_uncertain"
+      ],
+      "missing_measurements": [],
+      "input_checks": {
+        "geometry": "VALID",
+        "topology": "VALID",
+        "combat_rules": "UNCERTAIN"
+      },
+      "status": "COMPLETE_DRAFT",
+      "episodes": [
+        {
+          "id": "root-07.1/occlusion_0",
+          "sha256": "61d77b8fb419f4dc1bb2de433ffc9060aa6b8d332e562669ed1467c9a1ede416",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 23.016666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1/occlusion_1",
+          "sha256": "ef3932c52ebe87c585065ed62b9eb24afd1106c6cf289225595aaad38abeae0c",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 41.5,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1/occlusion_2",
+          "sha256": "f5d6eecbe9da65f0f6a0d121a056e787006efe0496c85ec1cc4494cad90c9d43",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 41.11666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1/occlusion_3",
+          "sha256": "a8f834a312487142de18d17d451b0820576f8a51b4a72de16a1c2c8d920dbfed",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 25.75,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1/output_0",
+          "sha256": "cd644204fa04addd8a4eba0b30f649cd116953e7132b746f22d4b5d5948e8320",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 56.766666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1/output_1",
+          "sha256": "106e9d7befc5219e5760e6edce8837f60de02a4a5c81f25f25ba7fb021840221",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 55.68333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1/output_2",
+          "sha256": "2a61bbbc40026353deaefe50609fbd4753be993750deb3c77aa0219a4d2b3a85",
+          "result": "death",
+          "phase": 1,
+          "duration_s": 13.716666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1/output_3",
+          "sha256": "8e99e86ab7748c1dbdb535771c9c13640de297f626b66c9e5bdb2243d1d8ab54",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 40.56666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1/supply_0",
+          "sha256": "d4ac49e79cb8e63787ea0ace7457d3a5f59f2c5bd020cb0ee40756609c09931d",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 38.266666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1/supply_1",
+          "sha256": "b2fb711eda06685239beaeb012fb8f98f3e8b33dbcda6890fcbc353a911ac8eb",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 44.46666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1/supply_2",
+          "sha256": "f8f141681dc196571270860b66c1f0b176562eac11eae2f5a33cf7cbd57fa2c3",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 59.166666666666664,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1/supply_3",
+          "sha256": "232246f9ac31e51c11f99d7e1844c3ec1cf40fc51bfcbc6faa9c9d368ae7b8f1",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 66.56666666666666,
+          "mechanism_issues": []
+        }
+      ]
+    },
+    {
+      "id": "root-07.1-A",
+      "arm": "A",
+      "parent": "root-07.1",
+      "geometry_request": "root-07.1-wing_resize-00-A",
+      "selection_journal": [
+        {
+          "id": "root-07.1-wing_resize-00-A",
+          "sha256": "caecd5a36ac916e81cba9784893c5ce775362cecd257771c515d61666999c944",
+          "status": "valid",
+          "attempts": 5,
+          "failures": [
+            {
+              "operation": [
+                "move_partition",
+                "left_inner",
+                "left_low"
+              ],
+              "issue": "all_open_boss_disconnected,boss_cannot_reach_smash_face"
+            },
+            {
+              "operation": [
+                "merge",
+                "east_high",
+                "east_low"
+              ],
+              "issue": "no_safe_window"
+            }
+          ],
+          "generation_seconds": 5.120598100000279
+        }
+      ],
+      "layout_hash": "6a9486fd6c366fc5ef18275771fa77011494fe2ac0d80fcaef7aca2cc0bb1742",
+      "package_hash": "6f7699a22696c2bbb11a9e4f3f04d84137a2ccd4398f302c16e395a42210b8e3",
+      "geometry": {
+        "symmetric_difference_m2": 0.0,
+        "shell_iou": 1.0,
+        "shell_area": 184.64007594297001,
+        "net_area": 171.06577822945624,
+        "aspect": 1.047330132173238,
+        "hall_aspect": 4.048797789122879,
+        "turns": 20,
+        "rigid_shape_changed": false,
+        "rooms": 9,
+        "cycles": 1,
+        "inherited_ids": 9,
+        "original_rooms": 9,
+        "unchanged_ids": [
+          "east_end",
+          "hall",
+          "left_core",
+          "left_upper",
+          "north"
+        ],
+        "edges": [
+          [
+            "east_end",
+            "hall"
+          ],
+          [
+            "east_high",
+            "east_low"
+          ],
+          [
+            "east_high",
+            "hall"
+          ],
+          [
+            "east_low",
+            "hall"
+          ],
+          [
+            "hall",
+            "left_core"
+          ],
+          [
+            "hall",
+            "north"
+          ],
+          [
+            "left_core",
+            "left_upper"
+          ],
+          [
+            "left_inner",
+            "left_low"
+          ],
+          [
+            "left_inner",
+            "left_upper"
+          ]
+        ],
+        "nodes": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_low",
+          "left_upper",
+          "north"
+        ],
+        "opening_count": 15,
+        "signature_2cm": "9a75a03f6b1482aa3b3b9f31c88474045a63d3e8452760cefb86b5b387e4126c",
+        "static": {
+          "player_triangles": 340,
+          "boss_triangles": 330,
+          "links": 30,
+          "boss_smash_schedule": [
+            "gate_2",
+            "gate_4",
+            "gate_7",
+            "gate_8",
+            "gate_9",
+            "gate_11"
+          ],
+          "portal_types": {
+            "normal": 6,
+            "window": 3,
+            "through": 4,
+            "break": 2
+          },
+          "left_ring_vertices": 97,
+          "east_cycles": [
+            [
+              "east_high",
+              "east_low",
+              "hall"
+            ]
+          ]
+        }
+      },
+      "topology_changed": true,
+      "generation_seconds": 5.120598100000279,
+      "scores": {
+        "S": 83.09557386948417,
+        "F": 65.14540953516646,
+        "P": 77.11013560274787,
+        "D": 19.85762978259516
+      },
+      "Q": 62.369796055074275,
+      "behavior": {
+        "battles": 12,
+        "outcomes": {
+          "victory": 7,
+          "timeout": 1,
+          "death": 4
+        },
+        "phase2": 12,
+        "boss_crossings": 292,
+        "boss_hp_depleted": 10877.0,
+        "duration_s": 624.3333333333334,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "mechanism_passed": true,
+      "mechanism_findings": {},
+      "research_comparable": true,
+      "formal_selection_allowed": false,
+      "score_status": "UNCERTAIN",
+      "score_reasons": [
+        "upstream_uncertain"
+      ],
+      "missing_measurements": [],
+      "input_checks": {
+        "geometry": "VALID",
+        "topology": "VALID",
+        "combat_rules": "UNCERTAIN"
+      },
+      "status": "COMPLETE_DRAFT",
+      "episodes": [
+        {
+          "id": "root-07.1-A/occlusion_0",
+          "sha256": "7e867f38aa68394298bfeeb552dcd23ed8e165b56d369844b16ad283c73a3ecf",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 45.13333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-A/occlusion_1",
+          "sha256": "4d7587d1df639a9ff6d24e7af3c8e10f31d16c31380ca4cc6043fce321a3063b",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 34.06666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-A/occlusion_2",
+          "sha256": "69251a9366458dd8444fbac1fb9d3afe1746131f87ccddd83ec453e264270d50",
+          "result": "timeout",
+          "phase": 2,
+          "duration_s": 180.0,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-A/occlusion_3",
+          "sha256": "a463ffdeed14be061eb14908dec6ca37e9c9b7b7b9ad489e9a1d2cfcdfbd7b51",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 34.46666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-A/output_0",
+          "sha256": "9eab0c328bcf1aeeb5ea1920ba7b731c7fcc3e607200738d2d07fd39ba5c05f4",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 48.86666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-A/output_1",
+          "sha256": "525785b43d85c75ab0160a9514a4a26924acf6a113c775bdf93117222bad3dbb",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 49.71666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-A/output_2",
+          "sha256": "99cb08556b9485c1e2ff97889848debac66c96a6dab486f1c1fbfd14b0403f55",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 39.96666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-A/output_3",
+          "sha256": "81f9fd08d3ade72e27f61592fe00fa56ff64b0281f032a60c3599e02e2939456",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 52.666666666666664,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-A/supply_0",
+          "sha256": "8cc62aa7807a6b2422534db90b1598f3000fc74e7e82d19fe3fb6e1a46b26589",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 45.0,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-A/supply_1",
+          "sha256": "cee0751264159b20089d705d7aa1620d7ad70ba1f44f4dc7014f523a63df7ddc",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 24.4,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-A/supply_2",
+          "sha256": "a8343588a904d23722b5d86d132e6f7c4271a295d2335f4fa7d54f45ea527aed",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 24.233333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-A/supply_3",
+          "sha256": "25351a885b10d933db97dd796bfad3f2e36fb0b69d6b2d3678982db5378082a9",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 45.81666666666666,
+          "mechanism_issues": []
+        }
+      ],
+      "marginal_hv": 0.018341665033807214,
+      "signed_hv_replacement": 0.002049991416314817,
+      "dominated_by": [],
+      "dominates": [],
+      "deltas": {
+        "S": -5.085447433462619,
+        "F": 6.354140535925829,
+        "P": 10.572875383235868,
+        "D": -3.577744041241445
+      },
+      "delta_Q": 3.9174458792771105
+    },
+    {
+      "id": "root-07.1-B",
+      "arm": "B",
+      "parent": "root-07.1",
+      "geometry_request": "root-07.1-wing_resize-00-B",
+      "selection_journal": [
+        {
+          "id": "root-07.1-wing_resize-00-B",
+          "sha256": "e0f367cb9985218aa0ad32089acb08c261b3bee133b429c5462931fbe2846743",
+          "status": "valid",
+          "attempts": 2,
+          "failures": [
+            {
+              "parameters": [
+                "depth",
+                "east",
+                -0.7357043773444643,
+                [
+                  "east_end",
+                  16.066964,
+                  18.224402,
+                  -2.104668,
+                  -1
+                ]
+              ],
+              "issue": "small_room:east_end"
+            }
+          ],
+          "generation_seconds": 1.365079600000172
+        }
+      ],
+      "layout_hash": "774178a932fa0326453ceb94ef54e63508b11c7c5b3b15259552b7d71726b2cb",
+      "package_hash": "bc705c32fbd1832c8ef59c5a32a51f1c362957b8510ec84b39a0e6ac66daf61c",
+      "geometry": {
+        "symmetric_difference_m2": 2.2706406894464513,
+        "shell_iou": 0.9877023410121009,
+        "shell_area": 182.36943525352356,
+        "net_area": 169.4086466037751,
+        "aspect": 1.0744406324300937,
+        "hall_aspect": 4.048797789122879,
+        "turns": 20,
+        "rigid_shape_changed": true,
+        "rooms": 9,
+        "cycles": 2,
+        "inherited_ids": 9,
+        "original_rooms": 9,
+        "unchanged_ids": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_low",
+          "left_upper"
+        ],
+        "edges": [
+          [
+            "east_end",
+            "hall"
+          ],
+          [
+            "east_high",
+            "east_low"
+          ],
+          [
+            "east_high",
+            "hall"
+          ],
+          [
+            "east_low",
+            "hall"
+          ],
+          [
+            "hall",
+            "left_core"
+          ],
+          [
+            "hall",
+            "north"
+          ],
+          [
+            "left_core",
+            "left_inner"
+          ],
+          [
+            "left_core",
+            "left_upper"
+          ],
+          [
+            "left_inner",
+            "left_low"
+          ],
+          [
+            "left_inner",
+            "left_upper"
+          ]
+        ],
+        "nodes": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_low",
+          "left_upper",
+          "north"
+        ],
+        "opening_count": 17,
+        "signature_2cm": "fcdea21fbcab487e54b009910d3c959dace5445af2d1158f2ca4881e9619c3f7",
+        "static": {
+          "player_triangles": 340,
+          "boss_triangles": 330,
+          "links": 34,
+          "boss_smash_schedule": [
+            "gate_16",
+            "gate_3",
+            "gate_4",
+            "gate_5",
+            "gate_6",
+            "gate_8"
+          ],
+          "portal_types": {
+            "normal": 8,
+            "window": 3,
+            "through": 4,
+            "break": 2
+          },
+          "left_ring_vertices": 97,
+          "east_cycles": [
+            [
+              "east_high",
+              "east_low",
+              "hall"
+            ]
+          ]
+        }
+      },
+      "topology_changed": false,
+      "generation_seconds": 1.365079600000172,
+      "scores": {
+        "S": 88.36322218798315,
+        "F": 58.12253890174898,
+        "P": 71.88067418311951,
+        "D": 23.775185357377698
+      },
+      "Q": 59.91661127022101,
+      "behavior": {
+        "battles": 12,
+        "outcomes": {
+          "victory": 9,
+          "death": 3
+        },
+        "phase2": 11,
+        "boss_crossings": 79,
+        "boss_hp_depleted": 10561.0,
+        "duration_s": 508.0833333333333,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "mechanism_passed": true,
+      "mechanism_findings": {},
+      "research_comparable": true,
+      "formal_selection_allowed": false,
+      "score_status": "UNCERTAIN",
+      "score_reasons": [
+        "upstream_uncertain"
+      ],
+      "missing_measurements": [],
+      "input_checks": {
+        "geometry": "VALID",
+        "topology": "VALID",
+        "combat_rules": "UNCERTAIN"
+      },
+      "status": "COMPLETE_DRAFT",
+      "episodes": [
+        {
+          "id": "root-07.1-B/occlusion_0",
+          "sha256": "d2f6b15a1e27137a71a77b9c1bfbce5434b587cc70dc7bd5e80f1a9983da1585",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 37.483333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-B/occlusion_1",
+          "sha256": "cdd0e578b82deac78a700e76cdcb99ff8903c74fd1d4a860ee95fb80ff082650",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 38.416666666666664,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-B/occlusion_2",
+          "sha256": "530ada40395194200695085b8f6f0e9965d2c7464c0c946016c575c802967bfa",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 49.266666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-B/occlusion_3",
+          "sha256": "cd293a616c43f4fd1dad1b1bdd4c7955c6227cc04a20949d1199a48bb28ab5e3",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 37.483333333333334,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-B/output_0",
+          "sha256": "53023c91d1bdaa28f55db9fdabde457cd4849279af3e1b480b0d0753039756fc",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 27.0,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-B/output_1",
+          "sha256": "4e4893c6cdd5d84677343bd02dfe8d6e1c9683f375e49585c228a4d705916fad",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 55.68333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-B/output_2",
+          "sha256": "3eed9861c6fafbffbd5ce7ad6e61cea8bb14be87678d2ac0c8ce90ac989c3ece",
+          "result": "death",
+          "phase": 1,
+          "duration_s": 13.716666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-B/output_3",
+          "sha256": "fbce94c14451b79e5a69e64db9b2a2ad4454bd10eb500d8a08eb84c56efdf852",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 40.56666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-B/supply_0",
+          "sha256": "d3cb5786a73e5a017bcc88330ec49ddc248a1542565ec1334d4c43adfc096fc5",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 38.266666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-B/supply_1",
+          "sha256": "ecdce4a1d456dbd13c6d1b82292ee77cf2b95f6daa3bce83900d9ed911da13d3",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 44.46666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-B/supply_2",
+          "sha256": "caa52a1ac576aecae22fb244823614f34bb480644278c77dc5b3a106b2fb3210",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 59.166666666666664,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-B/supply_3",
+          "sha256": "4465f28465cf7f828101a791a42a35aef036871bacc56a1deacf0444b9cb0fbe",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 66.56666666666666,
+          "mechanism_issues": []
+        }
+      ],
+      "marginal_hv": 0.007851039192551201,
+      "signed_hv_replacement": 0.006931515774933644,
+      "dominated_by": [],
+      "dominates": [
+        "root-07.1-D"
+      ],
+      "deltas": {
+        "S": 0.1822008850363659,
+        "F": -0.6687300974916539,
+        "P": 5.343413963607503,
+        "D": 0.3398115335410914
+      },
+      "delta_Q": 1.464261094423847
+    },
+    {
+      "id": "root-07.1-C",
+      "arm": "C",
+      "parent": "root-07.1",
+      "geometry_request": "root-07.1-envelope_reshape-00-B",
+      "selection_journal": [
+        {
+          "id": "root-07.1-envelope_reshape-00-B",
+          "sha256": "fac9e2e177c2a6165634d0b47e66cfbd69bda3306537916f2806c76007669b6e",
+          "status": "valid",
+          "attempts": 2,
+          "failures": [
+            {
+              "parameters": [
+                [
+                  "east_high",
+                  [
+                    9.70652,
+                    -3.954242
+                  ],
+                  [
+                    6.360443999999999,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    6.61407
+                  ]
+                ],
+                0.6352575108485204
+              ],
+              "issue": "v2_invalid_corner_L:east_high"
+            }
+          ],
+          "generation_seconds": 1.2639266999995016
+        }
+      ],
+      "layout_hash": "ed86c9643d4e661443d01ae7e29b0a4e3ff29d35f806bc1c04c3f1ab4c2f2778",
+      "package_hash": "e84f4abddd6b464d98397055677e92c15b495a62a14fbe5414fa7f3a3522663a",
+      "geometry": {
+        "symmetric_difference_m2": 0.20854133829381816,
+        "shell_iou": 0.9988705521418967,
+        "shell_area": 184.4315346046762,
+        "net_area": 171.42344187079874,
+        "aspect": 1.047330132173238,
+        "hall_aspect": 4.048797789122879,
+        "turns": 21,
+        "rigid_shape_changed": true,
+        "rooms": 9,
+        "cycles": 2,
+        "inherited_ids": 9,
+        "original_rooms": 9,
+        "unchanged_ids": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "hall",
+          "left_inner",
+          "left_low",
+          "left_upper",
+          "north"
+        ],
+        "edges": [
+          [
+            "east_end",
+            "hall"
+          ],
+          [
+            "east_high",
+            "east_low"
+          ],
+          [
+            "east_high",
+            "hall"
+          ],
+          [
+            "east_low",
+            "hall"
+          ],
+          [
+            "hall",
+            "left_core"
+          ],
+          [
+            "hall",
+            "north"
+          ],
+          [
+            "left_core",
+            "left_inner"
+          ],
+          [
+            "left_core",
+            "left_upper"
+          ],
+          [
+            "left_inner",
+            "left_low"
+          ],
+          [
+            "left_inner",
+            "left_upper"
+          ]
+        ],
+        "nodes": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_low",
+          "left_upper",
+          "north"
+        ],
+        "opening_count": 17,
+        "signature_2cm": "32e6aa9ceb077e09f180a9486e193bf4aa469e6194209641b70c5f96841d76a7",
+        "static": {
+          "player_triangles": 341,
+          "boss_triangles": 331,
+          "links": 34,
+          "boss_smash_schedule": [
+            "gate_16",
+            "gate_3",
+            "gate_4",
+            "gate_5",
+            "gate_6",
+            "gate_8"
+          ],
+          "portal_types": {
+            "normal": 8,
+            "window": 3,
+            "through": 4,
+            "break": 2
+          },
+          "left_ring_vertices": 97,
+          "east_cycles": [
+            [
+              "east_high",
+              "east_low",
+              "hall"
+            ]
+          ]
+        }
+      },
+      "topology_changed": false,
+      "generation_seconds": 1.2639266999995016,
+      "scores": {
+        "S": 88.18102046099925,
+        "F": 58.791268999240636,
+        "P": 66.537260219512,
+        "D": 23.435373823836606
+      },
+      "Q": 58.45235004950503,
+      "behavior": {
+        "battles": 12,
+        "outcomes": {
+          "death": 6,
+          "victory": 6
+        },
+        "phase2": 11,
+        "boss_crossings": 81,
+        "boss_hp_depleted": 9928.0,
+        "duration_s": 506.5833333333333,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "mechanism_passed": true,
+      "mechanism_findings": {},
+      "research_comparable": true,
+      "formal_selection_allowed": false,
+      "score_status": "UNCERTAIN",
+      "score_reasons": [
+        "upstream_uncertain"
+      ],
+      "missing_measurements": [],
+      "input_checks": {
+        "geometry": "VALID",
+        "topology": "VALID",
+        "combat_rules": "UNCERTAIN"
+      },
+      "status": "COMPLETE_DRAFT",
+      "episodes": [
+        {
+          "id": "root-07.1-C/occlusion_0",
+          "sha256": "79526b30649e561ee382b386da3a7e9b97e5f01167063b2121648de30c672994",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 23.016666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-C/occlusion_1",
+          "sha256": "033da5edb285b5c53c414ee69f67cfc6bb5f15bf86ce626e6a6a44b84a869cf7",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 41.5,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-C/occlusion_2",
+          "sha256": "d110105e974e0dfbaf76e939ffbdf908b58ed7248001990dec2013cd1b94f440",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 41.11666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-C/occlusion_3",
+          "sha256": "a611f24e09a00f2dc9b3d5f5ad481c7029c0cb4f39665521e2ef3a753044a69f",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 25.75,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-C/output_0",
+          "sha256": "02a2b929e46355fbd5ab1eb3a455c67857882a68cf01a42efcc851744c2230ea",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 56.766666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-C/output_1",
+          "sha256": "43853c55ac907c4754fe0b4dc89ea231f80479cbd84c9a1d199f19ce4aa48fb3",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 55.68333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-C/output_2",
+          "sha256": "7fb786beb8e236c3a89b9fbe013acc66cd9df854b9803e6b71176861d946d813",
+          "result": "death",
+          "phase": 1,
+          "duration_s": 13.716666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-C/output_3",
+          "sha256": "f94dcdce3a5047d07624c8d40b0aaa08086ac266916d8467bb043b359a3bdbec",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 40.56666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-C/supply_0",
+          "sha256": "deb228d43b48f7696219ae9c70d345f54f74efa7f3e30c071d21fa3652ae4f33",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 38.266666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-C/supply_1",
+          "sha256": "a7b3e7fec937435086f1e150e95cdef2ba71fe04e23990544a453e5ad41f5519",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 44.46666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-C/supply_2",
+          "sha256": "aeae5eb494d55edcf0b71e8ed8042aaea59a283e184a5ed9e1a9d8f0dd70b499",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 59.166666666666664,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-C/supply_3",
+          "sha256": "ced14645e08104b4bcc037c7bd7bcca6204848ee87ccf69f72e45e470ceeb00f",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 66.56666666666666,
+          "mechanism_issues": []
+        }
+      ],
+      "marginal_hv": 1.3877787807814457e-17,
+      "signed_hv_replacement": -7.718531230826997e-10,
+      "dominated_by": [
+        "root-07.1"
+      ],
+      "dominates": [
+        "root-07.1-D"
+      ],
+      "deltas": {
+        "S": -8.419475392429376e-07,
+        "F": 0.0,
+        "P": 0.0,
+        "D": 0.0
+      },
+      "delta_Q": -1.262921358602398e-07
+    },
+    {
+      "id": "root-07.1-D",
+      "arm": "D",
+      "parent": "root-07.1",
+      "geometry_request": "root-07.1-region_repartition-00-B",
+      "selection_journal": [
+        {
+          "id": "root-07.1-region_repartition-00-B",
+          "sha256": "7d03ab61fc3d71f6b20683d491ff0ab266d74690e1c78018bb75b0d48fc84ae2",
+          "status": "valid",
+          "attempts": 1,
+          "failures": [],
+          "generation_seconds": 1.1209759000012127
+        }
+      ],
+      "layout_hash": "912d0010445f3375e0f1eeb951256e84a85cd2a528cd746ab3db794ab1d79c27",
+      "package_hash": "07299a3f3ea38c021088b5a2f2b5ddf7f6f682ac7d446e2fb3ce9ac046c868a1",
+      "geometry": {
+        "symmetric_difference_m2": 0.0,
+        "shell_iou": 1.0,
+        "shell_area": 184.64007594297001,
+        "net_area": 171.6032853011782,
+        "aspect": 1.047330132173238,
+        "hall_aspect": 4.048797789122879,
+        "turns": 20,
+        "rigid_shape_changed": false,
+        "rooms": 9,
+        "cycles": 2,
+        "inherited_ids": 9,
+        "original_rooms": 9,
+        "unchanged_ids": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "hall",
+          "left_core",
+          "left_upper",
+          "north"
+        ],
+        "edges": [
+          [
+            "east_end",
+            "hall"
+          ],
+          [
+            "east_high",
+            "east_low"
+          ],
+          [
+            "east_high",
+            "hall"
+          ],
+          [
+            "east_low",
+            "hall"
+          ],
+          [
+            "hall",
+            "left_core"
+          ],
+          [
+            "hall",
+            "north"
+          ],
+          [
+            "left_core",
+            "left_inner"
+          ],
+          [
+            "left_core",
+            "left_upper"
+          ],
+          [
+            "left_inner",
+            "left_low"
+          ],
+          [
+            "left_inner",
+            "left_upper"
+          ]
+        ],
+        "nodes": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_low",
+          "left_upper",
+          "north"
+        ],
+        "opening_count": 17,
+        "signature_2cm": "d67ba024ba84f2a3aa411d4fc02531f7a9645eceff71cbfb77e2f7eb60e67a11",
+        "static": {
+          "player_triangles": 340,
+          "boss_triangles": 330,
+          "links": 34,
+          "boss_smash_schedule": [
+            "gate_16",
+            "gate_3",
+            "gate_4",
+            "gate_5",
+            "gate_6",
+            "gate_8"
+          ],
+          "portal_types": {
+            "normal": 8,
+            "window": 3,
+            "through": 4,
+            "break": 2
+          },
+          "left_ring_vertices": 97,
+          "east_cycles": [
+            [
+              "east_high",
+              "east_low",
+              "hall"
+            ]
+          ]
+        }
+      },
+      "topology_changed": false,
+      "generation_seconds": 1.1209759000012127,
+      "scores": {
+        "S": 88.0845227582193,
+        "F": 50.84691034434957,
+        "P": 61.664731392869996,
+        "D": 18.529994224776775
+      },
+      "Q": 53.21451529707159,
+      "behavior": {
+        "battles": 12,
+        "outcomes": {
+          "death": 7,
+          "victory": 5
+        },
+        "phase2": 11,
+        "boss_crossings": 58,
+        "boss_hp_depleted": 9275.0,
+        "duration_s": 496.7,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "mechanism_passed": true,
+      "mechanism_findings": {},
+      "research_comparable": true,
+      "formal_selection_allowed": false,
+      "score_status": "UNCERTAIN",
+      "score_reasons": [
+        "upstream_uncertain"
+      ],
+      "missing_measurements": [],
+      "input_checks": {
+        "geometry": "VALID",
+        "topology": "VALID",
+        "combat_rules": "UNCERTAIN"
+      },
+      "status": "COMPLETE_DRAFT",
+      "episodes": [
+        {
+          "id": "root-07.1-D/occlusion_0",
+          "sha256": "979fc339e24167fb7f7d8e1135683c0991be94af8bd41fdff3cb0a9a224927b7",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 23.016666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-D/occlusion_1",
+          "sha256": "b5ce78884acb0ea988cbb53121d66a5b427a9f7681d5676da773eae580355c5c",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 30.516666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-D/occlusion_2",
+          "sha256": "b070e0bccc8d929e9d37b9e68415e6de9a232f05c20c6d7bbb24b7751675a1ce",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 23.016666666666666,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-D/occlusion_3",
+          "sha256": "cc5453ece35575d0075a542e3956ea4a86d8fe39aaf00cfa3f51a4bf113b38ce",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 28.05,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-D/output_0",
+          "sha256": "564661d5be6fdd3442d5f6f43bf8ac8a6e4b5dfe22a8fe577bf971e87dc14c5f",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 52.86666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-D/output_1",
+          "sha256": "42c8b49928196b81f5b64ddeff4603f100b202fe4789e06ddccdd07f914829c7",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 56.88333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-D/output_2",
+          "sha256": "0a082d6b4ac56d4c056044d444e9eb60e12567c52c5337805565c34bdff42fec",
+          "result": "death",
+          "phase": 1,
+          "duration_s": 13.716666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-D/output_3",
+          "sha256": "69aab606163b1df9d624e726120aeec538462fb10faec0033d0cf0cb0481f66f",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 56.25,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-D/supply_0",
+          "sha256": "3c173e062ab720bdffc9d03b80b09f6cb7ced7381214561bfe612c0d9415d4e3",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 50.38333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-D/supply_1",
+          "sha256": "a8d8a44cc1da56c62463280959e54b230d4a2d70e8d1ce9fb113a7d64980ba1e",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 41.11666666666667,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-D/supply_2",
+          "sha256": "437dd91af7d8c9b34c097b6a97bd4f741e46122d626acf986bded7ab6fa4cfd9",
+          "result": "victory",
+          "phase": 2,
+          "duration_s": 89.98333333333333,
+          "mechanism_issues": []
+        },
+        {
+          "id": "root-07.1-D/supply_3",
+          "sha256": "7466148f23983d410a035c4634ad1bff0f333f4b235d00d35080a9aeff279815",
+          "result": "death",
+          "phase": 2,
+          "duration_s": 30.9,
+          "mechanism_issues": []
+        }
+      ],
+      "marginal_hv": 0.0,
+      "signed_hv_replacement": -0.029662537944068652,
+      "dominated_by": [
+        "root-07.1",
+        "root-07.1-B",
+        "root-07.1-C"
+      ],
+      "dominates": [],
+      "deltas": {
+        "S": -0.09649854472749553,
+        "F": -7.944358654891069,
+        "P": -4.872528826642011,
+        "D": -4.905379599059831
+      },
+      "delta_Q": -5.237834878725572
+    }
+  ],
+  "groups": {
+    "root-01.1": {
+      "full_front": [
+        "root-01.1",
+        "root-01.1-A",
+        "root-01.1-D"
+      ],
+      "parent_plus_local_hv": 0.11586745774435041,
+      "combined_hv": 0.11586908765544723,
+      "research_comparable_children": 4
+    },
+    "root-07.1": {
+      "full_front": [
+        "root-07.1",
+        "root-07.1-A",
+        "root-07.1-B"
+      ],
+      "parent_plus_local_hv": 0.0991813771972479,
+      "combined_hv": 0.10190771341489088,
+      "research_comparable_children": 4
+    }
+  },
+  "timing": {
+    "root-01.1-A": {
+      "battle_seconds": 93.86176989999694,
+      "depthmap_seconds": 17.202955899998415,
+      "space_sha256": "52de792bec69acb92657d379c44f6f720b9352cae7729aba3936f6835a7827b5"
+    },
+    "root-01.1-B": {
+      "battle_seconds": 72.92367770000237,
+      "depthmap_seconds": 12.65528710000035,
+      "space_sha256": "789ab25094bbd73fc2b05d7b9a3dd3ca7a71ed44284dc9e6674b4aefcd1768a8"
+    },
+    "root-01.1-C": {
+      "battle_seconds": 75.79317350000383,
+      "depthmap_seconds": 17.58135140000377,
+      "space_sha256": "0b50832f7b1cec0552c85468fc9a1da609dea25bc665b71b9f5388e9ee49160a"
+    },
+    "root-01.1-D": {
+      "battle_seconds": 75.14598889999797,
+      "depthmap_seconds": 15.532782099997348,
+      "space_sha256": "b9d9ef47f8771985d6646bab326058b681aaead08ba8a81befa87a7c8215d436"
+    },
+    "root-07.1-A": {
+      "battle_seconds": 94.20679149999887,
+      "depthmap_seconds": 14.630464899999424,
+      "space_sha256": "819aee5ce4a55c71d92163084b240eeeece245aa1a3bd479282c4f53c6580384"
+    },
+    "root-07.1-B": {
+      "battle_seconds": 88.11503429999902,
+      "depthmap_seconds": 16.538554299997486,
+      "space_sha256": "b12f39904cefa3e7b4339bccba05ae02e21eabb79af94f5386b7e1716b39ceec"
+    },
+    "root-07.1-C": {
+      "battle_seconds": 87.77414130000034,
+      "depthmap_seconds": 17.113372499992693,
+      "space_sha256": "89a159b450c6d201f78749d51d6c51ff973c6043f2af9da1e80e33e40c441bed"
+    },
+    "root-07.1-D": {
+      "battle_seconds": 87.9555700000019,
+      "depthmap_seconds": 16.704712700000528,
+      "space_sha256": "160b69a8e2d8d79648c2a75921513e1055a19ba25e943777ef7a3dff56dfcf92"
+    }
+  },
+  "new_battles": 96,
+  "reused_battles": 24,
+  "depthmap_launches": 80,
+  "godot_launches": 96
+}

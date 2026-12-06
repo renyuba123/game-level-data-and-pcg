@@ -67,9 +67,9 @@ def prepare():
     return protocol, nav_plan
 
 
-def check_case(protocol, pair, path, key):
+def check_case(protocol, pair, path, key, *, reference=None, packet=None):
     raw = read(path)
-    historical = read(SOURCE_RUN/pair['historical'])
+    historical = read(SOURCE_RUN/pair['historical']) if reference is None else reference
     require(raw['schema'] == protocol['backend'] and raw['navigation_implementation'] == protocol['navigation_implementation']
             and raw['mode'] == 'auto' and raw['cache_key'] == key and raw['case'] == pair['case']
             and raw['case_id'] == pair['case']['id']
@@ -85,7 +85,8 @@ def check_case(protocol, pair, path, key):
             and n <= round(raw['combat']['simulation']['time_limit_s']*raw['physics_hz'])+2
             and isclose(raw['boss_merge_factor'],.01,abs_tol=1e-7) and isclose(raw['player_merge_factor'],.1,abs_tol=1e-7),
             f'{pair["id"]}: incomplete battle or invalid navigation settings')
-    packet = read(SOURCE_RUN/pair['package'])
+    if packet is None:
+        packet = read(SOURCE_RUN/pair['package'])
     audit_resources(raw,raw['combat'],packet)
     proof = metrics.evidence(raw,packet,(path.parent/'godot.log').read_text(encoding='utf8'))[0]
     return {'case':pair['id'],'sha256':file_hash(path),'mechanism_issues':metrics.check_mechanism(proof,raw['physics_hz']),
