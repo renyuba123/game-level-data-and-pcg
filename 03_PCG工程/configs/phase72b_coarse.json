@@ -1,0 +1,18 @@
+{
+  "schema": "phase72b-coarse/1",
+  "seed": 7212026,
+  "geometry_run": "phase71_multiscale_geometry_v1",
+  "root_run": "phase68_edit_tree_v1",
+  "requests_per_cell": 10,
+  "attempt_limit": 8,
+  "phases": [
+    {"end":6, "weights":[60,30,10]},
+    {"end":12, "weights":[25,50,25]},
+    {"end":20, "weights":[10,20,70]}
+  ],
+  "chain_parents":["root-01.1","root-07.1","root-03","root-05"],
+  "chains":[["wing_reorientation","macro_resampling"],["macro_resampling","wing_regeneration"],["wing_reorientation","wing_regeneration","local"],["local","wing_reorientation","local"],["local","local","macro_resampling","local"]],
+  "large_acceptance":"Non-congruent and normalized xor >= independent reference P25, or aligned xor >= independent aligned P25. Report both continuous distributions.",
+  "medium_acceptance":"Same envelope, changed wing only, and at least two distinct mother zones with changed boundaries, or whole-wing redivision moving a primary divider and changing the pocket or adjacency.",
+  "overall_valid_target":0.8
+}

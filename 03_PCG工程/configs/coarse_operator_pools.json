@@ -1,0 +1,7 @@
+{
+  "schema":"coarse-slot-policy/1",
+  "large":["wing_reorientation","macro_resampling"],
+  "medium":["wing_regeneration"],
+  "small":["local","wing_resize","envelope_reshape","region_repartition"],
+  "random_immigrant_slots":0
+}
