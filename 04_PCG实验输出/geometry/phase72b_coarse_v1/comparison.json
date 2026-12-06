@@ -1,0 +1,48 @@
+{
+  "macro_methods": {
+    "splice_sampled_half": 17,
+    "inherit_partition_fit_sampled_span": 34
+  },
+  "legacy": {
+    "legacy_local": {
+      "shell_iou": 1.0,
+      "aligned_xor": 0.0,
+      "partition_xor_m2": 9.17166639436039,
+      "edge_edits": 0.0
+    },
+    "wing_resize": {
+      "shell_iou": 0.9897943962855125,
+      "aligned_xor": 0.033532726962045456,
+      "partition_xor_m2": 0.9313855503660128,
+      "edge_edits": 0.0
+    },
+    "envelope_reshape": {
+      "shell_iou": 0.9983886720647248,
+      "aligned_xor": 0.00570423142786558,
+      "partition_xor_m2": 0.14927761204267442,
+      "edge_edits": 0.0
+    },
+    "region_repartition": {
+      "shell_iou": 1.0,
+      "aligned_xor": 0.0,
+      "partition_xor_m2": 1.1984998262129651,
+      "edge_edits": 0.0
+    }
+  },
+  "reference_medians": {
+    "shell_iou": 0.45727377826181703,
+    "aligned_xor": 0.4429838642129332,
+    "partition_xor_m2": 120.16497584602092,
+    "edge_edits": 7.0
+  },
+  "completed_chains": {
+    "0": 2,
+    "1": 1,
+    "2": 1,
+    "3": 4,
+    "4": 2
+  },
+  "checked_valid": 211,
+  "bundle_sha256": "013daddc13c65c479e515e2fd93ca43bbb532bb97e5401051b76d848b3809520",
+  "genome_archive_sha256": "45e3d88e882afd498e21ae777d8514cfe5a7934de65d2a9122e20fbd7518467c"
+}

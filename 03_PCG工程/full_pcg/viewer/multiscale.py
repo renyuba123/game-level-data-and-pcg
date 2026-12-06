@@ -59,7 +59,7 @@ def operator_name(row):
     return OPERATORS.get(name, LOCAL.get(name, name)).split(" · ")[-1]
 
 
-def mixed_tree(chains, layouts, roots, active):
+def mixed_tree(chains, layouts, roots, active, *, omit_blocked_edges=False):
     nodes, edges, labels = [], [], []
     for index, ((root, key), steps) in enumerate(chains.items()):
         y = -index
@@ -77,7 +77,8 @@ def mixed_tree(chains, layouts, roots, active):
                 detail = "<br>" + (r.get("failures") or [{}])[-1].get("issue",r.get("issue") or STATUS[r["status"]])
             points.append((r["step"]+1,y,r["id"],layout,operator_name(r),r["status"],detail))
         for a, b in pairwise(points):
-            edges.append([a[:2], b[:2]])
+            if not omit_blocked_edges or b[5]!="blocked_dependency":
+                edges.append([a[:2], b[:2]])
         nodes.extend(points)
     fig = go.Figure()
     lines(fig, edges, line={"color":"#b7c5ca", "width":1}, hoverinfo="skip", showlegend=False)
@@ -268,6 +269,16 @@ def render_multiscale(archive=None):
             continue
         with tab:
             try:
+                if render in (geometry,lineage) and (archive.geometry.parent/"phase72b_coarse_v1/comparison.json").is_file():
+                    # A running Streamlit server may predate installation of the milestone module.
+                    from importlib import import_module, invalidate_caches
+                    invalidate_caches()
+                    coarse = import_module("full_pcg.viewer.coarse")
+                    version = st.radio("几何档案" if render==geometry else "谱系档案",
+                                       ("建筑级 7.2b","历史 7.1–7.2"),horizontal=True,key=f"ms-edition-{render.__name__}")
+                    if version=="建筑级 7.2b":
+                        (coarse.geometry if render==geometry else coarse.lineage)(archive)
+                        continue
                 render(archive)
             except (OSError, ValueError, KeyError) as exc:
                 st.error(f"多尺度归档读取失败 · {exc}")

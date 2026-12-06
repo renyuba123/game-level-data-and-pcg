@@ -141,3 +141,13 @@
 !/geometry/phase72_multiscale_nav4_v1/
 !/geometry/phase72_multiscale_nav4_v1/evaluation_protocol.json
 !/geometry/phase72_multiscale_nav4_v1/comparison.json
+!/geometry/phase72b_coarse_v1/
+!/geometry/phase72b_coarse_v1/registration.json
+!/geometry/phase72b_coarse_v1/smoke_registration_*.json
+!/geometry/phase72b_coarse_v1/smoke_errors.json
+!/geometry/phase72b_coarse_v1/matrix_started.json
+!/geometry/phase72b_coarse_v1/summary.json
+!/geometry/phase72b_coarse_v1/scheduler.json
+!/geometry/phase72b_coarse_v1/comparison.json
+!/geometry/phase72b_coarse_v1/plans.json.gz
+!/geometry/phase72b_coarse_v1/genomes.json.gz

@@ -1,0 +1,2401 @@
+{
+  "spec": {
+    "schema": "phase72b-coarse/1",
+    "seed": 7212026,
+    "geometry_run": "phase71_multiscale_geometry_v1",
+    "root_run": "phase68_edit_tree_v1",
+    "requests_per_cell": 10,
+    "attempt_limit": 8,
+    "phases": [
+      {
+        "end": 6,
+        "weights": [
+          60,
+          30,
+          10
+        ]
+      },
+      {
+        "end": 12,
+        "weights": [
+          25,
+          50,
+          25
+        ]
+      },
+      {
+        "end": 20,
+        "weights": [
+          10,
+          20,
+          70
+        ]
+      }
+    ],
+    "chain_parents": [
+      "root-01.1",
+      "root-07.1",
+      "root-03",
+      "root-05"
+    ],
+    "chains": [
+      [
+        "wing_reorientation",
+        "macro_resampling"
+      ],
+      [
+        "macro_resampling",
+        "wing_regeneration"
+      ],
+      [
+        "wing_reorientation",
+        "wing_regeneration",
+        "local"
+      ],
+      [
+        "local",
+        "wing_reorientation",
+        "local"
+      ],
+      [
+        "local",
+        "local",
+        "macro_resampling",
+        "local"
+      ]
+    ],
+    "large_acceptance": "Non-congruent and normalized xor >= independent reference P25, or aligned xor >= independent aligned P25. Report both continuous distributions.",
+    "medium_acceptance": "Same envelope, changed wing only, and at least two distinct mother zones with changed boundaries, or whole-wing redivision moving a primary divider and changing the pocket or adjacency.",
+    "overall_valid_target": 0.8
+  },
+  "parents": {
+    "root-00.2": "ee56d88b1a8e22c6b329747606e5d8d1422186a1f172c3257e6cabab8aa849bd",
+    "root-01.1": "be5b2d32a2d83d0853caf42e9881dfefc0ba11d0978ea9f8182db5f4fe28c69c",
+    "root-01.2": "bf0c465b4d85c81122a929d0eec78fdd5239b9aee0b4a6fe690bb96386b91510",
+    "root-02": "d185bb51ffbe85b08738feb9510222474e15aad54fe196eb491be98bda11e0e8",
+    "root-03": "efa86b0704725429fc6c3fff2f48e49612e8989b23b1fba5f382beed6799ef6b",
+    "root-04.1": "cedaee9da4b7cd06f96d43f473f1bc92bdc92083032b841cf010756b2739cf71",
+    "root-05": "38050cc882d2427ce84a0121ba408db5b5da9a696ee9bf62fc5a795c4f42fc83",
+    "root-06": "0574a77a3de12e0d2a8bb0c5744f2c80fb2f1a538a9d885e66c492ef95fa136d",
+    "root-07.1": "a027bd2577800b59003c81eda038d4ff47ba43d04051b61f378239862d057d43",
+    "root-07": "d2606481b142c3cbbe2307525c10ed65218a7e7624945fe9159e358e38b49f14"
+  },
+  "reference": [
+    {
+      "a": "root-00",
+      "b": "root-01",
+      "symmetric_difference_m2": 163.90133105827803,
+      "shell_iou": 0.3876632273790571,
+      "shell_area": 186.78927159517596,
+      "net_area": 172.93984285150717,
+      "aspect": 1.3388417594719475,
+      "hall_aspect": 4.94822163518471,
+      "turns": 22,
+      "rigid_shape_changed": true,
+      "rooms": 10,
+      "cycles": 3,
+      "inherited_ids": 9,
+      "original_rooms": 9,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "foyer",
+          "hall"
+        ],
+        [
+          "foyer",
+          "left_core"
+        ],
+        [
+          "foyer",
+          "left_upper"
+        ],
+        [
+          "foyer",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_upper"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ],
+        [
+          "left_low",
+          "left_upper"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "opening_count": 17,
+      "signature_2cm": "e3a55b8a646fad58246834bb955033d617959465765e63316dd03f8613f5a746",
+      "xor_fraction": 0.6123367726209429,
+      "aligned_xor": 0.5705207400335792,
+      "delta_aspect": -0.11534837297663869,
+      "delta_turns": -2,
+      "room_delta": 1,
+      "cycle_delta": 1,
+      "edge_edits": 8,
+      "isomorphic": false,
+      "partition_xor_m2": 113.55054104857044
+    },
+    {
+      "a": "root-00",
+      "b": "root-02",
+      "symmetric_difference_m2": 205.074267496075,
+      "shell_iou": 0.2858964503485069,
+      "shell_area": 184.64008001045698,
+      "net_area": 171.79086645882748,
+      "aspect": 1.4408768395771618,
+      "hall_aspect": 4.759287407188055,
+      "turns": 21,
+      "rigid_shape_changed": true,
+      "rooms": 7,
+      "cycles": 2,
+      "inherited_ids": 7,
+      "original_rooms": 9,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "hall",
+          "left_core"
+        ],
+        [
+          "hall",
+          "left_inner"
+        ],
+        [
+          "hall",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "north"
+      ],
+      "opening_count": 13,
+      "signature_2cm": "6e2e272119ff692ce2fe7b71cdfd73ed351350581f69b2b7dde5263902b9a7e2",
+      "xor_fraction": 0.7141035496514931,
+      "aligned_xor": 0.3587724986245132,
+      "delta_aspect": -0.013313292871424354,
+      "delta_turns": -1,
+      "room_delta": -2,
+      "cycle_delta": 0,
+      "edge_edits": 6,
+      "isomorphic": false,
+      "partition_xor_m2": 161.007340841742
+    },
+    {
+      "a": "root-00",
+      "b": "root-03",
+      "symmetric_difference_m2": 35.5552367028548,
+      "shell_iou": 0.8204860615033144,
+      "shell_area": 175.93255010188253,
+      "net_area": 162.51188851422603,
+      "aspect": 1.3595536709542995,
+      "hall_aspect": 4.282607401569743,
+      "turns": 21,
+      "rigid_shape_changed": true,
+      "rooms": 8,
+      "cycles": 1,
+      "inherited_ids": 8,
+      "original_rooms": 9,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "hall",
+          "left_core"
+        ],
+        [
+          "hall",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "north"
+      ],
+      "opening_count": 13,
+      "signature_2cm": "855dd8f48d08f1f26a1774ae3f23e769cd1dc0d23035c956d52f05467b12eb97",
+      "xor_fraction": 0.17951393849668562,
+      "aligned_xor": 0.22772809694302365,
+      "delta_aspect": -0.09463646149428673,
+      "delta_turns": -1,
+      "room_delta": -1,
+      "cycle_delta": -1,
+      "edge_edits": 4,
+      "isomorphic": false,
+      "partition_xor_m2": 59.40169970956738
+    },
+    {
+      "a": "root-00",
+      "b": "root-04",
+      "symmetric_difference_m2": 157.91742543516762,
+      "shell_iou": 0.38062957316926915,
+      "shell_area": 167.37134744093598,
+      "net_area": 154.517751861632,
+      "aspect": 1.4421707092158287,
+      "hall_aspect": 5.043095582621693,
+      "turns": 22,
+      "rigid_shape_changed": true,
+      "rooms": 9,
+      "cycles": 3,
+      "inherited_ids": 9,
+      "original_rooms": 9,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "hall",
+          "left_core"
+        ],
+        [
+          "hall",
+          "left_upper"
+        ],
+        [
+          "hall",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_upper"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ],
+        [
+          "left_inner",
+          "left_upper"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "opening_count": 16,
+      "signature_2cm": "0339d5c2f1c7fb07b5c64ffefa7e6ef5bf9980f07c6e48f659189041a5eeb681",
+      "xor_fraction": 0.6193704268307308,
+      "aligned_xor": 0.5568381360903805,
+      "delta_aspect": -0.012019423232757509,
+      "delta_turns": -2,
+      "room_delta": 0,
+      "cycle_delta": 1,
+      "edge_edits": 1,
+      "isomorphic": false,
+      "partition_xor_m2": 97.12580865350682
+    },
+    {
+      "a": "root-00",
+      "b": "root-05",
+      "symmetric_difference_m2": 99.64849936469484,
+      "shell_iou": 0.5749950506919066,
+      "shell_area": 184.64007504430302,
+      "net_area": 170.50927917458293,
+      "aspect": 1.2643707393829156,
+      "hall_aspect": 4.764701433011524,
+      "turns": 22,
+      "rigid_shape_changed": true,
+      "rooms": 10,
+      "cycles": 2,
+      "inherited_ids": 9,
+      "original_rooms": 9,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "foyer",
+          "hall"
+        ],
+        [
+          "foyer",
+          "left_core"
+        ],
+        [
+          "foyer",
+          "left_upper"
+        ],
+        [
+          "foyer",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_upper"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "opening_count": 16,
+      "signature_2cm": "ed34148fa6f58773042c58fc69ed11ffb1b11c691d43e83ae55a48000ed74967",
+      "xor_fraction": 0.4250049493080934,
+      "aligned_xor": 0.44969837263963675,
+      "delta_aspect": -0.18981939306567064,
+      "delta_turns": -2,
+      "room_delta": 1,
+      "cycle_delta": 0,
+      "edge_edits": 7,
+      "isomorphic": false,
+      "partition_xor_m2": 129.23264294404058
+    },
+    {
+      "a": "root-00",
+      "b": "root-06",
+      "symmetric_difference_m2": 213.49173689391694,
+      "shell_iou": 0.25993411977641323,
+      "shell_area": 178.8215134277695,
+      "net_area": 165.15747449335666,
+      "aspect": 1.5159558324330378,
+      "hall_aspect": 4.776137579848101,
+      "turns": 20,
+      "rigid_shape_changed": true,
+      "rooms": 9,
+      "cycles": 3,
+      "inherited_ids": 7,
+      "original_rooms": 9,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "foyer",
+          "hall"
+        ],
+        [
+          "foyer",
+          "left_core"
+        ],
+        [
+          "foyer",
+          "left_inner"
+        ],
+        [
+          "foyer",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_inner_side"
+        ],
+        [
+          "left_inner",
+          "left_inner_side"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_inner_side",
+        "north"
+      ],
+      "opening_count": 15,
+      "signature_2cm": "33eb148735b627b4002e586838ef3c98221532dc75c5470719bfd99f8e89aa28",
+      "xor_fraction": 0.7400658802235868,
+      "aligned_xor": 0.32216416749415544,
+      "delta_aspect": 0.06176569998445158,
+      "delta_turns": 0,
+      "room_delta": 0,
+      "cycle_delta": 1,
+      "edge_edits": 11,
+      "isomorphic": false,
+      "partition_xor_m2": 167.46420681812634
+    },
+    {
+      "a": "root-00",
+      "b": "root-07",
+      "symmetric_difference_m2": 196.02147696650155,
+      "shell_iou": 0.306488905134344,
+      "shell_area": 184.64007594297001,
+      "net_area": 171.32798956779658,
+      "aspect": 1.047330132173238,
+      "hall_aspect": 4.0487977891228795,
+      "turns": 20,
+      "rigid_shape_changed": true,
+      "rooms": 9,
+      "cycles": 2,
+      "inherited_ids": 9,
+      "original_rooms": 9,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "hall",
+          "left_core"
+        ],
+        [
+          "hall",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_upper"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ],
+        [
+          "left_inner",
+          "left_upper"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "opening_count": 16,
+      "signature_2cm": "2a23b7defd8b2be45dc89fdaa3d5db412f071c222f0142fee2b3c8f979d34260",
+      "xor_fraction": 0.693511094865656,
+      "aligned_xor": 0.34695950221653227,
+      "delta_aspect": -0.4068600002753482,
+      "delta_turns": 0,
+      "room_delta": 0,
+      "cycle_delta": 0,
+      "edge_edits": 2,
+      "isomorphic": true,
+      "partition_xor_m2": 162.02780875838675
+    },
+    {
+      "a": "root-01",
+      "b": "root-02",
+      "symmetric_difference_m2": 95.9311379070647,
+      "shell_iou": 0.5894769024780461,
+      "shell_area": 184.64008001045698,
+      "net_area": 171.79086645882748,
+      "aspect": 1.4408768395771618,
+      "hall_aspect": 4.759287407188055,
+      "turns": 21,
+      "rigid_shape_changed": true,
+      "rooms": 7,
+      "cycles": 2,
+      "inherited_ids": 7,
+      "original_rooms": 10,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "hall",
+          "left_core"
+        ],
+        [
+          "hall",
+          "left_inner"
+        ],
+        [
+          "hall",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "north"
+      ],
+      "opening_count": 13,
+      "signature_2cm": "6e2e272119ff692ce2fe7b71cdfd73ed351350581f69b2b7dde5263902b9a7e2",
+      "xor_fraction": 0.41052309752195393,
+      "aligned_xor": 0.4416812646787217,
+      "delta_aspect": 0.10203508010521434,
+      "delta_turns": 1,
+      "room_delta": -3,
+      "cycle_delta": -1,
+      "edge_edits": 10,
+      "isomorphic": false,
+      "partition_xor_m2": 119.3983665053878
+    },
+    {
+      "a": "root-01",
+      "b": "root-03",
+      "symmetric_difference_m2": 154.14771864716056,
+      "shell_iou": 0.40353336145711777,
+      "shell_area": 175.93255010188253,
+      "net_area": 162.51188851422603,
+      "aspect": 1.3595536709542995,
+      "hall_aspect": 4.282607401569743,
+      "turns": 21,
+      "rigid_shape_changed": true,
+      "rooms": 8,
+      "cycles": 1,
+      "inherited_ids": 8,
+      "original_rooms": 10,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "hall",
+          "left_core"
+        ],
+        [
+          "hall",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "north"
+      ],
+      "opening_count": 13,
+      "signature_2cm": "855dd8f48d08f1f26a1774ae3f23e769cd1dc0d23035c956d52f05467b12eb97",
+      "xor_fraction": 0.5964666385428823,
+      "aligned_xor": 0.5923133507910935,
+      "delta_aspect": 0.020711911482351963,
+      "delta_turns": 1,
+      "room_delta": -2,
+      "cycle_delta": -2,
+      "edge_edits": 8,
+      "isomorphic": false,
+      "partition_xor_m2": 117.77882640747993
+    },
+    {
+      "a": "root-01",
+      "b": "root-04",
+      "symmetric_difference_m2": 36.443667452824414,
+      "shell_iou": 0.8133985278020922,
+      "shell_area": 167.37134744093598,
+      "net_area": 154.517751861632,
+      "aspect": 1.4421707092158287,
+      "hall_aspect": 5.043095582621693,
+      "turns": 22,
+      "rigid_shape_changed": true,
+      "rooms": 9,
+      "cycles": 3,
+      "inherited_ids": 9,
+      "original_rooms": 10,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "hall",
+          "left_core"
+        ],
+        [
+          "hall",
+          "left_upper"
+        ],
+        [
+          "hall",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_upper"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ],
+        [
+          "left_inner",
+          "left_upper"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "opening_count": 16,
+      "signature_2cm": "0339d5c2f1c7fb07b5c64ffefa7e6ef5bf9980f07c6e48f659189041a5eeb681",
+      "xor_fraction": 0.1866014721979078,
+      "aligned_xor": 0.19794575240922652,
+      "delta_aspect": 0.10332894974388118,
+      "delta_turns": 0,
+      "room_delta": -1,
+      "cycle_delta": 0,
+      "edge_edits": 9,
+      "isomorphic": false,
+      "partition_xor_m2": 71.97559430740583
+    },
+    {
+      "a": "root-01",
+      "b": "root-05",
+      "symmetric_difference_m2": 203.585252734623,
+      "shell_iou": 0.29189536072223693,
+      "shell_area": 184.64007504430302,
+      "net_area": 170.50927917458293,
+      "aspect": 1.2643707393829156,
+      "hall_aspect": 4.764701433011524,
+      "turns": 22,
+      "rigid_shape_changed": true,
+      "rooms": 10,
+      "cycles": 2,
+      "inherited_ids": 10,
+      "original_rooms": 10,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "foyer",
+          "hall"
+        ],
+        [
+          "foyer",
+          "left_core"
+        ],
+        [
+          "foyer",
+          "left_upper"
+        ],
+        [
+          "foyer",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_upper"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "opening_count": 16,
+      "signature_2cm": "ed34148fa6f58773042c58fc69ed11ffb1b11c691d43e83ae55a48000ed74967",
+      "xor_fraction": 0.708104639277763,
+      "aligned_xor": 0.44273438839484636,
+      "delta_aspect": -0.07447102008903195,
+      "delta_turns": 0,
+      "room_delta": 0,
+      "cycle_delta": -1,
+      "edge_edits": 1,
+      "isomorphic": false,
+      "partition_xor_m2": 162.86148583825602
+    },
+    {
+      "a": "root-01",
+      "b": "root-06",
+      "symmetric_difference_m2": 96.33723704326965,
+      "shell_iou": 0.5829087583820811,
+      "shell_area": 178.8215134277695,
+      "net_area": 165.15747449335666,
+      "aspect": 1.5159558324330378,
+      "hall_aspect": 4.776137579848101,
+      "turns": 20,
+      "rigid_shape_changed": true,
+      "rooms": 9,
+      "cycles": 3,
+      "inherited_ids": 8,
+      "original_rooms": 10,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "foyer",
+          "hall"
+        ],
+        [
+          "foyer",
+          "left_core"
+        ],
+        [
+          "foyer",
+          "left_inner"
+        ],
+        [
+          "foyer",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_inner_side"
+        ],
+        [
+          "left_inner",
+          "left_inner_side"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_inner_side",
+        "north"
+      ],
+      "opening_count": 15,
+      "signature_2cm": "33eb148735b627b4002e586838ef3c98221532dc75c5470719bfd99f8e89aa28",
+      "xor_fraction": 0.4170912416179189,
+      "aligned_xor": 0.4985642926862881,
+      "delta_aspect": 0.17711407296109027,
+      "delta_turns": 2,
+      "room_delta": -1,
+      "cycle_delta": 0,
+      "edge_edits": 7,
+      "isomorphic": false,
+      "partition_xor_m2": 121.0434780011833
+    },
+    {
+      "a": "root-01",
+      "b": "root-07",
+      "symmetric_difference_m2": 116.70857507094371,
+      "shell_iou": 0.5218213145697096,
+      "shell_area": 184.64007594297001,
+      "net_area": 171.32798956779658,
+      "aspect": 1.047330132173238,
+      "hall_aspect": 4.0487977891228795,
+      "turns": 20,
+      "rigid_shape_changed": true,
+      "rooms": 9,
+      "cycles": 2,
+      "inherited_ids": 9,
+      "original_rooms": 10,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "hall",
+          "left_core"
+        ],
+        [
+          "hall",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_upper"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ],
+        [
+          "left_inner",
+          "left_upper"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "opening_count": 16,
+      "signature_2cm": "2a23b7defd8b2be45dc89fdaa3d5db412f071c222f0142fee2b3c8f979d34260",
+      "xor_fraction": 0.4781786854302904,
+      "aligned_xor": 0.49754736891645746,
+      "delta_aspect": -0.2915116272987095,
+      "delta_turns": 2,
+      "room_delta": -1,
+      "cycle_delta": -1,
+      "edge_edits": 8,
+      "isomorphic": false,
+      "partition_xor_m2": 145.0356681055288
+    },
+    {
+      "a": "root-02",
+      "b": "root-03",
+      "symmetric_difference_m2": 199.60009587031718,
+      "shell_iou": 0.28736232018373226,
+      "shell_area": 175.93255010188253,
+      "net_area": 162.51188851422603,
+      "aspect": 1.3595536709542995,
+      "hall_aspect": 4.282607401569743,
+      "turns": 21,
+      "rigid_shape_changed": true,
+      "rooms": 8,
+      "cycles": 1,
+      "inherited_ids": 7,
+      "original_rooms": 7,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "hall",
+          "left_core"
+        ],
+        [
+          "hall",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "north"
+      ],
+      "opening_count": 13,
+      "signature_2cm": "855dd8f48d08f1f26a1774ae3f23e769cd1dc0d23035c956d52f05467b12eb97",
+      "xor_fraction": 0.7126376798162677,
+      "aligned_xor": 0.4341416360788145,
+      "delta_aspect": -0.08132316862286237,
+      "delta_turns": 0,
+      "room_delta": 1,
+      "cycle_delta": -1,
+      "edge_edits": 2,
+      "isomorphic": false,
+      "partition_xor_m2": 154.43632569128968
+    },
+    {
+      "a": "root-02",
+      "b": "root-04",
+      "symmetric_difference_m2": 79.4338835153238,
+      "shell_iou": 0.6317777410196415,
+      "shell_area": 167.37134744093598,
+      "net_area": 154.517751861632,
+      "aspect": 1.4421707092158287,
+      "hall_aspect": 5.043095582621693,
+      "turns": 22,
+      "rigid_shape_changed": true,
+      "rooms": 9,
+      "cycles": 3,
+      "inherited_ids": 7,
+      "original_rooms": 7,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "hall",
+          "left_core"
+        ],
+        [
+          "hall",
+          "left_upper"
+        ],
+        [
+          "hall",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_upper"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ],
+        [
+          "left_inner",
+          "left_upper"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "opening_count": 16,
+      "signature_2cm": "0339d5c2f1c7fb07b5c64ffefa7e6ef5bf9980f07c6e48f659189041a5eeb681",
+      "xor_fraction": 0.36822225898035854,
+      "aligned_xor": 0.4262068267820307,
+      "delta_aspect": 0.0012938696386668447,
+      "delta_turns": -1,
+      "room_delta": 2,
+      "cycle_delta": 1,
+      "edge_edits": 5,
+      "isomorphic": false,
+      "partition_xor_m2": 117.16979655612718
+    },
+    {
+      "a": "root-02",
+      "b": "root-05",
+      "symmetric_difference_m2": 136.27213655510263,
+      "shell_iou": 0.46089795727693167,
+      "shell_area": 184.64007504430302,
+      "net_area": 170.50927917458293,
+      "aspect": 1.2643707393829156,
+      "hall_aspect": 4.764701433011524,
+      "turns": 22,
+      "rigid_shape_changed": true,
+      "rooms": 10,
+      "cycles": 2,
+      "inherited_ids": 7,
+      "original_rooms": 7,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "foyer",
+          "hall"
+        ],
+        [
+          "foyer",
+          "left_core"
+        ],
+        [
+          "foyer",
+          "left_upper"
+        ],
+        [
+          "foyer",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_upper"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "opening_count": 16,
+      "signature_2cm": "ed34148fa6f58773042c58fc69ed11ffb1b11c691d43e83ae55a48000ed74967",
+      "xor_fraction": 0.5391020427230684,
+      "aligned_xor": 0.5590297768723141,
+      "delta_aspect": -0.17650610019424628,
+      "delta_turns": -1,
+      "room_delta": 3,
+      "cycle_delta": 0,
+      "edge_edits": 9,
+      "isomorphic": false,
+      "partition_xor_m2": 109.0409243821755
+    },
+    {
+      "a": "root-02",
+      "b": "root-06",
+      "symmetric_difference_m2": 34.7604003453224,
+      "shell_iou": 0.8254219963339533,
+      "shell_area": 178.8215134277695,
+      "net_area": 165.15747449335666,
+      "aspect": 1.5159558324330378,
+      "hall_aspect": 4.776137579848101,
+      "turns": 20,
+      "rigid_shape_changed": true,
+      "rooms": 9,
+      "cycles": 3,
+      "inherited_ids": 7,
+      "original_rooms": 7,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "foyer",
+          "hall"
+        ],
+        [
+          "foyer",
+          "left_core"
+        ],
+        [
+          "foyer",
+          "left_inner"
+        ],
+        [
+          "foyer",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_inner_side"
+        ],
+        [
+          "left_inner",
+          "left_inner_side"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_inner_side",
+        "north"
+      ],
+      "opening_count": 15,
+      "signature_2cm": "33eb148735b627b4002e586838ef3c98221532dc75c5470719bfd99f8e89aa28",
+      "xor_fraction": 0.1745780036660467,
+      "aligned_xor": 0.15612540940232533,
+      "delta_aspect": 0.07507899285587594,
+      "delta_turns": 1,
+      "room_delta": 2,
+      "cycle_delta": 1,
+      "edge_edits": 9,
+      "isomorphic": false,
+      "partition_xor_m2": 72.52753433023173
+    },
+    {
+      "a": "root-02",
+      "b": "root-07",
+      "symmetric_difference_m2": 50.403415908004895,
+      "shell_iou": 0.7598027690983974,
+      "shell_area": 184.64007594297001,
+      "net_area": 171.32798956779658,
+      "aspect": 1.047330132173238,
+      "hall_aspect": 4.0487977891228795,
+      "turns": 20,
+      "rigid_shape_changed": true,
+      "rooms": 9,
+      "cycles": 2,
+      "inherited_ids": 7,
+      "original_rooms": 7,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "hall",
+          "left_core"
+        ],
+        [
+          "hall",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_upper"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ],
+        [
+          "left_inner",
+          "left_upper"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "opening_count": 16,
+      "signature_2cm": "2a23b7defd8b2be45dc89fdaa3d5db412f071c222f0142fee2b3c8f979d34260",
+      "xor_fraction": 0.2401972309016026,
+      "aligned_xor": 0.27401383594921924,
+      "delta_aspect": -0.39354670740392383,
+      "delta_turns": 1,
+      "room_delta": 2,
+      "cycle_delta": 0,
+      "edge_edits": 4,
+      "isomorphic": false,
+      "partition_xor_m2": 60.11947992220246
+    },
+    {
+      "a": "root-03",
+      "b": "root-04",
+      "symmetric_difference_m2": 144.92463916656044,
+      "shell_iou": 0.4063245866645123,
+      "shell_area": 167.37134744093598,
+      "net_area": 154.517751861632,
+      "aspect": 1.4421707092158287,
+      "hall_aspect": 5.043095582621693,
+      "turns": 22,
+      "rigid_shape_changed": true,
+      "rooms": 9,
+      "cycles": 3,
+      "inherited_ids": 8,
+      "original_rooms": 8,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "hall",
+          "left_core"
+        ],
+        [
+          "hall",
+          "left_upper"
+        ],
+        [
+          "hall",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_upper"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ],
+        [
+          "left_inner",
+          "left_upper"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "opening_count": 16,
+      "signature_2cm": "0339d5c2f1c7fb07b5c64ffefa7e6ef5bf9980f07c6e48f659189041a5eeb681",
+      "xor_fraction": 0.5936754133354877,
+      "aligned_xor": 0.5739631169303494,
+      "delta_aspect": 0.08261703826152922,
+      "delta_turns": -1,
+      "room_delta": 1,
+      "cycle_delta": 2,
+      "edge_edits": 3,
+      "isomorphic": false,
+      "partition_xor_m2": 98.56098890432439
+    },
+    {
+      "a": "root-03",
+      "b": "root-05",
+      "symmetric_difference_m2": 97.84184367134249,
+      "shell_iou": 0.573129338942011,
+      "shell_area": 184.64007504430302,
+      "net_area": 170.50927917458293,
+      "aspect": 1.2643707393829156,
+      "hall_aspect": 4.764701433011524,
+      "turns": 22,
+      "rigid_shape_changed": true,
+      "rooms": 10,
+      "cycles": 2,
+      "inherited_ids": 8,
+      "original_rooms": 8,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "foyer",
+          "hall"
+        ],
+        [
+          "foyer",
+          "left_core"
+        ],
+        [
+          "foyer",
+          "left_upper"
+        ],
+        [
+          "foyer",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_upper"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "opening_count": 16,
+      "signature_2cm": "ed34148fa6f58773042c58fc69ed11ffb1b11c691d43e83ae55a48000ed74967",
+      "xor_fraction": 0.426870661057989,
+      "aligned_xor": 0.4225367992203207,
+      "delta_aspect": -0.09518293157138391,
+      "delta_turns": -1,
+      "room_delta": 2,
+      "cycle_delta": 1,
+      "edge_edits": 7,
+      "isomorphic": false,
+      "partition_xor_m2": 121.57724189570425
+    },
+    {
+      "a": "root-03",
+      "b": "root-06",
+      "symmetric_difference_m2": 207.70760797903895,
+      "shell_iou": 0.26143373495333516,
+      "shell_area": 178.8215134277695,
+      "net_area": 165.15747449335666,
+      "aspect": 1.5159558324330378,
+      "hall_aspect": 4.776137579848101,
+      "turns": 20,
+      "rigid_shape_changed": true,
+      "rooms": 9,
+      "cycles": 3,
+      "inherited_ids": 7,
+      "original_rooms": 8,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "foyer",
+          "hall"
+        ],
+        [
+          "foyer",
+          "left_core"
+        ],
+        [
+          "foyer",
+          "left_inner"
+        ],
+        [
+          "foyer",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_inner_side"
+        ],
+        [
+          "left_inner",
+          "left_inner_side"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_inner_side",
+        "north"
+      ],
+      "opening_count": 15,
+      "signature_2cm": "33eb148735b627b4002e586838ef3c98221532dc75c5470719bfd99f8e89aa28",
+      "xor_fraction": 0.7385662650466649,
+      "aligned_xor": 0.44323334003102,
+      "delta_aspect": 0.1564021614787383,
+      "delta_turns": 1,
+      "room_delta": 1,
+      "cycle_delta": 2,
+      "edge_edits": 9,
+      "isomorphic": false,
+      "partition_xor_m2": 163.44571889469586
+    },
+    {
+      "a": "root-03",
+      "b": "root-07",
+      "symmetric_difference_m2": 191.22821515773504,
+      "shell_iou": 0.3068940788818852,
+      "shell_area": 184.64007594297001,
+      "net_area": 171.32798956779658,
+      "aspect": 1.047330132173238,
+      "hall_aspect": 4.0487977891228795,
+      "turns": 20,
+      "rigid_shape_changed": true,
+      "rooms": 9,
+      "cycles": 2,
+      "inherited_ids": 8,
+      "original_rooms": 8,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "hall",
+          "left_core"
+        ],
+        [
+          "hall",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_upper"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ],
+        [
+          "left_inner",
+          "left_upper"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "opening_count": 16,
+      "signature_2cm": "2a23b7defd8b2be45dc89fdaa3d5db412f071c222f0142fee2b3c8f979d34260",
+      "xor_fraction": 0.6931059211181148,
+      "aligned_xor": 0.4270586373085602,
+      "delta_aspect": -0.31222353878106146,
+      "delta_turns": 1,
+      "room_delta": 1,
+      "cycle_delta": 1,
+      "edge_edits": 2,
+      "isomorphic": false,
+      "partition_xor_m2": 155.36701202432653
+    },
+    {
+      "a": "root-04",
+      "b": "root-05",
+      "symmetric_difference_m2": 187.58168789052073,
+      "shell_iou": 0.3047291216898848,
+      "shell_area": 184.64007504430302,
+      "net_area": 170.50927917458293,
+      "aspect": 1.2643707393829156,
+      "hall_aspect": 4.764701433011524,
+      "turns": 22,
+      "rigid_shape_changed": true,
+      "rooms": 10,
+      "cycles": 2,
+      "inherited_ids": 9,
+      "original_rooms": 9,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "foyer",
+          "hall"
+        ],
+        [
+          "foyer",
+          "left_core"
+        ],
+        [
+          "foyer",
+          "left_upper"
+        ],
+        [
+          "foyer",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_upper"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "opening_count": 16,
+      "signature_2cm": "ed34148fa6f58773042c58fc69ed11ffb1b11c691d43e83ae55a48000ed74967",
+      "xor_fraction": 0.6952708783101151,
+      "aligned_xor": 0.4742310162043113,
+      "delta_aspect": -0.17779996983291313,
+      "delta_turns": 0,
+      "room_delta": 1,
+      "cycle_delta": -1,
+      "edge_edits": 8,
+      "isomorphic": false,
+      "partition_xor_m2": 161.1923941688979
+    },
+    {
+      "a": "root-04",
+      "b": "root-06",
+      "symmetric_difference_m2": 93.63590285009647,
+      "shell_iou": 0.5742165561961231,
+      "shell_area": 178.8215134277695,
+      "net_area": 165.15747449335666,
+      "aspect": 1.5159558324330378,
+      "hall_aspect": 4.776137579848101,
+      "turns": 20,
+      "rigid_shape_changed": true,
+      "rooms": 9,
+      "cycles": 3,
+      "inherited_ids": 7,
+      "original_rooms": 9,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "foyer",
+          "hall"
+        ],
+        [
+          "foyer",
+          "left_core"
+        ],
+        [
+          "foyer",
+          "left_inner"
+        ],
+        [
+          "foyer",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_inner_side"
+        ],
+        [
+          "left_inner",
+          "left_inner_side"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_inner_side",
+        "north"
+      ],
+      "opening_count": 15,
+      "signature_2cm": "33eb148735b627b4002e586838ef3c98221532dc75c5470719bfd99f8e89aa28",
+      "xor_fraction": 0.4257834438038769,
+      "aligned_xor": 0.4917814013016343,
+      "delta_aspect": 0.07378512321720909,
+      "delta_turns": 2,
+      "room_delta": 0,
+      "cycle_delta": 0,
+      "edge_edits": 12,
+      "isomorphic": false,
+      "partition_xor_m2": 125.20941668686184
+    },
+    {
+      "a": "root-04",
+      "b": "root-07",
+      "symmetric_difference_m2": 88.39685507400809,
+      "shell_iou": 0.5985686037350206,
+      "shell_area": 184.64007594297001,
+      "net_area": 171.32798956779658,
+      "aspect": 1.047330132173238,
+      "hall_aspect": 4.0487977891228795,
+      "turns": 20,
+      "rigid_shape_changed": true,
+      "rooms": 9,
+      "cycles": 2,
+      "inherited_ids": 9,
+      "original_rooms": 9,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "hall",
+          "left_core"
+        ],
+        [
+          "hall",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_upper"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ],
+        [
+          "left_inner",
+          "left_upper"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "opening_count": 16,
+      "signature_2cm": "2a23b7defd8b2be45dc89fdaa3d5db412f071c222f0142fee2b3c8f979d34260",
+      "xor_fraction": 0.40143139626497937,
+      "aligned_xor": 0.5108528397943422,
+      "delta_aspect": -0.3948405770425907,
+      "delta_turns": 2,
+      "room_delta": 0,
+      "cycle_delta": -1,
+      "edge_edits": 1,
+      "isomorphic": false,
+      "partition_xor_m2": 120.93158518665406
+    },
+    {
+      "a": "root-05",
+      "b": "root-06",
+      "symmetric_difference_m2": 138.3369632026455,
+      "shell_iou": 0.44863546241432767,
+      "shell_area": 178.8215134277695,
+      "net_area": 165.15747449335666,
+      "aspect": 1.5159558324330378,
+      "hall_aspect": 4.776137579848101,
+      "turns": 20,
+      "rigid_shape_changed": true,
+      "rooms": 9,
+      "cycles": 3,
+      "inherited_ids": 8,
+      "original_rooms": 10,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "foyer",
+          "hall"
+        ],
+        [
+          "foyer",
+          "left_core"
+        ],
+        [
+          "foyer",
+          "left_inner"
+        ],
+        [
+          "foyer",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_inner_side"
+        ],
+        [
+          "left_inner",
+          "left_inner_side"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "foyer",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_inner_side",
+        "north"
+      ],
+      "opening_count": 15,
+      "signature_2cm": "33eb148735b627b4002e586838ef3c98221532dc75c5470719bfd99f8e89aa28",
+      "xor_fraction": 0.5513645375856724,
+      "aligned_xor": 0.5513228585117949,
+      "delta_aspect": 0.2515850930501222,
+      "delta_turns": 2,
+      "room_delta": -1,
+      "cycle_delta": 1,
+      "edge_edits": 6,
+      "isomorphic": false,
+      "partition_xor_m2": 106.48065065098672
+    },
+    {
+      "a": "root-05",
+      "b": "root-07",
+      "symmetric_difference_m2": 138.79297912419008,
+      "shell_iou": 0.4536495992467024,
+      "shell_area": 184.64007594297001,
+      "net_area": 171.32798956779658,
+      "aspect": 1.047330132173238,
+      "hall_aspect": 4.0487977891228795,
+      "turns": 20,
+      "rigid_shape_changed": true,
+      "rooms": 9,
+      "cycles": 2,
+      "inherited_ids": 9,
+      "original_rooms": 10,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "hall",
+          "left_core"
+        ],
+        [
+          "hall",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_upper"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ],
+        [
+          "left_inner",
+          "left_upper"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "opening_count": 16,
+      "signature_2cm": "2a23b7defd8b2be45dc89fdaa3d5db412f071c222f0142fee2b3c8f979d34260",
+      "xor_fraction": 0.5463504007532975,
+      "aligned_xor": 0.5343566469983712,
+      "delta_aspect": -0.21704060720967755,
+      "delta_turns": 2,
+      "room_delta": -1,
+      "cycle_delta": 0,
+      "edge_edits": 7,
+      "isomorphic": false,
+      "partition_xor_m2": 103.9327574624001
+    },
+    {
+      "a": "root-06",
+      "b": "root-07",
+      "symmetric_difference_m2": 75.17675380855411,
+      "shell_iou": 0.6572267108996186,
+      "shell_area": 184.64007594297001,
+      "net_area": 171.32798956779658,
+      "aspect": 1.047330132173238,
+      "hall_aspect": 4.0487977891228795,
+      "turns": 20,
+      "rigid_shape_changed": true,
+      "rooms": 9,
+      "cycles": 2,
+      "inherited_ids": 7,
+      "original_rooms": 9,
+      "unchanged_ids": [],
+      "edges": [
+        [
+          "east_end",
+          "hall"
+        ],
+        [
+          "east_high",
+          "east_low"
+        ],
+        [
+          "east_high",
+          "hall"
+        ],
+        [
+          "east_low",
+          "hall"
+        ],
+        [
+          "hall",
+          "left_core"
+        ],
+        [
+          "hall",
+          "north"
+        ],
+        [
+          "left_core",
+          "left_inner"
+        ],
+        [
+          "left_core",
+          "left_upper"
+        ],
+        [
+          "left_inner",
+          "left_low"
+        ],
+        [
+          "left_inner",
+          "left_upper"
+        ]
+      ],
+      "nodes": [
+        "east_end",
+        "east_high",
+        "east_low",
+        "hall",
+        "left_core",
+        "left_inner",
+        "left_low",
+        "left_upper",
+        "north"
+      ],
+      "opening_count": 16,
+      "signature_2cm": "2a23b7defd8b2be45dc89fdaa3d5db412f071c222f0142fee2b3c8f979d34260",
+      "xor_fraction": 0.3427732891003814,
+      "aligned_xor": 0.2742542688421882,
+      "delta_aspect": -0.46862570025979977,
+      "delta_turns": 0,
+      "room_delta": 0,
+      "cycle_delta": -1,
+      "edge_edits": 11,
+      "isomorphic": false,
+      "partition_xor_m2": 111.66084423054998
+    }
+  ],
+  "reference_hashes": {
+    "root-00": "47a38edaed09b385c9e493b2bb683a15069dcf1115e03d79a1e4910034d75f67",
+    "root-01": "2ef920670aba806ef186625f84fa3f8a00dd081a0e2bf0126d6bba4fb85c90bc",
+    "root-02": "eb91ad6127a95f89e32bd1f7fae4e72bf6c91e66cebba5a1bd260768406cc5fa",
+    "root-03": "de3d0d714d3865a475b95552dec6a77bb86ac8bc02aed36ceb04e980abc03257",
+    "root-04": "5529572320cbe73394ba22c73e49f727e06f74e5cde3188bdee81fb95b33f5e7",
+    "root-05": "d76f34232aa1ed236aae065dc5d7fb207d5aeff24597b478f5c29b927ba33e26",
+    "root-06": "141d74f5d62b3b9074d72b747180a8adb183500853ec64e30990cfd1ccc5f0c0",
+    "root-07": "a23ddff4486283bd09d26cdbd6db54e8deaccc5921f68887a8a6556d8919d933"
+  },
+  "xor_floor": 0.4082501722077103,
+  "aligned_floor": 0.355819249522518,
+  "sources": {
+    "coarse_shell.py": "bfe4f54be51b8ba28cdade72e8f1c06ef3522e21ee604ae0cdeaa5562c04f42f",
+    "coarse_audit.py": "cf305dc621ea066cadde46838680c3c0ca2bd91ab9740a316d22febe9a85e171",
+    "coarse_schedule.py": "1141351ce6cdf92aead2b3c6b83eabe1bded2c75ab64f28b861b805a987a0ce9",
+    "shell_layout.py": "a6a8929cfa1482da2771963d8b4e9c66b2734eaa9546db8bcaef1f8ef16172c4",
+    "shell_genome_v2.py": "7ed711ec617eeafbf0c562a98b79a44a7df5f1c2fdd920f0526bf0c4c3fdd8ab",
+    "mixed_shell.py": "e693e46e6081e7368102aaa6c10bda44f2bb747e379b24981b9f046634eea6af",
+    "multiscale_verify.py": "bf3728d29969c11746861baccd1ec760b884f94656a7368b787db534a044919e"
+  }
+}
