@@ -30,13 +30,18 @@ def dispatch(slot, genome, packet, registration, seen, used_directions, ancestor
         child, result, detail = mixed_shell.propose(genome, packet, actual, slot["key"], 8)
         attempts = detail["attempts"]
         if result:
-            static_package(result)
-            if not east_clearance_loop(result["layout"]):
-                raise ValueError("no_real_east_loop")
-            sig = layout_signature(result["layout"], .02)
-            detail["signature"] = sig
-            detail["status"] = ("ancestor_duplicate" if sig in ancestors else
-                                "duplicate" if sig in seen else "valid")
+            try:
+                static_package(result)
+                if not east_clearance_loop(result["layout"]):
+                    raise ValueError("no_real_east_loop")
+            except ValueError as error:
+                detail.update(status="static_navigation", issue=str(error))
+                child, result = None, None
+            else:
+                sig = layout_signature(result["layout"], .02)
+                detail["signature"] = sig
+                detail["status"] = ("ancestor_duplicate" if sig in ancestors else
+                                    "duplicate" if sig in seen else "valid")
         else:
             detail["status"] = "unavailable" if attempts == 0 else "geometry_constraint"
     detail.update(planned_scale=scale, planned_operator=planned, actual_operator=actual,

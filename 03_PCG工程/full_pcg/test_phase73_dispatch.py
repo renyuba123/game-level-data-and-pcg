@@ -31,3 +31,15 @@ class DispatchTest(unittest.TestCase):
             _, _, detail = dispatch(slot, {}, {"layout": {}}, {}, set(), set())
         self.assertEqual(call.call_args.args[2], "wing_resize")
         self.assertEqual(detail["attempts"], 2)
+
+    def test_static_navigation_rejection_consumes_slot(self):
+        slot = {"scale": "small", "operator": "wing_resize", "key": "2"}
+        with patch("full_pcg.mixed_shell.propose",
+                   return_value=({}, {"layout": {}}, {"attempts": 1})) as call, \
+             patch("full_pcg.phase73_dispatch.static_package", side_effect=ValueError("blocked")):
+            child, result, detail = dispatch(slot, {}, {"layout": {}}, {}, set(), set())
+        self.assertEqual(call.call_count, 1)
+        self.assertIsNone(child)
+        self.assertIsNone(result)
+        self.assertEqual(detail["status"], "static_navigation")
+        self.assertEqual(detail["attempts"], 1)
