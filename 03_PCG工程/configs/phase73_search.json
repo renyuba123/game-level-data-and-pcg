@@ -1,0 +1,24 @@
+{
+  "schema": "phase73-coarse-evolution/1",
+  "generations": 3,
+  "population": 8,
+  "offspring_per_generation": 8,
+  "optimizer_seed": 7212026,
+  "attempt_limit": 8,
+  "phases": [
+    {"end": 6, "weights": [60, 30, 10]},
+    {"end": 12, "weights": [25, 50, 25]},
+    {"end": 20, "weights": [10, 20, 70]}
+  ],
+  "operator_pools": {
+    "large": ["wing_reorientation", "macro_resampling"],
+    "medium": ["wing_regeneration"],
+    "small": ["local", "wing_resize", "envelope_reshape", "region_repartition"]
+  },
+  "max_new_offspring_requests": 72,
+  "max_independent_layouts": 80,
+  "max_godot_episodes": 960,
+  "max_depthmap_calls": 800,
+  "combat_protocol": "phase68-nav4-frozen-evaluation/1",
+  "formal_admission": false
+}
