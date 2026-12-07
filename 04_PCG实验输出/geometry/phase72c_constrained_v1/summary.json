@@ -1,0 +1,2479 @@
+{
+  "registration": "646779ed8e2938683fbef8d771f0c4d482ed03c6c3eafa6380c50126ffcc404e",
+  "total": {
+    "slots": 300,
+    "applicable": 220,
+    "legal": 191,
+    "novel": 164,
+    "legal_all": 0.6366666666666667,
+    "legal_applicable": 0.8681818181818182,
+    "status": {
+      "duplicate": 27,
+      "unavailable": 80,
+      "valid": 164,
+      "geometry_constraint": 27,
+      "parameter_sampling": 1,
+      "static_navigation": 1
+    },
+    "unique_signatures": 187,
+    "attempts": 525,
+    "worker_seconds": 339.1634931999688,
+    "attempt_class": {
+      "duplicate": 27,
+      "valid": 164,
+      "geometry_constraint": 316,
+      "parameter_sampling": 4,
+      "static_navigation": 14
+    },
+    "causes": {
+      "dxf_clearance:left_inner": 8,
+      "disconnected_room:hall": 7,
+      "inherited_block_room_not_eligible:north": 81,
+      "dxf_clearance:east_high": 3,
+      "dxf_clearance:left_core": 68,
+      "dxf_clearance:east_low": 80,
+      "dxf_clearance:left_low": 11,
+      "dxf_clearance:north": 1,
+      "inherited_block_room_not_eligible:east_end": 35,
+      "below_preregistered_large_amplitude": 4,
+      "net_playable_area_ratio": 8,
+      "godot_link_endpoint_missing:player:c72_230995128840891_gate_15": 1,
+      "godot_link_endpoint_missing:player:c72_70136930370909_gate_13": 1,
+      "godot_link_endpoint_missing:player:c72_176517036551160_gate_15": 1,
+      "dxf_clearance:left_upper": 1,
+      "godot_link_endpoint_missing:player:c72_229389630757848_gate_12": 1,
+      "godot_link_endpoint_missing:player:c72_165038997363740_gate_15": 1,
+      "inherited_block_room_not_eligible:hall": 2,
+      "portal_backbone_or_semantics": 1,
+      "west_pillar_loop": 2,
+      "inherited_block_room_not_eligible:left_core": 2,
+      "all_open_boss_disconnected,boss_cannot_reach_smash_face": 2,
+      "godot_link_crosses_wall:boss:gate_3": 1,
+      "godot_link_crosses_wall:boss:gate_4": 1,
+      "godot_link_endpoint_missing:player:c72_62224073344843_gate_15": 1,
+      "godot_link_endpoint_missing:player:c72_36216452881412_gate_15": 1,
+      "opening_core": 2,
+      "dxf_clearance:left_inner_side": 4,
+      "all_open_boss_disconnected,all_open_player_disconnected,initial_player_disconnected": 1,
+      "all_open_boss_disconnected": 1,
+      "godot_link_crosses_wall:player:c72_175510830059135_gate_14": 1
+    },
+    "distribution": {
+      "shell_iou": {
+        "p10": 0.4987002773754254,
+        "p25": 0.5400623872112932,
+        "p50": 0.7078159329997962,
+        "p75": 1.0,
+        "p90": 1.0
+      },
+      "aligned_xor": {
+        "p10": 0.0,
+        "p25": 0.0,
+        "p50": 0.4008958297206976,
+        "p75": 0.509853207237192,
+        "p90": 0.5660911137405245
+      },
+      "partition_xor_m2": {
+        "p10": 17.001490482913592,
+        "p25": 23.057686282849847,
+        "p50": 56.498511854814296,
+        "p75": 63.928085004166626,
+        "p90": 94.116574405808
+      },
+      "edge_edits": {
+        "p10": 0.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 3.0,
+        "p90": 4.0
+      },
+      "room_delta": {
+        "p10": -1.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "cycle_delta": {
+        "p10": -2.0,
+        "p25": -1.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      }
+    }
+  },
+  "operators": {
+    "wing_reorientation": {
+      "slots": 100,
+      "applicable": 20,
+      "legal": 20,
+      "novel": 0,
+      "legal_all": 0.2,
+      "legal_applicable": 1.0,
+      "status": {
+        "duplicate": 20,
+        "unavailable": 80
+      },
+      "unique_signatures": 20,
+      "attempts": 20,
+      "worker_seconds": 35.312987400004204,
+      "attempt_class": {
+        "duplicate": 20
+      },
+      "causes": {},
+      "distribution": {
+        "shell_iou": {
+          "p10": 0.48614872584481456,
+          "p25": 0.5211057215089859,
+          "p50": 0.5748606419098246,
+          "p75": 0.643777953500851,
+          "p90": 0.6612945072618261
+        },
+        "aligned_xor": {
+          "p10": 0.4353213372447031,
+          "p25": 0.4458556325435087,
+          "p50": 0.48570025695983543,
+          "p75": 0.53406872179573,
+          "p90": 0.5612483783785309
+        },
+        "partition_xor_m2": {
+          "p10": 55.758465181328006,
+          "p25": 61.95805079627563,
+          "p50": 72.93442633028451,
+          "p75": 96.07592673503213,
+          "p90": 101.687823051368
+        },
+        "edge_edits": {
+          "p10": 0.0,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 0.0,
+          "p90": 0.0
+        },
+        "room_delta": {
+          "p10": 0.0,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 0.0,
+          "p90": 0.0
+        },
+        "cycle_delta": {
+          "p10": 0.0,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 0.0,
+          "p90": 0.0
+        }
+      }
+    },
+    "macro_resampling": {
+      "slots": 100,
+      "applicable": 100,
+      "legal": 81,
+      "novel": 74,
+      "legal_all": 0.81,
+      "legal_applicable": 0.81,
+      "status": {
+        "valid": 74,
+        "geometry_constraint": 17,
+        "parameter_sampling": 1,
+        "duplicate": 7,
+        "static_navigation": 1
+      },
+      "unique_signatures": 77,
+      "attempts": 298,
+      "worker_seconds": 150.45609179998792,
+      "attempt_class": {
+        "valid": 74,
+        "geometry_constraint": 209,
+        "parameter_sampling": 4,
+        "static_navigation": 4,
+        "duplicate": 7
+      },
+      "causes": {
+        "dxf_clearance:left_inner": 8,
+        "disconnected_room:hall": 7,
+        "inherited_block_room_not_eligible:north": 1,
+        "dxf_clearance:east_high": 3,
+        "dxf_clearance:left_core": 68,
+        "dxf_clearance:east_low": 80,
+        "dxf_clearance:left_low": 11,
+        "dxf_clearance:north": 1,
+        "inherited_block_room_not_eligible:east_end": 15,
+        "below_preregistered_large_amplitude": 4,
+        "net_playable_area_ratio": 8,
+        "dxf_clearance:left_upper": 1,
+        "godot_link_endpoint_missing:player:c72_229389630757848_gate_12": 1,
+        "inherited_block_room_not_eligible:hall": 2,
+        "godot_link_crosses_wall:boss:gate_3": 1,
+        "all_open_boss_disconnected,boss_cannot_reach_smash_face": 1,
+        "godot_link_crosses_wall:boss:gate_4": 1,
+        "dxf_clearance:left_inner_side": 4
+      },
+      "distribution": {
+        "shell_iou": {
+          "p10": 0.4941896310207528,
+          "p25": 0.5223152585079714,
+          "p50": 0.5397996508961835,
+          "p75": 0.639791223295728,
+          "p90": 0.6674887564302096
+        },
+        "aligned_xor": {
+          "p10": 0.42217519424917826,
+          "p25": 0.4506037127123297,
+          "p50": 0.509837985527632,
+          "p75": 0.5648929478808762,
+          "p90": 0.5711988198041019
+        },
+        "partition_xor_m2": {
+          "p10": 56.69888819853512,
+          "p25": 57.06488513585319,
+          "p50": 63.65653316457369,
+          "p75": 86.09831425145249,
+          "p90": 101.64182404123851
+        },
+        "edge_edits": {
+          "p10": 0.0,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 0.0,
+          "p90": 0.0
+        },
+        "room_delta": {
+          "p10": 0.0,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 0.0,
+          "p90": 0.0
+        },
+        "cycle_delta": {
+          "p10": 0.0,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 0.0,
+          "p90": 0.0
+        }
+      }
+    },
+    "wing_regeneration": {
+      "slots": 100,
+      "applicable": 100,
+      "legal": 90,
+      "novel": 90,
+      "legal_all": 0.9,
+      "legal_applicable": 0.9,
+      "status": {
+        "geometry_constraint": 10,
+        "valid": 90
+      },
+      "unique_signatures": 90,
+      "attempts": 207,
+      "worker_seconds": 153.39441399997668,
+      "attempt_class": {
+        "geometry_constraint": 107,
+        "valid": 90,
+        "static_navigation": 10
+      },
+      "causes": {
+        "inherited_block_room_not_eligible:north": 80,
+        "inherited_block_room_not_eligible:east_end": 20,
+        "godot_link_endpoint_missing:player:c72_230995128840891_gate_15": 1,
+        "godot_link_endpoint_missing:player:c72_70136930370909_gate_13": 1,
+        "godot_link_endpoint_missing:player:c72_176517036551160_gate_15": 1,
+        "godot_link_endpoint_missing:player:c72_165038997363740_gate_15": 1,
+        "portal_backbone_or_semantics": 1,
+        "west_pillar_loop": 2,
+        "inherited_block_room_not_eligible:left_core": 2,
+        "all_open_boss_disconnected,boss_cannot_reach_smash_face": 1,
+        "godot_link_endpoint_missing:player:c72_62224073344843_gate_15": 1,
+        "godot_link_endpoint_missing:player:c72_36216452881412_gate_15": 1,
+        "opening_core": 2,
+        "all_open_boss_disconnected,all_open_player_disconnected,initial_player_disconnected": 1,
+        "all_open_boss_disconnected": 1,
+        "godot_link_crosses_wall:player:c72_175510830059135_gate_14": 1
+      },
+      "distribution": {
+        "shell_iou": {
+          "p10": 1.0,
+          "p25": 1.0,
+          "p50": 1.0,
+          "p75": 1.0,
+          "p90": 1.0
+        },
+        "aligned_xor": {
+          "p10": 0.0,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 0.0,
+          "p90": 0.0
+        },
+        "partition_xor_m2": {
+          "p10": 15.661514004294661,
+          "p25": 17.56453302407123,
+          "p50": 22.27214173870658,
+          "p75": 26.402132575836163,
+          "p90": 28.48547675507707
+        },
+        "edge_edits": {
+          "p10": 1.0,
+          "p25": 2.0,
+          "p50": 3.0,
+          "p75": 4.0,
+          "p90": 5.0
+        },
+        "room_delta": {
+          "p10": -1.0,
+          "p25": -1.0,
+          "p50": 0.0,
+          "p75": 0.0,
+          "p90": 1.0
+        },
+        "cycle_delta": {
+          "p10": -2.0,
+          "p25": -1.0,
+          "p50": -1.0,
+          "p75": 0.0,
+          "p90": 0.0
+        }
+      }
+    }
+  },
+  "chains": [
+    {
+      "root": "root-01.1",
+      "sequence": 0,
+      "old": true,
+      "new": false
+    },
+    {
+      "root": "root-01.1",
+      "sequence": 1,
+      "old": false,
+      "new": false
+    },
+    {
+      "root": "root-01.1",
+      "sequence": 2,
+      "old": false,
+      "new": true
+    },
+    {
+      "root": "root-01.1",
+      "sequence": 3,
+      "old": true,
+      "new": true
+    },
+    {
+      "root": "root-01.1",
+      "sequence": 4,
+      "old": false,
+      "new": false
+    },
+    {
+      "root": "root-07.1",
+      "sequence": 0,
+      "old": false,
+      "new": true
+    },
+    {
+      "root": "root-07.1",
+      "sequence": 1,
+      "old": true,
+      "new": true
+    },
+    {
+      "root": "root-07.1",
+      "sequence": 2,
+      "old": true,
+      "new": true
+    },
+    {
+      "root": "root-07.1",
+      "sequence": 3,
+      "old": true,
+      "new": true
+    },
+    {
+      "root": "root-07.1",
+      "sequence": 4,
+      "old": false,
+      "new": false
+    },
+    {
+      "root": "root-03",
+      "sequence": 0,
+      "old": true,
+      "new": true
+    },
+    {
+      "root": "root-03",
+      "sequence": 1,
+      "old": false,
+      "new": true
+    },
+    {
+      "root": "root-03",
+      "sequence": 2,
+      "old": false,
+      "new": true
+    },
+    {
+      "root": "root-03",
+      "sequence": 3,
+      "old": true,
+      "new": true
+    },
+    {
+      "root": "root-03",
+      "sequence": 4,
+      "old": true,
+      "new": true
+    },
+    {
+      "root": "root-05",
+      "sequence": 0,
+      "old": false,
+      "new": true
+    },
+    {
+      "root": "root-05",
+      "sequence": 1,
+      "old": false,
+      "new": true
+    },
+    {
+      "root": "root-05",
+      "sequence": 2,
+      "old": false,
+      "new": true
+    },
+    {
+      "root": "root-05",
+      "sequence": 3,
+      "old": true,
+      "new": true
+    },
+    {
+      "root": "root-05",
+      "sequence": 4,
+      "old": true,
+      "new": true
+    }
+  ],
+  "parents": {
+    "root-00.2": {
+      "wing_reorientation": {
+        "slots": 10,
+        "applicable": 2,
+        "legal": 2,
+        "novel": 0,
+        "legal_all": 0.2,
+        "legal_applicable": 1.0,
+        "status": {
+          "duplicate": 2,
+          "unavailable": 8
+        },
+        "unique_signatures": 2,
+        "attempts": 2,
+        "worker_seconds": 3.829266499997175,
+        "attempt_class": {
+          "duplicate": 2
+        },
+        "causes": {},
+        "distribution": {
+          "shell_iou": {
+            "p10": 0.5352994547260611,
+            "p25": 0.5469044521908539,
+            "p50": 0.5662461146321753,
+            "p75": 0.5855877770734969,
+            "p90": 0.5971927745382897
+          },
+          "aligned_xor": {
+            "p10": 0.48030481573143247,
+            "p25": 0.49185276023543417,
+            "p50": 0.5110993344087703,
+            "p75": 0.5303459085821065,
+            "p90": 0.5418938530861082
+          },
+          "partition_xor_m2": {
+            "p10": 63.42505921210889,
+            "p25": 69.529967259543,
+            "p50": 79.7048140052665,
+            "p75": 89.87966075099,
+            "p90": 95.98456879842409
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      },
+      "macro_resampling": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 10,
+        "novel": 10,
+        "legal_all": 1.0,
+        "legal_applicable": 1.0,
+        "status": {
+          "valid": 10
+        },
+        "unique_signatures": 10,
+        "attempts": 18,
+        "worker_seconds": 17.51847029999408,
+        "attempt_class": {
+          "valid": 10,
+          "geometry_constraint": 8
+        },
+        "causes": {
+          "dxf_clearance:left_inner": 4,
+          "disconnected_room:hall": 2,
+          "inherited_block_room_not_eligible:north": 1,
+          "dxf_clearance:east_high": 1
+        },
+        "distribution": {
+          "shell_iou": {
+            "p10": 0.5219211656877384,
+            "p25": 0.5221589529252644,
+            "p50": 0.5227723730111182,
+            "p75": 0.5847643772187261,
+            "p90": 0.6208016158569243
+          },
+          "aligned_xor": {
+            "p10": 0.4486318817588974,
+            "p25": 0.4943739185193857,
+            "p50": 0.5589710608515837,
+            "p75": 0.5601044065932628,
+            "p90": 0.5605374363411836
+          },
+          "partition_xor_m2": {
+            "p10": 60.21859854498005,
+            "p25": 60.687176525450155,
+            "p50": 60.74248494633263,
+            "p75": 90.4374983205999,
+            "p90": 102.54240254290305
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 3.3999999999999986
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 1.0
+          }
+        }
+      },
+      "wing_regeneration": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 0,
+        "novel": 0,
+        "legal_all": 0.0,
+        "legal_applicable": 0.0,
+        "status": {
+          "geometry_constraint": 10
+        },
+        "unique_signatures": 0,
+        "attempts": 80,
+        "worker_seconds": 1.305899999995745,
+        "attempt_class": {
+          "geometry_constraint": 80
+        },
+        "causes": {
+          "inherited_block_room_not_eligible:north": 80
+        },
+        "distribution": {
+          "shell_iou": null,
+          "aligned_xor": null,
+          "partition_xor_m2": null,
+          "edge_edits": null,
+          "room_delta": null,
+          "cycle_delta": null
+        }
+      }
+    },
+    "root-01.1": {
+      "wing_reorientation": {
+        "slots": 10,
+        "applicable": 2,
+        "legal": 2,
+        "novel": 0,
+        "legal_all": 0.2,
+        "legal_applicable": 1.0,
+        "status": {
+          "duplicate": 2,
+          "unavailable": 8
+        },
+        "unique_signatures": 2,
+        "attempts": 2,
+        "worker_seconds": 3.6200923999967927,
+        "attempt_class": {
+          "duplicate": 2
+        },
+        "causes": {},
+        "distribution": {
+          "shell_iou": {
+            "p10": 0.5037866856423847,
+            "p25": 0.5297355120232343,
+            "p50": 0.5729835559913169,
+            "p75": 0.6162315999593996,
+            "p90": 0.6421804263402491
+          },
+          "aligned_xor": {
+            "p10": 0.45163548350212596,
+            "p25": 0.4652945317739686,
+            "p50": 0.4880596122270398,
+            "p75": 0.510824692680111,
+            "p90": 0.5244837409519537
+          },
+          "partition_xor_m2": {
+            "p10": 68.45734825604131,
+            "p25": 72.84543965340677,
+            "p50": 80.15892531568251,
+            "p75": 87.47241097795825,
+            "p90": 91.8605023753237
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      },
+      "macro_resampling": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 0,
+        "novel": 0,
+        "legal_all": 0.0,
+        "legal_applicable": 0.0,
+        "status": {
+          "geometry_constraint": 9,
+          "parameter_sampling": 1
+        },
+        "unique_signatures": 0,
+        "attempts": 80,
+        "worker_seconds": 3.7889616999964346,
+        "attempt_class": {
+          "geometry_constraint": 79,
+          "parameter_sampling": 1
+        },
+        "causes": {
+          "dxf_clearance:left_core": 31,
+          "dxf_clearance:east_low": 35,
+          "dxf_clearance:left_low": 3,
+          "dxf_clearance:north": 1,
+          "disconnected_room:hall": 3,
+          "inherited_block_room_not_eligible:east_end": 5,
+          "below_preregistered_large_amplitude": 1,
+          "net_playable_area_ratio": 1
+        },
+        "distribution": {
+          "shell_iou": null,
+          "aligned_xor": null,
+          "partition_xor_m2": null,
+          "edge_edits": null,
+          "room_delta": null,
+          "cycle_delta": null
+        }
+      },
+      "wing_regeneration": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 10,
+        "novel": 10,
+        "legal_all": 1.0,
+        "legal_applicable": 1.0,
+        "status": {
+          "valid": 10
+        },
+        "unique_signatures": 10,
+        "attempts": 21,
+        "worker_seconds": 18.866276099997776,
+        "attempt_class": {
+          "geometry_constraint": 8,
+          "valid": 10,
+          "static_navigation": 3
+        },
+        "causes": {
+          "inherited_block_room_not_eligible:east_end": 8,
+          "godot_link_endpoint_missing:player:c72_230995128840891_gate_15": 1,
+          "godot_link_endpoint_missing:player:c72_70136930370909_gate_13": 1,
+          "godot_link_endpoint_missing:player:c72_176517036551160_gate_15": 1
+        },
+        "distribution": {
+          "shell_iou": {
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0
+          },
+          "aligned_xor": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "partition_xor_m2": {
+            "p10": 19.047867719587746,
+            "p25": 20.64109354053524,
+            "p50": 21.63097043971199,
+            "p75": 23.330599891040418,
+            "p90": 25.411706933224334
+          },
+          "edge_edits": {
+            "p10": 4.0,
+            "p25": 4.0,
+            "p50": 4.5,
+            "p75": 5.0,
+            "p90": 5.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": -2.0,
+            "p25": -2.0,
+            "p50": -1.5,
+            "p75": -1.0,
+            "p90": -1.0
+          }
+        }
+      }
+    },
+    "root-01.2": {
+      "wing_reorientation": {
+        "slots": 10,
+        "applicable": 2,
+        "legal": 2,
+        "novel": 0,
+        "legal_all": 0.2,
+        "legal_applicable": 1.0,
+        "status": {
+          "duplicate": 2,
+          "unavailable": 8
+        },
+        "unique_signatures": 2,
+        "attempts": 2,
+        "worker_seconds": 3.913142200002767,
+        "attempt_class": {
+          "duplicate": 2
+        },
+        "causes": {},
+        "distribution": {
+          "shell_iou": {
+            "p10": 0.5037866856423847,
+            "p25": 0.5297355120232343,
+            "p50": 0.5729835559913169,
+            "p75": 0.6162315999593996,
+            "p90": 0.6421804263402491
+          },
+          "aligned_xor": {
+            "p10": 0.45163548350212596,
+            "p25": 0.4652945317739686,
+            "p50": 0.48805961222703975,
+            "p75": 0.5108246926801109,
+            "p90": 0.5244837409519536
+          },
+          "partition_xor_m2": {
+            "p10": 68.45734825604131,
+            "p25": 72.84543965340677,
+            "p50": 80.15892531568251,
+            "p75": 87.47241097795825,
+            "p90": 91.8605023753237
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      },
+      "macro_resampling": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 2,
+        "novel": 1,
+        "legal_all": 0.2,
+        "legal_applicable": 0.2,
+        "status": {
+          "geometry_constraint": 8,
+          "valid": 1,
+          "duplicate": 1
+        },
+        "unique_signatures": 2,
+        "attempts": 74,
+        "worker_seconds": 6.924337900007231,
+        "attempt_class": {
+          "geometry_constraint": 71,
+          "static_navigation": 1,
+          "valid": 1,
+          "duplicate": 1
+        },
+        "causes": {
+          "dxf_clearance:left_core": 23,
+          "dxf_clearance:east_low": 35,
+          "dxf_clearance:left_upper": 1,
+          "godot_link_endpoint_missing:player:c72_229389630757848_gate_12": 1,
+          "dxf_clearance:left_low": 5,
+          "inherited_block_room_not_eligible:east_end": 3,
+          "dxf_clearance:left_inner": 3,
+          "disconnected_room:hall": 1
+        },
+        "distribution": {
+          "shell_iou": {
+            "p10": 0.660279850640104,
+            "p25": 0.6602901789244751,
+            "p50": 0.6603073927317604,
+            "p75": 0.6603246065390458,
+            "p90": 0.6603349348234169
+          },
+          "aligned_xor": {
+            "p10": 0.44507246512973486,
+            "p25": 0.4451061480690063,
+            "p50": 0.4451622863011253,
+            "p75": 0.44521842453324434,
+            "p90": 0.44525210747251576
+          },
+          "partition_xor_m2": {
+            "p10": 93.80230035657205,
+            "p25": 93.81408523975338,
+            "p50": 93.83372671172225,
+            "p75": 93.85336818369112,
+            "p90": 93.86515306687245
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      },
+      "wing_regeneration": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 10,
+        "novel": 10,
+        "legal_all": 1.0,
+        "legal_applicable": 1.0,
+        "status": {
+          "valid": 10
+        },
+        "unique_signatures": 10,
+        "attempts": 16,
+        "worker_seconds": 17.21082910000041,
+        "attempt_class": {
+          "static_navigation": 1,
+          "valid": 10,
+          "geometry_constraint": 5
+        },
+        "causes": {
+          "godot_link_endpoint_missing:player:c72_165038997363740_gate_15": 1,
+          "inherited_block_room_not_eligible:east_end": 5
+        },
+        "distribution": {
+          "shell_iou": {
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0
+          },
+          "aligned_xor": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "partition_xor_m2": {
+            "p10": 23.504607936891194,
+            "p25": 24.06001704567964,
+            "p50": 25.391851838371466,
+            "p75": 26.56751538553939,
+            "p90": 27.476137350515483
+          },
+          "edge_edits": {
+            "p10": 3.0,
+            "p25": 3.0,
+            "p50": 4.0,
+            "p75": 4.0,
+            "p90": 4.0
+          },
+          "room_delta": {
+            "p10": -1.0,
+            "p25": -1.0,
+            "p50": -1.0,
+            "p75": -1.0,
+            "p90": -1.0
+          },
+          "cycle_delta": {
+            "p10": -2.0,
+            "p25": -2.0,
+            "p50": -1.0,
+            "p75": -1.0,
+            "p90": -1.0
+          }
+        }
+      }
+    },
+    "root-02": {
+      "wing_reorientation": {
+        "slots": 10,
+        "applicable": 2,
+        "legal": 2,
+        "novel": 0,
+        "legal_all": 0.2,
+        "legal_applicable": 1.0,
+        "status": {
+          "duplicate": 2,
+          "unavailable": 8
+        },
+        "unique_signatures": 2,
+        "attempts": 2,
+        "worker_seconds": 3.1042173000096227,
+        "attempt_class": {
+          "duplicate": 2
+        },
+        "causes": {},
+        "distribution": {
+          "shell_iou": {
+            "p10": 0.5163275222154373,
+            "p25": 0.5382170303575742,
+            "p50": 0.5746995439278024,
+            "p75": 0.6111820574980306,
+            "p90": 0.6330715656401674
+          },
+          "aligned_xor": {
+            "p10": 0.45102299173402843,
+            "p25": 0.46993324502246486,
+            "p50": 0.5014503338365256,
+            "p75": 0.5329674226505863,
+            "p90": 0.5518776759390228
+          },
+          "partition_xor_m2": {
+            "p10": 65.9547822419657,
+            "p25": 70.64841426927275,
+            "p50": 78.4711343147845,
+            "p75": 86.29385436029625,
+            "p90": 90.9874863876033
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      },
+      "macro_resampling": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 10,
+        "novel": 8,
+        "legal_all": 1.0,
+        "legal_applicable": 1.0,
+        "status": {
+          "valid": 8,
+          "duplicate": 2
+        },
+        "unique_signatures": 8,
+        "attempts": 15,
+        "worker_seconds": 16.100265699991724,
+        "attempt_class": {
+          "valid": 8,
+          "geometry_constraint": 5,
+          "duplicate": 2
+        },
+        "causes": {
+          "inherited_block_room_not_eligible:hall": 2,
+          "disconnected_room:hall": 1,
+          "dxf_clearance:east_low": 1,
+          "dxf_clearance:left_low": 1
+        },
+        "distribution": {
+          "shell_iou": {
+            "p10": 0.4972903434714013,
+            "p25": 0.4976740654363373,
+            "p50": 0.49853260673785016,
+            "p75": 0.4986874209088338,
+            "p90": 0.6403535652855418
+          },
+          "aligned_xor": {
+            "p10": 0.4873901959527023,
+            "p25": 0.567937391674741,
+            "p50": 0.5698589714275225,
+            "p75": 0.5709055632686467,
+            "p90": 0.5714426157845536
+          },
+          "partition_xor_m2": {
+            "p10": 63.655153459603554,
+            "p25": 63.68387962902364,
+            "p50": 63.907734998571506,
+            "p75": 64.78625413707468,
+            "p90": 86.74759039759518
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      },
+      "wing_regeneration": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 10,
+        "novel": 10,
+        "legal_all": 1.0,
+        "legal_applicable": 1.0,
+        "status": {
+          "valid": 10
+        },
+        "unique_signatures": 10,
+        "attempts": 10,
+        "worker_seconds": 16.247811800007185,
+        "attempt_class": {
+          "valid": 10
+        },
+        "causes": {},
+        "distribution": {
+          "shell_iou": {
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0
+          },
+          "aligned_xor": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "partition_xor_m2": {
+            "p10": 17.437105819644746,
+            "p25": 17.56453302407123,
+            "p50": 17.77723272973748,
+            "p75": 19.5062879058342,
+            "p90": 20.054311821537485
+          },
+          "edge_edits": {
+            "p10": 2.0,
+            "p25": 2.0,
+            "p50": 2.5,
+            "p75": 3.0,
+            "p90": 3.0
+          },
+          "room_delta": {
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0
+          },
+          "cycle_delta": {
+            "p10": -1.0,
+            "p25": -1.0,
+            "p50": -0.5,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      }
+    },
+    "root-03": {
+      "wing_reorientation": {
+        "slots": 10,
+        "applicable": 2,
+        "legal": 2,
+        "novel": 0,
+        "legal_all": 0.2,
+        "legal_applicable": 1.0,
+        "status": {
+          "duplicate": 2,
+          "unavailable": 8
+        },
+        "unique_signatures": 2,
+        "attempts": 2,
+        "worker_seconds": 3.3315607999938948,
+        "attempt_class": {
+          "duplicate": 2
+        },
+        "causes": {},
+        "distribution": {
+          "shell_iou": {
+            "p10": 0.5025528690836946,
+            "p25": 0.5317321037815658,
+            "p50": 0.5803641616113513,
+            "p75": 0.6289962194411367,
+            "p90": 0.6581754541390079
+          },
+          "aligned_xor": {
+            "p10": 0.42366913812617585,
+            "p25": 0.44797089545834823,
+            "p50": 0.4884738243453022,
+            "p75": 0.5289767532322561,
+            "p90": 0.5532785105644284
+          },
+          "partition_xor_m2": {
+            "p10": 65.97660408537125,
+            "p25": 69.64416338537937,
+            "p50": 75.75676221872625,
+            "p75": 81.86936105207313,
+            "p90": 85.53692035208127
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      },
+      "macro_resampling": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 10,
+        "novel": 10,
+        "legal_all": 1.0,
+        "legal_applicable": 1.0,
+        "status": {
+          "valid": 10
+        },
+        "unique_signatures": 10,
+        "attempts": 13,
+        "worker_seconds": 17.751845399998274,
+        "attempt_class": {
+          "parameter_sampling": 2,
+          "valid": 10,
+          "geometry_constraint": 1
+        },
+        "causes": {
+          "below_preregistered_large_amplitude": 2,
+          "net_playable_area_ratio": 1
+        },
+        "distribution": {
+          "shell_iou": {
+            "p10": 0.4714528317066356,
+            "p25": 0.47618997731966517,
+            "p50": 0.5715577473681794,
+            "p75": 0.6673783811652334,
+            "p90": 0.6712026466914734
+          },
+          "aligned_xor": {
+            "p10": 0.4173165401325392,
+            "p25": 0.42231953660849986,
+            "p50": 0.5009329520567533,
+            "p75": 0.5790551955524535,
+            "p90": 0.5844135193967266
+          },
+          "partition_xor_m2": {
+            "p10": 65.0071213883474,
+            "p25": 65.71906996010796,
+            "p50": 79.00020007400249,
+            "p75": 92.34983636594689,
+            "p90": 92.9110738723291
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      },
+      "wing_regeneration": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 10,
+        "novel": 10,
+        "legal_all": 1.0,
+        "legal_applicable": 1.0,
+        "status": {
+          "valid": 10
+        },
+        "unique_signatures": 10,
+        "attempts": 16,
+        "worker_seconds": 15.789759999985108,
+        "attempt_class": {
+          "geometry_constraint": 5,
+          "valid": 10,
+          "static_navigation": 1
+        },
+        "causes": {
+          "portal_backbone_or_semantics": 1,
+          "west_pillar_loop": 2,
+          "inherited_block_room_not_eligible:left_core": 2,
+          "all_open_boss_disconnected,boss_cannot_reach_smash_face": 1
+        },
+        "distribution": {
+          "shell_iou": {
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0
+          },
+          "aligned_xor": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "partition_xor_m2": {
+            "p10": 4.23813559113791,
+            "p25": 7.601231284547739,
+            "p50": 16.050155197025326,
+            "p75": 16.977795403127864,
+            "p90": 18.265336698515927
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.5,
+            "p75": 1.0,
+            "p90": 1.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.5,
+            "p75": 1.0,
+            "p90": 1.0
+          }
+        }
+      }
+    },
+    "root-04.1": {
+      "wing_reorientation": {
+        "slots": 10,
+        "applicable": 2,
+        "legal": 2,
+        "novel": 0,
+        "legal_all": 0.2,
+        "legal_applicable": 1.0,
+        "status": {
+          "duplicate": 2,
+          "unavailable": 8
+        },
+        "unique_signatures": 2,
+        "attempts": 2,
+        "worker_seconds": 3.0492125999953714,
+        "attempt_class": {
+          "duplicate": 2
+        },
+        "causes": {},
+        "distribution": {
+          "shell_iou": {
+            "p10": 0.4798915012145949,
+            "p25": 0.5204840849448842,
+            "p50": 0.588138391162033,
+            "p75": 0.6557926973791819,
+            "p90": 0.6963852811094712
+          },
+          "aligned_xor": {
+            "p10": 0.3897556855009473,
+            "p25": 0.41827787259006094,
+            "p50": 0.465814851071917,
+            "p75": 0.5133518295537731,
+            "p90": 0.5418740166428867
+          },
+          "partition_xor_m2": {
+            "p10": 66.71884445167137,
+            "p25": 68.98852015463248,
+            "p50": 72.77131299290099,
+            "p75": 76.5541058311695,
+            "p90": 78.8237815341306
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      },
+      "macro_resampling": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 9,
+        "novel": 9,
+        "legal_all": 0.9,
+        "legal_applicable": 0.9,
+        "status": {
+          "valid": 9,
+          "static_navigation": 1
+        },
+        "unique_signatures": 9,
+        "attempts": 31,
+        "worker_seconds": 17.010427899997012,
+        "attempt_class": {
+          "valid": 9,
+          "geometry_constraint": 19,
+          "static_navigation": 3
+        },
+        "causes": {
+          "dxf_clearance:east_low": 8,
+          "inherited_block_room_not_eligible:east_end": 7,
+          "godot_link_crosses_wall:boss:gate_3": 1,
+          "dxf_clearance:left_low": 1,
+          "all_open_boss_disconnected,boss_cannot_reach_smash_face": 1,
+          "dxf_clearance:east_high": 2,
+          "dxf_clearance:left_inner": 1,
+          "godot_link_crosses_wall:boss:gate_4": 1
+        },
+        "distribution": {
+          "shell_iou": {
+            "p10": 0.45415539908541375,
+            "p25": 0.4572122279110355,
+            "p50": 0.7078159329997962,
+            "p75": 0.714692066012757,
+            "p90": 0.7148358618356943
+          },
+          "aligned_xor": {
+            "p10": 0.3894331844564244,
+            "p25": 0.38970043905047214,
+            "p50": 0.4008958297206976,
+            "p75": 0.5672465938963818,
+            "p90": 0.5698470587290657
+          },
+          "partition_xor_m2": {
+            "p10": 64.05055319339166,
+            "p25": 67.11786553286507,
+            "p50": 84.135764815889,
+            "p75": 85.80977745171501,
+            "p90": 86.10828394946179
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      },
+      "wing_regeneration": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 10,
+        "novel": 10,
+        "legal_all": 1.0,
+        "legal_applicable": 1.0,
+        "status": {
+          "valid": 10
+        },
+        "unique_signatures": 10,
+        "attempts": 19,
+        "worker_seconds": 16.80653479999819,
+        "attempt_class": {
+          "geometry_constraint": 7,
+          "valid": 10,
+          "static_navigation": 2
+        },
+        "causes": {
+          "inherited_block_room_not_eligible:east_end": 7,
+          "godot_link_endpoint_missing:player:c72_62224073344843_gate_15": 1,
+          "godot_link_endpoint_missing:player:c72_36216452881412_gate_15": 1
+        },
+        "distribution": {
+          "shell_iou": {
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0
+          },
+          "aligned_xor": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "partition_xor_m2": {
+            "p10": 15.942740737374859,
+            "p25": 16.1425826490194,
+            "p50": 17.83688641978354,
+            "p75": 20.6271865506678,
+            "p90": 20.87590974447389
+          },
+          "edge_edits": {
+            "p10": 4.0,
+            "p25": 4.0,
+            "p50": 4.5,
+            "p75": 5.0,
+            "p90": 5.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": -2.0,
+            "p25": -2.0,
+            "p50": -1.5,
+            "p75": -1.0,
+            "p90": -1.0
+          }
+        }
+      }
+    },
+    "root-05": {
+      "wing_reorientation": {
+        "slots": 10,
+        "applicable": 2,
+        "legal": 2,
+        "novel": 0,
+        "legal_all": 0.2,
+        "legal_applicable": 1.0,
+        "status": {
+          "duplicate": 2,
+          "unavailable": 8
+        },
+        "unique_signatures": 2,
+        "attempts": 2,
+        "worker_seconds": 3.956441000002087,
+        "attempt_class": {
+          "duplicate": 2
+        },
+        "causes": {},
+        "distribution": {
+          "shell_iou": {
+            "p10": 0.5540518483401363,
+            "p25": 0.5687902760020661,
+            "p50": 0.5933543221052824,
+            "p75": 0.6179183682084988,
+            "p90": 0.6326567958704286
+          },
+          "aligned_xor": {
+            "p10": 0.4540574292765736,
+            "p25": 0.4646970337648654,
+            "p50": 0.4824297079120184,
+            "p75": 0.5001623820591714,
+            "p90": 0.5108019865474632
+          },
+          "partition_xor_m2": {
+            "p10": 61.15376044054039,
+            "p25": 68.16197434139899,
+            "p50": 79.84233084283,
+            "p75": 91.52268734426099,
+            "p90": 98.5309012451196
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      },
+      "macro_resampling": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 10,
+        "novel": 7,
+        "legal_all": 1.0,
+        "legal_applicable": 1.0,
+        "status": {
+          "valid": 7,
+          "duplicate": 3
+        },
+        "unique_signatures": 8,
+        "attempts": 12,
+        "worker_seconds": 18.21859759999643,
+        "attempt_class": {
+          "geometry_constraint": 2,
+          "valid": 7,
+          "duplicate": 3
+        },
+        "causes": {
+          "dxf_clearance:left_core": 1,
+          "net_playable_area_ratio": 1
+        },
+        "distribution": {
+          "shell_iou": {
+            "p10": 0.5381706662770113,
+            "p25": 0.5396734203113881,
+            "p50": 0.6398885344184986,
+            "p75": 0.6402396678590101,
+            "p90": 0.6403291684429421
+          },
+          "aligned_xor": {
+            "p10": 0.44982358849028353,
+            "p25": 0.44999571957934803,
+            "p50": 0.45083980403974017,
+            "p75": 0.5267419747439451,
+            "p90": 0.529545074115733
+          },
+          "partition_xor_m2": {
+            "p10": 57.58416695935975,
+            "p25": 57.990661007054555,
+            "p50": 104.7992095721965,
+            "p75": 104.94413347399976,
+            "p90": 105.07430289834504
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      },
+      "wing_regeneration": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 10,
+        "novel": 10,
+        "legal_all": 1.0,
+        "legal_applicable": 1.0,
+        "status": {
+          "valid": 10
+        },
+        "unique_signatures": 10,
+        "attempts": 12,
+        "worker_seconds": 16.91520889999083,
+        "attempt_class": {
+          "valid": 10,
+          "geometry_constraint": 2
+        },
+        "causes": {
+          "opening_core": 2
+        },
+        "distribution": {
+          "shell_iou": {
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0
+          },
+          "aligned_xor": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "partition_xor_m2": {
+            "p10": 10.282570138947191,
+            "p25": 11.446004334482437,
+            "p50": 21.130435454489913,
+            "p75": 25.565599526698062,
+            "p90": 29.036237250198525
+          },
+          "edge_edits": {
+            "p10": 2.0,
+            "p25": 2.0,
+            "p50": 2.0,
+            "p75": 3.0,
+            "p90": 3.0
+          },
+          "room_delta": {
+            "p10": -1.0,
+            "p25": -1.0,
+            "p50": -1.0,
+            "p75": -1.0,
+            "p90": -1.0
+          },
+          "cycle_delta": {
+            "p10": -1.0,
+            "p25": -1.0,
+            "p50": -1.0,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      }
+    },
+    "root-06": {
+      "wing_reorientation": {
+        "slots": 10,
+        "applicable": 2,
+        "legal": 2,
+        "novel": 0,
+        "legal_all": 0.2,
+        "legal_applicable": 1.0,
+        "status": {
+          "duplicate": 2,
+          "unavailable": 8
+        },
+        "unique_signatures": 2,
+        "attempts": 2,
+        "worker_seconds": 3.6288038000056986,
+        "attempt_class": {
+          "duplicate": 2
+        },
+        "causes": {},
+        "distribution": {
+          "shell_iou": {
+            "p10": 0.5516694058064977,
+            "p25": 0.5620876134616006,
+            "p50": 0.5794512928867721,
+            "p75": 0.5968149723119436,
+            "p90": 0.6072331799670465
+          },
+          "aligned_xor": {
+            "p10": 0.45758016521948613,
+            "p25": 0.4705677323134674,
+            "p50": 0.49221367747010275,
+            "p75": 0.5138596226267381,
+            "p90": 0.5268471897207194
+          },
+          "partition_xor_m2": {
+            "p10": 58.886174034487354,
+            "p25": 65.72948119864388,
+            "p50": 77.13499313890475,
+            "p75": 88.54050507916563,
+            "p90": 95.38381224332215
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      },
+      "macro_resampling": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 10,
+        "novel": 10,
+        "legal_all": 1.0,
+        "legal_applicable": 1.0,
+        "status": {
+          "valid": 10
+        },
+        "unique_signatures": 10,
+        "attempts": 17,
+        "worker_seconds": 17.928380400000606,
+        "attempt_class": {
+          "valid": 10,
+          "geometry_constraint": 6,
+          "parameter_sampling": 1
+        },
+        "causes": {
+          "dxf_clearance:left_low": 1,
+          "dxf_clearance:left_inner_side": 4,
+          "dxf_clearance:east_low": 1,
+          "below_preregistered_large_amplitude": 1
+        },
+        "distribution": {
+          "shell_iou": {
+            "p10": 0.5280122729754276,
+            "p25": 0.5282477629764655,
+            "p50": 0.5297084569890471,
+            "p75": 0.5346801108560909,
+            "p90": 0.5443859213106546
+          },
+          "aligned_xor": {
+            "p10": 0.5412379075559915,
+            "p25": 0.5552766849715978,
+            "p50": 0.563677039847388,
+            "p75": 0.5660241541294867,
+            "p90": 0.5663989950215572
+          },
+          "partition_xor_m2": {
+            "p10": 56.457593205798354,
+            "p25": 57.21170607737949,
+            "p50": 58.029948215503005,
+            "p75": 58.15999082861663,
+            "p90": 62.76060638129301
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      },
+      "wing_regeneration": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 10,
+        "novel": 10,
+        "legal_all": 1.0,
+        "legal_applicable": 1.0,
+        "status": {
+          "valid": 10
+        },
+        "unique_signatures": 10,
+        "attempts": 10,
+        "worker_seconds": 16.141661000001477,
+        "attempt_class": {
+          "valid": 10
+        },
+        "causes": {},
+        "distribution": {
+          "shell_iou": {
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0
+          },
+          "aligned_xor": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "partition_xor_m2": {
+            "p10": 23.54111184962522,
+            "p25": 23.98409240570187,
+            "p50": 26.02505890334564,
+            "p75": 28.325369721825847,
+            "p90": 28.436866210942657
+          },
+          "edge_edits": {
+            "p10": 4.0,
+            "p25": 4.0,
+            "p50": 4.0,
+            "p75": 4.0,
+            "p90": 5.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": -2.0,
+            "p25": -2.0,
+            "p50": -2.0,
+            "p75": -2.0,
+            "p90": -1.0
+          }
+        }
+      }
+    },
+    "root-07.1": {
+      "wing_reorientation": {
+        "slots": 10,
+        "applicable": 2,
+        "legal": 2,
+        "novel": 0,
+        "legal_all": 0.2,
+        "legal_applicable": 1.0,
+        "status": {
+          "duplicate": 2,
+          "unavailable": 8
+        },
+        "unique_signatures": 2,
+        "attempts": 2,
+        "worker_seconds": 3.5149927999991633,
+        "attempt_class": {
+          "duplicate": 2
+        },
+        "causes": {},
+        "distribution": {
+          "shell_iou": {
+            "p10": 0.5524519442751153,
+            "p25": 0.5639420942305422,
+            "p50": 0.5830923441562537,
+            "p75": 0.6022425940819652,
+            "p90": 0.6137327440373921
+          },
+          "aligned_xor": {
+            "p10": 0.47337230885065024,
+            "p25": 0.4776093120184707,
+            "p50": 0.48467098396483804,
+            "p75": 0.4917326559112054,
+            "p90": 0.49596965907902585
+          },
+          "partition_xor_m2": {
+            "p10": 60.35140096833201,
+            "p25": 67.24080464883801,
+            "p50": 78.72314411634801,
+            "p75": 90.205483583858,
+            "p90": 97.094887264364
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      },
+      "macro_resampling": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 10,
+        "novel": 10,
+        "legal_all": 1.0,
+        "legal_applicable": 1.0,
+        "status": {
+          "valid": 10
+        },
+        "unique_signatures": 10,
+        "attempts": 18,
+        "worker_seconds": 17.771503899999516,
+        "attempt_class": {
+          "valid": 10,
+          "geometry_constraint": 8
+        },
+        "causes": {
+          "dxf_clearance:left_core": 5,
+          "net_playable_area_ratio": 3
+        },
+        "distribution": {
+          "shell_iou": {
+            "p10": 0.5397577790541099,
+            "p25": 0.5401370017042738,
+            "p50": 0.5405741922373742,
+            "p75": 0.5408776874385592,
+            "p90": 0.5492456080834817
+          },
+          "aligned_xor": {
+            "p10": 0.5044169828527374,
+            "p25": 0.5075255877256126,
+            "p50": 0.508169497213209,
+            "p75": 0.5090905140436489,
+            "p90": 0.5098819447147785
+          },
+          "partition_xor_m2": {
+            "p10": 56.689207145988306,
+            "p25": 56.70815213649561,
+            "p50": 56.830061043868625,
+            "p75": 56.93649755708783,
+            "p90": 61.258525273413255
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      },
+      "wing_regeneration": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 10,
+        "novel": 10,
+        "legal_all": 1.0,
+        "legal_applicable": 1.0,
+        "status": {
+          "valid": 10
+        },
+        "unique_signatures": 10,
+        "attempts": 12,
+        "worker_seconds": 17.392607400000998,
+        "attempt_class": {
+          "valid": 10,
+          "static_navigation": 2
+        },
+        "causes": {
+          "all_open_boss_disconnected,all_open_player_disconnected,initial_player_disconnected": 1,
+          "all_open_boss_disconnected": 1
+        },
+        "distribution": {
+          "shell_iou": {
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0
+          },
+          "aligned_xor": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "partition_xor_m2": {
+            "p10": 24.973100772741812,
+            "p25": 25.785317709772013,
+            "p50": 27.082491325050228,
+            "p75": 30.05534305569096,
+            "p90": 32.0121223375401
+          },
+          "edge_edits": {
+            "p10": 2.0,
+            "p25": 2.0,
+            "p50": 2.0,
+            "p75": 2.0,
+            "p90": 3.0
+          },
+          "room_delta": {
+            "p10": -1.0,
+            "p25": -1.0,
+            "p50": -1.0,
+            "p75": -1.0,
+            "p90": -1.0
+          },
+          "cycle_delta": {
+            "p10": -1.0,
+            "p25": -1.0,
+            "p50": -1.0,
+            "p75": -1.0,
+            "p90": 0.0
+          }
+        }
+      }
+    },
+    "root-07": {
+      "wing_reorientation": {
+        "slots": 10,
+        "applicable": 2,
+        "legal": 2,
+        "novel": 0,
+        "legal_all": 0.2,
+        "legal_applicable": 1.0,
+        "status": {
+          "duplicate": 2,
+          "unavailable": 8
+        },
+        "unique_signatures": 2,
+        "attempts": 2,
+        "worker_seconds": 3.3652580000016314,
+        "attempt_class": {
+          "duplicate": 2
+        },
+        "causes": {},
+        "distribution": {
+          "shell_iou": {
+            "p10": 0.5524519442751153,
+            "p25": 0.5639420942305422,
+            "p50": 0.5830923441562537,
+            "p75": 0.6022425940819652,
+            "p90": 0.6137327440373921
+          },
+          "aligned_xor": {
+            "p10": 0.4733723088506501,
+            "p25": 0.47760931201847057,
+            "p50": 0.484670983964838,
+            "p75": 0.4917326559112054,
+            "p90": 0.49596965907902585
+          },
+          "partition_xor_m2": {
+            "p10": 60.35140096833201,
+            "p25": 67.24080464883801,
+            "p50": 78.72314411634801,
+            "p75": 90.205483583858,
+            "p90": 97.094887264364
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      },
+      "macro_resampling": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 10,
+        "novel": 9,
+        "legal_all": 1.0,
+        "legal_applicable": 1.0,
+        "status": {
+          "valid": 9,
+          "duplicate": 1
+        },
+        "unique_signatures": 10,
+        "attempts": 20,
+        "worker_seconds": 17.443301000006613,
+        "attempt_class": {
+          "geometry_constraint": 10,
+          "valid": 9,
+          "duplicate": 1
+        },
+        "causes": {
+          "dxf_clearance:left_core": 8,
+          "net_playable_area_ratio": 2
+        },
+        "distribution": {
+          "shell_iou": {
+            "p10": 0.5394214458967733,
+            "p25": 0.5398237556439813,
+            "p50": 0.5405190784681817,
+            "p75": 0.5410583558983206,
+            "p90": 0.5412914069525029
+          },
+          "aligned_xor": {
+            "p10": 0.5066402079679071,
+            "p25": 0.5071397085805259,
+            "p50": 0.5082860231780016,
+            "p75": 0.5097445683386643,
+            "p90": 0.5105786550311623
+          },
+          "partition_xor_m2": {
+            "p10": 56.596159153615055,
+            "p25": 56.651790708858826,
+            "p50": 56.78047552521714,
+            "p75": 56.94631100637609,
+            "p90": 57.04222404181964
+          },
+          "edge_edits": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "room_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "cycle_delta": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      },
+      "wing_regeneration": {
+        "slots": 10,
+        "applicable": 10,
+        "legal": 10,
+        "novel": 10,
+        "legal_all": 1.0,
+        "legal_applicable": 1.0,
+        "status": {
+          "valid": 10
+        },
+        "unique_signatures": 10,
+        "attempts": 11,
+        "worker_seconds": 16.71782489999896,
+        "attempt_class": {
+          "valid": 10,
+          "static_navigation": 1
+        },
+        "causes": {
+          "godot_link_crosses_wall:player:c72_175510830059135_gate_14": 1
+        },
+        "distribution": {
+          "shell_iou": {
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0
+          },
+          "aligned_xor": {
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0
+          },
+          "partition_xor_m2": {
+            "p10": 19.664621039764246,
+            "p25": 22.639044692388556,
+            "p50": 27.269405952657117,
+            "p75": 29.343190913001123,
+            "p90": 29.546263325244077
+          },
+          "edge_edits": {
+            "p10": 2.0,
+            "p25": 2.0,
+            "p50": 2.5,
+            "p75": 3.0,
+            "p90": 3.0
+          },
+          "room_delta": {
+            "p10": -1.0,
+            "p25": -1.0,
+            "p50": -1.0,
+            "p75": -1.0,
+            "p90": -1.0
+          },
+          "cycle_delta": {
+            "p10": -1.0,
+            "p25": -1.0,
+            "p50": -0.5,
+            "p75": 0.0,
+            "p90": 0.0
+          }
+        }
+      }
+    }
+  },
+  "chain_slots": {
+    "slots": 56,
+    "applicable": 52,
+    "legal": 48,
+    "novel": 28,
+    "legal_all": 0.8571428571428571,
+    "legal_applicable": 0.9230769230769231,
+    "status": {
+      "duplicate": 20,
+      "geometry_constraint": 3,
+      "blocked_dependency": 4,
+      "valid": 28,
+      "ancestor_duplicate": 1
+    },
+    "unique_signatures": 47,
+    "attempts": 108,
+    "worker_seconds": 88.37575519999882,
+    "attempt_class": {
+      "duplicate": 20,
+      "geometry_constraint": 25,
+      "valid": 28,
+      "ancestor_duplicate": 1,
+      "parameter_sampling": 1,
+      "static_navigation": 1
+    },
+    "causes": {
+      "dxf_clearance:east_low": 9,
+      "dxf_clearance:left_core": 11,
+      "disconnected_room:hall": 2,
+      "inherited_block_room_not_eligible:east_end": 2,
+      "below_preregistered_large_amplitude": 1,
+      "all_open_boss_disconnected,boss_cannot_reach_smash_face": 1,
+      "dxf_clearance:left_inner": 1
+    },
+    "distribution": {
+      "shell_iou": {
+        "p10": 0.5398428505431752,
+        "p25": 0.5715182823287954,
+        "p50": 1.0,
+        "p75": 1.0,
+        "p90": 1.0
+      },
+      "aligned_xor": {
+        "p10": 0.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.49879432785757283,
+        "p90": 0.5212824993305155
+      },
+      "partition_xor_m2": {
+        "p10": 0.0,
+        "p25": 0.0,
+        "p50": 17.05860732097211,
+        "p75": 57.953737854185164,
+        "p90": 90.7973747349951
+      },
+      "edge_edits": {
+        "p10": 0.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 2.0
+      },
+      "room_delta": {
+        "p10": -0.2999999999999998,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "cycle_delta": {
+        "p10": -1.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      }
+    }
+  }
+}

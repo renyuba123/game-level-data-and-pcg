@@ -151,3 +151,9 @@
 !/geometry/phase72b_coarse_v1/comparison.json
 !/geometry/phase72b_coarse_v1/plans.json.gz
 !/geometry/phase72b_coarse_v1/genomes.json.gz
+!/geometry/phase72c_constrained_v1/
+!/geometry/phase72c_constrained_v1/registration.json
+!/geometry/phase72c_constrained_v1/summary.json
+!/geometry/phase72c_constrained_v1/pairs.json
+!/geometry/phase72c_constrained_v1/comparison.json
+!/geometry/phase72c_constrained_v1/receipts.json.gz
