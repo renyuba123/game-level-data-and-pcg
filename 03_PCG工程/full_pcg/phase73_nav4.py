@@ -85,7 +85,7 @@ class Nav4Evaluator:
                 start = perf_counter()
                 path = backend.nav4.nav4.launch(
                     self.godot, backend.nav4.nav4.RUNNER, spec, pair["id"], backend.nav4.ENGINE,
-                    output=target, start_cap=12)
+                    output=target, start_cap=24)
                 write(path.parent / "timing.json", {"seconds": perf_counter() - start})
                 results[pair["id"]] = backend.certify_case(protocol, pair, path, spec)
             gate = backend.nav4.layout_gate(key, pairs, results)
