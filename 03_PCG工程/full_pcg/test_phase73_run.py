@@ -17,11 +17,13 @@ class RunTest(unittest.TestCase):
         def rejected(slot, *args):
             calls.append(slot)
             return None, None, {"status": "geometry_constraint", "attempts": 1,
+                                "planned_operator": slot["operator"], "planned_scale":slot["scale"],
                                 "used_directions": [], "actual_operator": slot["operator"]}
 
         with tempfile.TemporaryDirectory() as tmp, \
              patch.object(phase73_run, "OUT", Path(tmp)), \
              patch.object(phase73_run, "verify_initial"), \
+             patch.object(phase73_run, "find_engine"), \
              patch.object(multiscale_nav4, "frozen_base", return_value={}), \
              patch.object(phase73_nav4, "Nav4Evaluator"), \
              patch.object(phase73_run, "dispatch", side_effect=rejected):

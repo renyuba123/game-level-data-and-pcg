@@ -9,6 +9,7 @@ from time import perf_counter
 from combat_pcg.contracts import require
 from full_pcg.common import ROOT, digest, read, write
 from full_pcg.multiscale_audit import sha
+from .phase73_integrity import certified
 from learning_pcg.pcgrl.v2 import multiscale_nav4 as backend
 
 
@@ -23,9 +24,11 @@ class Nav4Evaluator:
         require(sha(self.godot) == frozen["godot_sha256"], "Godot binary changed")
         require(sha(backend.DEPTHMAP) == source_protocol["depthmap_sha256"], "Depthmap binary changed")
 
-    def evaluate(self, packet):
+    def evaluate(self, packet, *, cache_only=False):
         key = packet["layout_hash"]
         target = self.output / "layouts" / key
+        require(target.exists() or len(list((self.output/"layouts").glob("*"))) < 72, "layout budget exhausted")
+        require(not cache_only or (target/"result_certificate.json").is_file(), "committed certificate missing")
         target.mkdir(parents=True, exist_ok=True)
         protocol_path = target / "evaluation_protocol.json"
         package_path = target / "packages" / f"{key}.json"
@@ -37,7 +40,7 @@ class Nav4Evaluator:
             envelope = {k: template[k] for k in fields} | {
                 "case": original["case"], "package_hash": packet["package_hash"], "layout_hash": key}
             input_path = target / "inputs" / key / (original["case"]["id"] + ".json")
-            if input_path.exists():
+            if input_path.exists() or cache_only or protocol_path.exists():
                 require(read(input_path) == envelope, "combat input changed")
             else:
                 write(input_path, envelope)
@@ -51,18 +54,14 @@ class Nav4Evaluator:
                         "package_hash": packet["package_hash"], "parent": source_root}],
                         pairs=pairs, reused_child_space={}, budget={"depthmap_launches": 10})
         protocol["cache_namespace_sha256"] = digest(protocol)
-        if protocol_path.exists():
+        if protocol_path.exists() or cache_only or (target/"result_certificate.json").exists():
             require(digest(read(protocol_path)) == digest(protocol) and
                     digest(read(package_path)) == digest(packet), "cached protocol changed")
         else:
             write(package_path, packet)
             write(protocol_path, protocol)
-        if (target / "result.json").exists() and (target / "result_certificate.json").exists():
-            certificate = read(target / "result_certificate.json")
-            require(certificate["protocol_sha256"] == sha(protocol_path) and
-                    all(sha(target / name) == expected for name, expected in certificate["files"].items()),
-                    "cached Nav4 evidence changed")
-            return read(target / "result.json")
+        if (target / "result_certificate.json").exists():
+            return certified(target, protocol)
         # The reused module is scoped to this isolated process and restored even
         # if an external executable fails.
         previous = backend.OUT

@@ -2,6 +2,9 @@
 import argparse
 from pathlib import Path
 from random import Random
+from time import perf_counter
+from .phase73_integrity import budget, decision, registration_check
+from .phase73_engine import find_engine
 
 from .common import ROOT, digest, read, write
 from .constrained_audit import OUT as CONSTRAINT_ARCHIVE
@@ -55,19 +58,16 @@ def run():
     registration = {"schema": cfg["schema"], "config": cfg, "initial": [r["layout_hash"] for r in initial],
                     "source_protocol_hash": sha(MultiscaleArchive().trial / "evaluation_protocol.json"),
                     "code": {name: sha(ROOT / "full_pcg" / name) for name in
-                             ("phase73_run.py", "phase73_nav4.py", "phase73_dispatch.py", "phase73_schedule.py",
+                             ("phase73_run.py", "phase73_nav4.py", "phase73_dispatch.py", "phase73_schedule.py", "phase73_engine.py", "phase73_integrity.py",
                               "constrained_shell.py", "constrained_regions.py", "mixed_shell.py",
                               "shell_genome_v2.py", "shell_pilot.py")},
                     "backend_sha256": sha(ROOT / "learning_pcg/pcgrl/v2/multiscale_nav4.py"),
                     "schedule": scheduler, "formal_selection_allowed": False}
     constraints = read(CONSTRAINT_ARCHIVE / "registration.json")
     with writer_lock(OUT):
-        index = OUT / "registration.json"
-        if index.exists() and read(index) != registration:
-            raise ValueError("registered inputs or code changed")
-        if not index.exists():
-            write(index, registration)
-        evaluator = Nav4Evaluator(OUT, GODOT, frozen, source_protocol,
+        registration_check(OUT, registration)
+        print("Budget on entry", budget(OUT, cfg), flush=True)
+        evaluator = Nav4Evaluator(OUT, find_engine(GODOT), frozen, source_protocol,
                                   cfg["max_depthmap_calls"], cfg["max_godot_episodes"])
         for arm in ("A", "B", "C"):
             records = {r["id"]: dict(r) for r in initial}
@@ -98,12 +98,13 @@ def run():
                     source = records[chosen["id"]]
                     used = directions.setdefault(source["layout_hash"], set())
                     operator = "local" if arm == "A" else rng.choice(cfg["operator_pools"][scale])
-                    if path.exists():
+                    saved = path.exists()
+                    pending = path.with_suffix(".pending.json")
+                    if saved:
                         row = read(path)
                         if row["parents"] != [source["id"]] or row["random_key"] != key:
                             raise ValueError("saved request differs from deterministic parent")
                     else:
-                        pending = path.with_suffix(".pending.json")
                         if pending.exists():
                             row = read(pending)
                             if row["parents"] != [source["id"]] or row["random_key"] != key:
@@ -117,10 +118,12 @@ def run():
                                 raise ValueError("interrupted geometry slot requires audit before resuming: " + str(marker))
                             marker.parent.mkdir(parents=True, exist_ok=True)
                             marker.touch(exist_ok=False)
+                            started = perf_counter()
                             child, packet, detail = dispatch({"operator": operator, "scale": scale, "key": key},
                                                             source["genome"], realize(source["genome"]),
                                                             constraints, signatures, used, ancestry[source["id"]])
                             row = {"id": f"{arm}-{generation}-{slot:02}", "parents": [source["id"]],
+                                   "geometry_seconds": perf_counter()-started,
                                    "parent_layout_hash": source["layout_hash"], "random_key": key,
                                    "detail": detail, "status": "INVALID", "layout_hash": None}
                             if packet and detail["status"] == "valid":
@@ -131,20 +134,30 @@ def run():
                             else:
                                 write(path, row)
                             marker.unlink()
-                        if row.get("genome"):
-                            score = evaluator.evaluate(packet)
-                            if score["status"] == "ERROR":
-                                raise ValueError("Nav4 mechanism gate failed; inspect saved evidence")
-                            row.update(status=score["status"], scores=score["scores"], Q=score["Q"])
-                        write(path, row)
+                    if (row["id"] != f"{arm}-{generation}-{slot:02}" or row["parent_layout_hash"] != source["layout_hash"]
+                            or row["detail"]["planned_operator"] != operator
+                            or row["detail"]["planned_scale"] != scale
+                            or not 0 <= row["detail"]["attempts"] <= cfg["attempt_limit"]):
+                        raise ValueError("request identity or budget changed")
                     used.update(row["detail"].get("used_directions", []))
                     if row.get("genome"):
                         packet = realize(row["genome"])
-                        if packet["package_hash"] != row["package_hash"]:
+                        if packet["package_hash"] != row["package_hash"] or packet["layout_hash"] != row["layout_hash"]:
                             raise ValueError("descendant reconstruction differs")
+                        proposal = read(pending)
+                        if any(row.get(k) != v for k,v in proposal.items() if k != "status"):
+                            raise ValueError("proposal differs from committed request")
+                        score = evaluator.evaluate(packet, cache_only=saved)
+                        fields = decision(OUT, packet["layout_hash"], score)
+                        if saved and any(row.get(k) != v for k,v in fields.items()):
+                            raise ValueError("committed result differs from certificate")
+                        row.update(fields)
                         sig = layout_signature(packet["layout"], .02)
                         signatures.add(sig)
                         ancestry[row["id"]] = ancestry[source["id"]] | {sig}
+                    if not saved:
+                        write(path, row)
+                        print(row["id"], row["status"], flush=True)
                     rows.append(row)
                 records.update({r["id"]: r for r in rows})
                 survivors = [r["id"] for r in select([records[i] for i in survivors] + rows, cfg["population"])]
