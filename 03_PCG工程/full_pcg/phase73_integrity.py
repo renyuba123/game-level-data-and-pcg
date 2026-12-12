@@ -18,6 +18,11 @@ def registration_check(output, current):
         return
     amendment = read(output/'resume_protocol.json')
     require(sha(original) == ORIGINAL == amendment['base_sha256'], 'not the audited run')
+    if (output/'recurrence_review.json').exists():
+        extension = read(output/'recurrence_review.json')
+        require(sha(output/'resume_protocol.json')==extension['previous_sha256'], 'first amendment differs')
+        amendment['code'].update(extension['code'])
+        amendment['anchors'].update(extension['anchors'])
     expected = dict(prior['code'])
     expected.update(amendment['code'])
     require(set(amendment['code']) == {'phase73_run.py','phase73_nav4.py','phase73_engine.py',
@@ -79,6 +84,8 @@ def decision(output, key, result):
         return {k:result[k] for k in ('status','scores','Q')}
     record = read(output/'resume_protocol.json')
     only = record['quarantine']
+    if only['layout'] != key and (output/'recurrence_review.json').exists():
+        only = read(output/'recurrence_review.json')['quarantine']
     gate = result['mechanism_gate']
     require(result['status']=='ERROR' and not gate['passed'] and key == gate['layout'] == only['layout']
             and result['scores'] is None and digest(gate) == only['gate_digest']

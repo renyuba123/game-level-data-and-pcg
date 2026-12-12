@@ -145,7 +145,7 @@ def run():
                         if packet["package_hash"] != row["package_hash"] or packet["layout_hash"] != row["layout_hash"]:
                             raise ValueError("descendant reconstruction differs")
                         proposal = read(pending)
-                        if any(row.get(k) != v for k,v in proposal.items() if k != "status"):
+                        if any(digest(row.get(k)) != digest(v) for k,v in proposal.items() if k != "status"):
                             raise ValueError("proposal differs from committed request")
                         score = evaluator.evaluate(packet, cache_only=saved)
                         fields = decision(OUT, packet["layout_hash"], score)

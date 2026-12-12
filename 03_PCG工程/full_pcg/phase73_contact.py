@@ -13,8 +13,9 @@ SCRIPT = 'full_pcg/godot/phase73_contact.gd'
 
 def probe():
     engine = find_engine(GODOT)
-    folder = OUT / 'layouts' / KEY
-    for number, ticks in [('02', [2721, 2723]), ('10', [3156])]:
+    other = '47072ac75e0e56333f6144d8614f90e95865b02ad882bedd0245328ecd7ace88'
+    for key, number, ticks in [(KEY, '02', [2721, 2723]), (KEY, '10', [3156]), (other, '12', [2220])]:
+        folder = OUT / 'layouts' / key
         receipt = DIAG / f'contact_v2_{number}.json'
         if receipt.exists():
             continue
