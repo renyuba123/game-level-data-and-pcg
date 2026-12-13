@@ -10,6 +10,24 @@ from .single_parent.operators import sampling_pool
 
 
 class Integrity(unittest.TestCase):
+    def test_reviewed_archives_are_bound_to_exact_gate(self):
+        from .phase73_run import OUT
+        reviews = sorted(OUT.glob('risk_review_*.json'))
+        if not reviews or not (OUT/'layouts').exists():
+            self.skipTest('local reviewed episodes required')
+        previous = OUT/'recurrence_review.json'
+        for p in reviews:
+            item = read(p)
+            self.assertEqual(sha(previous),item['previous_sha256'])
+            for name,h in item['anchors'].items():
+                self.assertEqual(sha(OUT/name),h)
+            key = item['quarantine']['layout']
+            score = read(OUT/'layouts'/key/'result.json')
+            self.assertEqual(decision(OUT,key,score)['status'],'MECHANISM_INVALID')
+            with self.assertRaises(ContractError):
+                decision(OUT,key,score | dict(mechanism_gate=score['mechanism_gate'] | dict(extra=True)))
+            previous=p
+
     def test_exhaustion_and_gap(self):
         with TemporaryDirectory() as d:
             root = Path(d)
@@ -44,7 +62,7 @@ class Integrity(unittest.TestCase):
 
     def test_archived_cache(self):
         from .phase73_run import OUT
-        if not (OUT/'resume_protocol.json').is_file():
+        if not (OUT/'resume_protocol.json').is_file() or not (OUT/'layouts').exists():
             self.skipTest('local raw evidence required')
         key = read(OUT/'resume_protocol.json')['quarantine']['layout']
         folder = OUT/'layouts'/key
