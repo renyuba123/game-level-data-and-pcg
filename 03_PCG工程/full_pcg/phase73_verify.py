@@ -9,9 +9,9 @@ from combat_pcg.contracts import require
 from learning_pcg.pcgrl.v2 import multiscale_nav4 as backend
 
 
-def verify(row):
+def verify(row, root=OUT, adjudicate=decision):
     key = row['layout_hash']
-    folder = OUT/'layouts'/key
+    folder = root/'layouts'/key
     protocol_path = folder/'evaluation_protocol.json'
     protocol = read(protocol_path)
     packet = realize(row['genome'])
@@ -19,7 +19,7 @@ def verify(row):
             and packet['package_hash']==row['package_hash'] and packet['layout_hash']==key,
             'genome, layout or package differs')
     expected = certified(folder, protocol)
-    verdict = decision(OUT,key,expected)
+    verdict = adjudicate(root,key,expected)
     require(all(verdict[k]==row.get(k) for k in verdict), 'request differs from receipt')
     attempts = {read(f)['kind']:f.parent for f in folder.glob('attempts/*/launch.json')
                 if (f.parent/'result.json').exists()}

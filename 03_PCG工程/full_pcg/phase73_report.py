@@ -28,8 +28,8 @@ def distribution(values):
 
 
 @lru_cache(None)
-def costs(key):
-    folder = OUT/'layouts'/key
+def costs(key, root=OUT):
+    folder = root/'layouts'/key
     cert = folder/'result_certificate.json'
     protocol = read(folder/'evaluation_protocol.json')
     trials = sorted(folder.glob('attempts/*/launch.json'))
