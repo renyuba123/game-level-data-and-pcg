@@ -7,3 +7,4 @@
 /learning/phase68_fixed_input_diagnosis_v1/*.json -text whitespace=cr-at-eol
 /runs/phase73_coarse_v1/*.json -text whitespace=cr-at-eol
 /runs/phase73_coarse_v1/diagnosis/*.json -text whitespace=cr-at-eol
+/runs/phase81_g8_paired_v1/*.json -text whitespace=cr-at-eol

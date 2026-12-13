@@ -170,3 +170,11 @@
 !/runs/phase73_coarse_v1/diagnosis/
 !/runs/phase73_coarse_v1/diagnosis/contact*.json
 !/runs/phase73_coarse_v1/diagnosis/screen_*.json
+
+# Phase 8.1 signed metadata and portable compressed research records
+!/runs/phase81_g8_paired_v1/initial.json
+!/runs/phase81_g8_paired_v1/completed.json
+!/runs/phase81_g8_paired_v1/generations.json.gz
+!/runs/phase81_g8_paired_v1/plans.json.gz
+!/runs/phase81_g8_paired_v1/learning.json.gz
+!/runs/phase81_g8_paired_v1/quality.json
