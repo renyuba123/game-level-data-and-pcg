@@ -23,6 +23,16 @@ def registration_check(output, current):
         require(sha(output/'resume_protocol.json')==extension['previous_sha256'], 'first amendment differs')
         amendment['code'].update(extension['code'])
         amendment['anchors'].update(extension['anchors'])
+        previous = output/'recurrence_review.json'
+        for index, path in enumerate(sorted(output.glob('risk_review_*.json')), 3):
+            review = read(path)
+            require(path.name == f'risk_review_{index:02}.json' and
+                    sha(previous) == review['previous_sha256'] and
+                    review['code'].keys() <= {'phase73_integrity.py'}, 'broken review chain')
+            amendment['code'].update(review['code'])
+            for name, expected_hash in review['anchors'].items():
+                require(sha(output/name) == expected_hash, 'risk evidence changed: '+name)
+            previous = path
     expected = dict(prior['code'])
     expected.update(amendment['code'])
     require(set(amendment['code']) == {'phase73_run.py','phase73_nav4.py','phase73_engine.py',
@@ -86,6 +96,10 @@ def decision(output, key, result):
     only = record['quarantine']
     if only['layout'] != key and (output/'recurrence_review.json').exists():
         only = read(output/'recurrence_review.json')['quarantine']
+        for path in sorted(output.glob('risk_review_*.json')):
+            if only['layout'] == key:
+                break
+            only = read(path)['quarantine']
     gate = result['mechanism_gate']
     require(result['status']=='ERROR' and not gate['passed'] and key == gate['layout'] == only['layout']
             and result['scores'] is None and digest(gate) == only['gate_digest']

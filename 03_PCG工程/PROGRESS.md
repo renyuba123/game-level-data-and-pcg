@@ -1,5 +1,7 @@
 # 鼠王关 PCG 开发进度
 
+**Phase 7.3a 第三例。** 1ed1c93 后 B-3-00 按原规则暂停。6/6 诊断与 684 局离线复核确认西翼也有相同物理分离，按精确证书拒绝，不改评价规则。承接 39 图、469 次启动、390 次空间调用。运行 full_pcg.test_phase73_integrity 与 full_pcg.test_phase73_run 共 4 项通过。证据见 runs/phase73_coarse_v1/diagnosis/screen_684.json 和 risk_review_03.json。
+
 **Phase 7.3a 复发复核。** 4989bb3 的隔离逻辑如期暂停第二例。第 5/6 次诊断确认另一处相同家族挤身门的零运动分离。签名独立隔离，未修改 Nav4。承接 289 次评价启动及 240 次空间调用。隔离测试 3 项、两代 Genome 与多尺度约束回归 19 项通过。
 
 **Phase 7.3a 续跑准入。** 诊断提交 97107ca。原登记只读，追加 resume_protocol.json，承接 21 张新图、253 次 Godot 启动（含中断）及 210 次空间调用。调度、分发、断点及隔离共 11 测试通过。以 python -B -m full_pcg.phase73_run 读取原槽，已提交请求只读验签，任何未经审查的机制失败阻断。
