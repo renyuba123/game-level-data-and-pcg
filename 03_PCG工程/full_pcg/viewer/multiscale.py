@@ -3,6 +3,9 @@
 import json
 from itertools import pairwise
 
+# Complete the table import before a quick tab switch can interrupt Plotly's
+# first access to pandas.Series in another Streamlit run.
+from pandas import DataFrame
 import plotly.graph_objects as go
 import streamlit as st
 
@@ -229,7 +232,7 @@ def scores(archive):
         st.info("翼部伸缩保留了邻接拓扑，提高了 S、P、D，并为亲代与原局部的档案增加 0.002726 HV。")
     elif selected == "root-07.1-C":
         st.info("外壳改变 0.209 m²。12 组对局结果、阶段及时长逐局相同，F/P/D 相同。")
-    st.dataframe(score_table(family, base), hide_index=True, width="stretch")
+    st.dataframe(DataFrame(score_table(family, base)), hide_index=True, width="stretch")
     a, b = st.columns(2)
     a.plotly_chart(radar(base, node), width="stretch", key="ms-radar")
     with b:
@@ -263,8 +266,14 @@ def scores(archive):
 def render_multiscale(archive=None):
     st.header("多尺度空间进化")
     archive = archive or MultiscaleArchive()
-    names = ("几何变异", "混合变异谱系", "Nav4 评分对照")
-    for tab, render in zip(st.tabs(names, key="ms-tabs", on_change="rerun"), (geometry,lineage,scores), strict=True):
+    def evolution(archive):
+        from full_pcg.viewer.evolution73 import evolution as render_run
+        render_run(archive)
+
+    names = ("几何变异", "混合变异谱系", "Nav4 评分对照", "真实遗传对照")
+    default = names[-1] if st.query_params.get("study")=="phase73" else names[0]
+    tabs = st.tabs(names, default=default, key="ms-tabs", on_change="rerun")
+    for tab, render in zip(tabs, (geometry,lineage,scores,evolution), strict=True):
         if not tab.open:
             continue
         with tab:

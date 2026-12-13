@@ -51,6 +51,9 @@ def check(path=ROOT.parent/'04_PCG实验输出/runs/phase73_coarse_v1'):
             or summary['hv_reference'] != [0]*4 or summary['normalization'] != 100):
         raise ValueError('not the registered comparison')
     plans, generations = unpack('plans'), unpack('generations')
+    for key,layout in plans.items():
+        if digest({k:v for k,v in layout.items() if k!='layout_hash'}) != key:
+            raise ValueError('layout content differs '+key)
     seen, costs = set(), dict(depthmap=0,godot=0)
     for arm in 'ABC':
         data = summary['groups'][arm]
