@@ -1,5 +1,7 @@
 # 鼠王关 PCG 开发进度
 
+**Phase 7.3 研究复算。** 归档提交 0aed7e2。phase73_bundle 和 phase73_report 复核 12 份代档，A/B/C 最终 HV 分别为 0.161925、0.188249、0.211650。C 的优势集中于跨代单支，未见完整大中小成功链。[对照报告](reports/combat_v3/PHASE73_COARSE_EVOLUTION.md)。
+
 **Phase 7.3 真实对照归档。** 5fa26db 后 C-3-06 与已复放的 A-3-07 同门同类，登记 risk_review_05.json。A/B/C 全部 72 个槽完成。python -B -m full_pcg.phase73_verify --arm A（B、C 同理）逐候选核验，phase73_report 与 phase73_bundle 确认 72 张唯一平面、769 次评价启动、640 次空间调用。轻量包在 04_PCG实验输出/runs/phase73_coarse_v1。原始数据仅留本机。
 
 **Phase 7.3a 离线复核。** 65239fb 后 B-3-05 在与 A-3-07 相同局部接触状态下复发。基于历史探针和新局原始记录离线核验，只拒绝该证书。44 图、529 次评价启动、440 次空间调用，诊断未追加。full_pcg.test_phase73_integrity 四项通过。
