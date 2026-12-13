@@ -1,0 +1,30 @@
+{
+  "schema": "phase73-quarantine/1",
+  "base_sha256": "60479255a0b8d1577775eadafb43bc09be58c571d8c5bc417394da9188db53ea",
+  "rule": "Exclude only reviewed certificate; stop on every unknown failure including recurrence",
+  "carry_over": {
+    "layouts": 21,
+    "godot": 253,
+    "depthmap": 210
+  },
+  "diagnostics": 4,
+  "anchors": {
+    "diagnosis/screen_468.json": "44ab948ebdc4a789dcb7d3b49e056e1f698ffeeed84479d9d77153b167c37e3c",
+    "A/requests/03-04.pending.json": "043ac3d99d85140c0174ac1d2f6ec22cbc2b973795bf8c17d069aab369af838a",
+    "diagnosis/contact_v2_02.json": "41cee6880b8d13f96307cc15ec83b4fe745c4bd1b0fc18fb7f620b64188102f6",
+    "diagnosis/attempts/03/result.json": "812ba3b4f0a71668227f6da5c7984fb8fe4fd9f4c3dc592191d8f9177cf6d415",
+    "diagnosis/contact_v2_10.json": "aea348498ef611775419e32e21e2523be67dcd7dba3c296c78b09a2c02d0bedc",
+    "diagnosis/attempts/04/result.json": "9299a4ba678ca2e0c807a22fe635ee35c05c1cb6c5c956ff8546842012975cbe"
+  },
+  "quarantine": {
+    "layout": "059f7f1f38d1b622fa6045ef96fe9aff18ad5c3260d027573c348565b22a93f5",
+    "certificate": "8a34068fdb1d5d8c00cc5c9d9caddbd73579c3084e31650def5142e886bcc5d0",
+    "gate_digest": "5870a707543cc0f9e74162b4cb9179cf9ea447114de4639317f1862cf7c8a5c5"
+  },
+  "code": {
+    "phase73_engine.py": "268490face011b1ec4c083161fdcb742a10bd398c20ce598daf8d3c84e6e03b7",
+    "phase73_run.py": "bfcf82dd0ed105a5bc881552b02d25f0ce7a4cdfe6436fe293bc520d39e0fbdf",
+    "phase73_integrity.py": "fadec2df656263644682cd44689fabf86da5a7763f1bca90bec947c0c2d3f8e4",
+    "phase73_nav4.py": "38a8e9344d0482a5328768ab4f451853ed34d547f427a8322db65389de277ca8"
+  }
+}

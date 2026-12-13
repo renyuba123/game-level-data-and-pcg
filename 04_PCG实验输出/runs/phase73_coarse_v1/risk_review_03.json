@@ -1,0 +1,25 @@
+{
+  "schema": "phase73-risk-review/1",
+  "previous_sha256": "ee19226e1144d8395cf90340c8a1b34d9b31f963f325b9babe218bf120cd9b8f",
+  "carry_over": {
+    "layouts": 39,
+    "godot": 469,
+    "depthmap": 390
+  },
+  "diagnostics": 6,
+  "rule": "Different through interface, same recovery signature. Reject certified layout only.",
+  "quarantine": {
+    "layout": "50a9aa9abf1b5d88f58ede3e8943dec9df0ccd4bd4ba5ab771b34a4ba58ce1c2",
+    "gate_digest": "d261f2c27b6faa7e8f4bf41decb82993e50842e4cca2f7ecc5b4a23992b646e7",
+    "certificate": "99d8d30bf609276204ee6532149ece9188338f112de497377eeb39d576d837bd"
+  },
+  "anchors": {
+    "diagnosis/attempts/06/result.json": "9c8831d56d52a04e55effad72be7008fed0aad85c546f65875f30779242ff34f",
+    "diagnosis/contact_v2_04.json": "c0ac7d5565a699f386e99d4613bb7c8bbd5976d5f8d35a93b13ae310eaff596e",
+    "B/requests/03-00.pending.json": "5aee26b8fbccd40048a8aaa4db7d27203b5481903b9e95ec90d88ffb95fa599a",
+    "diagnosis/screen_684.json": "f18d8ca5d67075c15c31547d68960b98634af5db3f4000ffbaf6d35d3446b740"
+  },
+  "code": {
+    "phase73_integrity.py": "f97e93e6fecde8a0e369b0dde1eb92e257acde12bfd91474c264cd203d92665b"
+  }
+}

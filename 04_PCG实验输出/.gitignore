@@ -157,3 +157,16 @@
 !/geometry/phase72c_constrained_v1/pairs.json
 !/geometry/phase72c_constrained_v1/comparison.json
 !/geometry/phase72c_constrained_v1/receipts.json.gz
+
+# Verified Phase 7.3 reduced bundles. Keep raw telemetry and intermediates local.
+!/runs/phase73_coarse_v1/registration_before_retry_fix.json
+!/runs/phase73_coarse_v1/retry_fix_audit.json
+!/runs/phase73_coarse_v1/resume_protocol.json
+!/runs/phase73_coarse_v1/recurrence_review.json
+!/runs/phase73_coarse_v1/risk_review_*.json
+!/runs/phase73_coarse_v1/verified_?.json
+!/runs/phase73_coarse_v1/generations.json.gz
+!/runs/phase73_coarse_v1/plans.json.gz
+!/runs/phase73_coarse_v1/diagnosis/
+!/runs/phase73_coarse_v1/diagnosis/contact*.json
+!/runs/phase73_coarse_v1/diagnosis/screen_*.json

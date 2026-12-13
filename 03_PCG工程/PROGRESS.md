@@ -1,5 +1,7 @@
 # 鼠王关 PCG 开发进度
 
+**Phase 7.3 真实对照归档。** 5fa26db 后 C-3-06 与已复放的 A-3-07 同门同类，登记 risk_review_05.json。A/B/C 全部 72 个槽完成。python -B -m full_pcg.phase73_verify --arm A（B、C 同理）逐候选核验，phase73_report 与 phase73_bundle 确认 72 张唯一平面、769 次评价启动、640 次空间调用。轻量包在 04_PCG实验输出/runs/phase73_coarse_v1。原始数据仅留本机。
+
 **Phase 7.3a 离线复核。** 65239fb 后 B-3-05 在与 A-3-07 相同局部接触状态下复发。基于历史探针和新局原始记录离线核验，只拒绝该证书。44 图、529 次评价启动、440 次空间调用，诊断未追加。full_pcg.test_phase73_integrity 四项通过。
 
 **Phase 7.3a 第三例。** 1ed1c93 后 B-3-00 按原规则暂停。6/6 诊断与 684 局离线复核确认西翼也有相同物理分离，按精确证书拒绝，不改评价规则。承接 39 图、469 次启动、390 次空间调用。运行 full_pcg.test_phase73_integrity 与 full_pcg.test_phase73_run 共 4 项通过。证据见 runs/phase73_coarse_v1/diagnosis/screen_684.json 和 risk_review_03.json。

@@ -1,0 +1,7 @@
+{
+  "prior_registration_sha256": "737fb698fdfa65765498a9f59c52e06da80cc299bee25cfa556750a7f991000d",
+  "prior_nav4_sha256": "5df66350a5cf14d5099323f78af88d66532feb1af53fa1ad36dcaa5d2f4d88ac",
+  "new_nav4_sha256": "a4042fb81bc3496fac7b0f304d481084f16794463a481af45dc7bc3f166389b9",
+  "reason": "interrupted launch retained; allow retry while preserving global startup cap",
+  "failed_attempt": "4e772d8c577b2280eb35130fb607c346f8077b9ece5f17db12bdcfc690d34e29/07"
+}
