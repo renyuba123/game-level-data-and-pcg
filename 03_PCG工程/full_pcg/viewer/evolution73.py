@@ -138,16 +138,19 @@ def pedigree(g,plans,gen,active):
     return fig
 
 
-def inspect(g,plans,arm,gen):
+def inspect(g,plans,arm,gen,patterns=None):
     nodes=g['nodes']
     row=g['generations'][gen]
     scopes={"累计档案":[k for k,r in nodes.items() if r["gen"]<=gen],
             "本代请求":[k for k,r in nodes.items() if r["gen"]==gen],
             "当前种群":row['survivors'],"累计 Pareto":row['front'],"当代 Pareto":row['current']}
+    suffix=st.selectbox("实际编辑序列 · 匹配末尾连续父边",patterns,format_func=patterns.get,
+                        key="p81-pattern") if patterns else ""
     a,b,c=st.columns([2,1,2])
     scope=a.selectbox("候选范围",list(scopes),key="p74-scope")
     scale=b.selectbox("变异尺度",["全部",*SCALE.values()],key="p74-scale")
-    choices=[i for i in scopes[scope] if scale in ("全部",SCALE[nodes[i]['scale']])]
+    choices=[i for i in scopes[scope] if nodes[i].get("pattern","").endswith(suffix)
+             and scale in ("全部",SCALE[nodes[i]['scale']])]
     key=f"p74-{arm}-{gen}"
     graph=key+"-plot"
     def pick():
@@ -156,6 +159,8 @@ def inspect(g,plans,arm,gen):
             if isinstance(k,str) and k in scopes["累计档案"]:
                 st.session_state['p74-scope']="累计档案"
                 st.session_state['p74-scale']="全部"
+                if patterns:
+                    st.session_state["p81-pattern"]=""
                 st.session_state[key]=k
                 break
     if choices and st.session_state.get(key) not in choices:
@@ -194,6 +199,10 @@ def inspect(g,plans,arm,gen):
                        **{k:amount((nodes[i].get("scores") or {}).get(k)) for k in "SFPD"},
                        Q=amount(nodes[i].get("Q")),**{"Δ"+k:f"{v:+.2f}" for k,v in nodes[i].get("delta",{}).items()})
                  for i in r['chain']],hide_index=True)
+    if patterns and r["gen"]:
+        st.caption("实际编辑 "+r["pattern"]+"　·　出生边际 HV "+f"{r['marginal_hv']:.6f}"+
+                   "　·　直接后继请求 "+str(r['future']['direct'])+
+                   "　·　G8 独占 HV "+f"{g['sensitivity']['exclusive'].get(selected,0.):.6f}")
     with st.expander("原始请求、失败原因与证书"):
         st.json(r,expanded=1)
 

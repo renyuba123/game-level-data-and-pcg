@@ -1280,3 +1280,9 @@ Phase 7.3 注册对照与 Phase 7.4 只读展示已完成。[研究报告](repor
 ### 32. Phase 8.1 双种子 G8
 
 本次授权替代 §31 的待批准状态。基线 456b40d，7212027、7212028 各按 B、C 顺序运行。保留共同八图与 Nav4、原亲代池和七算子。各组累计尺度计划 18/22/24，共 256 个子代逻辑槽，不补抽。独立评价最多 256 图，Godot 启动含中断至多 3072，诊断另列至多 6，DepthmapX 至多 2560。按登记证书隔离已辨因接触，未知机制暂停。验收次序为预登记、四次搜索、独立复算与谱系、离线数据质量、集中一次更新 Viewer 并实测。禁止自动扩至 G20、消融或训练。
+
+### 33. Phase 8.1 完成与停止边界
+
+§32 已按[预登记](reports/combat_v3/PHASE81_G8_PAIRED_PROTOCOL.md)完成。[配对结果](reports/combat_v3/PHASE81_G8_RESULTS.md)与[谱系分析](reports/combat_v3/PHASE81_OPERATOR_LINEAGE_VALUE.md)表明 C 两次领先持续至 G8，但高度依赖同一初始图的翻转支线。[离线数据](reports/combat_v3/PHASE81_LEARNING_DATA_READINESS.md)不具备跨家族正式训练准入证据。[Viewer](reports/combat_v3/PHASE81_VIEWER_ACCEPTANCE.md)已集中接入并验收，恢复重大里程碑准入。
+
+下一步仅建议另行预登记更换初始建筑家族的 B/C 配对复验，优先检验移除共同原型后的结论稳定性。不得根据本轮结果替换原种子、删减算子或改变准入条件。新家族、种子、G20、消融、调参和模型训练均未启动，等待独立任务。

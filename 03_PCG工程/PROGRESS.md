@@ -1,5 +1,7 @@
 # 鼠王关 PCG 开发进度
 
+**Phase 8.1 已完成。** 数据提交 ae83190。单一多尺度 Viewer 入口支持 phase73 和 phase81，实测 Chrome 四次搜索共 36 个截止代、HV 末值、直接父子、叠加、失败与历史 G3。37 项工程、15 项 Viewer 回归全部通过，复核 225 份证书。[验收及命令](reports/combat_v3/PHASE81_VIEWER_ACCEPTANCE.md)。本轮止于 G8，后续建议见 PLANS §33，未启动训练、G20 或其它实验。
+
 **Phase 8.1 数据质量。** 分析提交 4aedd81。phase81_learning 归档 256 条含失败的真实编辑记录，test_phase81_learning 逐项读回和反例校验通过。仅两个家族，96 条后继期不足，未训练。[字段与边界](reports/combat_v3/PHASE81_LEARNING_DATA_READINESS.md)。
 
 **Phase 8.1 配对分析。** 归档 5ca7407。phase81_analysis、test_phase81_offline 5 项通过。两对 C−B 为 +0.025881、+0.011757。C 共享同一张翻转图，分别移走整支后均落后未删 B。中尺度有延迟收益个例，29 个可观察零增量节点仅 1 个产生正增量后代。详见 [主结果](reports/combat_v3/PHASE81_G8_RESULTS.md) 和 [谱系](reports/combat_v3/PHASE81_OPERATOR_LINEAGE_VALUE.md)。

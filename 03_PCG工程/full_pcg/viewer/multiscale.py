@@ -267,11 +267,19 @@ def render_multiscale(archive=None):
     st.header("多尺度空间进化")
     archive = archive or MultiscaleArchive()
     def evolution(archive):
+        latest=archive.geometry.parents[1]/"runs/phase81_g8_paired_v1"
+        if (latest/"summary.json").is_file():
+            selected=st.radio("实验档案",["Phase 8.1 · 双种子 G8","Phase 7.3 · 历史 G3"],
+                              index=int(st.query_params.get("study")=="phase73"),
+                              horizontal=True,key="ms-search-version")
+            if selected.startswith("Phase 8"):
+                from full_pcg.viewer.evolution81 import render
+                return render(latest)
         from full_pcg.viewer.evolution73 import evolution as render_run
         render_run(archive)
 
     names = ("几何变异", "混合变异谱系", "Nav4 评分对照", "真实遗传对照")
-    default = names[-1] if st.query_params.get("study")=="phase73" else names[0]
+    default = names[-1] if st.query_params.get("study") in ("phase73","phase81") else names[0]
     tabs = st.tabs(names, default=default, key="ms-tabs", on_change="rerun")
     for tab, render in zip(tabs, (geometry,lineage,scores,evolution), strict=True):
         if not tab.open:
