@@ -1,0 +1,21 @@
+{
+  "case": "root-07.1/output_2",
+  "archive_sha256": "2c595f091799a866b9f4c08bec3f08a87469beebd31e9a0983f781ee740c993f",
+  "package": "packages/a8b354b3f7a040bbf3221b672cd2805ac247c620a21085f73300419aa3ab3edc/1860723489.json",
+  "package_sha256": "6f718d3bbc124afa2fe62f10d1564ac8bbd005d13514e233ff9aa0fd893ef851",
+  "prior_protocol_sha256": "104b576b4d95f3ffbe38186a7ecdb12a123534aa3a0cf600c6c5f2e19be522fe",
+  "godot_sha256": "12310c74bdda7dcd43f28e971f33047dcecadd436b68169d61ce41009006df38",
+  "layout_scale": 1.5,
+  "hz": 60,
+  "windows": [
+    {
+      "first": 1086,
+      "last": 1149
+    },
+    {
+      "first": 3090,
+      "last": 3153
+    }
+  ],
+  "start_cap": 20
+}

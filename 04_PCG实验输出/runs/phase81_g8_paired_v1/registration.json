@@ -1,0 +1,549 @@
+{
+  "config": {
+    "schema": "phase81-g8-paired/1",
+    "generations": 8,
+    "population": 8,
+    "offspring_per_generation": 8,
+    "initial_nodes": [
+      "root-01.1",
+      "root-01.1-B",
+      "root-01.1-C",
+      "root-01.1-D",
+      "root-07.1",
+      "root-07.1-B",
+      "root-07.1-C",
+      "root-07.1-D"
+    ],
+    "attempt_limit": 8,
+    "phases": [
+      {
+        "end": 6,
+        "weights": [
+          60,
+          30,
+          10
+        ]
+      },
+      {
+        "end": 12,
+        "weights": [
+          25,
+          50,
+          25
+        ]
+      },
+      {
+        "end": 20,
+        "weights": [
+          10,
+          20,
+          70
+        ]
+      }
+    ],
+    "operator_pools": {
+      "large": [
+        "wing_reorientation",
+        "macro_resampling"
+      ],
+      "medium": [
+        "wing_regeneration"
+      ],
+      "small": [
+        "local",
+        "wing_resize",
+        "envelope_reshape",
+        "region_repartition"
+      ]
+    },
+    "max_new_offspring_requests": 256,
+    "max_independent_layouts": 256,
+    "max_godot_episodes": 3072,
+    "max_depthmap_calls": 2560,
+    "combat_protocol": "phase68-nav4-frozen-evaluation/1",
+    "formal_admission": false,
+    "run_id": "phase81_g8_paired_v1",
+    "output_root": "../04_PCG实验输出/runs",
+    "seeds": [
+      7212027,
+      7212028
+    ],
+    "arms": [
+      "B",
+      "C"
+    ],
+    "diagnostic_start_cap": 6,
+    "workers": 8
+  },
+  "config_digest": "fdfb520b60168a5b9ed26d5db95fdae28b614b68f69b630063feb1b1e04d3417",
+  "code": {
+    "phase73_run.py": "c89ae34dfd016492451da62f9d2f5544e13b2252dc5e16af1d0aed5fbe746921",
+    "phase73_nav4.py": "38a8e9344d0482a5328768ab4f451853ed34d547f427a8322db65389de277ca8",
+    "phase73_dispatch.py": "d7eb811a2c3e0133353bcd0dcb21010b4501c04a41272ba023136a552c782d8d",
+    "phase73_schedule.py": "88cf616300ff4763a4b2f986b19f5aaa0ff08ceba1e006be2fea3fcf137fe036",
+    "constrained_shell.py": "2ac4ac67838fd224120afe0e2405cbd4c80f6b8bb927e937a33303ae81466e34",
+    "constrained_regions.py": "da29800ffb95870b8e74e1a3ada6b9424ab99ddded49191d7693a7fbc3b2ad74",
+    "mixed_shell.py": "e693e46e6081e7368102aaa6c10bda44f2bb747e379b24981b9f046634eea6af",
+    "shell_genome_v2.py": "7ed711ec617eeafbf0c562a98b79a44a7df5f1c2fdd920f0526bf0c4c3fdd8ab",
+    "shell_pilot.py": "87ad5232127a63bf7552be2fbe9fd8b8d88072ecacbf35940f7836e315f20add",
+    "single_parent/operators.py": "fd9a14f4bd24b43bb85f038de8bb709c58a5095aabbfc03b8b6bb703870b2613",
+    "single_parent/sampling.py": "94e5c8901a0e8af3a127ecb63ac22fd492a38535055dbbae07d55ae4fa612231",
+    "coarse_schedule.py": "1141351ce6cdf92aead2b3c6b83eabe1bded2c75ab64f28b861b805a987a0ce9",
+    "phase73_integrity.py": "f97e93e6fecde8a0e369b0dde1eb92e257acde12bfd91474c264cd203d92665b",
+    "phase73_engine.py": "268490face011b1ec4c083161fdcb742a10bd398c20ce598daf8d3c84e6e03b7",
+    "phase73_preflight.py": "735dbc10d8a45eea705eed147718418ff2eea71eb09f6e57c69c7e27374cd669",
+    "phase73_verify.py": "e3c6149dfc0d8c8dd7b3f3056b4c5b5fee603552d1237016134b49834053da3c",
+    "phase73_report.py": "cc2be7350326b71e2abf9d73e82850e88de6b484b4e862a6bf837c447be59acd",
+    "phase73_bundle.py": "831b5653b8ebbb48e0ba21a6edfa153ded6feb10c97e345bdd25e7f04745df4a",
+    "phase81.py": "b39489749865682b54324de61d383c27edbc6e2d42c59a6cc3a4a04dc580aec8",
+    "phase81_gate.py": "26540249ff3f9ae2d146eddc40880dcfc38e83d974619a3be70995332583888d",
+    "phase73_audit.py": "455ad88266caedf5ef5c66dcd22d071e724847c65267cb3e1be077ccbf46a2cb",
+    "shell_genome.py": "b3b6f2964b5afea0e8601bff22f77033042e7c144ed6abfb956cfca01fd9da50",
+    "shell_layout.py": "a6a8929cfa1482da2771963d8b4e9c66b2734eaa9546db8bcaef1f8ef16172c4",
+    "godot_export.py": "513ad844cc2d0265c896985df064b5da10e2c070d59943c71a5b6c055c25515e",
+    "multiscale_audit.py": "62a0eb6a1d7dedbd8c1ebf3687d932da526d7678ac18364e395d7991aefb68fe",
+    "multiscale_verify.py": "bf3728d29969c11746861baccd1ec760b884f94656a7368b787db534a044919e",
+    "common.py": "48acd0814926c9e7eaad0b3a9587f4ec9d87f2e15a13df7e834580ed76fc7b9a"
+  },
+  "schedule": {
+    "7212027": {
+      "B": [
+        [
+          "small",
+          "medium",
+          "small",
+          "large",
+          "medium",
+          "small",
+          "medium",
+          "large"
+        ],
+        [
+          "large",
+          "small",
+          "medium",
+          "small",
+          "large",
+          "large",
+          "medium",
+          "small"
+        ],
+        [
+          "medium",
+          "small",
+          "large",
+          "small",
+          "medium",
+          "small",
+          "medium",
+          "large"
+        ],
+        [
+          "small",
+          "small",
+          "medium",
+          "medium",
+          "small",
+          "medium",
+          "large",
+          "large"
+        ],
+        [
+          "large",
+          "small",
+          "small",
+          "medium",
+          "medium",
+          "medium",
+          "small",
+          "large"
+        ],
+        [
+          "medium",
+          "small",
+          "small",
+          "small",
+          "medium",
+          "large",
+          "large",
+          "large"
+        ],
+        [
+          "small",
+          "large",
+          "medium",
+          "small",
+          "medium",
+          "small",
+          "large",
+          "medium"
+        ],
+        [
+          "medium",
+          "medium",
+          "small",
+          "small",
+          "large",
+          "large",
+          "medium",
+          "small"
+        ]
+      ],
+      "C": [
+        [
+          "medium",
+          "medium",
+          "large",
+          "large",
+          "large",
+          "small",
+          "large",
+          "large"
+        ],
+        [
+          "large",
+          "medium",
+          "large",
+          "large",
+          "large",
+          "medium",
+          "medium",
+          "large"
+        ],
+        [
+          "medium",
+          "medium",
+          "medium",
+          "large",
+          "large",
+          "small",
+          "small",
+          "medium"
+        ],
+        [
+          "large",
+          "small",
+          "medium",
+          "medium",
+          "small",
+          "medium",
+          "large",
+          "medium"
+        ],
+        [
+          "medium",
+          "small",
+          "small",
+          "medium",
+          "large",
+          "medium",
+          "large",
+          "medium"
+        ],
+        [
+          "small",
+          "medium",
+          "small",
+          "small",
+          "small",
+          "small",
+          "medium",
+          "large"
+        ],
+        [
+          "small",
+          "large",
+          "small",
+          "medium",
+          "small",
+          "small",
+          "small",
+          "small"
+        ],
+        [
+          "small",
+          "small",
+          "small",
+          "medium",
+          "small",
+          "small",
+          "medium",
+          "small"
+        ]
+      ]
+    },
+    "7212028": {
+      "B": [
+        [
+          "medium",
+          "small",
+          "large",
+          "small",
+          "medium",
+          "small",
+          "large",
+          "medium"
+        ],
+        [
+          "small",
+          "large",
+          "large",
+          "small",
+          "large",
+          "medium",
+          "medium",
+          "small"
+        ],
+        [
+          "small",
+          "medium",
+          "large",
+          "medium",
+          "large",
+          "small",
+          "medium",
+          "small"
+        ],
+        [
+          "small",
+          "large",
+          "medium",
+          "medium",
+          "small",
+          "small",
+          "medium",
+          "large"
+        ],
+        [
+          "small",
+          "medium",
+          "large",
+          "medium",
+          "small",
+          "large",
+          "medium",
+          "small"
+        ],
+        [
+          "medium",
+          "large",
+          "small",
+          "small",
+          "large",
+          "large",
+          "medium",
+          "small"
+        ],
+        [
+          "medium",
+          "small",
+          "medium",
+          "large",
+          "small",
+          "large",
+          "small",
+          "medium"
+        ],
+        [
+          "medium",
+          "small",
+          "medium",
+          "medium",
+          "large",
+          "small",
+          "large",
+          "small"
+        ]
+      ],
+      "C": [
+        [
+          "large",
+          "large",
+          "medium",
+          "small",
+          "large",
+          "medium",
+          "large",
+          "large"
+        ],
+        [
+          "large",
+          "medium",
+          "medium",
+          "medium",
+          "large",
+          "large",
+          "large",
+          "large"
+        ],
+        [
+          "small",
+          "medium",
+          "medium",
+          "medium",
+          "large",
+          "medium",
+          "small",
+          "large"
+        ],
+        [
+          "large",
+          "small",
+          "medium",
+          "medium",
+          "small",
+          "medium",
+          "large",
+          "medium"
+        ],
+        [
+          "medium",
+          "large",
+          "small",
+          "medium",
+          "large",
+          "small",
+          "medium",
+          "medium"
+        ],
+        [
+          "small",
+          "small",
+          "large",
+          "medium",
+          "small",
+          "small",
+          "small",
+          "medium"
+        ],
+        [
+          "small",
+          "small",
+          "small",
+          "small",
+          "large",
+          "medium",
+          "small",
+          "small"
+        ],
+        [
+          "medium",
+          "small",
+          "medium",
+          "small",
+          "small",
+          "small",
+          "small",
+          "small"
+        ]
+      ]
+    }
+  },
+  "constraints": "33441c0d9f5844fdb3fa04aebdf74b89d55502cc82387037844b9a2a45f76b3c",
+  "source": "813eeba740e873c3be5646457174845479e82d3fa8c9447bc4ee2b144b068ba5",
+  "baseline": "60479255a0b8d1577775eadafb43bc09be58c571d8c5bc417394da9188db53ea",
+  "reference": "f18d8ca5d67075c15c31547d68960b98634af5db3f4000ffbaf6d35d3446b740",
+  "backend": "cc5b959b74701a094a24c4b59315dd6e91660bf00dd9dd6262f474dc60ca9458",
+  "godot": "12310c74bdda7dcd43f28e971f33047dcecadd436b68169d61ce41009006df38",
+  "depthmap": "04ce9cb67a151d40786ddc51b81c9f703ad75a879ce24c476b1fcf0054f52fcd",
+  "cases": [
+    {
+      "id": "output_0",
+      "policy": "output",
+      "seed": 0,
+      "decision_variant": "paced",
+      "ability": {}
+    },
+    {
+      "id": "output_1",
+      "policy": "output",
+      "seed": 1,
+      "decision_variant": "paced",
+      "ability": {}
+    },
+    {
+      "id": "output_2",
+      "policy": "output",
+      "seed": 2,
+      "decision_variant": "paced",
+      "ability": {}
+    },
+    {
+      "id": "output_3",
+      "policy": "output",
+      "seed": 3,
+      "decision_variant": "paced",
+      "ability": {}
+    },
+    {
+      "id": "occlusion_0",
+      "policy": "occlusion",
+      "seed": 0,
+      "decision_variant": "paced",
+      "ability": {}
+    },
+    {
+      "id": "occlusion_1",
+      "policy": "occlusion",
+      "seed": 1,
+      "decision_variant": "paced",
+      "ability": {}
+    },
+    {
+      "id": "occlusion_2",
+      "policy": "occlusion",
+      "seed": 2,
+      "decision_variant": "paced",
+      "ability": {}
+    },
+    {
+      "id": "occlusion_3",
+      "policy": "occlusion",
+      "seed": 3,
+      "decision_variant": "paced",
+      "ability": {}
+    },
+    {
+      "id": "supply_0",
+      "policy": "supply",
+      "seed": 0,
+      "decision_variant": "paced",
+      "ability": {}
+    },
+    {
+      "id": "supply_1",
+      "policy": "supply",
+      "seed": 1,
+      "decision_variant": "paced",
+      "ability": {}
+    },
+    {
+      "id": "supply_2",
+      "policy": "supply",
+      "seed": 2,
+      "decision_variant": "paced",
+      "ability": {}
+    },
+    {
+      "id": "supply_3",
+      "policy": "supply",
+      "seed": 3,
+      "decision_variant": "paced",
+      "ability": {}
+    }
+  ],
+  "initial_hash": "557ae855217219870e19f4cd1452bd75a7460028187f1a7fea8639ff4a03b9fb",
+  "initial": [
+    "e65714a5498f407f326f6104c60faffc11b949e3d595522fbd9c563bb48415f8",
+    "896129b08768f36a30a293451cce9531e4e27b0eccafc6fa429871f0166a76f1",
+    "1b46c0feaaa2e58ebcb2b95edc0db97866b8f9948a043f0cb5673d81848b5001",
+    "727b936b4612fd9ef5adc3782b1e1521f33d8f6ced3b4acaff80ea73f1ad181c",
+    "a8b354b3f7a040bbf3221b672cd2805ac247c620a21085f73300419aa3ab3edc",
+    "774178a932fa0326453ceb94ef54e63508b11c7c5b3b15259552b7d71726b2cb",
+    "ed86c9643d4e661443d01ae7e29b0a4e3ff29d35f806bc1c04c3f1ab4c2f2778",
+    "912d0010445f3375e0f1eeb951256e84a85cd2a528cd746ab3db794ab1d79c27"
+  ],
+  "commit": "831a0fd721acead37c480e2560bb2ec6c664b5c0",
+  "registered": 1797169046.6470673,
+  "proposal_doc": "93b037d92cabe58d77601121c1968308a4c88663e0791a939597499197fe6789"
+}

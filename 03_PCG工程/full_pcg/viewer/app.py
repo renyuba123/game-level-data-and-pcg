@@ -706,7 +706,19 @@ def main():
         </style>
     """)
     st.title("关卡进化查看器")
-    workspace = st.sidebar.radio("工作区", ("遗传档案", "学习实验"), key="viewer_workspace")
+    workspaces = ("遗传档案", "学习实验", "多尺度空间进化")
+    workspace = st.sidebar.radio("工作区", workspaces, key="viewer_workspace",
+                                 index=2 if st.query_params.get("workspace") == "multiscale" else 0)
+    if workspace == "多尺度空间进化":
+        try:
+            from full_pcg.viewer.multiscale import render_multiscale
+        except ModuleNotFoundError as exc:
+            if exc.name != "shapely":
+                raise
+            st.error("多尺度平面对照需要 Viewer 的 Shapely 依赖。请更新 full_pcg/viewer_requirements.txt 对应的环境。")
+        else:
+            render_multiscale()
+        return
     if workspace == "学习实验":
         from full_pcg.viewer.learning import render_learning
 

@@ -1,0 +1,38 @@
+{
+  "schema": "phase68-nav4-evaluation/candidate-1",
+  "status": "mechanism_candidate",
+  "backend": "combat-batch/godot-nav4",
+  "implementation": "godot-boss-navigation/4",
+  "cache_namespace_sha256": "13b66b378ab307829ba4fc527ddd137c4adfee7c1d05f788e445085d5746c2b8",
+  "scripts_sha256": {
+    "full_pcg/godot/navigation_v4/target_projection.gd": "17082e51ec9fd2b17138444bf97e30a96d5ccb8862e180c8a8435c118ba3ef8e",
+    "full_pcg/godot/navigation_v4/path_probe.gd": "204eaaf304d3c6cce8992c83b201c561fe0f1afdf93b45730431bef0723a3993",
+    "full_pcg/godot/navigation_v4/path_probe_level.gd": "14653aceeae9b32ba49eaa689693894ddb885e67686be5d5f8f60f6ad0e546d0",
+    "full_pcg/godot/navigation_v4/mechanism_level.gd": "d5dc97b5e48d8a0a08070f13d5771f51625a4f9cb29f57f5e41e959fc907a968",
+    "full_pcg/godot/navigation_v4/acceptance.gd": "d5c20d37803efb0806b85f22629545b1f53357c98363b62f61d6c6e9112bfc85"
+  },
+  "source": {
+    "case": "root-07.1/output_2",
+    "archive_sha256": "2c595f091799a866b9f4c08bec3f08a87469beebd31e9a0983f781ee740c993f",
+    "package": "packages/a8b354b3f7a040bbf3221b672cd2805ac247c620a21085f73300419aa3ab3edc/1860723489.json",
+    "package_sha256": "6f718d3bbc124afa2fe62f10d1564ac8bbd005d13514e233ff9aa0fd893ef851",
+    "prior_protocol_sha256": "104b576b4d95f3ffbe38186a7ecdb12a123534aa3a0cf600c6c5f2e19be522fe",
+    "godot_sha256": "12310c74bdda7dcd43f28e971f33047dcecadd436b68169d61ce41009006df38",
+    "layout_scale": 1.5,
+    "hz": 60,
+    "windows": [
+      {
+        "first": 1086,
+        "last": 1149
+      },
+      {
+        "first": 3090,
+        "last": 3153
+      }
+    ],
+    "start_cap": 20
+  },
+  "formal_scoring_admitted": false,
+  "depthmap_statically_reusable": true,
+  "old_battles_reusable_without_equivalence_check": false
+}

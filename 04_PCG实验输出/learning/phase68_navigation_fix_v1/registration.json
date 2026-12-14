@@ -1,0 +1,131 @@
+{
+  "schema": "phase68-navigation-probe/1",
+  "source": "phase68_edit_tree_v1",
+  "source_registration_sha256": "a6eceebab14df5c7a22b11484a26e7016ae8fde821ed49bae994f041a34b5a06",
+  "source_config_sha256": "3e53cc81001d8cabc279f4ead7aeaf5ba873f8eb47dc9138d842be1d1a6d64f8",
+  "scoring_hash": "c1d8406791ec4698d05e67295574fafbee0340b8be53874b28d5d34f29eb9f6c",
+  "godot_sha256": "12310c74bdda7dcd43f28e971f33047dcecadd436b68169d61ce41009006df38",
+  "engine_implementation": {
+    "full_pcg/godot/replay_combat.gd": "4253664bdad00296bbbe29ea75e5614d930d03631086e41aa294b8295041f19f",
+    "full_pcg/godot/replay_combat_level.gd": "532d914cf28745ea0704cf0de67fc5637c2bd1d82f1c5e0ffbf48a8f00a2dc15",
+    "full_pcg/godot/combat_level.gd": "ac2f34b08600c988161c4d44fcbcea067d85cbf7ab4ec04e583cb98b34c7e446",
+    "full_pcg/godot/layout_decoder.gd": "773eac2e8b08b776bc5f52536c735d3ec7324cf88887f406ccc75d1e710675a8",
+    "project.godot": "23ffb3612947585233ea8ad45f40e4c30038742bdd2b02fdfdaf384baa3abfd2"
+  },
+  "probe_implementation": {
+    "full_pcg/godot/probe_gate.gd": "777c08dcd270c920043976e69d0eec62eebde1ae9d81e7e9c972a6949e1687f2",
+    "full_pcg/godot/probe_gate_level.gd": "bd32f5f056f7e837886c3e87e58e4757389e38e38bfd40479de5ddc481df62b7"
+  },
+  "godot_budget": 2,
+  "max_physics_frames": 240,
+  "physics_hz": 60,
+  "depthmap_budget": 0,
+  "cases": [
+    {
+      "case": "root-01",
+      "portal": "gate_5",
+      "portal_geometry": {
+        "id": "gate_5",
+        "a": "hall",
+        "b": "foyer",
+        "segment": [
+          [
+            7.982095,
+            2.2006944604083007
+          ],
+          [
+            7.982095,
+            3.6842821387420273
+          ]
+        ],
+        "center": [
+          7.982095,
+          2.942488299575164
+        ],
+        "width": 1.483587678333727,
+        "tangent": [
+          0.0,
+          0.9999999999999997
+        ],
+        "normal": [
+          -0.9999999999999997,
+          0.0
+        ],
+        "kind": "through"
+      },
+      "source_frame_zero_based": 2211,
+      "package": "packages/2ef920670aba806ef186625f84fa3f8a00dd081a0e2bf0126d6bba4fb85c90bc/1412023969.json",
+      "package_hash": "38e3c44359c9c57ca1d69e707fbf9b4f1b0bb865f249075c64332ae90f461c33",
+      "package_sha256": "8247fc94b06f60b895e99d78cf5695105a65e4879d5938c7b337c300c61b51a1",
+      "episode": "evaluation/1412023969/2ef920670aba806ef186625f84fa3f8a00dd081a0e2bf0126d6bba4fb85c90bc/episodes/occlusion_1.json",
+      "episode_sha256": "39cb925d06bde04c6eabb6f6a851efc0391238a6e5aeeaed76a8a3831657bed8",
+      "layout_scale": 1.5,
+      "boss_xz": [
+        13.015642166137695,
+        4.878078460693359
+      ],
+      "player_xz": [
+        7.44644832611084,
+        4.878078460693359
+      ],
+      "boss_anchor_fixture": false,
+      "query_shift_xz": [
+        0.001,
+        0
+      ]
+    },
+    {
+      "case": "root-02",
+      "portal": "gate_7",
+      "portal_geometry": {
+        "id": "gate_7",
+        "a": "hall",
+        "b": "east_high",
+        "segment": [
+          [
+            12.939027088788393,
+            2.703888
+          ],
+          [
+            11.450000070730361,
+            2.703888
+          ]
+        ],
+        "center": [
+          12.194513579759377,
+          2.703888
+        ],
+        "width": 1.4890270180580314,
+        "tangent": [
+          -1.0000000000000002,
+          0.0
+        ],
+        "normal": [
+          -0.0,
+          -1.0000000000000002
+        ],
+        "kind": "through"
+      },
+      "source_frame_zero_based": 902,
+      "package": "packages/eb91ad6127a95f89e32bd1f7fae4e72bf6c91e66cebba5a1bd260768406cc5fa/1598117340.json",
+      "package_hash": "16ebcdab4e13e95396a15f140dc1679b873f92e1b7a83039c537718ba8b4dee6",
+      "package_sha256": "932ec86609f6e8d318f160aec383e564e007ea9ad9eaf8fcb90db66ac77c6d2a",
+      "episode": "evaluation/1598117340/eb91ad6127a95f89e32bd1f7fae4e72bf6c91e66cebba5a1bd260768406cc5fa/episodes/output_0.json",
+      "episode_sha256": "7400633c141a76b792002c50ff763db9edd735f9f4fa571f12e4b0caa4f7ce07",
+      "layout_scale": 1.5,
+      "boss_xz": [
+        18.291770369639067,
+        5.1808320000000005
+      ],
+      "player_xz": [
+        17.294967651367188,
+        0.05791570246219635
+      ],
+      "boss_anchor_fixture": true,
+      "query_shift_xz": [
+        0,
+        0
+      ]
+    }
+  ]
+}

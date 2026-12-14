@@ -1,0 +1,4497 @@
+{
+  "schema": "phase68-waypoint-mechanisms/1",
+  "approved_launch_budget": 20,
+  "godot_launches": 13,
+  "launches": [
+    {
+      "number": 1,
+      "suite": "syntax",
+      "mode": null,
+      "boss_merge_factor": null,
+      "implementation": null,
+      "case": null,
+      "harness_sha256": {
+        "base_acceptance.gd": "ae4e65ddb98586cfa15bdccafe58dd87f33cfedb3e0a10b8a2b3e7d1eadc3c59",
+        "acceptance.gd": "bfc49c6cc40a437b748bdc238477d4f1cf9159f65b14e2d6d67ce48e347ed9e8",
+        "waypoint_trace_level.gd": "2fce93526d099b17e73ef40b9feb4f27fcc0c495747c0cc7123752fc841bf0b3"
+      },
+      "returncode": 0,
+      "godot_log_sha256": "0fb41bb7cc71b68a335c01d8f84a806304e1cc6bb173f34ca02cb913d0f62013",
+      "status": "syntax_passed"
+    },
+    {
+      "number": 2,
+      "suite": "controls",
+      "mode": "native",
+      "boss_merge_factor": 0.1,
+      "implementation": "godot-boss-navigation/1",
+      "case": "root-03_gate_5",
+      "harness_sha256": {
+        "base_acceptance.gd": "ae4e65ddb98586cfa15bdccafe58dd87f33cfedb3e0a10b8a2b3e7d1eadc3c59",
+        "acceptance.gd": "bfc49c6cc40a437b748bdc238477d4f1cf9159f65b14e2d6d67ce48e347ed9e8",
+        "waypoint_trace_level.gd": "2fce93526d099b17e73ef40b9feb4f27fcc0c495747c0cc7123752fc841bf0b3"
+      },
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "status": "mechanism_failed",
+      "physics_frames": 71
+    },
+    {
+      "number": 3,
+      "suite": "controls",
+      "mode": "native",
+      "boss_merge_factor": 0.01,
+      "implementation": "godot-boss-navigation/2",
+      "case": "root-03_gate_5",
+      "harness_sha256": {
+        "base_acceptance.gd": "ae4e65ddb98586cfa15bdccafe58dd87f33cfedb3e0a10b8a2b3e7d1eadc3c59",
+        "acceptance.gd": "bfc49c6cc40a437b748bdc238477d4f1cf9159f65b14e2d6d67ce48e347ed9e8",
+        "waypoint_trace_level.gd": "2fce93526d099b17e73ef40b9feb4f27fcc0c495747c0cc7123752fc841bf0b3"
+      },
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "status": "mechanism_failed",
+      "physics_frames": 71
+    },
+    {
+      "number": 4,
+      "suite": "controls",
+      "mode": "native",
+      "boss_merge_factor": 0.1,
+      "implementation": "godot-boss-navigation/1",
+      "case": "root-02_gate_2",
+      "harness_sha256": {
+        "base_acceptance.gd": "ae4e65ddb98586cfa15bdccafe58dd87f33cfedb3e0a10b8a2b3e7d1eadc3c59",
+        "acceptance.gd": "bfc49c6cc40a437b748bdc238477d4f1cf9159f65b14e2d6d67ce48e347ed9e8",
+        "waypoint_trace_level.gd": "2fce93526d099b17e73ef40b9feb4f27fcc0c495747c0cc7123752fc841bf0b3"
+      },
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "status": "mechanism_failed",
+      "physics_frames": 201
+    },
+    {
+      "number": 5,
+      "suite": "controls",
+      "mode": "native",
+      "boss_merge_factor": 0.01,
+      "implementation": "godot-boss-navigation/2",
+      "case": "root-02_gate_2",
+      "harness_sha256": {
+        "base_acceptance.gd": "ae4e65ddb98586cfa15bdccafe58dd87f33cfedb3e0a10b8a2b3e7d1eadc3c59",
+        "acceptance.gd": "bfc49c6cc40a437b748bdc238477d4f1cf9159f65b14e2d6d67ce48e347ed9e8",
+        "waypoint_trace_level.gd": "2fce93526d099b17e73ef40b9feb4f27fcc0c495747c0cc7123752fc841bf0b3"
+      },
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "status": "mechanism_failed",
+      "physics_frames": 201
+    },
+    {
+      "number": 6,
+      "suite": "syntax",
+      "mode": null,
+      "boss_merge_factor": null,
+      "implementation": null,
+      "case": null,
+      "harness_sha256": {
+        "base_acceptance.gd": "ae4e65ddb98586cfa15bdccafe58dd87f33cfedb3e0a10b8a2b3e7d1eadc3c59",
+        "acceptance.gd": "c549a3e0033015ba131c6d4b871eaacdaacf7b8d217b3b58d2b2b735f44c3bbc",
+        "combat_navigation_level.gd": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7",
+        "waypoint_trace_level.gd": "2fce93526d099b17e73ef40b9feb4f27fcc0c495747c0cc7123752fc841bf0b3"
+      },
+      "returncode": 0,
+      "godot_log_sha256": "0fb41bb7cc71b68a335c01d8f84a806304e1cc6bb173f34ca02cb913d0f62013",
+      "status": "syntax_passed"
+    },
+    {
+      "number": 7,
+      "suite": "focused",
+      "mode": "candidate",
+      "boss_merge_factor": 0.01,
+      "implementation": "godot-boss-navigation/3",
+      "case": "root-03_gate_5",
+      "harness_sha256": {
+        "base_acceptance.gd": "ae4e65ddb98586cfa15bdccafe58dd87f33cfedb3e0a10b8a2b3e7d1eadc3c59",
+        "acceptance.gd": "c549a3e0033015ba131c6d4b871eaacdaacf7b8d217b3b58d2b2b735f44c3bbc",
+        "combat_navigation_level.gd": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7",
+        "waypoint_trace_level.gd": "2fce93526d099b17e73ef40b9feb4f27fcc0c495747c0cc7123752fc841bf0b3"
+      },
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "status": "mechanism_passed",
+      "physics_frames": 71
+    },
+    {
+      "number": 8,
+      "suite": "focused",
+      "mode": "candidate",
+      "boss_merge_factor": 0.01,
+      "implementation": "godot-boss-navigation/3",
+      "case": "root-02_gate_2",
+      "harness_sha256": {
+        "base_acceptance.gd": "ae4e65ddb98586cfa15bdccafe58dd87f33cfedb3e0a10b8a2b3e7d1eadc3c59",
+        "acceptance.gd": "c549a3e0033015ba131c6d4b871eaacdaacf7b8d217b3b58d2b2b735f44c3bbc",
+        "combat_navigation_level.gd": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7",
+        "waypoint_trace_level.gd": "2fce93526d099b17e73ef40b9feb4f27fcc0c495747c0cc7123752fc841bf0b3"
+      },
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "status": "mechanism_passed",
+      "physics_frames": 201
+    },
+    {
+      "number": 9,
+      "suite": "matrix",
+      "mode": "candidate",
+      "boss_merge_factor": 0.01,
+      "implementation": "godot-boss-navigation/3",
+      "case": "root-01_gate_5",
+      "harness_sha256": {
+        "base_acceptance.gd": "ae4e65ddb98586cfa15bdccafe58dd87f33cfedb3e0a10b8a2b3e7d1eadc3c59",
+        "acceptance.gd": "c549a3e0033015ba131c6d4b871eaacdaacf7b8d217b3b58d2b2b735f44c3bbc",
+        "combat_navigation_level.gd": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7",
+        "waypoint_trace_level.gd": "2fce93526d099b17e73ef40b9feb4f27fcc0c495747c0cc7123752fc841bf0b3"
+      },
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "status": "mechanism_passed",
+      "physics_frames": 154
+    },
+    {
+      "number": 10,
+      "suite": "matrix",
+      "mode": "candidate",
+      "boss_merge_factor": 0.01,
+      "implementation": "godot-boss-navigation/3",
+      "case": "root-02_gate_7",
+      "harness_sha256": {
+        "base_acceptance.gd": "ae4e65ddb98586cfa15bdccafe58dd87f33cfedb3e0a10b8a2b3e7d1eadc3c59",
+        "acceptance.gd": "c549a3e0033015ba131c6d4b871eaacdaacf7b8d217b3b58d2b2b735f44c3bbc",
+        "combat_navigation_level.gd": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7",
+        "waypoint_trace_level.gd": "2fce93526d099b17e73ef40b9feb4f27fcc0c495747c0cc7123752fc841bf0b3"
+      },
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "status": "mechanism_passed",
+      "physics_frames": 215
+    },
+    {
+      "number": 11,
+      "suite": "matrix",
+      "mode": "candidate",
+      "boss_merge_factor": 0.01,
+      "implementation": "godot-boss-navigation/3",
+      "case": "root-03_gate_5",
+      "harness_sha256": {
+        "base_acceptance.gd": "ae4e65ddb98586cfa15bdccafe58dd87f33cfedb3e0a10b8a2b3e7d1eadc3c59",
+        "acceptance.gd": "c549a3e0033015ba131c6d4b871eaacdaacf7b8d217b3b58d2b2b735f44c3bbc",
+        "combat_navigation_level.gd": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7",
+        "waypoint_trace_level.gd": "2fce93526d099b17e73ef40b9feb4f27fcc0c495747c0cc7123752fc841bf0b3"
+      },
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "status": "mechanism_passed",
+      "physics_frames": 71
+    },
+    {
+      "number": 12,
+      "suite": "matrix",
+      "mode": "candidate",
+      "boss_merge_factor": 0.01,
+      "implementation": "godot-boss-navigation/3",
+      "case": "root-02_gate_2",
+      "harness_sha256": {
+        "base_acceptance.gd": "ae4e65ddb98586cfa15bdccafe58dd87f33cfedb3e0a10b8a2b3e7d1eadc3c59",
+        "acceptance.gd": "c549a3e0033015ba131c6d4b871eaacdaacf7b8d217b3b58d2b2b735f44c3bbc",
+        "combat_navigation_level.gd": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7",
+        "waypoint_trace_level.gd": "2fce93526d099b17e73ef40b9feb4f27fcc0c495747c0cc7123752fc841bf0b3"
+      },
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "status": "mechanism_passed",
+      "physics_frames": 201
+    },
+    {
+      "number": 13,
+      "suite": "matrix",
+      "mode": "candidate",
+      "boss_merge_factor": 0.01,
+      "implementation": "godot-boss-navigation/3",
+      "case": "root-02_gate_5",
+      "harness_sha256": {
+        "base_acceptance.gd": "ae4e65ddb98586cfa15bdccafe58dd87f33cfedb3e0a10b8a2b3e7d1eadc3c59",
+        "acceptance.gd": "c549a3e0033015ba131c6d4b871eaacdaacf7b8d217b3b58d2b2b735f44c3bbc",
+        "combat_navigation_level.gd": "dedeb05ffa6a418fc68c6f3555eb4b107725b56c56f7936016353a6321af0ee7",
+        "waypoint_trace_level.gd": "2fce93526d099b17e73ef40b9feb4f27fcc0c495747c0cc7123752fc841bf0b3"
+      },
+      "returncode": 0,
+      "godot_log_sha256": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410",
+      "status": "mechanism_passed",
+      "physics_frames": 158
+    }
+  ],
+  "focused": [
+    {
+      "case": "root-03_gate_5",
+      "passed": true,
+      "issues": [],
+      "physics_frames": 71,
+      "checks": {
+        "frozen_package": true,
+        "merge_factors": true,
+        "navigation_ready": true,
+        "no_smash_or_open": true,
+        "normal_paths_and_sweeps": true
+      },
+      "crossed": {
+        "player_walk": {
+          "crossings": [
+            {
+              "portal": "gate_5",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 0.19833300564535955,
+              "xz": [
+                17.606918334960938,
+                6.884492999999999
+              ]
+            }
+          ],
+          "start": {
+            "tick": 2,
+            "xz": [
+              17.606918334960938,
+              6.059493064880371
+            ]
+          },
+          "end": {
+            "tick": 22,
+            "xz": [
+              17.606918334960938,
+              7.726162910461426
+            ]
+          }
+        },
+        "boss_chase": {
+          "crossings": [
+            {
+              "portal": "gate_5",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 0.9291672660362869,
+              "xz": [
+                17.606918334960938,
+                6.884492999999999
+              ]
+            }
+          ],
+          "start": {
+            "tick": 22,
+            "xz": [
+              17.606918334960938,
+              5.759492874145508
+            ]
+          },
+          "end": {
+            "contacts": [],
+            "selection": {
+              "reason": "player_contact_stop",
+              "safe_prefix_m": 0.0007127848267555236
+            },
+            "tick": 71,
+            "waypoint": [
+              17.606918334960938,
+              7.07351016998291
+            ],
+            "xz": [
+              17.606918334960938,
+              7.07351016998291
+            ]
+          }
+        }
+      },
+      "engine": "4.7.2-stable (steam)",
+      "engine_navigation_warnings": [],
+      "geometry": {
+        "engine_settings": {
+          "boss": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.009999999776482582,
+            "node_enabled": true,
+            "server_enabled": true
+          },
+          "player": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.10000000149011612,
+            "node_enabled": true,
+            "server_enabled": true
+          }
+        },
+        "initial": {
+          "opened": false,
+          "paths": {
+            "boss": {
+              "forward": {
+                "from": [
+                  17.606918334960938,
+                  5.759492874145508
+                ],
+                "path": [
+                  [
+                    17.606903076171875,
+                    5.759493827819824
+                  ],
+                  [
+                    17.606918334960938,
+                    8.009492874145508
+                  ]
+                ],
+                "projected_from": [
+                  17.606918334960938,
+                  5.759492874145508
+                ],
+                "projected_to": [
+                  17.606918334960938,
+                  8.009492874145508
+                ],
+                "reaches_target": true,
+                "to": [
+                  17.606918334960938,
+                  8.009492874145508
+                ],
+                "uses_link": true
+              },
+              "reverse": {
+                "from": [
+                  17.606918334960938,
+                  8.009492874145508
+                ],
+                "path": [
+                  [
+                    17.606918334960938,
+                    8.009492874145508
+                  ],
+                  [
+                    17.606903076171875,
+                    5.759493827819824
+                  ]
+                ],
+                "projected_from": [
+                  17.606918334960938,
+                  8.009492874145508
+                ],
+                "projected_to": [
+                  17.606918334960938,
+                  5.759492874145508
+                ],
+                "reaches_target": true,
+                "to": [
+                  17.606918334960938,
+                  5.759492874145508
+                ],
+                "uses_link": true
+              }
+            },
+            "player": {
+              "forward": {
+                "from": [
+                  17.606918334960938,
+                  6.059493064880371
+                ],
+                "path": [
+                  [
+                    17.606914520263672,
+                    6.0594940185546875
+                  ],
+                  [
+                    17.606918334960938,
+                    7.709493160247803
+                  ]
+                ],
+                "projected_from": [
+                  17.606918334960938,
+                  6.059493064880371
+                ],
+                "projected_to": [
+                  17.606918334960938,
+                  7.709493160247803
+                ],
+                "reaches_target": true,
+                "to": [
+                  17.606918334960938,
+                  7.709493160247803
+                ],
+                "uses_link": true
+              },
+              "reverse": {
+                "from": [
+                  17.606918334960938,
+                  7.709493160247803
+                ],
+                "path": [
+                  [
+                    17.606918334960938,
+                    7.709493160247803
+                  ],
+                  [
+                    17.606914520263672,
+                    6.0594940185546875
+                  ]
+                ],
+                "projected_from": [
+                  17.606918334960938,
+                  7.709493160247803
+                ],
+                "projected_to": [
+                  17.606918334960938,
+                  6.059493064880371
+                ],
+                "reaches_target": true,
+                "to": [
+                  17.606918334960938,
+                  6.059493064880371
+                ],
+                "uses_link": true
+              }
+            }
+          },
+          "roles": {
+            "boss": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.009999999776482582,
+              "node_enabled": true,
+              "server_enabled": true
+            },
+            "player": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.10000000149011612,
+              "node_enabled": true,
+              "server_enabled": true
+            }
+          },
+          "sweeps": {
+            "boss": {
+              "blocked": false,
+              "contacts": []
+            },
+            "player": {
+              "blocked": false,
+              "contacts": []
+            }
+          },
+          "tick": 2
+        }
+      },
+      "events": [
+        {
+          "data": {
+            "boss": [
+              11.878649711608887,
+              3.8941500186920166
+            ],
+            "boss_room_id": "hall",
+            "player": [
+              5.05364990234375,
+              3.369149923324585
+            ],
+            "room_id": "hall"
+          },
+          "id": "event_00000",
+          "kind": "spawn",
+          "sequence": 0,
+          "step": 0,
+          "t": 0.0
+        }
+      ],
+      "raw_sha256": {
+        "request.json": "77d68a77969e9b83d5cab0ec92a35ace7d0d1b54197389572d15e7b9ffe4b93c",
+        "observation.json": "29a495e49e7765471ced53adb899b337287a3cbca65bc6bef0d6ed41faf35b93",
+        "godot.log": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410"
+      },
+      "attempt": 7
+    },
+    {
+      "case": "root-02_gate_2",
+      "passed": true,
+      "issues": [],
+      "physics_frames": 201,
+      "checks": {
+        "chase_reaches_through_gate": true,
+        "frozen_package": true,
+        "initial_boss_blocked": true,
+        "initial_player_blocked": true,
+        "merge_factors": true,
+        "native_smash_duration": true,
+        "navigation_ready": true,
+        "opened_pair_synchronized": true,
+        "player_cannot_open_break": true,
+        "unchanged_boss_start": true
+      },
+      "crossed": {
+        "boss_chase": {
+          "crossings": [
+            {
+              "portal": "gate_2",
+              "kind": "break",
+              "rooms": [
+                "hall",
+                "left_core"
+              ],
+              "t": 2.5958338243654477,
+              "xz": [
+                5.807365894317627,
+                4.0558320000000005
+              ]
+            }
+          ],
+          "start": {
+            "tick": 122,
+            "xz": [
+              5.807365894317627,
+              5.1808319091796875
+            ]
+          },
+          "end": {
+            "contacts": [],
+            "selection": {
+              "reason": "player_contact_stop",
+              "safe_prefix_m": 0.0007127848267555236
+            },
+            "tick": 180,
+            "waypoint": [
+              5.807365894317627,
+              3.866814613342285
+            ],
+            "xz": [
+              5.807365894317627,
+              3.866814613342285
+            ]
+          }
+        },
+        "player_walk": {
+          "crossings": [
+            {
+              "portal": "gate_2",
+              "kind": "break",
+              "rooms": [
+                "hall",
+                "left_core"
+              ],
+              "t": 3.1816663910110643,
+              "xz": [
+                5.807365894317627,
+                4.0558320000000005
+              ]
+            }
+          ],
+          "start": {
+            "tick": 181,
+            "xz": [
+              5.807365894317627,
+              4.880832195281982
+            ]
+          },
+          "end": {
+            "tick": 201,
+            "xz": [
+              5.807365894317627,
+              3.2141647338867188
+            ]
+          }
+        }
+      },
+      "engine": "4.7.2-stable (steam)",
+      "engine_navigation_warnings": [],
+      "geometry": {
+        "after_player_interaction": {
+          "opened": false,
+          "paths": {
+            "boss": {
+              "forward": {
+                "from": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "path": [
+                  [
+                    5.807422637939453,
+                    5.1803436279296875
+                  ],
+                  [
+                    5.874041557312012,
+                    5.180351734161377
+                  ],
+                  [
+                    5.931005477905273,
+                    5.180359363555908
+                  ],
+                  [
+                    5.9751482009887695,
+                    5.180364608764648
+                  ],
+                  [
+                    9.60247802734375,
+                    5.180832386016846
+                  ],
+                  [
+                    9.602519989013672,
+                    2.9308314323425293
+                  ],
+                  [
+                    8.575483322143555,
+                    1.473946452140808
+                  ],
+                  [
+                    6.325483322143555,
+                    1.4739466905593872
+                  ],
+                  [
+                    5.807365894317627,
+                    2.9308319091796875
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "uses_link": false
+              },
+              "reverse": {
+                "from": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "path": [
+                  [
+                    5.807365894317627,
+                    2.9308319091796875
+                  ],
+                  [
+                    6.325483322143555,
+                    1.4739466905593872
+                  ],
+                  [
+                    8.575483322143555,
+                    1.473946452140808
+                  ],
+                  [
+                    9.602519989013672,
+                    2.9308314323425293
+                  ],
+                  [
+                    9.60247802734375,
+                    5.180832386016846
+                  ],
+                  [
+                    5.975150108337402,
+                    5.180365085601807
+                  ],
+                  [
+                    5.931005001068115,
+                    5.18035888671875
+                  ],
+                  [
+                    5.874044418334961,
+                    5.180352210998535
+                  ],
+                  [
+                    5.807422637939453,
+                    5.1803436279296875
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "uses_link": false
+              }
+            },
+            "player": {
+              "forward": {
+                "from": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "path": [
+                  [
+                    5.807366371154785,
+                    4.880832195281982
+                  ],
+                  [
+                    9.602519989013672,
+                    4.880832672119141
+                  ],
+                  [
+                    9.602519989013672,
+                    3.230832099914551
+                  ],
+                  [
+                    8.275483131408691,
+                    1.4739468097686768
+                  ],
+                  [
+                    6.625483512878418,
+                    1.4739469289779663
+                  ],
+                  [
+                    5.807365894317627,
+                    3.230832099914551
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "uses_link": false
+              },
+              "reverse": {
+                "from": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "path": [
+                  [
+                    5.807365894317627,
+                    3.230832099914551
+                  ],
+                  [
+                    6.625483512878418,
+                    1.4739469289779663
+                  ],
+                  [
+                    8.275483131408691,
+                    1.4739468097686768
+                  ],
+                  [
+                    9.602519989013672,
+                    3.230832099914551
+                  ],
+                  [
+                    9.602519989013672,
+                    4.880832672119141
+                  ],
+                  [
+                    5.807366371154785,
+                    4.880832195281982
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "uses_link": false
+              }
+            }
+          },
+          "roles": {
+            "boss": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.009999999776482582,
+              "node_enabled": false,
+              "server_enabled": false
+            },
+            "player": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.10000000149011612,
+              "node_enabled": false,
+              "server_enabled": false
+            }
+          },
+          "sweeps": {
+            "boss": {
+              "blocked": true,
+              "contacts": [
+                {
+                  "layer": 16,
+                  "name": "Player"
+                }
+              ]
+            },
+            "player": {
+              "blocked": true,
+              "contacts": [
+                {
+                  "layer": 1,
+                  "name": "gate_2"
+                }
+              ]
+            }
+          },
+          "tick": 10
+        },
+        "closed": {
+          "opened": false,
+          "paths": {
+            "boss": {
+              "forward": {
+                "from": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "path": [
+                  [
+                    5.807422637939453,
+                    5.1803436279296875
+                  ],
+                  [
+                    5.874041557312012,
+                    5.180351734161377
+                  ],
+                  [
+                    5.931005477905273,
+                    5.180359363555908
+                  ],
+                  [
+                    5.9751482009887695,
+                    5.180364608764648
+                  ],
+                  [
+                    9.60247802734375,
+                    5.180832386016846
+                  ],
+                  [
+                    9.602519989013672,
+                    2.9308314323425293
+                  ],
+                  [
+                    8.575483322143555,
+                    1.473946452140808
+                  ],
+                  [
+                    6.325483322143555,
+                    1.4739466905593872
+                  ],
+                  [
+                    5.807365894317627,
+                    2.9308319091796875
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "uses_link": false
+              },
+              "reverse": {
+                "from": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "path": [
+                  [
+                    5.807365894317627,
+                    2.9308319091796875
+                  ],
+                  [
+                    6.325483322143555,
+                    1.4739466905593872
+                  ],
+                  [
+                    8.575483322143555,
+                    1.473946452140808
+                  ],
+                  [
+                    9.602519989013672,
+                    2.9308314323425293
+                  ],
+                  [
+                    9.60247802734375,
+                    5.180832386016846
+                  ],
+                  [
+                    5.975150108337402,
+                    5.180365085601807
+                  ],
+                  [
+                    5.931005001068115,
+                    5.18035888671875
+                  ],
+                  [
+                    5.874044418334961,
+                    5.180352210998535
+                  ],
+                  [
+                    5.807422637939453,
+                    5.1803436279296875
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "uses_link": false
+              }
+            },
+            "player": {
+              "forward": {
+                "from": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "path": [
+                  [
+                    5.807366371154785,
+                    4.880832195281982
+                  ],
+                  [
+                    9.602519989013672,
+                    4.880832672119141
+                  ],
+                  [
+                    9.602519989013672,
+                    3.230832099914551
+                  ],
+                  [
+                    8.275483131408691,
+                    1.4739468097686768
+                  ],
+                  [
+                    6.625483512878418,
+                    1.4739469289779663
+                  ],
+                  [
+                    5.807365894317627,
+                    3.230832099914551
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "uses_link": false
+              },
+              "reverse": {
+                "from": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "path": [
+                  [
+                    5.807365894317627,
+                    3.230832099914551
+                  ],
+                  [
+                    6.625483512878418,
+                    1.4739469289779663
+                  ],
+                  [
+                    8.275483131408691,
+                    1.4739468097686768
+                  ],
+                  [
+                    9.602519989013672,
+                    3.230832099914551
+                  ],
+                  [
+                    9.602519989013672,
+                    4.880832672119141
+                  ],
+                  [
+                    5.807366371154785,
+                    4.880832195281982
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "uses_link": false
+              }
+            }
+          },
+          "roles": {
+            "boss": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.009999999776482582,
+              "node_enabled": false,
+              "server_enabled": false
+            },
+            "player": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.10000000149011612,
+              "node_enabled": false,
+              "server_enabled": false
+            }
+          },
+          "sweeps": {
+            "boss": {
+              "blocked": true,
+              "contacts": [
+                {
+                  "layer": 1,
+                  "name": "gate_2"
+                }
+              ]
+            },
+            "player": {
+              "blocked": true,
+              "contacts": [
+                {
+                  "layer": 1,
+                  "name": "gate_2"
+                }
+              ]
+            }
+          },
+          "tick": 2
+        },
+        "engine_settings": {
+          "boss": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.009999999776482582,
+            "node_enabled": false,
+            "server_enabled": false
+          },
+          "player": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.10000000149011612,
+            "node_enabled": false,
+            "server_enabled": false
+          }
+        },
+        "initial_chase": {
+          "from": [
+            5.807365894317627,
+            5.1808319091796875
+          ],
+          "path": [
+            [
+              5.807422637939453,
+              5.1803436279296875
+            ],
+            [
+              5.874041557312012,
+              5.180351734161377
+            ],
+            [
+              5.931005477905273,
+              5.180359363555908
+            ],
+            [
+              5.9751482009887695,
+              5.180364608764648
+            ],
+            [
+              9.60247802734375,
+              5.180832386016846
+            ],
+            [
+              9.602519989013672,
+              2.9308314323425293
+            ],
+            [
+              8.575483322143555,
+              1.473946452140808
+            ],
+            [
+              6.325483322143555,
+              1.4739466905593872
+            ],
+            [
+              5.807365894317627,
+              2.9308319091796875
+            ]
+          ],
+          "projected_from": [
+            5.807365894317627,
+            5.1808319091796875
+          ],
+          "projected_to": [
+            5.807365894317627,
+            2.9308319091796875
+          ],
+          "reaches_target": true,
+          "to": [
+            5.807365894317627,
+            2.9308319091796875
+          ],
+          "uses_link": false
+        },
+        "open_chase": {
+          "from": [
+            5.807365894317627,
+            5.1808319091796875
+          ],
+          "path": [
+            [
+              5.807422637939453,
+              5.1803436279296875
+            ],
+            [
+              5.807365894317627,
+              2.9308319091796875
+            ]
+          ],
+          "projected_from": [
+            5.807365894317627,
+            5.1808319091796875
+          ],
+          "projected_to": [
+            5.807365894317627,
+            2.9308319091796875
+          ],
+          "reaches_target": true,
+          "to": [
+            5.807365894317627,
+            2.9308319091796875
+          ],
+          "uses_link": true
+        },
+        "open_command": {
+          "boss": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.009999999776482582,
+            "node_enabled": true,
+            "server_enabled": false
+          },
+          "player": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.10000000149011612,
+            "node_enabled": true,
+            "server_enabled": false
+          },
+          "tick": 121
+        },
+        "open_synced": {
+          "opened": true,
+          "paths": {
+            "boss": {
+              "forward": {
+                "from": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "path": [
+                  [
+                    5.807422637939453,
+                    5.1803436279296875
+                  ],
+                  [
+                    5.807365894317627,
+                    2.9308319091796875
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "uses_link": true
+              },
+              "reverse": {
+                "from": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "path": [
+                  [
+                    5.807365894317627,
+                    2.9308319091796875
+                  ],
+                  [
+                    5.807422637939453,
+                    5.1803436279296875
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "uses_link": true
+              }
+            },
+            "player": {
+              "forward": {
+                "from": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "path": [
+                  [
+                    5.807366371154785,
+                    4.880832195281982
+                  ],
+                  [
+                    5.807365894317627,
+                    3.230832099914551
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "uses_link": true
+              },
+              "reverse": {
+                "from": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "path": [
+                  [
+                    5.807365894317627,
+                    3.230832099914551
+                  ],
+                  [
+                    5.807366371154785,
+                    4.880832195281982
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "uses_link": true
+              }
+            }
+          },
+          "roles": {
+            "boss": {
+              "link_exists": true,
+              "link_iteration": 2,
+              "map_iteration": 3,
+              "merge_factor": 0.009999999776482582,
+              "node_enabled": true,
+              "server_enabled": true
+            },
+            "player": {
+              "link_exists": true,
+              "link_iteration": 2,
+              "map_iteration": 3,
+              "merge_factor": 0.10000000149011612,
+              "node_enabled": true,
+              "server_enabled": true
+            }
+          },
+          "sweeps": {},
+          "tick": 122
+        }
+      },
+      "events": [
+        {
+          "data": {
+            "boss": [
+              12.457050323486328,
+              5.358749866485596
+            ],
+            "boss_room_id": "hall",
+            "player": [
+              5.632050037384033,
+              4.833749771118164
+            ],
+            "room_id": "hall"
+          },
+          "id": "event_00000",
+          "kind": "spawn",
+          "sequence": 0,
+          "step": 0,
+          "t": 0.0
+        },
+        {
+          "data": {
+            "id": "gate_2",
+            "kind": "break"
+          },
+          "id": "event_00001",
+          "kind": "smash_start",
+          "sequence": 1,
+          "step": 12,
+          "t": 0.2
+        },
+        {
+          "data": {
+            "by": "boss",
+            "id": "gate_2"
+          },
+          "id": "event_00002",
+          "kind": "portal_open",
+          "sequence": 2,
+          "step": 121,
+          "t": 2.0166666666666666
+        }
+      ],
+      "raw_sha256": {
+        "request.json": "5ee3150079f92bea4bf062cb7f8cdeb5b1eed7ee2edcce2c0686f0923bb6a1ec",
+        "observation.json": "78fa9b8165a2cd458d920a9793392b5ef0895b7977b7214111950e256753379f",
+        "godot.log": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410"
+      },
+      "attempt": 8
+    }
+  ],
+  "matrix": [
+    {
+      "case": "root-01_gate_5",
+      "passed": true,
+      "issues": [],
+      "physics_frames": 154,
+      "checks": {
+        "chase_reaches_through_gate": true,
+        "frozen_package": true,
+        "initial_boss_blocked": true,
+        "merge_factors": true,
+        "native_smash_duration": true,
+        "navigation_ready": true,
+        "opened_pair_synchronized": true,
+        "unchanged_boss_start": true
+      },
+      "crossed": {
+        "boss_chase": {
+          "crossings": [
+            {
+              "portal": "gate_5",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "foyer"
+              ],
+              "t": 2.133077864216676,
+              "xz": [
+                11.9731425,
+                4.654741032306986
+              ]
+            }
+          ],
+          "start": {
+            "tick": 96,
+            "xz": [
+              13.015642166137695,
+              4.878078460693359
+            ]
+          },
+          "end": {
+            "contacts": [],
+            "selection": {
+              "path_index": 0,
+              "reason": "clear_sweep"
+            },
+            "tick": 154,
+            "waypoint": [
+              10.930642127990723,
+              4.65463399887085
+            ],
+            "xz": [
+              11.105964660644531,
+              4.65463399887085
+            ]
+          }
+        }
+      },
+      "engine": "4.7.2-stable (steam)",
+      "engine_navigation_warnings": [],
+      "geometry": {
+        "closed": {
+          "opened": false,
+          "paths": {
+            "boss": {
+              "forward": {
+                "from": [
+                  13.098142623901367,
+                  4.413732528686523
+                ],
+                "path": [
+                  [
+                    13.098142623901367,
+                    4.413732528686523
+                  ],
+                  [
+                    13.015642166137695,
+                    4.413733005523682
+                  ]
+                ],
+                "projected_from": [
+                  13.098142623901367,
+                  4.413732528686523
+                ],
+                "projected_to": [
+                  10.848142623901367,
+                  4.413732528686523
+                ],
+                "reaches_target": false,
+                "to": [
+                  10.848142623901367,
+                  4.413732528686523
+                ],
+                "uses_link": false
+              },
+              "reverse": {
+                "from": [
+                  10.848142623901367,
+                  4.413732528686523
+                ],
+                "path": [
+                  [
+                    10.848142623901367,
+                    4.413732528686523
+                  ],
+                  [
+                    10.930643081665039,
+                    4.41373348236084
+                  ]
+                ],
+                "projected_from": [
+                  10.848142623901367,
+                  4.413732528686523
+                ],
+                "projected_to": [
+                  13.098142623901367,
+                  4.413732528686523
+                ],
+                "reaches_target": false,
+                "to": [
+                  13.098142623901367,
+                  4.413732528686523
+                ],
+                "uses_link": false
+              }
+            },
+            "player": {
+              "forward": {
+                "from": [
+                  12.798142433166504,
+                  4.413732528686523
+                ],
+                "path": [
+                  [
+                    12.798142433166504,
+                    4.413732528686523
+                  ],
+                  [
+                    11.148143768310547,
+                    4.413731575012207
+                  ]
+                ],
+                "projected_from": [
+                  12.798142433166504,
+                  4.413732528686523
+                ],
+                "projected_to": [
+                  11.14814281463623,
+                  4.413732528686523
+                ],
+                "reaches_target": true,
+                "to": [
+                  11.14814281463623,
+                  4.413732528686523
+                ],
+                "uses_link": true
+              },
+              "reverse": {
+                "from": [
+                  11.14814281463623,
+                  4.413732528686523
+                ],
+                "path": [
+                  [
+                    11.148143768310547,
+                    4.413731575012207
+                  ],
+                  [
+                    12.798142433166504,
+                    4.413732528686523
+                  ]
+                ],
+                "projected_from": [
+                  11.14814281463623,
+                  4.413732528686523
+                ],
+                "projected_to": [
+                  12.798142433166504,
+                  4.413732528686523
+                ],
+                "reaches_target": true,
+                "to": [
+                  12.798142433166504,
+                  4.413732528686523
+                ],
+                "uses_link": true
+              }
+            }
+          },
+          "roles": {
+            "boss": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.009999999776482582,
+              "node_enabled": false,
+              "server_enabled": false
+            },
+            "player": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.10000000149011612,
+              "node_enabled": true,
+              "server_enabled": true
+            }
+          },
+          "sweeps": {
+            "boss": {
+              "blocked": true,
+              "contacts": [
+                {
+                  "layer": 4,
+                  "name": "gate_5_boss"
+                }
+              ]
+            },
+            "player": {
+              "blocked": true,
+              "contacts": [
+                {
+                  "layer": 2,
+                  "name": "gate_5_player"
+                }
+              ]
+            }
+          },
+          "tick": 2
+        },
+        "engine_settings": {
+          "boss": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.009999999776482582,
+            "node_enabled": false,
+            "server_enabled": false
+          },
+          "player": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.10000000149011612,
+            "node_enabled": true,
+            "server_enabled": true
+          }
+        },
+        "initial_chase": {
+          "from": [
+            13.015642166137695,
+            4.878078460693359
+          ],
+          "path": [
+            [
+              13.015642166137695,
+              4.878078460693359
+            ],
+            [
+              13.015642166137695,
+              4.878078460693359
+            ]
+          ],
+          "projected_from": [
+            13.015642166137695,
+            4.878078460693359
+          ],
+          "projected_to": [
+            7.44644832611084,
+            4.878078460693359
+          ],
+          "reaches_target": false,
+          "to": [
+            7.44644832611084,
+            4.878078460693359
+          ],
+          "uses_link": false
+        },
+        "open_chase": {
+          "from": [
+            13.015642166137695,
+            4.878078460693359
+          ],
+          "path": [
+            [
+              13.015642166137695,
+              4.878078460693359
+            ],
+            [
+              13.015764236450195,
+              4.877391338348389
+            ],
+            [
+              13.098142623901367,
+              4.413732528686523
+            ],
+            [
+              10.848142623901367,
+              4.413732528686523
+            ],
+            [
+              7.44644832611084,
+              4.878078460693359
+            ]
+          ],
+          "projected_from": [
+            13.015642166137695,
+            4.878078460693359
+          ],
+          "projected_to": [
+            7.44644832611084,
+            4.878078460693359
+          ],
+          "reaches_target": true,
+          "to": [
+            7.44644832611084,
+            4.878078460693359
+          ],
+          "uses_link": true
+        },
+        "open_command": {
+          "boss": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.009999999776482582,
+            "node_enabled": true,
+            "server_enabled": false
+          },
+          "player": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.10000000149011612,
+            "node_enabled": true,
+            "server_enabled": true
+          },
+          "tick": 95
+        },
+        "open_synced": {
+          "opened": true,
+          "paths": {
+            "boss": {
+              "forward": {
+                "from": [
+                  13.098142623901367,
+                  4.413732528686523
+                ],
+                "path": [
+                  [
+                    13.098142623901367,
+                    4.413732528686523
+                  ],
+                  [
+                    10.848142623901367,
+                    4.413732528686523
+                  ]
+                ],
+                "projected_from": [
+                  13.098142623901367,
+                  4.413732528686523
+                ],
+                "projected_to": [
+                  10.848142623901367,
+                  4.413732528686523
+                ],
+                "reaches_target": true,
+                "to": [
+                  10.848142623901367,
+                  4.413732528686523
+                ],
+                "uses_link": true
+              },
+              "reverse": {
+                "from": [
+                  10.848142623901367,
+                  4.413732528686523
+                ],
+                "path": [
+                  [
+                    10.848142623901367,
+                    4.413732528686523
+                  ],
+                  [
+                    13.098142623901367,
+                    4.413732528686523
+                  ]
+                ],
+                "projected_from": [
+                  10.848142623901367,
+                  4.413732528686523
+                ],
+                "projected_to": [
+                  13.098142623901367,
+                  4.413732528686523
+                ],
+                "reaches_target": true,
+                "to": [
+                  13.098142623901367,
+                  4.413732528686523
+                ],
+                "uses_link": true
+              }
+            },
+            "player": {
+              "forward": {
+                "from": [
+                  12.798142433166504,
+                  4.413732528686523
+                ],
+                "path": [
+                  [
+                    12.798142433166504,
+                    4.413732528686523
+                  ],
+                  [
+                    11.148143768310547,
+                    4.413731575012207
+                  ]
+                ],
+                "projected_from": [
+                  12.798142433166504,
+                  4.413732528686523
+                ],
+                "projected_to": [
+                  11.14814281463623,
+                  4.413732528686523
+                ],
+                "reaches_target": true,
+                "to": [
+                  11.14814281463623,
+                  4.413732528686523
+                ],
+                "uses_link": true
+              },
+              "reverse": {
+                "from": [
+                  11.14814281463623,
+                  4.413732528686523
+                ],
+                "path": [
+                  [
+                    11.148143768310547,
+                    4.413731575012207
+                  ],
+                  [
+                    12.798142433166504,
+                    4.413732528686523
+                  ]
+                ],
+                "projected_from": [
+                  11.14814281463623,
+                  4.413732528686523
+                ],
+                "projected_to": [
+                  12.798142433166504,
+                  4.413732528686523
+                ],
+                "reaches_target": true,
+                "to": [
+                  12.798142433166504,
+                  4.413732528686523
+                ],
+                "uses_link": true
+              }
+            }
+          },
+          "roles": {
+            "boss": {
+              "link_exists": true,
+              "link_iteration": 2,
+              "map_iteration": 3,
+              "merge_factor": 0.009999999776482582,
+              "node_enabled": true,
+              "server_enabled": true
+            },
+            "player": {
+              "link_exists": true,
+              "link_iteration": 2,
+              "map_iteration": 3,
+              "merge_factor": 0.10000000149011612,
+              "node_enabled": true,
+              "server_enabled": true
+            }
+          },
+          "sweeps": {},
+          "tick": 96
+        }
+      },
+      "events": [
+        {
+          "data": {
+            "boss": [
+              19.8481502532959,
+              4.767449855804443
+            ],
+            "boss_room_id": "hall",
+            "player": [
+              13.023150444030762,
+              4.24245023727417
+            ],
+            "room_id": "hall"
+          },
+          "id": "event_00000",
+          "kind": "spawn",
+          "sequence": 0,
+          "step": 0,
+          "t": 0.0
+        },
+        {
+          "data": {
+            "id": "gate_5",
+            "kind": "through"
+          },
+          "id": "event_00001",
+          "kind": "smash_start",
+          "sequence": 1,
+          "step": 4,
+          "t": 0.06666666666666667
+        },
+        {
+          "data": {
+            "by": "boss",
+            "id": "gate_5"
+          },
+          "id": "event_00002",
+          "kind": "portal_open",
+          "sequence": 2,
+          "step": 95,
+          "t": 1.5833333333333333
+        }
+      ],
+      "raw_sha256": {
+        "request.json": "17b19bb18b4bb06336c867acf1dc1aa230d0fe3032f6738f3465067a7ba143bc",
+        "observation.json": "96681d6a209f8563e6b37040e907ba41c2ed3913cdadc0a918367b54ec00a67f",
+        "godot.log": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410"
+      },
+      "attempt": 9
+    },
+    {
+      "case": "root-02_gate_7",
+      "passed": true,
+      "issues": [],
+      "physics_frames": 215,
+      "checks": {
+        "chase_reaches_through_gate": true,
+        "frozen_package": true,
+        "initial_boss_blocked": true,
+        "initial_player_squeeze_required": true,
+        "merge_factors": true,
+        "native_smash_duration": true,
+        "navigation_ready": true,
+        "opened_pair_synchronized": true,
+        "squeeze_player_only": true,
+        "squeeze_resealed_before_smash": true,
+        "unchanged_boss_start": true
+      },
+      "crossed": {
+        "player_squeeze": {
+          "crossings": [
+            {
+              "portal": "gate_7",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 0.8816663910110644,
+              "xz": [
+                18.291770935058594,
+                4.0558320000000005
+              ]
+            }
+          ],
+          "start": {
+            "tick": 43,
+            "xz": [
+              18.291770935058594,
+              4.880832195281982
+            ]
+          },
+          "end": {
+            "tick": 63,
+            "xz": [
+              18.291770935058594,
+              3.2141647338867188
+            ]
+          }
+        },
+        "boss_chase": {
+          "crossings": [
+            {
+              "portal": "gate_7",
+              "kind": "through",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 3.183530518739654,
+              "xz": [
+                18.172139248123617,
+                4.0558320000000005
+              ]
+            }
+          ],
+          "start": {
+            "tick": 157,
+            "xz": [
+              18.291770935058594,
+              5.1808319091796875
+            ]
+          },
+          "end": {
+            "contacts": [],
+            "selection": {
+              "path_index": 16,
+              "reason": "clear_sweep"
+            },
+            "tick": 215,
+            "waypoint": [
+              17.569686889648438,
+              1.1747055053710938
+            ],
+            "xz": [
+              18.01504898071289,
+              3.27183198928833
+            ]
+          }
+        }
+      },
+      "engine": "4.7.2-stable (steam)",
+      "engine_navigation_warnings": [],
+      "geometry": {
+        "closed": {
+          "opened": false,
+          "paths": {
+            "boss": {
+              "forward": {
+                "from": [
+                  18.291770935058594,
+                  5.1808319091796875
+                ],
+                "path": [
+                  [
+                    18.291770935058594,
+                    5.1808319091796875
+                  ],
+                  [
+                    18.291770935058594,
+                    5.098331928253174
+                  ]
+                ],
+                "projected_from": [
+                  18.291770935058594,
+                  5.1808319091796875
+                ],
+                "projected_to": [
+                  18.291770935058594,
+                  2.9308319091796875
+                ],
+                "reaches_target": false,
+                "to": [
+                  18.291770935058594,
+                  2.9308319091796875
+                ],
+                "uses_link": false
+              },
+              "reverse": {
+                "from": [
+                  18.291770935058594,
+                  2.9308319091796875
+                ],
+                "path": [
+                  [
+                    18.291772842407227,
+                    2.9308314323425293
+                  ],
+                  [
+                    18.291770935058594,
+                    3.013331890106201
+                  ]
+                ],
+                "projected_from": [
+                  18.291770935058594,
+                  2.9308319091796875
+                ],
+                "projected_to": [
+                  18.291770935058594,
+                  5.1808319091796875
+                ],
+                "reaches_target": false,
+                "to": [
+                  18.291770935058594,
+                  5.1808319091796875
+                ],
+                "uses_link": false
+              }
+            },
+            "player": {
+              "forward": {
+                "from": [
+                  18.291770935058594,
+                  4.880832195281982
+                ],
+                "path": [
+                  [
+                    18.291770935058594,
+                    4.880832195281982
+                  ],
+                  [
+                    18.291770935058594,
+                    3.230832099914551
+                  ]
+                ],
+                "projected_from": [
+                  18.291770935058594,
+                  4.880832195281982
+                ],
+                "projected_to": [
+                  18.291770935058594,
+                  3.230832099914551
+                ],
+                "reaches_target": true,
+                "to": [
+                  18.291770935058594,
+                  3.230832099914551
+                ],
+                "uses_link": true
+              },
+              "reverse": {
+                "from": [
+                  18.291770935058594,
+                  3.230832099914551
+                ],
+                "path": [
+                  [
+                    18.291770935058594,
+                    3.230832099914551
+                  ],
+                  [
+                    18.291770935058594,
+                    4.880832195281982
+                  ]
+                ],
+                "projected_from": [
+                  18.291770935058594,
+                  3.230832099914551
+                ],
+                "projected_to": [
+                  18.291770935058594,
+                  4.880832195281982
+                ],
+                "reaches_target": true,
+                "to": [
+                  18.291770935058594,
+                  4.880832195281982
+                ],
+                "uses_link": true
+              }
+            }
+          },
+          "roles": {
+            "boss": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.009999999776482582,
+              "node_enabled": false,
+              "server_enabled": false
+            },
+            "player": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.10000000149011612,
+              "node_enabled": true,
+              "server_enabled": true
+            }
+          },
+          "sweeps": {
+            "boss": {
+              "blocked": true,
+              "contacts": [
+                {
+                  "layer": 4,
+                  "name": "gate_7_boss"
+                }
+              ]
+            },
+            "player": {
+              "blocked": true,
+              "contacts": [
+                {
+                  "layer": 2,
+                  "name": "gate_7_player"
+                }
+              ]
+            }
+          },
+          "tick": 2
+        },
+        "engine_settings": {
+          "boss": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.009999999776482582,
+            "node_enabled": false,
+            "server_enabled": false
+          },
+          "player": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.10000000149011612,
+            "node_enabled": true,
+            "server_enabled": true
+          }
+        },
+        "initial_chase": {
+          "from": [
+            18.291770935058594,
+            5.1808319091796875
+          ],
+          "path": [
+            [
+              18.291770935058594,
+              5.1808319091796875
+            ],
+            [
+              17.294967651367188,
+              5.098331928253174
+            ]
+          ],
+          "projected_from": [
+            18.291770935058594,
+            5.1808319091796875
+          ],
+          "projected_to": [
+            17.294967651367188,
+            0.05791570246219635
+          ],
+          "reaches_target": false,
+          "to": [
+            17.294967651367188,
+            0.05791570246219635
+          ],
+          "uses_link": false
+        },
+        "open_chase": {
+          "from": [
+            18.291770935058594,
+            5.1808319091796875
+          ],
+          "path": [
+            [
+              18.291770935058594,
+              5.1808319091796875
+            ],
+            [
+              18.291772842407227,
+              2.9308314323425293
+            ],
+            [
+              17.93594741821289,
+              1.9052902460098267
+            ],
+            [
+              17.923171997070312,
+              1.8684748411178589
+            ],
+            [
+              17.90878677368164,
+              1.8270108699798584
+            ],
+            [
+              17.892898559570312,
+              1.781222939491272
+            ],
+            [
+              17.87567138671875,
+              1.731569766998291
+            ],
+            [
+              17.857309341430664,
+              1.6786495447158813
+            ],
+            [
+              17.838069915771484,
+              1.6231954097747803
+            ],
+            [
+              17.794933319091797,
+              1.4988735914230347
+            ],
+            [
+              17.774044036865234,
+              1.438667893409729
+            ],
+            [
+              17.75299835205078,
+              1.3780137300491333
+            ],
+            [
+              17.732179641723633,
+              1.3180087804794312
+            ],
+            [
+              17.71197509765625,
+              1.2597787380218506
+            ],
+            [
+              17.69277000427246,
+              1.2044239044189453
+            ],
+            [
+              17.67491912841797,
+              1.152976393699646
+            ],
+            [
+              17.658742904663086,
+              1.106357455253601
+            ],
+            [
+              17.64451026916504,
+              1.0653350353240967
+            ],
+            [
+              17.294967651367188,
+              0.05791628360748291
+            ]
+          ],
+          "projected_from": [
+            18.291770935058594,
+            5.1808319091796875
+          ],
+          "projected_to": [
+            17.294967651367188,
+            0.05791570246219635
+          ],
+          "reaches_target": true,
+          "to": [
+            17.294967651367188,
+            0.05791570246219635
+          ],
+          "uses_link": true
+        },
+        "open_command": {
+          "boss": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.009999999776482582,
+            "node_enabled": true,
+            "server_enabled": false
+          },
+          "player": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.10000000149011612,
+            "node_enabled": true,
+            "server_enabled": true
+          },
+          "tick": 156
+        },
+        "open_synced": {
+          "opened": true,
+          "paths": {
+            "boss": {
+              "forward": {
+                "from": [
+                  18.291770935058594,
+                  5.1808319091796875
+                ],
+                "path": [
+                  [
+                    18.291770935058594,
+                    5.1808319091796875
+                  ],
+                  [
+                    18.291772842407227,
+                    2.9308314323425293
+                  ]
+                ],
+                "projected_from": [
+                  18.291770935058594,
+                  5.1808319091796875
+                ],
+                "projected_to": [
+                  18.291770935058594,
+                  2.9308319091796875
+                ],
+                "reaches_target": true,
+                "to": [
+                  18.291770935058594,
+                  2.9308319091796875
+                ],
+                "uses_link": true
+              },
+              "reverse": {
+                "from": [
+                  18.291770935058594,
+                  2.9308319091796875
+                ],
+                "path": [
+                  [
+                    18.291772842407227,
+                    2.9308314323425293
+                  ],
+                  [
+                    18.291770935058594,
+                    5.1808319091796875
+                  ]
+                ],
+                "projected_from": [
+                  18.291770935058594,
+                  2.9308319091796875
+                ],
+                "projected_to": [
+                  18.291770935058594,
+                  5.1808319091796875
+                ],
+                "reaches_target": true,
+                "to": [
+                  18.291770935058594,
+                  5.1808319091796875
+                ],
+                "uses_link": true
+              }
+            },
+            "player": {
+              "forward": {
+                "from": [
+                  18.291770935058594,
+                  4.880832195281982
+                ],
+                "path": [
+                  [
+                    18.291770935058594,
+                    4.880832195281982
+                  ],
+                  [
+                    18.291770935058594,
+                    3.230832099914551
+                  ]
+                ],
+                "projected_from": [
+                  18.291770935058594,
+                  4.880832195281982
+                ],
+                "projected_to": [
+                  18.291770935058594,
+                  3.230832099914551
+                ],
+                "reaches_target": true,
+                "to": [
+                  18.291770935058594,
+                  3.230832099914551
+                ],
+                "uses_link": true
+              },
+              "reverse": {
+                "from": [
+                  18.291770935058594,
+                  3.230832099914551
+                ],
+                "path": [
+                  [
+                    18.291770935058594,
+                    3.230832099914551
+                  ],
+                  [
+                    18.291770935058594,
+                    4.880832195281982
+                  ]
+                ],
+                "projected_from": [
+                  18.291770935058594,
+                  3.230832099914551
+                ],
+                "projected_to": [
+                  18.291770935058594,
+                  4.880832195281982
+                ],
+                "reaches_target": true,
+                "to": [
+                  18.291770935058594,
+                  4.880832195281982
+                ],
+                "uses_link": true
+              }
+            }
+          },
+          "roles": {
+            "boss": {
+              "link_exists": true,
+              "link_iteration": 2,
+              "map_iteration": 3,
+              "merge_factor": 0.009999999776482582,
+              "node_enabled": true,
+              "server_enabled": true
+            },
+            "player": {
+              "link_exists": true,
+              "link_iteration": 2,
+              "map_iteration": 3,
+              "merge_factor": 0.10000000149011612,
+              "node_enabled": true,
+              "server_enabled": true
+            }
+          },
+          "sweeps": {},
+          "tick": 157
+        },
+        "squeeze_open": {
+          "opened": false,
+          "paths": {
+            "boss": {
+              "forward": {
+                "from": [
+                  18.291770935058594,
+                  5.1808319091796875
+                ],
+                "path": [
+                  [
+                    18.291770935058594,
+                    5.1808319091796875
+                  ],
+                  [
+                    18.291770935058594,
+                    5.098331928253174
+                  ]
+                ],
+                "projected_from": [
+                  18.291770935058594,
+                  5.1808319091796875
+                ],
+                "projected_to": [
+                  18.291770935058594,
+                  2.9308319091796875
+                ],
+                "reaches_target": false,
+                "to": [
+                  18.291770935058594,
+                  2.9308319091796875
+                ],
+                "uses_link": false
+              },
+              "reverse": {
+                "from": [
+                  18.291770935058594,
+                  2.9308319091796875
+                ],
+                "path": [
+                  [
+                    18.291772842407227,
+                    2.9308314323425293
+                  ],
+                  [
+                    18.291770935058594,
+                    3.013331890106201
+                  ]
+                ],
+                "projected_from": [
+                  18.291770935058594,
+                  2.9308319091796875
+                ],
+                "projected_to": [
+                  18.291770935058594,
+                  5.1808319091796875
+                ],
+                "reaches_target": false,
+                "to": [
+                  18.291770935058594,
+                  5.1808319091796875
+                ],
+                "uses_link": false
+              }
+            },
+            "player": {
+              "forward": {
+                "from": [
+                  18.291770935058594,
+                  4.880832195281982
+                ],
+                "path": [
+                  [
+                    18.291770935058594,
+                    4.880832195281982
+                  ],
+                  [
+                    18.291770935058594,
+                    3.230832099914551
+                  ]
+                ],
+                "projected_from": [
+                  18.291770935058594,
+                  4.880832195281982
+                ],
+                "projected_to": [
+                  18.291770935058594,
+                  3.230832099914551
+                ],
+                "reaches_target": true,
+                "to": [
+                  18.291770935058594,
+                  3.230832099914551
+                ],
+                "uses_link": true
+              },
+              "reverse": {
+                "from": [
+                  18.291770935058594,
+                  3.230832099914551
+                ],
+                "path": [
+                  [
+                    18.291770935058594,
+                    3.230832099914551
+                  ],
+                  [
+                    18.291770935058594,
+                    4.880832195281982
+                  ]
+                ],
+                "projected_from": [
+                  18.291770935058594,
+                  3.230832099914551
+                ],
+                "projected_to": [
+                  18.291770935058594,
+                  4.880832195281982
+                ],
+                "reaches_target": true,
+                "to": [
+                  18.291770935058594,
+                  4.880832195281982
+                ],
+                "uses_link": true
+              }
+            }
+          },
+          "roles": {
+            "boss": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.009999999776482582,
+              "node_enabled": false,
+              "server_enabled": false
+            },
+            "player": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.10000000149011612,
+              "node_enabled": true,
+              "server_enabled": true
+            }
+          },
+          "sweeps": {
+            "boss": {
+              "blocked": true,
+              "contacts": [
+                {
+                  "layer": 4,
+                  "name": "gate_7_boss"
+                }
+              ]
+            },
+            "player": {
+              "blocked": false,
+              "contacts": []
+            }
+          },
+          "tick": 43
+        }
+      },
+      "events": [
+        {
+          "data": {
+            "boss": [
+              12.457050323486328,
+              5.358749866485596
+            ],
+            "boss_room_id": "hall",
+            "player": [
+              5.632050037384033,
+              4.833749771118164
+            ],
+            "room_id": "hall"
+          },
+          "id": "event_00000",
+          "kind": "spawn",
+          "sequence": 0,
+          "step": 0,
+          "t": 0.0
+        },
+        {
+          "data": {
+            "id": "gate_7"
+          },
+          "id": "event_00001",
+          "kind": "squeeze_start",
+          "sequence": 1,
+          "step": 3,
+          "t": 0.05
+        },
+        {
+          "data": {
+            "id": "gate_7"
+          },
+          "id": "event_00002",
+          "kind": "squeeze_end",
+          "sequence": 2,
+          "step": 42,
+          "t": 0.7
+        },
+        {
+          "data": {
+            "id": "gate_7",
+            "kind": "through"
+          },
+          "id": "event_00003",
+          "kind": "smash_start",
+          "sequence": 3,
+          "step": 65,
+          "t": 1.0833333333333333
+        },
+        {
+          "data": {
+            "by": "boss",
+            "id": "gate_7"
+          },
+          "id": "event_00004",
+          "kind": "portal_open",
+          "sequence": 4,
+          "step": 156,
+          "t": 2.6
+        }
+      ],
+      "raw_sha256": {
+        "request.json": "850a95a23297307ba462543bc4cd0aa3030ea9d9dc80eb72462e030d099c7306",
+        "observation.json": "fcccd12f819a5558eb412dff2fbcc38930f5447062bd56c6f66d6bd130a3d9c4",
+        "godot.log": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410"
+      },
+      "attempt": 10
+    },
+    {
+      "case": "root-03_gate_5",
+      "passed": true,
+      "issues": [],
+      "physics_frames": 71,
+      "checks": {
+        "frozen_package": true,
+        "merge_factors": true,
+        "navigation_ready": true,
+        "no_smash_or_open": true,
+        "normal_paths_and_sweeps": true
+      },
+      "crossed": {
+        "player_walk": {
+          "crossings": [
+            {
+              "portal": "gate_5",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 0.19833300564535955,
+              "xz": [
+                17.606918334960938,
+                6.884492999999999
+              ]
+            }
+          ],
+          "start": {
+            "tick": 2,
+            "xz": [
+              17.606918334960938,
+              6.059493064880371
+            ]
+          },
+          "end": {
+            "tick": 22,
+            "xz": [
+              17.606918334960938,
+              7.726162910461426
+            ]
+          }
+        },
+        "boss_chase": {
+          "crossings": [
+            {
+              "portal": "gate_5",
+              "kind": "normal",
+              "rooms": [
+                "hall",
+                "east_high"
+              ],
+              "t": 0.9291672660362869,
+              "xz": [
+                17.606918334960938,
+                6.884492999999999
+              ]
+            }
+          ],
+          "start": {
+            "tick": 22,
+            "xz": [
+              17.606918334960938,
+              5.759492874145508
+            ]
+          },
+          "end": {
+            "contacts": [],
+            "selection": {
+              "reason": "player_contact_stop",
+              "safe_prefix_m": 0.0007127848267555236
+            },
+            "tick": 71,
+            "waypoint": [
+              17.606918334960938,
+              7.07351016998291
+            ],
+            "xz": [
+              17.606918334960938,
+              7.07351016998291
+            ]
+          }
+        }
+      },
+      "engine": "4.7.2-stable (steam)",
+      "engine_navigation_warnings": [],
+      "geometry": {
+        "engine_settings": {
+          "boss": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.009999999776482582,
+            "node_enabled": true,
+            "server_enabled": true
+          },
+          "player": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.10000000149011612,
+            "node_enabled": true,
+            "server_enabled": true
+          }
+        },
+        "initial": {
+          "opened": false,
+          "paths": {
+            "boss": {
+              "forward": {
+                "from": [
+                  17.606918334960938,
+                  5.759492874145508
+                ],
+                "path": [
+                  [
+                    17.606903076171875,
+                    5.759493827819824
+                  ],
+                  [
+                    17.606918334960938,
+                    8.009492874145508
+                  ]
+                ],
+                "projected_from": [
+                  17.606918334960938,
+                  5.759492874145508
+                ],
+                "projected_to": [
+                  17.606918334960938,
+                  8.009492874145508
+                ],
+                "reaches_target": true,
+                "to": [
+                  17.606918334960938,
+                  8.009492874145508
+                ],
+                "uses_link": true
+              },
+              "reverse": {
+                "from": [
+                  17.606918334960938,
+                  8.009492874145508
+                ],
+                "path": [
+                  [
+                    17.606918334960938,
+                    8.009492874145508
+                  ],
+                  [
+                    17.606903076171875,
+                    5.759493827819824
+                  ]
+                ],
+                "projected_from": [
+                  17.606918334960938,
+                  8.009492874145508
+                ],
+                "projected_to": [
+                  17.606918334960938,
+                  5.759492874145508
+                ],
+                "reaches_target": true,
+                "to": [
+                  17.606918334960938,
+                  5.759492874145508
+                ],
+                "uses_link": true
+              }
+            },
+            "player": {
+              "forward": {
+                "from": [
+                  17.606918334960938,
+                  6.059493064880371
+                ],
+                "path": [
+                  [
+                    17.606914520263672,
+                    6.0594940185546875
+                  ],
+                  [
+                    17.606918334960938,
+                    7.709493160247803
+                  ]
+                ],
+                "projected_from": [
+                  17.606918334960938,
+                  6.059493064880371
+                ],
+                "projected_to": [
+                  17.606918334960938,
+                  7.709493160247803
+                ],
+                "reaches_target": true,
+                "to": [
+                  17.606918334960938,
+                  7.709493160247803
+                ],
+                "uses_link": true
+              },
+              "reverse": {
+                "from": [
+                  17.606918334960938,
+                  7.709493160247803
+                ],
+                "path": [
+                  [
+                    17.606918334960938,
+                    7.709493160247803
+                  ],
+                  [
+                    17.606914520263672,
+                    6.0594940185546875
+                  ]
+                ],
+                "projected_from": [
+                  17.606918334960938,
+                  7.709493160247803
+                ],
+                "projected_to": [
+                  17.606918334960938,
+                  6.059493064880371
+                ],
+                "reaches_target": true,
+                "to": [
+                  17.606918334960938,
+                  6.059493064880371
+                ],
+                "uses_link": true
+              }
+            }
+          },
+          "roles": {
+            "boss": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.009999999776482582,
+              "node_enabled": true,
+              "server_enabled": true
+            },
+            "player": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.10000000149011612,
+              "node_enabled": true,
+              "server_enabled": true
+            }
+          },
+          "sweeps": {
+            "boss": {
+              "blocked": false,
+              "contacts": []
+            },
+            "player": {
+              "blocked": false,
+              "contacts": []
+            }
+          },
+          "tick": 2
+        }
+      },
+      "events": [
+        {
+          "data": {
+            "boss": [
+              11.878649711608887,
+              3.8941500186920166
+            ],
+            "boss_room_id": "hall",
+            "player": [
+              5.05364990234375,
+              3.369149923324585
+            ],
+            "room_id": "hall"
+          },
+          "id": "event_00000",
+          "kind": "spawn",
+          "sequence": 0,
+          "step": 0,
+          "t": 0.0
+        }
+      ],
+      "raw_sha256": {
+        "request.json": "04d1a8fd89ce609c304121fbe229d8ae83afa3cc124df13edba5ae9eafb8448b",
+        "observation.json": "29a495e49e7765471ced53adb899b337287a3cbca65bc6bef0d6ed41faf35b93",
+        "godot.log": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410"
+      },
+      "attempt": 11
+    },
+    {
+      "case": "root-02_gate_2",
+      "passed": true,
+      "issues": [],
+      "physics_frames": 201,
+      "checks": {
+        "chase_reaches_through_gate": true,
+        "frozen_package": true,
+        "initial_boss_blocked": true,
+        "initial_player_blocked": true,
+        "merge_factors": true,
+        "native_smash_duration": true,
+        "navigation_ready": true,
+        "opened_pair_synchronized": true,
+        "player_cannot_open_break": true,
+        "unchanged_boss_start": true
+      },
+      "crossed": {
+        "boss_chase": {
+          "crossings": [
+            {
+              "portal": "gate_2",
+              "kind": "break",
+              "rooms": [
+                "hall",
+                "left_core"
+              ],
+              "t": 2.5958338243654477,
+              "xz": [
+                5.807365894317627,
+                4.0558320000000005
+              ]
+            }
+          ],
+          "start": {
+            "tick": 122,
+            "xz": [
+              5.807365894317627,
+              5.1808319091796875
+            ]
+          },
+          "end": {
+            "contacts": [],
+            "selection": {
+              "reason": "player_contact_stop",
+              "safe_prefix_m": 0.0007127848267555236
+            },
+            "tick": 180,
+            "waypoint": [
+              5.807365894317627,
+              3.866814613342285
+            ],
+            "xz": [
+              5.807365894317627,
+              3.866814613342285
+            ]
+          }
+        },
+        "player_walk": {
+          "crossings": [
+            {
+              "portal": "gate_2",
+              "kind": "break",
+              "rooms": [
+                "hall",
+                "left_core"
+              ],
+              "t": 3.1816663910110643,
+              "xz": [
+                5.807365894317627,
+                4.0558320000000005
+              ]
+            }
+          ],
+          "start": {
+            "tick": 181,
+            "xz": [
+              5.807365894317627,
+              4.880832195281982
+            ]
+          },
+          "end": {
+            "tick": 201,
+            "xz": [
+              5.807365894317627,
+              3.2141647338867188
+            ]
+          }
+        }
+      },
+      "engine": "4.7.2-stable (steam)",
+      "engine_navigation_warnings": [],
+      "geometry": {
+        "after_player_interaction": {
+          "opened": false,
+          "paths": {
+            "boss": {
+              "forward": {
+                "from": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "path": [
+                  [
+                    5.807422637939453,
+                    5.1803436279296875
+                  ],
+                  [
+                    5.874041557312012,
+                    5.180351734161377
+                  ],
+                  [
+                    5.931005477905273,
+                    5.180359363555908
+                  ],
+                  [
+                    5.9751482009887695,
+                    5.180364608764648
+                  ],
+                  [
+                    9.60247802734375,
+                    5.180832386016846
+                  ],
+                  [
+                    9.602519989013672,
+                    2.9308314323425293
+                  ],
+                  [
+                    8.575483322143555,
+                    1.473946452140808
+                  ],
+                  [
+                    6.325483322143555,
+                    1.4739466905593872
+                  ],
+                  [
+                    5.807365894317627,
+                    2.9308319091796875
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "uses_link": false
+              },
+              "reverse": {
+                "from": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "path": [
+                  [
+                    5.807365894317627,
+                    2.9308319091796875
+                  ],
+                  [
+                    6.325483322143555,
+                    1.4739466905593872
+                  ],
+                  [
+                    8.575483322143555,
+                    1.473946452140808
+                  ],
+                  [
+                    9.602519989013672,
+                    2.9308314323425293
+                  ],
+                  [
+                    9.60247802734375,
+                    5.180832386016846
+                  ],
+                  [
+                    5.975150108337402,
+                    5.180365085601807
+                  ],
+                  [
+                    5.931005001068115,
+                    5.18035888671875
+                  ],
+                  [
+                    5.874044418334961,
+                    5.180352210998535
+                  ],
+                  [
+                    5.807422637939453,
+                    5.1803436279296875
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "uses_link": false
+              }
+            },
+            "player": {
+              "forward": {
+                "from": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "path": [
+                  [
+                    5.807366371154785,
+                    4.880832195281982
+                  ],
+                  [
+                    9.602519989013672,
+                    4.880832672119141
+                  ],
+                  [
+                    9.602519989013672,
+                    3.230832099914551
+                  ],
+                  [
+                    8.275483131408691,
+                    1.4739468097686768
+                  ],
+                  [
+                    6.625483512878418,
+                    1.4739469289779663
+                  ],
+                  [
+                    5.807365894317627,
+                    3.230832099914551
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "uses_link": false
+              },
+              "reverse": {
+                "from": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "path": [
+                  [
+                    5.807365894317627,
+                    3.230832099914551
+                  ],
+                  [
+                    6.625483512878418,
+                    1.4739469289779663
+                  ],
+                  [
+                    8.275483131408691,
+                    1.4739468097686768
+                  ],
+                  [
+                    9.602519989013672,
+                    3.230832099914551
+                  ],
+                  [
+                    9.602519989013672,
+                    4.880832672119141
+                  ],
+                  [
+                    5.807366371154785,
+                    4.880832195281982
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "uses_link": false
+              }
+            }
+          },
+          "roles": {
+            "boss": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.009999999776482582,
+              "node_enabled": false,
+              "server_enabled": false
+            },
+            "player": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.10000000149011612,
+              "node_enabled": false,
+              "server_enabled": false
+            }
+          },
+          "sweeps": {
+            "boss": {
+              "blocked": true,
+              "contacts": [
+                {
+                  "layer": 16,
+                  "name": "Player"
+                }
+              ]
+            },
+            "player": {
+              "blocked": true,
+              "contacts": [
+                {
+                  "layer": 1,
+                  "name": "gate_2"
+                }
+              ]
+            }
+          },
+          "tick": 10
+        },
+        "closed": {
+          "opened": false,
+          "paths": {
+            "boss": {
+              "forward": {
+                "from": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "path": [
+                  [
+                    5.807422637939453,
+                    5.1803436279296875
+                  ],
+                  [
+                    5.874041557312012,
+                    5.180351734161377
+                  ],
+                  [
+                    5.931005477905273,
+                    5.180359363555908
+                  ],
+                  [
+                    5.9751482009887695,
+                    5.180364608764648
+                  ],
+                  [
+                    9.60247802734375,
+                    5.180832386016846
+                  ],
+                  [
+                    9.602519989013672,
+                    2.9308314323425293
+                  ],
+                  [
+                    8.575483322143555,
+                    1.473946452140808
+                  ],
+                  [
+                    6.325483322143555,
+                    1.4739466905593872
+                  ],
+                  [
+                    5.807365894317627,
+                    2.9308319091796875
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "uses_link": false
+              },
+              "reverse": {
+                "from": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "path": [
+                  [
+                    5.807365894317627,
+                    2.9308319091796875
+                  ],
+                  [
+                    6.325483322143555,
+                    1.4739466905593872
+                  ],
+                  [
+                    8.575483322143555,
+                    1.473946452140808
+                  ],
+                  [
+                    9.602519989013672,
+                    2.9308314323425293
+                  ],
+                  [
+                    9.60247802734375,
+                    5.180832386016846
+                  ],
+                  [
+                    5.975150108337402,
+                    5.180365085601807
+                  ],
+                  [
+                    5.931005001068115,
+                    5.18035888671875
+                  ],
+                  [
+                    5.874044418334961,
+                    5.180352210998535
+                  ],
+                  [
+                    5.807422637939453,
+                    5.1803436279296875
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "uses_link": false
+              }
+            },
+            "player": {
+              "forward": {
+                "from": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "path": [
+                  [
+                    5.807366371154785,
+                    4.880832195281982
+                  ],
+                  [
+                    9.602519989013672,
+                    4.880832672119141
+                  ],
+                  [
+                    9.602519989013672,
+                    3.230832099914551
+                  ],
+                  [
+                    8.275483131408691,
+                    1.4739468097686768
+                  ],
+                  [
+                    6.625483512878418,
+                    1.4739469289779663
+                  ],
+                  [
+                    5.807365894317627,
+                    3.230832099914551
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "uses_link": false
+              },
+              "reverse": {
+                "from": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "path": [
+                  [
+                    5.807365894317627,
+                    3.230832099914551
+                  ],
+                  [
+                    6.625483512878418,
+                    1.4739469289779663
+                  ],
+                  [
+                    8.275483131408691,
+                    1.4739468097686768
+                  ],
+                  [
+                    9.602519989013672,
+                    3.230832099914551
+                  ],
+                  [
+                    9.602519989013672,
+                    4.880832672119141
+                  ],
+                  [
+                    5.807366371154785,
+                    4.880832195281982
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "uses_link": false
+              }
+            }
+          },
+          "roles": {
+            "boss": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.009999999776482582,
+              "node_enabled": false,
+              "server_enabled": false
+            },
+            "player": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.10000000149011612,
+              "node_enabled": false,
+              "server_enabled": false
+            }
+          },
+          "sweeps": {
+            "boss": {
+              "blocked": true,
+              "contacts": [
+                {
+                  "layer": 1,
+                  "name": "gate_2"
+                }
+              ]
+            },
+            "player": {
+              "blocked": true,
+              "contacts": [
+                {
+                  "layer": 1,
+                  "name": "gate_2"
+                }
+              ]
+            }
+          },
+          "tick": 2
+        },
+        "engine_settings": {
+          "boss": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.009999999776482582,
+            "node_enabled": false,
+            "server_enabled": false
+          },
+          "player": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.10000000149011612,
+            "node_enabled": false,
+            "server_enabled": false
+          }
+        },
+        "initial_chase": {
+          "from": [
+            5.807365894317627,
+            5.1808319091796875
+          ],
+          "path": [
+            [
+              5.807422637939453,
+              5.1803436279296875
+            ],
+            [
+              5.874041557312012,
+              5.180351734161377
+            ],
+            [
+              5.931005477905273,
+              5.180359363555908
+            ],
+            [
+              5.9751482009887695,
+              5.180364608764648
+            ],
+            [
+              9.60247802734375,
+              5.180832386016846
+            ],
+            [
+              9.602519989013672,
+              2.9308314323425293
+            ],
+            [
+              8.575483322143555,
+              1.473946452140808
+            ],
+            [
+              6.325483322143555,
+              1.4739466905593872
+            ],
+            [
+              5.807365894317627,
+              2.9308319091796875
+            ]
+          ],
+          "projected_from": [
+            5.807365894317627,
+            5.1808319091796875
+          ],
+          "projected_to": [
+            5.807365894317627,
+            2.9308319091796875
+          ],
+          "reaches_target": true,
+          "to": [
+            5.807365894317627,
+            2.9308319091796875
+          ],
+          "uses_link": false
+        },
+        "open_chase": {
+          "from": [
+            5.807365894317627,
+            5.1808319091796875
+          ],
+          "path": [
+            [
+              5.807422637939453,
+              5.1803436279296875
+            ],
+            [
+              5.807365894317627,
+              2.9308319091796875
+            ]
+          ],
+          "projected_from": [
+            5.807365894317627,
+            5.1808319091796875
+          ],
+          "projected_to": [
+            5.807365894317627,
+            2.9308319091796875
+          ],
+          "reaches_target": true,
+          "to": [
+            5.807365894317627,
+            2.9308319091796875
+          ],
+          "uses_link": true
+        },
+        "open_command": {
+          "boss": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.009999999776482582,
+            "node_enabled": true,
+            "server_enabled": false
+          },
+          "player": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.10000000149011612,
+            "node_enabled": true,
+            "server_enabled": false
+          },
+          "tick": 121
+        },
+        "open_synced": {
+          "opened": true,
+          "paths": {
+            "boss": {
+              "forward": {
+                "from": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "path": [
+                  [
+                    5.807422637939453,
+                    5.1803436279296875
+                  ],
+                  [
+                    5.807365894317627,
+                    2.9308319091796875
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "uses_link": true
+              },
+              "reverse": {
+                "from": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "path": [
+                  [
+                    5.807365894317627,
+                    2.9308319091796875
+                  ],
+                  [
+                    5.807422637939453,
+                    5.1803436279296875
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  2.9308319091796875
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  5.1808319091796875
+                ],
+                "uses_link": true
+              }
+            },
+            "player": {
+              "forward": {
+                "from": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "path": [
+                  [
+                    5.807366371154785,
+                    4.880832195281982
+                  ],
+                  [
+                    5.807365894317627,
+                    3.230832099914551
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "uses_link": true
+              },
+              "reverse": {
+                "from": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "path": [
+                  [
+                    5.807365894317627,
+                    3.230832099914551
+                  ],
+                  [
+                    5.807366371154785,
+                    4.880832195281982
+                  ]
+                ],
+                "projected_from": [
+                  5.807365894317627,
+                  3.230832099914551
+                ],
+                "projected_to": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "reaches_target": true,
+                "to": [
+                  5.807365894317627,
+                  4.880832195281982
+                ],
+                "uses_link": true
+              }
+            }
+          },
+          "roles": {
+            "boss": {
+              "link_exists": true,
+              "link_iteration": 2,
+              "map_iteration": 3,
+              "merge_factor": 0.009999999776482582,
+              "node_enabled": true,
+              "server_enabled": true
+            },
+            "player": {
+              "link_exists": true,
+              "link_iteration": 2,
+              "map_iteration": 3,
+              "merge_factor": 0.10000000149011612,
+              "node_enabled": true,
+              "server_enabled": true
+            }
+          },
+          "sweeps": {},
+          "tick": 122
+        }
+      },
+      "events": [
+        {
+          "data": {
+            "boss": [
+              12.457050323486328,
+              5.358749866485596
+            ],
+            "boss_room_id": "hall",
+            "player": [
+              5.632050037384033,
+              4.833749771118164
+            ],
+            "room_id": "hall"
+          },
+          "id": "event_00000",
+          "kind": "spawn",
+          "sequence": 0,
+          "step": 0,
+          "t": 0.0
+        },
+        {
+          "data": {
+            "id": "gate_2",
+            "kind": "break"
+          },
+          "id": "event_00001",
+          "kind": "smash_start",
+          "sequence": 1,
+          "step": 12,
+          "t": 0.2
+        },
+        {
+          "data": {
+            "by": "boss",
+            "id": "gate_2"
+          },
+          "id": "event_00002",
+          "kind": "portal_open",
+          "sequence": 2,
+          "step": 121,
+          "t": 2.0166666666666666
+        }
+      ],
+      "raw_sha256": {
+        "request.json": "667ee632b831839bf38fe01fe931eda988e634debe90f8c97f4738e6d0805036",
+        "observation.json": "78fa9b8165a2cd458d920a9793392b5ef0895b7977b7214111950e256753379f",
+        "godot.log": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410"
+      },
+      "attempt": 12
+    },
+    {
+      "case": "root-02_gate_5",
+      "passed": true,
+      "issues": [],
+      "physics_frames": 158,
+      "checks": {
+        "alternate_normal_route": true,
+        "ballistic_aperture": true,
+        "frozen_package": true,
+        "merge_factors": true,
+        "native_vault_completed": true,
+        "navigation_ready": true,
+        "window_physically_closed": true,
+        "window_stays_boss_blocked": true
+      },
+      "crossed": {
+        "player_vault": {
+          "crossings": [
+            {
+              "portal": "gate_5",
+              "kind": "window",
+              "rooms": [
+                "hall",
+                "north"
+              ],
+              "t": 0.3749999761362699,
+              "xz": [
+                9.922359466552734,
+                10.6439175
+              ]
+            }
+          ],
+          "start": {
+            "tick": 3,
+            "xz": [
+              9.922359466552734,
+              9.818917274475098
+            ]
+          },
+          "end": {
+            "tick": 42,
+            "xz": [
+              9.922359466552734,
+              11.468917846679688
+            ]
+          }
+        }
+      },
+      "engine": "4.7.2-stable (steam)",
+      "engine_navigation_warnings": [],
+      "geometry": {
+        "ballistic": {
+          "lintel_hit": "gate_5_frame",
+          "opening_hit": "",
+          "sill_hit": "gate_5_frame"
+        },
+        "engine_settings": {
+          "boss": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.009999999776482582,
+            "node_enabled": false,
+            "server_enabled": false
+          },
+          "player": {
+            "link_exists": true,
+            "link_iteration": 1,
+            "map_iteration": 2,
+            "merge_factor": 0.10000000149011612,
+            "node_enabled": true,
+            "server_enabled": true
+          }
+        },
+        "window_after_vault": {
+          "opened": false,
+          "paths": {
+            "boss": {
+              "forward": {
+                "from": [
+                  9.922359466552734,
+                  9.518917083740234
+                ],
+                "path": [
+                  [
+                    9.92236042022705,
+                    9.518917083740234
+                  ],
+                  [
+                    9.922359466552734,
+                    9.601417541503906
+                  ]
+                ],
+                "projected_from": [
+                  9.922359466552734,
+                  9.518917083740234
+                ],
+                "projected_to": [
+                  9.922359466552734,
+                  11.768917083740234
+                ],
+                "reaches_target": false,
+                "to": [
+                  9.922359466552734,
+                  11.768917083740234
+                ],
+                "uses_link": false
+              },
+              "reverse": {
+                "from": [
+                  9.922359466552734,
+                  11.768917083740234
+                ],
+                "path": [
+                  [
+                    9.922358512878418,
+                    11.768917083740234
+                  ],
+                  [
+                    9.922359466552734,
+                    11.686417579650879
+                  ]
+                ],
+                "projected_from": [
+                  9.922359466552734,
+                  11.768917083740234
+                ],
+                "projected_to": [
+                  9.922359466552734,
+                  9.518917083740234
+                ],
+                "reaches_target": false,
+                "to": [
+                  9.922359466552734,
+                  9.518917083740234
+                ],
+                "uses_link": false
+              }
+            },
+            "player": {
+              "forward": {
+                "from": [
+                  9.922359466552734,
+                  9.818917274475098
+                ],
+                "path": [
+                  [
+                    9.922359466552734,
+                    9.818917274475098
+                  ],
+                  [
+                    9.92236042022705,
+                    11.468917846679688
+                  ]
+                ],
+                "projected_from": [
+                  9.922359466552734,
+                  9.818917274475098
+                ],
+                "projected_to": [
+                  9.922359466552734,
+                  11.468917846679688
+                ],
+                "reaches_target": true,
+                "to": [
+                  9.922359466552734,
+                  11.468917846679688
+                ],
+                "uses_link": true
+              },
+              "reverse": {
+                "from": [
+                  9.922359466552734,
+                  11.468917846679688
+                ],
+                "path": [
+                  [
+                    9.92236042022705,
+                    11.468917846679688
+                  ],
+                  [
+                    9.922359466552734,
+                    9.818917274475098
+                  ]
+                ],
+                "projected_from": [
+                  9.922359466552734,
+                  11.468917846679688
+                ],
+                "projected_to": [
+                  9.922359466552734,
+                  9.818917274475098
+                ],
+                "reaches_target": true,
+                "to": [
+                  9.922359466552734,
+                  9.818917274475098
+                ],
+                "uses_link": true
+              }
+            }
+          },
+          "roles": {
+            "boss": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.009999999776482582,
+              "node_enabled": false,
+              "server_enabled": false
+            },
+            "player": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.10000000149011612,
+              "node_enabled": true,
+              "server_enabled": true
+            }
+          },
+          "sweeps": {
+            "boss": {
+              "blocked": true,
+              "contacts": [
+                {
+                  "layer": 4,
+                  "name": "gate_5_boss"
+                }
+              ]
+            },
+            "player": {
+              "blocked": true,
+              "contacts": [
+                {
+                  "layer": 2,
+                  "name": "gate_5_player"
+                }
+              ]
+            }
+          },
+          "tick": 158
+        },
+        "window_held": {
+          "opened": false,
+          "paths": {
+            "boss": {
+              "forward": {
+                "from": [
+                  9.922359466552734,
+                  9.518917083740234
+                ],
+                "path": [
+                  [
+                    9.92236042022705,
+                    9.518917083740234
+                  ],
+                  [
+                    9.922359466552734,
+                    9.601417541503906
+                  ]
+                ],
+                "projected_from": [
+                  9.922359466552734,
+                  9.518917083740234
+                ],
+                "projected_to": [
+                  9.922359466552734,
+                  11.768917083740234
+                ],
+                "reaches_target": false,
+                "to": [
+                  9.922359466552734,
+                  11.768917083740234
+                ],
+                "uses_link": false
+              },
+              "reverse": {
+                "from": [
+                  9.922359466552734,
+                  11.768917083740234
+                ],
+                "path": [
+                  [
+                    9.922358512878418,
+                    11.768917083740234
+                  ],
+                  [
+                    9.922359466552734,
+                    11.686417579650879
+                  ]
+                ],
+                "projected_from": [
+                  9.922359466552734,
+                  11.768917083740234
+                ],
+                "projected_to": [
+                  9.922359466552734,
+                  9.518917083740234
+                ],
+                "reaches_target": false,
+                "to": [
+                  9.922359466552734,
+                  9.518917083740234
+                ],
+                "uses_link": false
+              }
+            },
+            "player": {
+              "forward": {
+                "from": [
+                  9.922359466552734,
+                  9.818917274475098
+                ],
+                "path": [
+                  [
+                    9.922359466552734,
+                    9.818917274475098
+                  ],
+                  [
+                    9.92236042022705,
+                    11.468917846679688
+                  ]
+                ],
+                "projected_from": [
+                  9.922359466552734,
+                  9.818917274475098
+                ],
+                "projected_to": [
+                  9.922359466552734,
+                  11.468917846679688
+                ],
+                "reaches_target": true,
+                "to": [
+                  9.922359466552734,
+                  11.468917846679688
+                ],
+                "uses_link": true
+              },
+              "reverse": {
+                "from": [
+                  9.922359466552734,
+                  11.468917846679688
+                ],
+                "path": [
+                  [
+                    9.92236042022705,
+                    11.468917846679688
+                  ],
+                  [
+                    9.922359466552734,
+                    9.818917274475098
+                  ]
+                ],
+                "projected_from": [
+                  9.922359466552734,
+                  11.468917846679688
+                ],
+                "projected_to": [
+                  9.922359466552734,
+                  9.818917274475098
+                ],
+                "reaches_target": true,
+                "to": [
+                  9.922359466552734,
+                  9.818917274475098
+                ],
+                "uses_link": true
+              }
+            }
+          },
+          "roles": {
+            "boss": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.009999999776482582,
+              "node_enabled": false,
+              "server_enabled": false
+            },
+            "player": {
+              "link_exists": true,
+              "link_iteration": 1,
+              "map_iteration": 2,
+              "merge_factor": 0.10000000149011612,
+              "node_enabled": true,
+              "server_enabled": true
+            }
+          },
+          "sweeps": {
+            "boss": {
+              "blocked": true,
+              "contacts": [
+                {
+                  "layer": 4,
+                  "name": "gate_5_boss"
+                }
+              ]
+            },
+            "player": {
+              "blocked": true,
+              "contacts": [
+                {
+                  "layer": 2,
+                  "name": "gate_5_player"
+                }
+              ]
+            }
+          },
+          "tick": 2
+        }
+      },
+      "events": [
+        {
+          "data": {
+            "boss": [
+              12.457050323486328,
+              5.358749866485596
+            ],
+            "boss_room_id": "hall",
+            "player": [
+              5.632050037384033,
+              4.833749771118164
+            ],
+            "room_id": "hall"
+          },
+          "id": "event_00000",
+          "kind": "spawn",
+          "sequence": 0,
+          "step": 0,
+          "t": 0.0
+        },
+        {
+          "data": {
+            "id": "gate_5"
+          },
+          "id": "event_00001",
+          "kind": "vault_start",
+          "sequence": 1,
+          "step": 3,
+          "t": 0.05
+        },
+        {
+          "data": {
+            "id": "gate_5"
+          },
+          "id": "event_00002",
+          "kind": "vault_end",
+          "sequence": 2,
+          "step": 42,
+          "t": 0.7
+        }
+      ],
+      "raw_sha256": {
+        "request.json": "46abf2957cd96818bcb3300154bbdb46ec72c84b4c68054aa20d50a09a56c53c",
+        "observation.json": "6378df9e0207c6ec05f92b2ef959db3a0a9dbdf3e3f0ed14182c441b039eb799",
+        "godot.log": "24e5fd453b55e5764cb4be2d250443ff3f7cbf8a02a25550bad20012d3c33410"
+      },
+      "attempt": 13
+    }
+  ],
+  "mechanism_accepted": true,
+  "evaluation_admitted": false,
+  "training_admitted": false,
+  "depthmap_calls": 0,
+  "battle_evaluations": 0,
+  "evolution_requests": 0,
+  "training_requests": 0
+}

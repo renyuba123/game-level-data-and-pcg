@@ -112,3 +112,11 @@ $env:OPENBLAS_NUM_THREADS = '1'
 ```powershell
 & $pcgPython -X utf8 -B -m learning_pcg.pcgrl.v2.combat_audit
 ```
+
+## 6.8.2c 固定输入辨因
+
+沿用本节 Python 环境。对已完成归档执行 `verify` 可重新核对真实回放和轻量对照，重复核验无需再开局。使用 `prepare` 可核对冻结方案。原批准预算已使用 8/8，不另建输出目录启动新的试验。 [固定输入报告](../reports/combat_v3/PHASE68_FIXED_INPUT_DIAGNOSIS.md)
+
+```powershell
+& $pcgPython -X utf8 -B -m learning_pcg.pcgrl.v2.fixed_input verify
+```

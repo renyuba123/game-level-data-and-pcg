@@ -1,0 +1,25 @@
+{
+  "schema": "phase72-multiscale-nav4/1",
+  "parents": ["root-01.1", "root-07.1"],
+  "geometry_run": "phase71_multiscale_geometry_v1",
+  "selection": {
+    "A": ["wing_resize", "A"],
+    "B": ["wing_resize", "B"],
+    "C": ["envelope_reshape", "B"],
+    "D": ["region_repartition", "B"]
+  },
+  "mixed_sequences": [
+    ["wing_resize", "local"],
+    ["local", "envelope_reshape"],
+    ["wing_resize", "region_repartition", "local", "envelope_reshape"],
+    ["envelope_reshape", "shift_opening", "wing_resize", "region_repartition"]
+  ],
+  "sequence_replicates": 2,
+  "mixed_seed": 720260,
+  "attempt_limit": 8,
+  "mixed_request_cap": 60,
+  "depthmap_launch_cap": 80,
+  "new_battle_cap": 96,
+  "godot_launch_cap": 100,
+  "legacy_nav4_protocol_sha256": "080c1e2ce1927c94df45d5115e2a22a5ccd6a78a6ad961362d33abdffbf94cd4"
+}

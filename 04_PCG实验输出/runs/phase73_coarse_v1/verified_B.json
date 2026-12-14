@@ -1,0 +1,163 @@
+{
+  "B-1-00": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "cf100ab3a3bfcd1875bebdaf5567cf4aeb83b7cc0d9a28fc6c3cc656fbe95818",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-1-01": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "546c2e45fe3c16bf1b41c694d5b73ae00424e8624dbcde5f3b14c762099c43b3",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-1-03": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "f0e8d168a926828c3f92a9c4c9716436ad5f165906419df413189d3d1a532954",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-1-04": {
+    "status": "UNCERTAIN",
+    "certificate": "0b7f7958ea3b42e72badd232b98ab97cf713c63c339d6936f5e14d9b0a416292",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-1-05": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "60c25084f8f1358e5a46dbac5ce49f2498e3e843937ea936cad1813d388c0ebe",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-1-06": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "0f413337f3034a01bab066e73463e9940afbf3303ea3875e2065729bbb63c55b",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-1-07": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "d1f72690086154abd3cfc46429023d9fa089139b907ce7831a51decd92a6abe1",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-2-00": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "67dc28cb12064037878aae3cf782039cb69bfbc0ed2c03701e205e0302d77fdb",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-2-01": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "1afbb5f42d5479464f25002cb8acce2fc93a287655e63168fd714100f3d38f13",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-2-02": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "e7ed9484f5b57ae2e4018b78bab5d4a67c1d712843ac13cb64fd01bb5b5cb573",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-2-03": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "3c4c7815e8575f1e8c8915a16aa0819e013af9169f355d1ca2842088cb1c1b3c",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-2-04": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "3d46cf3a4a9d8dbd6aa5e3953211fa9c55c653702dcd778a54b653fda6407697",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-2-05": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "f4f69272cc2974b9b92776903a20d5c91cf3abb6c5abce65d585531ae96cd3f4",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-2-06": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "4a06fad04d1902e06ab69b6f516a8457ddec5a07fc33ee8ff92c9a0360d18cf0",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-2-07": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "b0134cc8812277b1ba01f696910330f1721a762bda151dbe19e38e73dadd5df2",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-3-00": {
+    "status": "MECHANISM_INVALID",
+    "certificate": "99d8d30bf609276204ee6532149ece9188338f112de497377eeb39d576d837bd",
+    "episodes": 12,
+    "gate": false,
+    "scores_recomputed": false
+  },
+  "B-3-01": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "4cc4c08f4a6baa9e4a808a8b523434934d0817ba8dd7e13402e0d1c281684fd0",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-3-02": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "8d317d21db0a84c593269780bcc34c46d88b065a06860da4c0f3dbad4ff31ba6",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-3-03": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "d916dfad27af668d3e13aae95f1569c006bf9e09a2d88ecdc83277bdb5c36a47",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-3-04": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "e6e92b5000918c21e8d9730ce09e19bd779c8ae2d946b37f023174229c96d667",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-3-05": {
+    "status": "MECHANISM_INVALID",
+    "certificate": "5c5f3b642ec42ad0ed6e168b39b20923996ca8a0313037bf5d1f757dee53a94f",
+    "episodes": 12,
+    "gate": false,
+    "scores_recomputed": false
+  },
+  "B-3-06": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "f516e0c0faa9ba77d6e01d7b310c2675b5011d1e71d50806a8c4e3474ffa6819",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  },
+  "B-3-07": {
+    "status": "COMPLETE_DRAFT",
+    "certificate": "370d2f0df296be3b4e095fd5735efb77df51ff24682d20956f5cd162737df8f8",
+    "episodes": 12,
+    "gate": true,
+    "scores_recomputed": true
+  }
+}
