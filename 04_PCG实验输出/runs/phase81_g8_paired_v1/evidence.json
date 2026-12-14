@@ -1,0 +1,12 @@
+{
+  "sha256": "435c59822c959c3b837de6640e29534095d5a1ab5919b15da7c76fa5c799d582",
+  "distinct": 225,
+  "reviews": 25,
+  "passed": 197,
+  "blocked": 28,
+  "findings": {
+    "navigation_warning": 84,
+    "navigation_or_collision_violation": 29,
+    "outside_range_waypoint_oscillation": 1
+  }
+}

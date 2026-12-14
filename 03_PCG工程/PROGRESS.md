@@ -1,5 +1,7 @@
 # 鼠王关 PCG 开发进度
 
+**Phase 8.1 真实归档。** 登记 56ecfeb。phase81_g8_paired_v1 的四次搜索均完成。phase81_run resume 最终只读回已完成证书并提交末代。phase81_bundle --build 独立校验 36 份代档、233 张平面，phase81_receipts --build 核对 225 份子代证书及 25 份复核材料。256 槽，221 张新增实评，Godot 2652、DepthmapX 2210、诊断启动 0。保留 28 项机制拒绝，原判据、权重与 G3 未动。
+
 **Phase 8.1 预登记。** 工程提交 831a0fd。phase81 register 通过，归档 phase81_g8_paired_v1，登记 SHA-256 1a3d2eec9a2e9a5c6035f352feddab06013689c91572c5d727bdb547e6c2c432。96 局 G0 一致。单元回归 32 项及配对冒烟 5 项通过。详见 [预登记](reports/combat_v3/PHASE81_G8_PAIRED_PROTOCOL.md)。下一步使用 phase81 run。
 
 **Phase 8.1 工程接入。** 新增 phase81 独立入口，复用 G3 分发、选择与 Nav4。python -B -m unittest full_pcg.test_phase81 的 5 项通过，隔离夹具验证 G8、亲代时序、拒绝恢复、预算和缓存，旧 B/G1 一份证书只读复算 12 局通过。修正续跑时已耗启动的预留核算。尚未开始新战斗。

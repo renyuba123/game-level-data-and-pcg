@@ -178,3 +178,6 @@
 !/runs/phase81_g8_paired_v1/plans.json.gz
 !/runs/phase81_g8_paired_v1/learning.json.gz
 !/runs/phase81_g8_paired_v1/quality.json
+!/runs/phase81_g8_paired_v1/bundle.json
+!/runs/phase81_g8_paired_v1/certificates.json.gz
+!/runs/phase81_g8_paired_v1/evidence.json
