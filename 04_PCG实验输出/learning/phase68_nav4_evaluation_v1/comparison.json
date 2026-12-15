@@ -1,0 +1,1902 @@
+{
+  "schema": "phase68-nav4-frozen-evaluation/1/comparison",
+  "first_gate": {
+    "passed": true,
+    "layout": "root-07.1",
+    "battles": 12,
+    "findings": {},
+    "episode_hashes": {
+      "root-07.1/output_0": "cd644204fa04addd8a4eba0b30f649cd116953e7132b746f22d4b5d5948e8320",
+      "root-07.1/output_1": "106e9d7befc5219e5760e6edce8837f60de02a4a5c81f25f25ba7fb021840221",
+      "root-07.1/output_2": "2a61bbbc40026353deaefe50609fbd4753be993750deb3c77aa0219a4d2b3a85",
+      "root-07.1/output_3": "8e99e86ab7748c1dbdb535771c9c13640de297f626b66c9e5bdb2243d1d8ab54",
+      "root-07.1/occlusion_0": "61d77b8fb419f4dc1bb2de433ffc9060aa6b8d332e562669ed1467c9a1ede416",
+      "root-07.1/occlusion_1": "ef3932c52ebe87c585065ed62b9eb24afd1106c6cf289225595aaad38abeae0c",
+      "root-07.1/occlusion_2": "f5d6eecbe9da65f0f6a0d121a056e787006efe0496c85ec1cc4494cad90c9d43",
+      "root-07.1/occlusion_3": "a8f834a312487142de18d17d451b0820576f8a51b4a72de16a1c2c8d920dbfed",
+      "root-07.1/supply_0": "d4ac49e79cb8e63787ea0ace7457d3a5f59f2c5bd020cb0ee40756609c09931d",
+      "root-07.1/supply_1": "b2fb711eda06685239beaeb012fb8f98f3e8b33dbcda6890fcbc353a911ac8eb",
+      "root-07.1/supply_2": "f8f141681dc196571270860b66c1f0b176562eac11eae2f5a33cf7cbd57fa2c3",
+      "root-07.1/supply_3": "232246f9ac31e51c11f99d7e1844c3ec1cf40fc51bfcbc6faa9c9d368ae7b8f1"
+    }
+  },
+  "maps": [
+    {
+      "node": "root-07.1",
+      "historical": {
+        "axes": {
+          "S": 88.18102130294679,
+          "F": 42.35094934964728,
+          "P": 60.08642441452164,
+          "D": 23.85816998928319
+        },
+        "complete_axes": true,
+        "rank_eligible": true,
+        "wins": 4,
+        "outcomes": {
+          "death": 8,
+          "victory": 4
+        },
+        "phase2": 11,
+        "Q": 50.84754679003169,
+        "score_status": "UNCERTAIN",
+        "missing_measurements": [],
+        "status_reasons": [
+          "upstream_uncertain"
+        ]
+      },
+      "nav4": {
+        "axes": {
+          "S": 88.18102130294679,
+          "F": 58.791268999240636,
+          "P": 66.537260219512,
+          "D": 23.435373823836606
+        },
+        "complete_axes": true,
+        "rank_eligible": true,
+        "wins": 6,
+        "outcomes": {
+          "death": 6,
+          "victory": 6
+        },
+        "phase2": 11,
+        "Q": 58.452350175797164,
+        "score_status": "UNCERTAIN",
+        "missing_measurements": [],
+        "status_reasons": [
+          "upstream_uncertain"
+        ]
+      },
+      "original_behavior": {
+        "battles": 12,
+        "outcomes": {
+          "death": 8,
+          "victory": 4
+        },
+        "phase2": 11,
+        "boss_crossings": 72,
+        "boss_hp_depleted": 8826.0,
+        "duration_s": 510.3,
+        "stall_s": 0,
+        "oscillation_s": 1.0166666666666666
+      },
+      "nav4_behavior": {
+        "battles": 12,
+        "outcomes": {
+          "death": 6,
+          "victory": 6
+        },
+        "phase2": 11,
+        "boss_crossings": 81,
+        "boss_hp_depleted": 9928.0,
+        "duration_s": 506.5833333333333,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "nav3_paired": {
+        "battles": 5,
+        "outcomes": {
+          "victory": 3,
+          "death": 2
+        },
+        "phase2": 5,
+        "boss_crossings": 31,
+        "boss_hp_depleted": 4153.0,
+        "duration_s": 231.16666666666666,
+        "stall_s": 0,
+        "oscillation_s": 2.1333333333333333
+      },
+      "nav4_paired": {
+        "battles": 5,
+        "outcomes": {
+          "death": 4,
+          "victory": 1
+        },
+        "phase2": 4,
+        "boss_crossings": 25,
+        "boss_hp_depleted": 3469.0,
+        "duration_s": 187.45,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "episodes": [
+        {
+          "case": "output_0",
+          "historical_result": "death",
+          "nav4_result": "death",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 347.0,
+          "nav4_boss_hp": 41.0,
+          "historical_duration_s": 32.38333333333333,
+          "nav4_duration_s": 56.766666666666666,
+          "nav4_boss_passages": 8,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "cd644204fa04addd8a4eba0b30f649cd116953e7132b746f22d4b5d5948e8320",
+          "mechanism_issues": [],
+          "nav3_result": "victory"
+        },
+        {
+          "case": "output_1",
+          "historical_result": "death",
+          "nav4_result": "victory",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 245.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 41.516666666666666,
+          "nav4_duration_s": 55.68333333333333,
+          "nav4_boss_passages": 9,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "106e9d7befc5219e5760e6edce8837f60de02a4a5c81f25f25ba7fb021840221",
+          "mechanism_issues": [],
+          "nav3_result": "victory"
+        },
+        {
+          "case": "output_2",
+          "historical_result": "death",
+          "nav4_result": "death",
+          "historical_phase": 2,
+          "nav4_phase": 1,
+          "historical_boss_hp": 347.0,
+          "nav4_boss_hp": 643.0,
+          "historical_duration_s": 32.38333333333333,
+          "nav4_duration_s": 13.716666666666667,
+          "nav4_boss_passages": 0,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "2a61bbbc40026353deaefe50609fbd4753be993750deb3c77aa0219a4d2b3a85",
+          "mechanism_issues": [],
+          "nav3_result": "victory"
+        },
+        {
+          "case": "output_3",
+          "historical_result": "death",
+          "nav4_result": "victory",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 643.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 27.4,
+          "nav4_duration_s": 40.56666666666666,
+          "nav4_boss_passages": 6,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "8e99e86ab7748c1dbdb535771c9c13640de297f626b66c9e5bdb2243d1d8ab54",
+          "mechanism_issues": []
+        },
+        {
+          "case": "occlusion_0",
+          "historical_result": "death",
+          "nav4_result": "death",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 398.0,
+          "nav4_boss_hp": 500.0,
+          "historical_duration_s": 25.8,
+          "nav4_duration_s": 23.016666666666666,
+          "nav4_boss_passages": 4,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "61d77b8fb419f4dc1bb2de433ffc9060aa6b8d332e562669ed1467c9a1ede416",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "occlusion_1",
+          "historical_result": "death",
+          "nav4_result": "death",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 398.0,
+          "nav4_boss_hp": 194.0,
+          "historical_duration_s": 25.8,
+          "nav4_duration_s": 41.5,
+          "nav4_boss_passages": 9,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "ef3932c52ebe87c585065ed62b9eb24afd1106c6cf289225595aaad38abeae0c",
+          "mechanism_issues": []
+        },
+        {
+          "case": "occlusion_2",
+          "historical_result": "victory",
+          "nav4_result": "victory",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 0.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 37.333333333333336,
+          "nav4_duration_s": 41.11666666666667,
+          "nav4_boss_passages": 9,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "f5d6eecbe9da65f0f6a0d121a056e787006efe0496c85ec1cc4494cad90c9d43",
+          "mechanism_issues": []
+        },
+        {
+          "case": "occlusion_3",
+          "historical_result": "death",
+          "nav4_result": "death",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 449.0,
+          "nav4_boss_hp": 347.0,
+          "historical_duration_s": 25.8,
+          "nav4_duration_s": 25.75,
+          "nav4_boss_passages": 5,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "a8f834a312487142de18d17d451b0820576f8a51b4a72de16a1c2c8d920dbfed",
+          "mechanism_issues": []
+        },
+        {
+          "case": "supply_0",
+          "historical_result": "victory",
+          "nav4_result": "death",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 0.0,
+          "nav4_boss_hp": 347.0,
+          "historical_duration_s": 65.81666666666666,
+          "nav4_duration_s": 38.266666666666666,
+          "nav4_boss_passages": 4,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "d4ac49e79cb8e63787ea0ace7457d3a5f59f2c5bd020cb0ee40756609c09931d",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "supply_1",
+          "historical_result": "victory",
+          "nav4_result": "victory",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 0.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 72.15,
+          "nav4_duration_s": 44.46666666666667,
+          "nav4_boss_passages": 7,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "b2fb711eda06685239beaeb012fb8f98f3e8b33dbcda6890fcbc353a911ac8eb",
+          "mechanism_issues": []
+        },
+        {
+          "case": "supply_2",
+          "historical_result": "victory",
+          "nav4_result": "victory",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 0.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 70.85,
+          "nav4_duration_s": 59.166666666666664,
+          "nav4_boss_passages": 11,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "f8f141681dc196571270860b66c1f0b176562eac11eae2f5a33cf7cbd57fa2c3",
+          "mechanism_issues": []
+        },
+        {
+          "case": "supply_3",
+          "historical_result": "death",
+          "nav4_result": "victory",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 347.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 53.06666666666666,
+          "nav4_duration_s": 66.56666666666666,
+          "nav4_boss_passages": 9,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "232246f9ac31e51c11f99d7e1844c3ec1cf40fc51bfcbc6faa9c9d368ae7b8f1",
+          "mechanism_issues": []
+        }
+      ],
+      "deltas": {
+        "S": 0.0,
+        "F": 16.440319649593356,
+        "P": 6.450835804990369,
+        "D": -0.4227961654465844
+      }
+    },
+    {
+      "node": "root-01.1",
+      "historical": {
+        "axes": {
+          "S": 84.02866391592454,
+          "F": 12.5,
+          "P": 19.968738474343137,
+          "D": null
+        },
+        "complete_axes": false,
+        "rank_eligible": false,
+        "wins": 0,
+        "outcomes": {
+          "timeout": 12
+        },
+        "phase2": 1,
+        "Q": null,
+        "score_status": "UNCERTAIN",
+        "missing_measurements": [
+          "alternative_use",
+          "destruction_use",
+          "firing_position_diversity",
+          "route_difference"
+        ],
+        "status_reasons": [
+          "missing_required_measurements"
+        ]
+      },
+      "nav4": {
+        "axes": {
+          "S": 84.02866391592454,
+          "F": 65.73477366255143,
+          "P": 81.94618732948814,
+          "D": 24.26108008830028
+        },
+        "complete_axes": true,
+        "rank_eligible": true,
+        "wins": 8,
+        "outcomes": {
+          "victory": 8,
+          "death": 4
+        },
+        "phase2": 12,
+        "Q": 65.04754258578818,
+        "score_status": "UNCERTAIN",
+        "missing_measurements": [],
+        "status_reasons": [
+          "upstream_uncertain"
+        ]
+      },
+      "original_behavior": {
+        "battles": 12,
+        "outcomes": {
+          "timeout": 12
+        },
+        "phase2": 1,
+        "boss_crossings": 0,
+        "boss_hp_depleted": 3815.0,
+        "duration_s": 2160.0,
+        "stall_s": 1930.1,
+        "oscillation_s": 0
+      },
+      "nav4_behavior": {
+        "battles": 12,
+        "outcomes": {
+          "victory": 8,
+          "death": 4
+        },
+        "phase2": 12,
+        "boss_crossings": 79,
+        "boss_hp_depleted": 11173.0,
+        "duration_s": 437.25,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "nav3_paired": {
+        "battles": 12,
+        "outcomes": {
+          "victory": 8,
+          "death": 4
+        },
+        "phase2": 9,
+        "boss_crossings": 75,
+        "boss_hp_depleted": 9826.0,
+        "duration_s": 344.76666666666665,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "nav4_paired": {
+        "battles": 12,
+        "outcomes": {
+          "victory": 8,
+          "death": 4
+        },
+        "phase2": 12,
+        "boss_crossings": 79,
+        "boss_hp_depleted": 11173.0,
+        "duration_s": 437.25,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "episodes": [
+        {
+          "case": "output_0",
+          "historical_result": "timeout",
+          "nav4_result": "victory",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 541.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 33.483333333333334,
+          "nav4_boss_passages": 6,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "dd55820e7eff3f8b18bc4cb8bfdd842360ef519c08f627eaf0bfe1339f715390",
+          "mechanism_issues": [],
+          "nav3_result": "victory"
+        },
+        {
+          "case": "output_1",
+          "historical_result": "timeout",
+          "nav4_result": "victory",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 847.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 34.9,
+          "nav4_boss_passages": 9,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "83c718bc5e685fb1009095a5bbe37799ab0d5ff4ebd24db52d94a12e8d02706d",
+          "mechanism_issues": [],
+          "nav3_result": "victory"
+        },
+        {
+          "case": "output_2",
+          "historical_result": "timeout",
+          "nav4_result": "victory",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 745.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 30.53333333333333,
+          "nav4_boss_passages": 5,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "373c1d90f7523c1d446fc37973c131fc176e983b6eadb03b388d2a58a34b2fea",
+          "mechanism_issues": [],
+          "nav3_result": "victory"
+        },
+        {
+          "case": "output_3",
+          "historical_result": "timeout",
+          "nav4_result": "victory",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 500.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 39.11666666666667,
+          "nav4_boss_passages": 10,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "4702e2aee0a03bcb5ed3bca7e57633fa3f7c4888e0f34442244a79b9e3fc5b6e",
+          "mechanism_issues": [],
+          "nav3_result": "victory"
+        },
+        {
+          "case": "occlusion_0",
+          "historical_result": "timeout",
+          "nav4_result": "victory",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 796.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 34.78333333333333,
+          "nav4_boss_passages": 6,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "ed3cc9af1c6d70b2170a01117b93d3e9cab864ffc6a803bdef445d47b1e60481",
+          "mechanism_issues": [],
+          "nav3_result": "victory"
+        },
+        {
+          "case": "occlusion_1",
+          "historical_result": "timeout",
+          "nav4_result": "victory",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 592.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 31.266666666666666,
+          "nav4_boss_passages": 7,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "1bd75e57416583c80bf084d7e8466764c9c8727004c521fd7aadf4651455ff40",
+          "mechanism_issues": [],
+          "nav3_result": "victory"
+        },
+        {
+          "case": "occlusion_2",
+          "historical_result": "timeout",
+          "nav4_result": "victory",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 898.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 31.5,
+          "nav4_boss_passages": 5,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "ea44e9d8f7976ccfba0c6290fc51a66f462636ee5842f940f5aa0231276a50af",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "occlusion_3",
+          "historical_result": "timeout",
+          "nav4_result": "victory",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 592.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 31.7,
+          "nav4_boss_passages": 7,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "05e9721dfeff333a42ff8370e9a20ddde54abcfeb0edc2208906dda17c6a1368",
+          "mechanism_issues": [],
+          "nav3_result": "victory"
+        },
+        {
+          "case": "supply_0",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 745.0,
+          "nav4_boss_hp": 245.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 52.983333333333334,
+          "nav4_boss_passages": 6,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "e2fb5bdcd4a6907f2dd1b201388d011bea399c376f0f55f8540fabc2f265265f",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "supply_1",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 541.0,
+          "nav4_boss_hp": 245.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 29.849999999999998,
+          "nav4_boss_passages": 6,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "be0a4e12fbdca812cb9f940478c00440a8fcd91b8512537cb77f54f53728dfbd",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "supply_2",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 592.0,
+          "nav4_boss_hp": 245.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 52.983333333333334,
+          "nav4_boss_passages": 6,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "09aabf2ef4731f8778781514667d69f4d795e61a60081596b2a6c9afd8b1db8d",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "supply_3",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 796.0,
+          "nav4_boss_hp": 92.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 34.15,
+          "nav4_boss_passages": 6,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "04a494be6a042bc186c82d2375384a0059643a6c15aa5178967907d3fae431b2",
+          "mechanism_issues": [],
+          "nav3_result": "victory"
+        }
+      ],
+      "deltas": {
+        "S": 0.0,
+        "F": 53.23477366255143,
+        "P": 61.977448855145,
+        "D": null
+      }
+    },
+    {
+      "node": "root-01.2",
+      "historical": {
+        "axes": {
+          "S": 84.30464947921064,
+          "F": 13.28125,
+          "P": 20.973672292750827,
+          "D": null
+        },
+        "complete_axes": false,
+        "rank_eligible": false,
+        "wins": 0,
+        "outcomes": {
+          "timeout": 12
+        },
+        "phase2": 1,
+        "Q": null,
+        "score_status": "UNCERTAIN",
+        "missing_measurements": [
+          "alternative_use",
+          "destruction_use",
+          "firing_position_diversity",
+          "route_difference"
+        ],
+        "status_reasons": [
+          "missing_required_measurements"
+        ]
+      },
+      "nav4": {
+        "axes": {
+          "S": 84.30464947921064,
+          "F": 24.40628938400205,
+          "P": 51.39850914108537,
+          "D": 13.14974617685532
+        },
+        "complete_axes": true,
+        "rank_eligible": true,
+        "wins": 2,
+        "outcomes": {
+          "death": 10,
+          "victory": 2
+        },
+        "phase2": 9,
+        "Q": 39.23740068397898,
+        "score_status": "UNCERTAIN",
+        "missing_measurements": [],
+        "status_reasons": [
+          "upstream_uncertain"
+        ]
+      },
+      "original_behavior": {
+        "battles": 12,
+        "outcomes": {
+          "timeout": 12
+        },
+        "phase2": 1,
+        "boss_crossings": 0,
+        "boss_hp_depleted": 2540.0,
+        "duration_s": 2160.0,
+        "stall_s": 2010.2333333333333,
+        "oscillation_s": 0
+      },
+      "nav4_behavior": {
+        "battles": 12,
+        "outcomes": {
+          "death": 10,
+          "victory": 2
+        },
+        "phase2": 9,
+        "boss_crossings": 111,
+        "boss_hp_depleted": 7591.0,
+        "duration_s": 427.5,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "nav3_paired": {
+        "battles": 12,
+        "outcomes": {
+          "victory": 4,
+          "death": 8
+        },
+        "phase2": 10,
+        "boss_crossings": 122,
+        "boss_hp_depleted": 8632.0,
+        "duration_s": 497.9,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "nav4_paired": {
+        "battles": 12,
+        "outcomes": {
+          "death": 10,
+          "victory": 2
+        },
+        "phase2": 9,
+        "boss_crossings": 111,
+        "boss_hp_depleted": 7591.0,
+        "duration_s": 427.5,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "episodes": [
+        {
+          "case": "output_0",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 1,
+          "historical_boss_hp": 541.0,
+          "nav4_boss_hp": 949.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 33.333333333333336,
+          "nav4_boss_passages": 6,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "dc95f471e16801df96a2ddd51bd0a9f751c89da0e854625bbdfc504f7d23efa6",
+          "mechanism_issues": [],
+          "nav3_result": "victory"
+        },
+        {
+          "case": "output_1",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 1,
+          "historical_boss_hp": 847.0,
+          "nav4_boss_hp": 643.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 20.233333333333334,
+          "nav4_boss_passages": 4,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "bcbe76b118cb85198753dbbce18acc7d60c3394c40787834ec4e6f976ae53b9f",
+          "mechanism_issues": [],
+          "nav3_result": "victory"
+        },
+        {
+          "case": "output_2",
+          "historical_result": "timeout",
+          "nav4_result": "victory",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 898.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 44.35,
+          "nav4_boss_passages": 12,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "85492477920894ef0e286d23eb16b27b92d10d967af97cf2d1999c6cb944c3d2",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "output_3",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 1,
+          "historical_boss_hp": 847.0,
+          "nav4_boss_hp": 694.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 19.9,
+          "nav4_boss_passages": 4,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "5fbdd1721236554f163f8e02c2a540f258a81d6ac26073f4dc5275fce7b93b88",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "occlusion_0",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 796.0,
+          "nav4_boss_hp": 194.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 42.21666666666667,
+          "nav4_boss_passages": 11,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "90158248db207e6648096ba024e3625bf79d3d4a282903386b2c63e517f282a6",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "occlusion_1",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 694.0,
+          "nav4_boss_hp": 194.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 42.21666666666667,
+          "nav4_boss_passages": 11,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "075c1beff072d6e8b4469210dcad44ce873a05dc0025ef364af63869b65d5513",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "occlusion_2",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 898.0,
+          "nav4_boss_hp": 398.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 43.71666666666667,
+          "nav4_boss_passages": 10,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "cceb1b1c5e4d9d088e4b056176fad1d04373f2b2fc1e5295ead9f0031462a2cf",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "occlusion_3",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 796.0,
+          "nav4_boss_hp": 143.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 41.766666666666666,
+          "nav4_boss_passages": 11,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "3f1647bad953e85f5b1cc3b763a3fb2bafa233bfe8a37248ff0bf97754214f95",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "supply_0",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 949.0,
+          "nav4_boss_hp": 398.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 28.78333333333333,
+          "nav4_boss_passages": 9,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "50852004e296c6df077331db23f936b4839dd5f6c76e364d036f4aead16161e8",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "supply_1",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 898.0,
+          "nav4_boss_hp": 449.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 28.65,
+          "nav4_boss_passages": 9,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "8970c602ec4206eef20ba04bb507375c8a2bd419d823e4d3faa65f33bf44b3cd",
+          "mechanism_issues": [],
+          "nav3_result": "victory"
+        },
+        {
+          "case": "supply_2",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 898.0,
+          "nav4_boss_hp": 347.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 38.166666666666664,
+          "nav4_boss_passages": 11,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "4ad965a55e9298bf714962147855dfd4d178c3d2e3cb45b16e951c0430660afc",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "supply_3",
+          "historical_result": "timeout",
+          "nav4_result": "victory",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 398.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 44.166666666666664,
+          "nav4_boss_passages": 13,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "826671c6c895500498d42930acdeb7ae200a91767af862b0769672af8d8d2fe8",
+          "mechanism_issues": [],
+          "nav3_result": "victory"
+        }
+      ],
+      "deltas": {
+        "S": 0.0,
+        "F": 11.12503938400205,
+        "P": 30.424836848334543,
+        "D": null
+      }
+    },
+    {
+      "node": "root-01",
+      "historical": {
+        "axes": {
+          "S": 84.27796938007872,
+          "F": 13.28125,
+          "P": 20.973672292750827,
+          "D": null
+        },
+        "complete_axes": false,
+        "rank_eligible": false,
+        "wins": 0,
+        "outcomes": {
+          "timeout": 12
+        },
+        "phase2": 1,
+        "Q": null,
+        "score_status": "UNCERTAIN",
+        "missing_measurements": [
+          "alternative_use",
+          "destruction_use",
+          "firing_position_diversity",
+          "route_difference"
+        ],
+        "status_reasons": [
+          "missing_required_measurements"
+        ]
+      },
+      "nav4": {
+        "axes": {
+          "S": 84.27796938007872,
+          "F": 24.463485403806576,
+          "P": 52.38248739767878,
+          "D": 13.177904412678517
+        },
+        "complete_axes": true,
+        "rank_eligible": true,
+        "wins": 2,
+        "outcomes": {
+          "death": 10,
+          "victory": 2
+        },
+        "phase2": 9,
+        "Q": 39.55424240018345,
+        "score_status": "UNCERTAIN",
+        "missing_measurements": [],
+        "status_reasons": [
+          "upstream_uncertain"
+        ]
+      },
+      "original_behavior": {
+        "battles": 12,
+        "outcomes": {
+          "timeout": 12
+        },
+        "phase2": 1,
+        "boss_crossings": 0,
+        "boss_hp_depleted": 2540.0,
+        "duration_s": 2160.0,
+        "stall_s": 2010.2333333333333,
+        "oscillation_s": 0
+      },
+      "nav4_behavior": {
+        "battles": 12,
+        "outcomes": {
+          "death": 10,
+          "victory": 2
+        },
+        "phase2": 9,
+        "boss_crossings": 114,
+        "boss_hp_depleted": 7999.0,
+        "duration_s": 428.43333333333334,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "nav3_paired": {
+        "battles": 3,
+        "outcomes": {
+          "victory": 2,
+          "death": 1
+        },
+        "phase2": 3,
+        "boss_crossings": 30,
+        "boss_hp_depleted": 2806.0,
+        "duration_s": 143.48333333333335,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "nav4_paired": {
+        "battles": 3,
+        "outcomes": {
+          "death": 3
+        },
+        "phase2": 2,
+        "boss_crossings": 27,
+        "boss_hp_depleted": 1510.0,
+        "duration_s": 104.38333333333334,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "episodes": [
+        {
+          "case": "output_0",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 1,
+          "historical_boss_hp": 541.0,
+          "nav4_boss_hp": 949.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 33.333333333333336,
+          "nav4_boss_passages": 6,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "9d124eaeaf5af48f00d426a3faede1043f647f395e3c52088924344f588fa280",
+          "mechanism_issues": [],
+          "nav3_result": "victory"
+        },
+        {
+          "case": "output_1",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 1,
+          "historical_boss_hp": 847.0,
+          "nav4_boss_hp": 643.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 20.183333333333334,
+          "nav4_boss_passages": 4,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "2383cbbae01c7f66c0abc8d803d43a67e1c69ff99ccca0bd90c1c924dadd834b",
+          "mechanism_issues": []
+        },
+        {
+          "case": "output_2",
+          "historical_result": "timeout",
+          "nav4_result": "victory",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 898.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 44.35,
+          "nav4_boss_passages": 12,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "660f4c87c48dbbeadcfc561aaa1aea2695b73b789e6cf03c2416f9259e94383c",
+          "mechanism_issues": []
+        },
+        {
+          "case": "output_3",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 1,
+          "historical_boss_hp": 847.0,
+          "nav4_boss_hp": 592.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 20.78333333333333,
+          "nav4_boss_passages": 5,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "aa9f92a6a29bcb3b19f03eda164d5b790902d374b4e4e223585f69c768472a8c",
+          "mechanism_issues": []
+        },
+        {
+          "case": "occlusion_0",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 796.0,
+          "nav4_boss_hp": 143.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 42.46666666666667,
+          "nav4_boss_passages": 12,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "26f8a46d53a48aa9f1af410355b08edd0ff6db2fb3723fe3ef9d9cfc0a7b6b5d",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "occlusion_1",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 694.0,
+          "nav4_boss_hp": 92.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 42.46666666666667,
+          "nav4_boss_passages": 12,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "5d769e167e6b274d5618af4fae116f4c1f8bbf73f7a2ef9011984358d5cdba09",
+          "mechanism_issues": []
+        },
+        {
+          "case": "occlusion_2",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 898.0,
+          "nav4_boss_hp": 398.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 43.71666666666667,
+          "nav4_boss_passages": 10,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "39b77f49e4dcfd21b8452c55838f40ea4f5d15974f09883e89f9049241ff3561",
+          "mechanism_issues": []
+        },
+        {
+          "case": "occlusion_3",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 796.0,
+          "nav4_boss_hp": 41.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 41.6,
+          "nav4_boss_passages": 11,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "5b5d6c961797c7c43d13b94a094cec6fe504d4900c9f371f17124f87e28c3e17",
+          "mechanism_issues": []
+        },
+        {
+          "case": "supply_0",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 949.0,
+          "nav4_boss_hp": 398.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 28.583333333333332,
+          "nav4_boss_passages": 9,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "7809f341c2ba9e2caf4e040ca83f5d6c81918636d3a9339d9fe3965989ea9b0d",
+          "mechanism_issues": [],
+          "nav3_result": "victory"
+        },
+        {
+          "case": "supply_1",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 898.0,
+          "nav4_boss_hp": 398.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 28.599999999999998,
+          "nav4_boss_passages": 9,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "9863e9b8863a9af1e8352b01eb20d457639d8e89b1ffecef635e809b4f976370",
+          "mechanism_issues": []
+        },
+        {
+          "case": "supply_2",
+          "historical_result": "timeout",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 898.0,
+          "nav4_boss_hp": 347.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 38.18333333333333,
+          "nav4_boss_passages": 11,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "99abeba847d430303727c246c3f9d2923a9600093b77d5ce490bdf453d984a84",
+          "mechanism_issues": []
+        },
+        {
+          "case": "supply_3",
+          "historical_result": "timeout",
+          "nav4_result": "victory",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 398.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 180.0,
+          "nav4_duration_s": 44.166666666666664,
+          "nav4_boss_passages": 13,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "e4c0239bed1b381023f9446533fe6ce28f0f5cce387032547a640a651c2ea10f",
+          "mechanism_issues": []
+        }
+      ],
+      "deltas": {
+        "S": 0.0,
+        "F": 11.182235403806576,
+        "P": 31.408815104927953,
+        "D": null
+      }
+    },
+    {
+      "node": "root-02",
+      "historical": {
+        "axes": {
+          "S": 88.70398287461518,
+          "F": 34.187885802468955,
+          "P": 50.798358844058825,
+          "D": 1.6577004217637912
+        },
+        "complete_axes": true,
+        "rank_eligible": true,
+        "wins": 3,
+        "outcomes": {
+          "victory": 3,
+          "death": 9
+        },
+        "phase2": 11,
+        "Q": 40.84240519962682,
+        "score_status": "UNCERTAIN",
+        "missing_measurements": [],
+        "status_reasons": [
+          "upstream_uncertain"
+        ]
+      },
+      "nav4": {
+        "axes": {
+          "S": 88.70398287461518,
+          "F": 39.2010472477197,
+          "P": 50.080175722914106,
+          "D": 15.08977226998783
+        },
+        "complete_axes": true,
+        "rank_eligible": true,
+        "wins": 4,
+        "outcomes": {
+          "death": 8,
+          "victory": 4
+        },
+        "phase2": 8,
+        "Q": 45.06797113876597,
+        "score_status": "UNCERTAIN",
+        "missing_measurements": [],
+        "status_reasons": [
+          "upstream_uncertain"
+        ]
+      },
+      "original_behavior": {
+        "battles": 12,
+        "outcomes": {
+          "victory": 3,
+          "death": 9
+        },
+        "phase2": 11,
+        "boss_crossings": 42,
+        "boss_hp_depleted": 8275.0,
+        "duration_s": 322.6333333333333,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "nav4_behavior": {
+        "battles": 12,
+        "outcomes": {
+          "death": 8,
+          "victory": 4
+        },
+        "phase2": 8,
+        "boss_crossings": 40,
+        "boss_hp_depleted": 8499.0,
+        "duration_s": 439.73333333333335,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "nav3_paired": {
+        "battles": 3,
+        "outcomes": {
+          "death": 3
+        },
+        "phase2": 2,
+        "boss_crossings": 8,
+        "boss_hp_depleted": 1765.0,
+        "duration_s": 88.33333333333333,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "nav4_paired": {
+        "battles": 3,
+        "outcomes": {
+          "death": 2,
+          "victory": 1
+        },
+        "phase2": 3,
+        "boss_crossings": 15,
+        "boss_hp_depleted": 2408.0,
+        "duration_s": 135.0,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "episodes": [
+        {
+          "case": "output_0",
+          "historical_result": "victory",
+          "nav4_result": "death",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 0.0,
+          "nav4_boss_hp": 194.0,
+          "historical_duration_s": 40.31666666666666,
+          "nav4_duration_s": 34.53333333333333,
+          "nav4_boss_passages": 4,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "22683717c5b76f61e88d3989d3c97ce950a08bde481307f2670499e43dcc1747",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "output_1",
+          "historical_result": "victory",
+          "nav4_result": "death",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 0.0,
+          "nav4_boss_hp": 143.0,
+          "historical_duration_s": 40.31666666666666,
+          "nav4_duration_s": 34.333333333333336,
+          "nav4_boss_passages": 4,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "17e51882ba01137e77632fb90408f3add0eb073a5e3634dddccfcbd1f461b685",
+          "mechanism_issues": []
+        },
+        {
+          "case": "output_2",
+          "historical_result": "victory",
+          "nav4_result": "victory",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 0.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 40.31666666666666,
+          "nav4_duration_s": 48.93333333333333,
+          "nav4_boss_passages": 8,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "74e7403a35ea99abcb9d12e30455e888aa9fe0a7f21d0d1836ecb0bc020ef9fd",
+          "mechanism_issues": []
+        },
+        {
+          "case": "output_3",
+          "historical_result": "death",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 1,
+          "historical_boss_hp": 541.0,
+          "nav4_boss_hp": 541.0,
+          "historical_duration_s": 19.816666666666666,
+          "nav4_duration_s": 20.03333333333333,
+          "nav4_boss_passages": 2,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "cead18503654a647ad86182ff23b19e5c4b071cde6c53c9cb81ba2a882a05245",
+          "mechanism_issues": []
+        },
+        {
+          "case": "occlusion_0",
+          "historical_result": "death",
+          "nav4_result": "death",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 347.0,
+          "nav4_boss_hp": 398.0,
+          "historical_duration_s": 22.5,
+          "nav4_duration_s": 38.05,
+          "nav4_boss_passages": 1,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "be16304fb3b72e073cbeae3b5ca91fce983e15683b1cf1cbe3d348d8972e875f",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "occlusion_1",
+          "historical_result": "death",
+          "nav4_result": "death",
+          "historical_phase": 2,
+          "nav4_phase": 1,
+          "historical_boss_hp": 398.0,
+          "nav4_boss_hp": 592.0,
+          "historical_duration_s": 22.5,
+          "nav4_duration_s": 14.966666666666667,
+          "nav4_boss_passages": 0,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "ab46789afc93669ca0057dca76c4a1c43f146176e36d59c5ccfb5037b57e7cb1",
+          "mechanism_issues": []
+        },
+        {
+          "case": "occlusion_2",
+          "historical_result": "death",
+          "nav4_result": "death",
+          "historical_phase": 2,
+          "nav4_phase": 1,
+          "historical_boss_hp": 398.0,
+          "nav4_boss_hp": 592.0,
+          "historical_duration_s": 22.5,
+          "nav4_duration_s": 14.966666666666667,
+          "nav4_boss_passages": 0,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "6b7419ad2079f12d156f6f780a65a55b83b9afc1b11ad507a5e7724b735dc749",
+          "mechanism_issues": []
+        },
+        {
+          "case": "occlusion_3",
+          "historical_result": "death",
+          "nav4_result": "death",
+          "historical_phase": 2,
+          "nav4_phase": 1,
+          "historical_boss_hp": 449.0,
+          "nav4_boss_hp": 643.0,
+          "historical_duration_s": 22.3,
+          "nav4_duration_s": 14.966666666666667,
+          "nav4_boss_passages": 0,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "6adf5b059fd0b0d179784b4d9b0028ea2d22db75f8bace2dd71cffd1232ec4f2",
+          "mechanism_issues": []
+        },
+        {
+          "case": "supply_0",
+          "historical_result": "death",
+          "nav4_result": "victory",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 398.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 23.0,
+          "nav4_duration_s": 62.416666666666664,
+          "nav4_boss_passages": 10,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "894f0a7a31c36603e2ec93a78269cfafb2ddbcf114de48587acac0660c4e074a",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "supply_1",
+          "historical_result": "death",
+          "nav4_result": "victory",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 398.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 23.0,
+          "nav4_duration_s": 55.733333333333334,
+          "nav4_boss_passages": 5,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "a37cb1ca7036860fdf773c5eb73999ce8ad9e59dd87a45ad4eecba49a3006798",
+          "mechanism_issues": []
+        },
+        {
+          "case": "supply_2",
+          "historical_result": "death",
+          "nav4_result": "death",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 398.0,
+          "nav4_boss_hp": 398.0,
+          "historical_duration_s": 23.0,
+          "nav4_duration_s": 35.7,
+          "nav4_boss_passages": 0,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "f973baf9bfb8e006efcdaf4262c7ea94700f0f58b2f4e4bd848b8236fba056e8",
+          "mechanism_issues": []
+        },
+        {
+          "case": "supply_3",
+          "historical_result": "death",
+          "nav4_result": "victory",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 398.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 23.066666666666666,
+          "nav4_duration_s": 65.1,
+          "nav4_boss_passages": 6,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "cbf3cae65f304251d1713c97e3e84b6d0e8c68bb0da5f1bab610128b139f5afd",
+          "mechanism_issues": []
+        }
+      ],
+      "deltas": {
+        "S": 0.0,
+        "F": 5.013161445250745,
+        "P": -0.7181831211447189,
+        "D": 13.432071848224037
+      }
+    },
+    {
+      "node": "root-03",
+      "historical": {
+        "axes": {
+          "S": 88.55416011683639,
+          "F": 31.56475553787293,
+          "P": 38.47769090214457,
+          "D": 13.202075747606733
+        },
+        "complete_axes": true,
+        "rank_eligible": true,
+        "wins": 3,
+        "outcomes": {
+          "victory": 3,
+          "death": 9
+        },
+        "phase2": 8,
+        "Q": 38.5145108759457,
+        "score_status": "UNCERTAIN",
+        "missing_measurements": [],
+        "status_reasons": [
+          "upstream_uncertain"
+        ]
+      },
+      "nav4": {
+        "axes": {
+          "S": 88.55416011683639,
+          "F": 49.57796717171716,
+          "P": 56.679977522050805,
+          "D": 15.43842894444866
+        },
+        "complete_axes": true,
+        "rank_eligible": true,
+        "wins": 5,
+        "outcomes": {
+          "death": 7,
+          "victory": 5
+        },
+        "phase2": 9,
+        "Q": 50.72709157313144,
+        "score_status": "UNCERTAIN",
+        "missing_measurements": [],
+        "status_reasons": [
+          "upstream_uncertain"
+        ]
+      },
+      "original_behavior": {
+        "battles": 12,
+        "outcomes": {
+          "victory": 3,
+          "death": 9
+        },
+        "phase2": 8,
+        "boss_crossings": 30,
+        "boss_hp_depleted": 7183.0,
+        "duration_s": 520.7333333333333,
+        "stall_s": 0,
+        "oscillation_s": 228.13333333333333
+      },
+      "nav4_behavior": {
+        "battles": 12,
+        "outcomes": {
+          "death": 7,
+          "victory": 5
+        },
+        "phase2": 9,
+        "boss_crossings": 51,
+        "boss_hp_depleted": 8224.0,
+        "duration_s": 328.6166666666667,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "nav3_paired": {
+        "battles": 3,
+        "outcomes": {
+          "death": 2,
+          "victory": 1
+        },
+        "phase2": 2,
+        "boss_crossings": 15,
+        "boss_hp_depleted": 1857.0,
+        "duration_s": 91.38333333333334,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "nav4_paired": {
+        "battles": 3,
+        "outcomes": {
+          "death": 2,
+          "victory": 1
+        },
+        "phase2": 2,
+        "boss_crossings": 16,
+        "boss_hp_depleted": 1653.0,
+        "duration_s": 94.01666666666667,
+        "stall_s": 0,
+        "oscillation_s": 0
+      },
+      "episodes": [
+        {
+          "case": "output_0",
+          "historical_result": "victory",
+          "nav4_result": "death",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 0.0,
+          "nav4_boss_hp": 500.0,
+          "historical_duration_s": 52.766666666666666,
+          "nav4_duration_s": 45.15,
+          "nav4_boss_passages": 9,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "cb82a756822801f57827e4e8354e8f4bb76d998d1fa0273c0169abccab8d3dd5",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "output_1",
+          "historical_result": "victory",
+          "nav4_result": "victory",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 0.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 166.23333333333332,
+          "nav4_duration_s": 36.13333333333333,
+          "nav4_boss_passages": 6,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "11506eb18db5fc91095667e8ce8feb88e5ea218a3cf14f06b995a17a3ba31077",
+          "mechanism_issues": []
+        },
+        {
+          "case": "output_2",
+          "historical_result": "victory",
+          "nav4_result": "victory",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 0.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 157.45,
+          "nav4_duration_s": 47.11666666666667,
+          "nav4_boss_passages": 9,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "0f8da110f02a42726da1179792dd09cacd10036ccf6d8e439b7f17eb588807c0",
+          "mechanism_issues": []
+        },
+        {
+          "case": "output_3",
+          "historical_result": "death",
+          "nav4_result": "death",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 194.0,
+          "nav4_boss_hp": 245.0,
+          "historical_duration_s": 23.666666666666668,
+          "nav4_duration_s": 21.5,
+          "nav4_boss_passages": 2,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "346dd4a34a8ab52edfa44b5f11daea629f9fa28e6f77d324331b299579abf948",
+          "mechanism_issues": []
+        },
+        {
+          "case": "occlusion_0",
+          "historical_result": "death",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 1,
+          "historical_boss_hp": 847.0,
+          "nav4_boss_hp": 847.0,
+          "historical_duration_s": 3.8833333333333333,
+          "nav4_duration_s": 3.8833333333333333,
+          "nav4_boss_passages": 0,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "c3191e7990b821bf64dd099a98ff0548e4dd6e99af304140880e99d1e60bbff6",
+          "mechanism_issues": [],
+          "nav3_result": "death"
+        },
+        {
+          "case": "occlusion_1",
+          "historical_result": "death",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 1,
+          "historical_boss_hp": 847.0,
+          "nav4_boss_hp": 847.0,
+          "historical_duration_s": 3.8833333333333333,
+          "nav4_duration_s": 3.8833333333333333,
+          "nav4_boss_passages": 0,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "fbac35acdffb6020cc9bc7cdc468fb75ae476eb5dd9e4816548f900d4856ae57",
+          "mechanism_issues": []
+        },
+        {
+          "case": "occlusion_2",
+          "historical_result": "death",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 1,
+          "historical_boss_hp": 847.0,
+          "nav4_boss_hp": 847.0,
+          "historical_duration_s": 3.8833333333333333,
+          "nav4_duration_s": 3.8833333333333333,
+          "nav4_boss_passages": 0,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "946d7f7e3c5f3886c517c2b9efcb7a5161006d7b8e984c3030f9b9192ffb6de1",
+          "mechanism_issues": []
+        },
+        {
+          "case": "occlusion_3",
+          "historical_result": "death",
+          "nav4_result": "death",
+          "historical_phase": 1,
+          "nav4_phase": 2,
+          "historical_boss_hp": 592.0,
+          "nav4_boss_hp": 245.0,
+          "historical_duration_s": 12.416666666666666,
+          "nav4_duration_s": 21.5,
+          "nav4_boss_passages": 2,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "bb4e3dcd3bedc60cbdae2a41252a0f01b82ea6c49ec24b1cd434bbc9b97dd247",
+          "mechanism_issues": []
+        },
+        {
+          "case": "supply_0",
+          "historical_result": "death",
+          "nav4_result": "victory",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 398.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 27.216666666666665,
+          "nav4_duration_s": 44.983333333333334,
+          "nav4_boss_passages": 7,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "6d6a8bcb4591f21513277ff04f34b35560f1ce3dbdbbfe78c597ac68d94f8952",
+          "mechanism_issues": [],
+          "nav3_result": "victory"
+        },
+        {
+          "case": "supply_1",
+          "historical_result": "death",
+          "nav4_result": "victory",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 449.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 22.833333333333332,
+          "nav4_duration_s": 38.13333333333333,
+          "nav4_boss_passages": 7,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "c125b64e9af13b92b3f36e52923645c5b406c93fdc443a9ef0295f978cc8268d",
+          "mechanism_issues": []
+        },
+        {
+          "case": "supply_2",
+          "historical_result": "death",
+          "nav4_result": "victory",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 449.0,
+          "nav4_boss_hp": 0.0,
+          "historical_duration_s": 22.833333333333332,
+          "nav4_duration_s": 40.95,
+          "nav4_boss_passages": 7,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "dcc094d5e36b824a1493c86abeb3535a21a99f7433530e38806b66cb97b54749",
+          "mechanism_issues": []
+        },
+        {
+          "case": "supply_3",
+          "historical_result": "death",
+          "nav4_result": "death",
+          "historical_phase": 2,
+          "nav4_phase": 2,
+          "historical_boss_hp": 194.0,
+          "nav4_boss_hp": 245.0,
+          "historical_duration_s": 23.666666666666668,
+          "nav4_duration_s": 21.5,
+          "nav4_boss_passages": 2,
+          "nav4_stall_s": 0,
+          "nav4_oscillation_s": 0,
+          "nav4_sha256": "c1a91d75ffa6c67993ae4a12caff27a272017efdc5b84caff01449a6cfc70bbc",
+          "mechanism_issues": []
+        }
+      ],
+      "deltas": {
+        "S": 0.0,
+        "F": 18.013211633844232,
+        "P": 18.202286619906232,
+        "D": 2.236353196841927
+      }
+    }
+  ],
+  "complete_axes": {
+    "historical": 3,
+    "nav4": 6
+  },
+  "q_ranks": {
+    "historical": {
+      "root-07.1": 1,
+      "root-02": 2,
+      "root-03": 3
+    },
+    "nav4": {
+      "root-07.1": 2,
+      "root-01.1": 1,
+      "root-01.2": 6,
+      "root-01": 5,
+      "root-02": 4,
+      "root-03": 3
+    }
+  },
+  "q_ranks_common": {
+    "historical": {
+      "root-07.1": 1,
+      "root-02": 2,
+      "root-03": 3
+    },
+    "nav4": {
+      "root-07.1": 1,
+      "root-02": 3,
+      "root-03": 2
+    }
+  },
+  "six_layout_evaluation_complete": true,
+  "new_battles": 71,
+  "reused_nav4_battles": 1,
+  "nav3_reference_battles": 38,
+  "depthmap_calls": 0,
+  "evolution_requests": 0,
+  "training_requests": 0
+}

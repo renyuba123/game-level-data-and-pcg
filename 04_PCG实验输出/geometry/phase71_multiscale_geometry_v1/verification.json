@@ -1,0 +1,6888 @@
+{
+  "schema": "phase71-geometry-verification/1",
+  "summary_sha256": "994fbeed1d68d7793726942460efe99ac3a567cc28e2253b801a19a943040e78",
+  "reconstruction_count": 30,
+  "bifurcation_checks": [
+    {
+      "id": "root-00.2-envelope_reshape-00-B",
+      "package_hash": "958c1e2775e8fdb9cda1ec41b4495319eb64db0f48bbfe10217dcb399f6eaf81",
+      "layout_hash": "517482044719386825cbafad679a5702e5aa393b4fac576f7a81631ef0637c83"
+    },
+    {
+      "id": "root-00.2-region_repartition-00-B",
+      "package_hash": "c70ac7e392d0b245f9a7d3a838305ba2c1c177908f761f9054feb1528985f7d6",
+      "layout_hash": "5b472d46df4175bd69c4ca8bc73ef5a2458e268a4a3c9a8609e518b7606d398c"
+    },
+    {
+      "id": "root-00.2-wing_resize-00-B",
+      "package_hash": "6441b5efc6710877953916df19e7773704c1d03a7cdc8b91002aef67f3cf854d",
+      "layout_hash": "a746c696bb448ea889d7f29f03e50976b9266b3845d8be18b5552153495e1e59"
+    },
+    {
+      "id": "root-01.1-envelope_reshape-00-B",
+      "package_hash": "e9449208c2f318a92beb572b924ee0f63502ad2244c2ef7d896722b8f1bdcde5",
+      "layout_hash": "1b46c0feaaa2e58ebcb2b95edc0db97866b8f9948a043f0cb5673d81848b5001"
+    },
+    {
+      "id": "root-01.1-region_repartition-00-B",
+      "package_hash": "b8d02b85e1831a6231c049b3966900420d66736f50165208e39ca7dab3c11aee",
+      "layout_hash": "727b936b4612fd9ef5adc3782b1e1521f33d8f6ced3b4acaff80ea73f1ad181c"
+    },
+    {
+      "id": "root-01.1-wing_resize-00-B",
+      "package_hash": "480999a0574dab697f992a2757f7281146acc3f584828b700094e8f747f5cf66",
+      "layout_hash": "896129b08768f36a30a293451cce9531e4e27b0eccafc6fa429871f0166a76f1"
+    },
+    {
+      "id": "root-01.2-envelope_reshape-00-B",
+      "package_hash": "c5cf027d919408ba199b9698a87e65bb8500b1a4f9a832b6bc318dab6d24219a",
+      "layout_hash": "4faa244defd2c8f499d60f605e83b0c4197dda9a3714af4bb97b2666cf2ee0d0"
+    },
+    {
+      "id": "root-01.2-region_repartition-00-B",
+      "package_hash": "8406ef0f5c43d3b045396f3d9e8785e4d088f16e55537b5c8fbb35310efbe80d",
+      "layout_hash": "bd4c79333dbd23f54ab188fee26ab7943252a24050ca4f7c009427d0e56c7936"
+    },
+    {
+      "id": "root-01.2-wing_resize-00-B",
+      "package_hash": "ada467fe8fe597cf1b2db082bf5a8df3354a01dce191fe31f5c872b26c941972",
+      "layout_hash": "f0a16ef3db7be2913a0ab056a2136f6113526035070c51321b2cb18049ff8a88"
+    },
+    {
+      "id": "root-02-envelope_reshape-00-B",
+      "package_hash": "4b749a3f05af39cb7db5c8022d02908e33391540f86fe086713656f4e0e98f63",
+      "layout_hash": "3a74bb20bd799f941f570f6b34eb24b492081ba06f7b344fd6ead52bfab861ac"
+    },
+    {
+      "id": "root-02-region_repartition-04-B",
+      "package_hash": "3a76df1b4e0d5cecb212e781c8552e198da83c0fa2a9c4452c41a9388008ffc6",
+      "layout_hash": "c11e48d30f78a6a5b326dc59ba69de5fd23ac9ad83576288b5ecc1366af80ac0"
+    },
+    {
+      "id": "root-02-wing_resize-00-B",
+      "package_hash": "f53b60f6da95be2f4da75dd3d5b756cd4c3aefe7b97d72066b32922aeaf38239",
+      "layout_hash": "bcd6275853047bf67ed09d292dfd79666e9b303110af40a0c61a7b129b2265c9"
+    },
+    {
+      "id": "root-03-envelope_reshape-00-B",
+      "package_hash": "6a2f8b7f37f13af0b04ad3b0b62381ca2b610c0e6eb1f5397e33d346cc908809",
+      "layout_hash": "b4c2e35999c2bfac1f4dd8824a5e3122bf4fba2637d788c2e805b83373dc33aa"
+    },
+    {
+      "id": "root-03-region_repartition-00-B",
+      "package_hash": "5f37cff17b8951eeb1418c57021b42433f60f3ea8867d0219484f116f48f4d23",
+      "layout_hash": "10ad2f3743f6ac318c9ed278229693b31557b20c2a1be74699bd8593350c0557"
+    },
+    {
+      "id": "root-03-wing_resize-00-B",
+      "package_hash": "5beec7fc35834655bc4061d5c16a7fca8fe92ccfd171b86f8fd1d03ad3bf7f84",
+      "layout_hash": "fd452fd8fd411f081cb1923434af2c718c584bd76e4f3fb01acea2e63a0f13b1"
+    },
+    {
+      "id": "root-04.1-envelope_reshape-00-B",
+      "package_hash": "92290750721c424655d0955b1420c088ed91c71969dfe156032acb5fc49be641",
+      "layout_hash": "3ee925b7038bba6d0441ac69e7968003db8dc29d3bd2cc6695171f1fc58cee63"
+    },
+    {
+      "id": "root-04.1-region_repartition-00-B",
+      "package_hash": "406cc24124e75e93b205dd10887f027baeb4b764701bf2515bffa68b79b82067",
+      "layout_hash": "2bfb73bb697390e36ec80ef41d67edfee50496d333b0c429514646522a3be5a1"
+    },
+    {
+      "id": "root-04.1-wing_resize-00-B",
+      "package_hash": "6aa6f02e4e628f33f5f241aac218d6f3148c75c0a3187e33681788f9d2ef54a0",
+      "layout_hash": "74e6293b745bf48e12facb5797b145e778e3703ff853a82a5bbb484c88b6798a"
+    },
+    {
+      "id": "root-05-envelope_reshape-00-B",
+      "package_hash": "bd4f678b8006d6cfce193de569aa9062d7fdea297551b6e01aa0aebdbbf12c03",
+      "layout_hash": "f418e4582a24c490f35d4bac958351b083e4be5f068a4f1b0820150f00a90049"
+    },
+    {
+      "id": "root-05-region_repartition-03-B",
+      "package_hash": "1f77999ff9746a6989319214c897342722b5d0682217e9a002699876fa095959",
+      "layout_hash": "9b5692c8c4bc824fe4319a4c1c36751a4f1c03bb47f2e8bc7ecda73439b8cc2b"
+    },
+    {
+      "id": "root-05-wing_resize-00-B",
+      "package_hash": "29539d33ca30e4bfc568e9e588d211c3a7b532567c0fee54f1e6caa794b9b786",
+      "layout_hash": "0c10219104b407394078d40904813cbbc6b8ed70ab1305ae02cae8db558e35b6"
+    },
+    {
+      "id": "root-06-envelope_reshape-00-B",
+      "package_hash": "f05c3342cd03e959f3d15aa07da1bca0056cff1fab3b7e5bb3b656839fca2467",
+      "layout_hash": "674f69d946a58adf5283a64a53b55eb49070f406a778725773f0d2d0b35af831"
+    },
+    {
+      "id": "root-06-region_repartition-00-B",
+      "package_hash": "08d02470e0f3d066ea9cfec2c714ca1dbb4c97fc8c1b38e45b5b67590cb8156e",
+      "layout_hash": "3c15648ddf474a7640f156ac6f440cf1df5eebc49b91edda3716c9e737797147"
+    },
+    {
+      "id": "root-06-wing_resize-00-B",
+      "package_hash": "55311fbc519b8cfb6bf1ac812be72c0c9b3a0d5f4f4ee2a88b967f68de5a0ab3",
+      "layout_hash": "865ad96841ebd81e75f592c72266271a631edc54fa3395481ad00b339381e127"
+    },
+    {
+      "id": "root-07-envelope_reshape-00-B",
+      "package_hash": "cfce4b0e3c6df6b9c217d2d80e538865eec426bc55e8d1bd9ae4a26200463e2a",
+      "layout_hash": "97ed27dba01ad8a39b8f2134c373a630614cea66d32410e5f9008bfaae226e31"
+    },
+    {
+      "id": "root-07-region_repartition-01-B",
+      "package_hash": "458b47cd71211cfcb88075bfecea7dc2861d229cb615060050f3ca99aa8aa2a8",
+      "layout_hash": "de93f3b30b6361f82856623e4f5ae5933caa1864563447c1e830048609e7551b"
+    },
+    {
+      "id": "root-07-wing_resize-00-B",
+      "package_hash": "8f7900d50e169c7df7e552386e8f48e736015aaafad1bc1e076586d7aedcc75e",
+      "layout_hash": "f2deb3e7058b23ab3cba5aa94cf504a136c8ffd286e8434114bd48990a4b4435"
+    },
+    {
+      "id": "root-07.1-envelope_reshape-00-B",
+      "package_hash": "e84f4abddd6b464d98397055677e92c15b495a62a14fbe5414fa7f3a3522663a",
+      "layout_hash": "ed86c9643d4e661443d01ae7e29b0a4e3ff29d35f806bc1c04c3f1ab4c2f2778"
+    },
+    {
+      "id": "root-07.1-region_repartition-00-B",
+      "package_hash": "07299a3f3ea38c021088b5a2f2b5ddf7f6f682ac7d446e2fb3ce9ac046c868a1",
+      "layout_hash": "912d0010445f3375e0f1eeb951256e84a85cd2a528cd746ab3db794ab1d79c27"
+    },
+    {
+      "id": "root-07.1-wing_resize-00-B",
+      "package_hash": "bc705c32fbd1832c8ef59c5a32a51f1c362957b8510ec84b39a0e6ac66daf61c",
+      "layout_hash": "774178a932fa0326453ceb94ef54e63508b11c7c5b3b15259552b7d71726b2cb"
+    }
+  ],
+  "east_clearance_witnesses": {
+    "root-00.2-envelope_reshape-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-envelope_reshape-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-envelope_reshape-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-envelope_reshape-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-envelope_reshape-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-envelope_reshape-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-envelope_reshape-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-envelope_reshape-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-envelope_reshape-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-00.2-envelope_reshape-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-envelope_reshape-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-00.2-envelope_reshape-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-envelope_reshape-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-envelope_reshape-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-envelope_reshape-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-00.2-envelope_reshape-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-envelope_reshape-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-envelope_reshape-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-envelope_reshape-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-00.2-envelope_reshape-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-region_repartition-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-00.2-region_repartition-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-region_repartition-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-region_repartition-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-region_repartition-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-region_repartition-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-region_repartition-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-region_repartition-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-region_repartition-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-region_repartition-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-region_repartition-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-00.2-region_repartition-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-00.2-region_repartition-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-region_repartition-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-region_repartition-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-region_repartition-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-wing_resize-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-wing_resize-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-wing_resize-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-wing_resize-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-wing_resize-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-wing_resize-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-wing_resize-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-00.2-wing_resize-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-wing_resize-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-wing_resize-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-wing_resize-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-00.2-wing_resize-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-wing_resize-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-00.2-wing_resize-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-wing_resize-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-wing_resize-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-wing_resize-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-00.2-wing_resize-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-wing_resize-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-00.2-wing_resize-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-01.1-envelope_reshape-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-envelope_reshape-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-envelope_reshape-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-envelope_reshape-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-envelope_reshape-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-envelope_reshape-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-envelope_reshape-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-01.1-envelope_reshape-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-envelope_reshape-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_17",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-01.1-envelope_reshape-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-envelope_reshape-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-envelope_reshape-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-envelope_reshape-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-envelope_reshape-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-envelope_reshape-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-01.1-envelope_reshape-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-envelope_reshape-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-envelope_reshape-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-envelope_reshape-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-envelope_reshape-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-region_repartition-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-01.1-region_repartition-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-region_repartition-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-region_repartition-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-01.1-region_repartition-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-region_repartition-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-region_repartition-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-region_repartition-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-region_repartition-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-region_repartition-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-region_repartition-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-region_repartition-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-region_repartition-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-region_repartition-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-01.1-region_repartition-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-region_repartition-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-region_repartition-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-region_repartition-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-region_repartition-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-01.1-wing_resize-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-envelope_reshape-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-envelope_reshape-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-envelope_reshape-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-envelope_reshape-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-envelope_reshape-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_17",
+        "gate_5",
+        "gate_4"
+      ]
+    },
+    "root-01.2-envelope_reshape-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-envelope_reshape-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-envelope_reshape-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-envelope_reshape-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-envelope_reshape-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-envelope_reshape-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-envelope_reshape-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-envelope_reshape-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_17",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-01.2-envelope_reshape-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-envelope_reshape-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_17",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-01.2-envelope_reshape-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-envelope_reshape-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-envelope_reshape-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-envelope_reshape-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-envelope_reshape-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-region_repartition-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-region_repartition-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-region_repartition-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_17",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-01.2-region_repartition-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-region_repartition-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_17",
+        "gate_5",
+        "gate_4"
+      ]
+    },
+    "root-01.2-region_repartition-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-region_repartition-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-region_repartition-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-region_repartition-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-region_repartition-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_17",
+        "gate_5",
+        "gate_4"
+      ]
+    },
+    "root-01.2-region_repartition-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-region_repartition-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-region_repartition-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-region_repartition-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-region_repartition-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-region_repartition-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-region_repartition-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-region_repartition-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-region_repartition-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-wing_resize-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-wing_resize-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-wing_resize-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-wing_resize-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-wing_resize-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-wing_resize-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-wing_resize-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-wing_resize-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-wing_resize-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_17",
+        "gate_5",
+        "gate_4"
+      ]
+    },
+    "root-01.2-wing_resize-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-wing_resize-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-wing_resize-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-wing_resize-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-wing_resize-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-wing_resize-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-wing_resize-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-wing_resize-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-wing_resize-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-wing_resize-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-01.2-wing_resize-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-02-envelope_reshape-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_7"
+      ]
+    },
+    "root-02-envelope_reshape-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-envelope_reshape-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_7"
+      ]
+    },
+    "root-02-envelope_reshape-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-envelope_reshape-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-envelope_reshape-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-envelope_reshape-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_8"
+      ]
+    },
+    "root-02-envelope_reshape-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-envelope_reshape-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-envelope_reshape-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-envelope_reshape-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-envelope_reshape-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-envelope_reshape-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_8"
+      ]
+    },
+    "root-02-envelope_reshape-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-envelope_reshape-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_7"
+      ]
+    },
+    "root-02-envelope_reshape-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-envelope_reshape-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_8"
+      ]
+    },
+    "root-02-envelope_reshape-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-envelope_reshape-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-envelope_reshape-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-region_repartition-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_8"
+      ]
+    },
+    "root-02-region_repartition-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_7"
+      ]
+    },
+    "root-02-region_repartition-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_8"
+      ]
+    },
+    "root-02-region_repartition-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-region_repartition-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_8"
+      ]
+    },
+    "root-02-region_repartition-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-region_repartition-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_8"
+      ]
+    },
+    "root-02-region_repartition-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-region_repartition-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-region_repartition-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-region_repartition-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_7"
+      ]
+    },
+    "root-02-region_repartition-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_8"
+      ]
+    },
+    "root-02-wing_resize-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_7"
+      ]
+    },
+    "root-02-wing_resize-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-wing_resize-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_8"
+      ]
+    },
+    "root-02-wing_resize-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-wing_resize-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_8"
+      ]
+    },
+    "root-02-wing_resize-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-wing_resize-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_8"
+      ]
+    },
+    "root-02-wing_resize-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-wing_resize-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_8"
+      ]
+    },
+    "root-02-wing_resize-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-wing_resize-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_7"
+      ]
+    },
+    "root-02-wing_resize-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-wing_resize-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_8"
+      ]
+    },
+    "root-02-wing_resize-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-wing_resize-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_8"
+      ]
+    },
+    "root-02-wing_resize-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-wing_resize-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_7"
+      ]
+    },
+    "root-02-wing_resize-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-02-wing_resize-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_9",
+        "gate_8"
+      ]
+    },
+    "root-02-wing_resize-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-03-envelope_reshape-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-envelope_reshape-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-envelope_reshape-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-envelope_reshape-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-envelope_reshape-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-envelope_reshape-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_11",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-envelope_reshape-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-envelope_reshape-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-envelope_reshape-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-envelope_reshape-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-03-envelope_reshape-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-envelope_reshape-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-03-envelope_reshape-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-envelope_reshape-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-03-envelope_reshape-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-envelope_reshape-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-03-envelope_reshape-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-envelope_reshape-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-envelope_reshape-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-region_repartition-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-03-region_repartition-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-region_repartition-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-region_repartition-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-region_repartition-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-03-region_repartition-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-region_repartition-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_11",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-region_repartition-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-03-region_repartition-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-region_repartition-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-region_repartition-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-03-region_repartition-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-region_repartition-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-wing_resize-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-wing_resize-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-wing_resize-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-03-wing_resize-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-wing_resize-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-03-wing_resize-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-wing_resize-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-03-wing_resize-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-wing_resize-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-wing_resize-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-wing_resize-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-wing_resize-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-wing_resize-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-03-wing_resize-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-wing_resize-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-03-wing_resize-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-wing_resize-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-wing_resize-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-wing_resize-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_11",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-03-wing_resize-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-04.1-envelope_reshape-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-envelope_reshape-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-envelope_reshape-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_9",
+        "gate_8"
+      ]
+    },
+    "root-04.1-envelope_reshape-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-envelope_reshape-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-envelope_reshape-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-envelope_reshape-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-envelope_reshape-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-envelope_reshape-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_9",
+        "gate_6"
+      ]
+    },
+    "root-04.1-envelope_reshape-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-envelope_reshape-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-envelope_reshape-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-envelope_reshape-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_9",
+        "gate_8"
+      ]
+    },
+    "root-04.1-envelope_reshape-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-envelope_reshape-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-envelope_reshape-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-envelope_reshape-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_9",
+        "gate_6"
+      ]
+    },
+    "root-04.1-envelope_reshape-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-envelope_reshape-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_9",
+        "gate_8"
+      ]
+    },
+    "root-04.1-envelope_reshape-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-region_repartition-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-region_repartition-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-region_repartition-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_9",
+        "gate_6"
+      ]
+    },
+    "root-04.1-region_repartition-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_7",
+        "gate_8"
+      ]
+    },
+    "root-04.1-region_repartition-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-region_repartition-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-region_repartition-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-region_repartition-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-region_repartition-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-region_repartition-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-region_repartition-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-region_repartition-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-region_repartition-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-region_repartition-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-region_repartition-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-region_repartition-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-region_repartition-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-region_repartition-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-wing_resize-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_9",
+        "gate_6"
+      ]
+    },
+    "root-04.1-wing_resize-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-wing_resize-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-wing_resize-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-wing_resize-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-wing_resize-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-wing_resize-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-wing_resize-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-wing_resize-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-wing_resize-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-wing_resize-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_9",
+        "gate_6"
+      ]
+    },
+    "root-04.1-wing_resize-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-wing_resize-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_9",
+        "gate_8"
+      ]
+    },
+    "root-04.1-wing_resize-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-wing_resize-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_9",
+        "gate_6"
+      ]
+    },
+    "root-04.1-wing_resize-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-wing_resize-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-wing_resize-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-wing_resize-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-04.1-wing_resize-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-05-envelope_reshape-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-envelope_reshape-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-envelope_reshape-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-envelope_reshape-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-envelope_reshape-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-envelope_reshape-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-envelope_reshape-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-envelope_reshape-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-envelope_reshape-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-envelope_reshape-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-envelope_reshape-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-envelope_reshape-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-envelope_reshape-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-envelope_reshape-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-envelope_reshape-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-envelope_reshape-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-envelope_reshape-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-envelope_reshape-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-envelope_reshape-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-envelope_reshape-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-region_repartition-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-region_repartition-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-region_repartition-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-region_repartition-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-region_repartition-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-region_repartition-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-region_repartition-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-region_repartition-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-region_repartition-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-region_repartition-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-region_repartition-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-region_repartition-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-wing_resize-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_4",
+        "gate_2"
+      ]
+    },
+    "root-05-wing_resize-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-wing_resize-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_4",
+        "gate_2"
+      ]
+    },
+    "root-05-wing_resize-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-wing_resize-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-wing_resize-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-wing_resize-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-wing_resize-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-wing_resize-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-wing_resize-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-wing_resize-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-wing_resize-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-wing_resize-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-wing_resize-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-wing_resize-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-wing_resize-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-wing_resize-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-05-wing_resize-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-envelope_reshape-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_4"
+      ]
+    },
+    "root-06-envelope_reshape-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-envelope_reshape-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-envelope_reshape-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-envelope_reshape-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-envelope_reshape-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-envelope_reshape-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-envelope_reshape-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-envelope_reshape-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-06-envelope_reshape-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-envelope_reshape-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-envelope_reshape-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-envelope_reshape-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-06-envelope_reshape-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-envelope_reshape-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_4"
+      ]
+    },
+    "root-06-envelope_reshape-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-envelope_reshape-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_4"
+      ]
+    },
+    "root-06-envelope_reshape-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-envelope_reshape-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_12",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-envelope_reshape-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-region_repartition-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_4"
+      ]
+    },
+    "root-06-region_repartition-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-region_repartition-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-region_repartition-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-region_repartition-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_4"
+      ]
+    },
+    "root-06-region_repartition-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-region_repartition-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-06-region_repartition-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-region_repartition-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_4"
+      ]
+    },
+    "root-06-region_repartition-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-region_repartition-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-region_repartition-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_4"
+      ]
+    },
+    "root-06-region_repartition-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-region_repartition-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_4"
+      ]
+    },
+    "root-06-region_repartition-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_4"
+      ]
+    },
+    "root-06-wing_resize-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-06-wing_resize-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-wing_resize-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-06-wing_resize-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-wing_resize-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-wing_resize-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-wing_resize-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-wing_resize-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-wing_resize-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-wing_resize-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-wing_resize-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_4"
+      ]
+    },
+    "root-06-wing_resize-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-wing_resize-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_4"
+      ]
+    },
+    "root-06-wing_resize-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-wing_resize-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_3"
+      ]
+    },
+    "root-06-wing_resize-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-wing_resize-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_4"
+      ]
+    },
+    "root-06-wing_resize-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-06-wing_resize-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_5",
+        "gate_4"
+      ]
+    },
+    "root-06-wing_resize-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_4",
+        "gate_3"
+      ]
+    },
+    "root-07-envelope_reshape-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-envelope_reshape-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-envelope_reshape-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-07-envelope_reshape-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-envelope_reshape-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-envelope_reshape-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-envelope_reshape-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-envelope_reshape-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-envelope_reshape-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-07-envelope_reshape-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-envelope_reshape-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-07-envelope_reshape-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-envelope_reshape-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-envelope_reshape-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-envelope_reshape-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-envelope_reshape-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-envelope_reshape-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_7",
+        "gate_5"
+      ]
+    },
+    "root-07-envelope_reshape-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-envelope_reshape-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07-envelope_reshape-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-region_repartition-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-region_repartition-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-07-region_repartition-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-region_repartition-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_7",
+        "gate_5"
+      ]
+    },
+    "root-07-region_repartition-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-region_repartition-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-07-region_repartition-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-region_repartition-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-region_repartition-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-region_repartition-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-region_repartition-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-region_repartition-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-region_repartition-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-region_repartition-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07-region_repartition-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-region_repartition-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-region_repartition-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-region_repartition-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-wing_resize-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_7",
+        "gate_5"
+      ]
+    },
+    "root-07-wing_resize-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-wing_resize-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-wing_resize-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-wing_resize-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-wing_resize-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-wing_resize-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-wing_resize-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-wing_resize-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-wing_resize-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-wing_resize-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07-wing_resize-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-wing_resize-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-wing_resize-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-wing_resize-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-07-wing_resize-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-wing_resize-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_13",
+        "gate_7",
+        "gate_5"
+      ]
+    },
+    "root-07-wing_resize-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-wing_resize-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07-wing_resize-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_7",
+        "gate_6"
+      ]
+    },
+    "root-07.1-envelope_reshape-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-07.1-envelope_reshape-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-envelope_reshape-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-07.1-envelope_reshape-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-envelope_reshape-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-envelope_reshape-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-envelope_reshape-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-07.1-envelope_reshape-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-envelope_reshape-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-07.1-envelope_reshape-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-envelope_reshape-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_17",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-07.1-envelope_reshape-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-envelope_reshape-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-envelope_reshape-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-envelope_reshape-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-envelope_reshape-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-envelope_reshape-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-07.1-envelope_reshape-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-envelope_reshape-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-07.1-envelope_reshape-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-region_repartition-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-07.1-region_repartition-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-region_repartition-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-07.1-region_repartition-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-region_repartition-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-region_repartition-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-region_repartition-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-07.1-region_repartition-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-region_repartition-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-region_repartition-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-region_repartition-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-07.1-region_repartition-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-07.1-region_repartition-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-region_repartition-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-region_repartition-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-region_repartition-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-07.1-region_repartition-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-wing_resize-00-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-07.1-wing_resize-00-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-wing_resize-01-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-07.1-wing_resize-01-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-wing_resize-02-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-07.1-wing_resize-02-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-wing_resize-03-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-07.1-wing_resize-03-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-wing_resize-04-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-07.1-wing_resize-04-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-wing_resize-05-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_7"
+      ]
+    },
+    "root-07.1-wing_resize-05-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-wing_resize-06-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_17",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-07.1-wing_resize-06-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-wing_resize-07-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_15",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-07.1-wing_resize-07-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-wing_resize-08-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-07.1-wing_resize-08-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    },
+    "root-07.1-wing_resize-09-A": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_14",
+        "gate_8",
+        "gate_6"
+      ]
+    },
+    "root-07.1-wing_resize-09-B": {
+      "rooms": [
+        "east_high",
+        "east_low",
+        "hall"
+      ],
+      "portals": [
+        "gate_16",
+        "gate_8",
+        "gate_5"
+      ]
+    }
+  },
+  "v1_migrations": 10,
+  "deltas": [
+    [
+      "A",
+      "changes_unlabelled_graph",
+      false,
+      218
+    ],
+    [
+      "A",
+      "changes_unlabelled_graph",
+      true,
+      76
+    ],
+    [
+      "A",
+      "room_count_delta",
+      -1,
+      14
+    ],
+    [
+      "A",
+      "room_count_delta",
+      0,
+      256
+    ],
+    [
+      "A",
+      "room_count_delta",
+      1,
+      24
+    ],
+    [
+      "B",
+      "changes_unlabelled_graph",
+      false,
+      255
+    ],
+    [
+      "B",
+      "changes_unlabelled_graph",
+      true,
+      7
+    ],
+    [
+      "B",
+      "room_count_delta",
+      0,
+      256
+    ],
+    [
+      "B",
+      "room_count_delta",
+      1,
+      6
+    ]
+  ]
+}

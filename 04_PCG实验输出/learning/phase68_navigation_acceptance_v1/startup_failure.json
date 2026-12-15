@@ -1,0 +1,21 @@
+{
+  "schema": "phase68-navigation-startup-failure/1",
+  "stage": "6.8.2f",
+  "case": "root-01_gate_5",
+  "failed_layer": "acceptance_harness_parse",
+  "engine_reached_mechanism": false,
+  "physics_frames": 0,
+  "charged_launches": 1,
+  "remaining_original_launches": 4,
+  "requested_extra_launches_to_finish_all_fixtures": 1,
+  "test_harness_patch_engine_checked": false,
+  "engine_error": [
+    "SCRIPT ERROR: Parse Error: Cannot infer the type of \"reverse\" variable because the value doesn't have a set type.",
+    "at: GDScript::reload (res://full_pcg/godot/navigation_v2/acceptance.gd:121)"
+  ],
+  "registration_sha256": "a447f03f3d0ad9af266b07539a7cf424eff28729b7dc8979862db3da6f87e281",
+  "attempt_sha256": "529dd0d61552eb8ffb5958ff1c5820fae425832c4703f192329c072a1c02704b",
+  "log_sha256": "8f31a06a89dc39f7f5d0b6d938d576d3e2136918e6909d537b113fdd4dfa99f1",
+  "failed_runner_sha256": "bd32c97d32dd33c35c95d15e64c832a56a70174704846830b2ee60a621014d92",
+  "corrected_runner_sha256": "82cc231a0471ace57a71a0260bca4bbaca820398c010868c49391e38132d7768"
+}

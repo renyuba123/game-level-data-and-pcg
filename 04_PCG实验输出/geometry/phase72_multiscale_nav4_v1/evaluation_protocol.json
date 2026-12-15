@@ -1,0 +1,2466 @@
+{
+  "schema": "phase68-nav4-frozen-evaluation/1",
+  "backend": "combat-batch/godot-nav4",
+  "navigation_implementation": "godot-boss-navigation/4",
+  "navigation_candidate_sha256": "b995c63d6a549f816e026878e52e28c6bd52ce25ed3f88d91d55c2e4c3f22742",
+  "navigation_namespace": "13b66b378ab307829ba4fc527ddd137c4adfee7c1d05f788e445085d5746c2b8",
+  "godot_sha256": "12310c74bdda7dcd43f28e971f33047dcecadd436b68169d61ce41009006df38",
+  "engine_scripts": {
+    "full_pcg/godot/navigation_v4/path_probe.gd": "204eaaf304d3c6cce8992c83b201c561fe0f1afdf93b45730431bef0723a3993",
+    "full_pcg/godot/navigation_v4/path_probe_level.gd": "14653aceeae9b32ba49eaa689693894ddb885e67686be5d5f8f60f6ad0e546d0",
+    "full_pcg/godot/navigation_v4/target_projection.gd": "17082e51ec9fd2b17138444bf97e30a96d5ccb8862e180c8a8435c118ba3ef8e"
+  },
+  "combat_hash": "d72807e4097347d74a8f9115864274aa1c9f99a4dad082f43b8c5cb8effbec47",
+  "scoring_hash": "c1d8406791ec4698d05e67295574fafbee0340b8be53874b28d5d34f29eb9f6c",
+  "scoring_files": {
+    "combat_pcg/godot_measurements.py": "d0a3e3d915301418cc3834626ca1e831de69c4d1ffc7deee6aa9819bfb1df74f",
+    "combat_pcg/godot_batch.py": "298d64901f0d1ee54a5d4ecbe092883e331132c9f422a6c0a6fea09070187374",
+    "combat_pcg/battle_report.py": "697ea350a10e6954e4f262625aef017830c11b72796e4a4d2a2fa491fe7dcfa8",
+    "combat_pcg/scoring.py": "17108f106744bc433cb5360ec8097eb3cfe4b85ec91f7087f1695d09e45c445b",
+    "combat_pcg/tactical_routes.py": "e6c3f6da14a7190e34d194343bda5758deae13c7a54f84cd165eac0fb6f4042c",
+    "combat_pcg/contracts.py": "c0a1f8f80cc10234e57c35faa72ebfc426c04afd1744b2848ab091f7512d2014",
+    "evolution/metrics.py": "888aba1300c0e221ffd53f3e8bf90f80a579d45080234c83e6edb934ee3fa971"
+  },
+  "scoring_config_sha256": "365c1a0c01b2dfd625a70a0c057d58c71fdc25b72d380c3bf34569bff65cce90",
+  "scorer_adapter_sha256": "5e4cf9fef43493ea0d7606d42d2e0cae30e54f701a24bb4fbf51d7bcabdf1118",
+  "mechanism_screen_sha256": {
+    "learning_pcg/pcgrl/v2/nav3_battle_metrics.py": "b980e15784723a24cd9a0f6de831460c38ef1cf8f710556e049f200d6633707b",
+    "learning_pcg/pcgrl/v2/fixed_input_metrics.py": "1324d3e64aae68e8dd17ef2e844adb631e98834ac81ec84c298fb1976985531c"
+  },
+  "spatial_source": {
+    "layout_schema": 5,
+    "source_dxf": "73c11ed96449e98648236d5549c9e1a15796bfb5c978de993baca7a31b33bff1",
+    "source_graph": "103c65634720498ec2f71e42b5b4c21091d0c4a5e27ee728418733794790c049",
+    "grid": 400,
+    "initial_reference": "c0e95aaaeb23e400578f83440230f1e57342e1c83c44d2372f821f6b95f1402c",
+    "open_reference": "f8676783d821517c971bc0c9f23c997b430b6147d82fc10832bf0b555bb49e7a"
+  },
+  "historical_nav3_protocol_sha256": "104b576b4d95f3ffbe38186a7ecdb12a123534aa3a0cf600c6c5f2e19be522fe",
+  "nav3_reference_battles": 38,
+  "case_parameters": {
+    "telemetry": "godot-score/1",
+    "controls_version": "direction-aim/2",
+    "battles_per_layout": 12,
+    "cases": [
+      "output_0",
+      "output_1",
+      "output_2",
+      "output_3",
+      "occlusion_0",
+      "occlusion_1",
+      "occlusion_2",
+      "occlusion_3",
+      "supply_0",
+      "supply_1",
+      "supply_2",
+      "supply_3"
+    ],
+    "layout_scale": 1.5,
+    "physics_hz": 60,
+    "minimum_winning_routes": 2
+  },
+  "policies": [
+    "output",
+    "occlusion",
+    "supply"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "scope": "phase72-multiscale-nav4/1",
+  "base_protocol_sha256": "080c1e2ce1927c94df45d5115e2a22a5ccd6a78a6ad961362d33abdffbf94cd4",
+  "geometry_registration_sha256": "28292169a6bbb9ec8a360912ec9af527f5b3eb543aaa922c2a568ce60afbe387",
+  "compatibility_sha256": "57b62163b3fe85ab4bc2536f16755c5eb4b3fa599c57ded8f24997bbbeca5422",
+  "config_sha256": "1e5e10cd20fc2539e751fe7cb8d71535f9e2b9f1a272f479e4b648b6f756576c",
+  "depthmap_sha256": "04ce9cb67a151d40786ddc51b81c9f703ad75a879ce24c476b1fcf0054f52fcd",
+  "nodes": [
+    {
+      "id": "root-01.1",
+      "arm": "parent",
+      "layout_hash": "e65714a5498f407f326f6104c60faffc11b949e3d595522fbd9c563bb48415f8"
+    },
+    {
+      "id": "root-01.1-A",
+      "arm": "A",
+      "parent": "root-01.1",
+      "geometry_request": "root-01.1-wing_resize-00-A",
+      "selection_journal": [
+        {
+          "id": "root-01.1-wing_resize-00-A",
+          "sha256": "68a22d2846f56ae3b0b41ac76b2161d0d573764690a66d7ce504a40a4fb30537",
+          "status": "valid",
+          "attempts": 1,
+          "failures": [],
+          "generation_seconds": 1.5062529999995604
+        }
+      ],
+      "layout_hash": "298140ec3e8b1f9b35f8e1cc6bdeab0eece247a0bfc631ec1907563bd515461e",
+      "package_hash": "2fa7f33540bc0ab4c3cf3cf4e72eb34c239c8210ed075fd4a3b1af9731064d77",
+      "geometry": {
+        "symmetric_difference_m2": 0.0,
+        "shell_iou": 1.0,
+        "shell_area": 186.78927159517596,
+        "net_area": 173.66345503167753,
+        "aspect": 1.3388417594719475,
+        "hall_aspect": 4.94822163518471,
+        "turns": 22,
+        "rigid_shape_changed": false,
+        "rooms": 9,
+        "cycles": 3,
+        "inherited_ids": 9,
+        "original_rooms": 9,
+        "unchanged_ids": [
+          "east_end",
+          "foyer",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_upper",
+          "north"
+        ],
+        "edges": [
+          [
+            "east_end",
+            "hall"
+          ],
+          [
+            "east_high",
+            "east_low"
+          ],
+          [
+            "east_high",
+            "hall"
+          ],
+          [
+            "east_low",
+            "hall"
+          ],
+          [
+            "foyer",
+            "hall"
+          ],
+          [
+            "foyer",
+            "left_core"
+          ],
+          [
+            "foyer",
+            "left_upper"
+          ],
+          [
+            "foyer",
+            "north"
+          ],
+          [
+            "left_core",
+            "left_inner"
+          ],
+          [
+            "left_core",
+            "left_upper"
+          ],
+          [
+            "left_inner",
+            "left_upper"
+          ]
+        ],
+        "nodes": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "foyer",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_upper",
+          "north"
+        ],
+        "opening_count": 16,
+        "signature_2cm": "98ce49a99e495556d3e12a74370584dfb28a9f9382bb9a9af51b7b40f8a77c68",
+        "static": {
+          "player_triangles": 323,
+          "boss_triangles": 312,
+          "links": 32,
+          "boss_smash_schedule": [
+            "gate_12",
+            "gate_13",
+            "gate_2",
+            "gate_3",
+            "gate_4"
+          ],
+          "portal_types": {
+            "normal": 8,
+            "window": 3,
+            "through": 3,
+            "break": 2
+          },
+          "left_ring_vertices": 97,
+          "east_cycles": [
+            [
+              "east_high",
+              "east_low",
+              "hall"
+            ]
+          ]
+        }
+      },
+      "topology_changed": false,
+      "generation_seconds": 1.5062529999995604
+    },
+    {
+      "id": "root-01.1-B",
+      "arm": "B",
+      "parent": "root-01.1",
+      "geometry_request": "root-01.1-wing_resize-00-B",
+      "selection_journal": [
+        {
+          "id": "root-01.1-wing_resize-00-B",
+          "sha256": "51ff9f8cb0c7dbb7d0c99e0b7b2ce82d391bd41fae8808ee26c9b3ea4546b317",
+          "status": "valid",
+          "attempts": 1,
+          "failures": [],
+          "generation_seconds": 1.2454080999996222
+        }
+      ],
+      "layout_hash": "896129b08768f36a30a293451cce9531e4e27b0eccafc6fa429871f0166a76f1",
+      "package_hash": "480999a0574dab697f992a2757f7281146acc3f584828b700094e8f747f5cf66",
+      "geometry": {
+        "symmetric_difference_m2": 2.5265004596288256,
+        "shell_iou": 0.9864740601103451,
+        "shell_area": 184.26277113554718,
+        "net_area": 170.94493613684256,
+        "aspect": 1.37253063181938,
+        "hall_aspect": 4.94822163518471,
+        "turns": 22,
+        "rigid_shape_changed": true,
+        "rooms": 9,
+        "cycles": 3,
+        "inherited_ids": 9,
+        "original_rooms": 9,
+        "unchanged_ids": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "foyer",
+          "hall",
+          "left_core",
+          "left_upper",
+          "north"
+        ],
+        "edges": [
+          [
+            "east_end",
+            "hall"
+          ],
+          [
+            "east_high",
+            "east_low"
+          ],
+          [
+            "east_high",
+            "hall"
+          ],
+          [
+            "east_low",
+            "hall"
+          ],
+          [
+            "foyer",
+            "hall"
+          ],
+          [
+            "foyer",
+            "left_core"
+          ],
+          [
+            "foyer",
+            "left_upper"
+          ],
+          [
+            "foyer",
+            "north"
+          ],
+          [
+            "left_core",
+            "left_inner"
+          ],
+          [
+            "left_core",
+            "left_upper"
+          ],
+          [
+            "left_inner",
+            "left_upper"
+          ]
+        ],
+        "nodes": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "foyer",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_upper",
+          "north"
+        ],
+        "opening_count": 15,
+        "signature_2cm": "0fab853d8b2b4db7e11ec2f6e034aeecd0a0c9ab06ebde575918335061c8ead7",
+        "static": {
+          "player_triangles": 323,
+          "boss_triangles": 312,
+          "links": 30,
+          "boss_smash_schedule": [
+            "gate_12",
+            "gate_4",
+            "gate_7",
+            "gate_9"
+          ],
+          "portal_types": {
+            "normal": 8,
+            "window": 3,
+            "through": 2,
+            "break": 2
+          },
+          "left_ring_vertices": 97,
+          "east_cycles": [
+            [
+              "east_high",
+              "east_low",
+              "hall"
+            ]
+          ]
+        }
+      },
+      "topology_changed": false,
+      "generation_seconds": 1.2454080999996222
+    },
+    {
+      "id": "root-01.1-C",
+      "arm": "C",
+      "parent": "root-01.1",
+      "geometry_request": "root-01.1-envelope_reshape-00-B",
+      "selection_journal": [
+        {
+          "id": "root-01.1-envelope_reshape-00-B",
+          "sha256": "59485edd444a022bacbf2f97b45037ccd751da106fa1b46ea2c329d6ff719e31",
+          "status": "valid",
+          "attempts": 1,
+          "failures": [],
+          "generation_seconds": 1.2643294999998034
+        }
+      ],
+      "layout_hash": "1b46c0feaaa2e58ebcb2b95edc0db97866b8f9948a043f0cb5673d81848b5001",
+      "package_hash": "e9449208c2f318a92beb572b924ee0f63502ad2244c2ef7d896722b8f1bdcde5",
+      "geometry": {
+        "symmetric_difference_m2": 0.3959304744665606,
+        "shell_iou": 0.9978803361077146,
+        "shell_area": 186.39334112070938,
+        "net_area": 173.04831854965872,
+        "aspect": 1.3388417594719475,
+        "hall_aspect": 4.94822163518471,
+        "turns": 23,
+        "rigid_shape_changed": true,
+        "rooms": 9,
+        "cycles": 3,
+        "inherited_ids": 9,
+        "original_rooms": 9,
+        "unchanged_ids": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "foyer",
+          "hall",
+          "left_inner",
+          "left_upper",
+          "north"
+        ],
+        "edges": [
+          [
+            "east_end",
+            "hall"
+          ],
+          [
+            "east_high",
+            "east_low"
+          ],
+          [
+            "east_high",
+            "hall"
+          ],
+          [
+            "east_low",
+            "hall"
+          ],
+          [
+            "foyer",
+            "hall"
+          ],
+          [
+            "foyer",
+            "left_core"
+          ],
+          [
+            "foyer",
+            "left_upper"
+          ],
+          [
+            "foyer",
+            "north"
+          ],
+          [
+            "left_core",
+            "left_inner"
+          ],
+          [
+            "left_core",
+            "left_upper"
+          ],
+          [
+            "left_inner",
+            "left_upper"
+          ]
+        ],
+        "nodes": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "foyer",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_upper",
+          "north"
+        ],
+        "opening_count": 15,
+        "signature_2cm": "81d728ff6ededaaf508a0151cc4baadbfb256d0b5325e0f48e706f43ad383679",
+        "static": {
+          "player_triangles": 324,
+          "boss_triangles": 313,
+          "links": 30,
+          "boss_smash_schedule": [
+            "gate_12",
+            "gate_4",
+            "gate_7",
+            "gate_9"
+          ],
+          "portal_types": {
+            "normal": 8,
+            "window": 3,
+            "through": 2,
+            "break": 2
+          },
+          "left_ring_vertices": 97,
+          "east_cycles": [
+            [
+              "east_high",
+              "east_low",
+              "hall"
+            ]
+          ]
+        }
+      },
+      "topology_changed": false,
+      "generation_seconds": 1.2643294999998034
+    },
+    {
+      "id": "root-01.1-D",
+      "arm": "D",
+      "parent": "root-01.1",
+      "geometry_request": "root-01.1-region_repartition-00-B",
+      "selection_journal": [
+        {
+          "id": "root-01.1-region_repartition-00-B",
+          "sha256": "dd4da696fe7616fdb9bb0b600c4bd919655c2a996354cee2266582d770aaa5b9",
+          "status": "valid",
+          "attempts": 3,
+          "failures": [
+            {
+              "parameters": [
+                [
+                  "east_end",
+                  "east_end_side"
+                ],
+                "corner",
+                [
+                  true,
+                  true
+                ]
+              ],
+              "issue": "no_legal_corner_partition"
+            },
+            {
+              "parameters": [
+                [
+                  "east_end",
+                  "east_end_side"
+                ],
+                "strip",
+                [
+                  "x",
+                  true
+                ]
+              ],
+              "issue": "no_legal_corner_partition"
+            }
+          ],
+          "generation_seconds": 1.314744500001325
+        }
+      ],
+      "layout_hash": "727b936b4612fd9ef5adc3782b1e1521f33d8f6ced3b4acaff80ea73f1ad181c",
+      "package_hash": "b8d02b85e1831a6231c049b3966900420d66736f50165208e39ca7dab3c11aee",
+      "geometry": {
+        "symmetric_difference_m2": 0.0,
+        "shell_iou": 1.0,
+        "shell_area": 186.78927159517596,
+        "net_area": 173.39872435160925,
+        "aspect": 1.3388417594719475,
+        "hall_aspect": 4.94822163518471,
+        "turns": 22,
+        "rigid_shape_changed": false,
+        "rooms": 9,
+        "cycles": 3,
+        "inherited_ids": 9,
+        "original_rooms": 9,
+        "unchanged_ids": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "foyer",
+          "hall",
+          "left_inner",
+          "north"
+        ],
+        "edges": [
+          [
+            "east_end",
+            "hall"
+          ],
+          [
+            "east_high",
+            "east_low"
+          ],
+          [
+            "east_high",
+            "hall"
+          ],
+          [
+            "east_low",
+            "hall"
+          ],
+          [
+            "foyer",
+            "hall"
+          ],
+          [
+            "foyer",
+            "left_core"
+          ],
+          [
+            "foyer",
+            "left_upper"
+          ],
+          [
+            "foyer",
+            "north"
+          ],
+          [
+            "left_core",
+            "left_inner"
+          ],
+          [
+            "left_core",
+            "left_upper"
+          ],
+          [
+            "left_inner",
+            "left_upper"
+          ]
+        ],
+        "nodes": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "foyer",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_upper",
+          "north"
+        ],
+        "opening_count": 15,
+        "signature_2cm": "47eab734d5882c8721bf12ded1a88475f25cb2d46a6f21e97638b147e23cecbe",
+        "static": {
+          "player_triangles": 323,
+          "boss_triangles": 312,
+          "links": 30,
+          "boss_smash_schedule": [
+            "gate_12",
+            "gate_4",
+            "gate_7",
+            "gate_9"
+          ],
+          "portal_types": {
+            "normal": 8,
+            "window": 3,
+            "through": 2,
+            "break": 2
+          },
+          "left_ring_vertices": 97,
+          "east_cycles": [
+            [
+              "east_high",
+              "east_low",
+              "hall"
+            ]
+          ]
+        }
+      },
+      "topology_changed": false,
+      "generation_seconds": 1.314744500001325
+    },
+    {
+      "id": "root-07.1",
+      "arm": "parent",
+      "layout_hash": "a8b354b3f7a040bbf3221b672cd2805ac247c620a21085f73300419aa3ab3edc"
+    },
+    {
+      "id": "root-07.1-A",
+      "arm": "A",
+      "parent": "root-07.1",
+      "geometry_request": "root-07.1-wing_resize-00-A",
+      "selection_journal": [
+        {
+          "id": "root-07.1-wing_resize-00-A",
+          "sha256": "caecd5a36ac916e81cba9784893c5ce775362cecd257771c515d61666999c944",
+          "status": "valid",
+          "attempts": 5,
+          "failures": [
+            {
+              "operation": [
+                "move_partition",
+                "left_inner",
+                "left_low"
+              ],
+              "issue": "all_open_boss_disconnected,boss_cannot_reach_smash_face"
+            },
+            {
+              "operation": [
+                "merge",
+                "east_high",
+                "east_low"
+              ],
+              "issue": "no_safe_window"
+            }
+          ],
+          "generation_seconds": 5.120598100000279
+        }
+      ],
+      "layout_hash": "6a9486fd6c366fc5ef18275771fa77011494fe2ac0d80fcaef7aca2cc0bb1742",
+      "package_hash": "6f7699a22696c2bbb11a9e4f3f04d84137a2ccd4398f302c16e395a42210b8e3",
+      "geometry": {
+        "symmetric_difference_m2": 0.0,
+        "shell_iou": 1.0,
+        "shell_area": 184.64007594297001,
+        "net_area": 171.06577822945624,
+        "aspect": 1.047330132173238,
+        "hall_aspect": 4.048797789122879,
+        "turns": 20,
+        "rigid_shape_changed": false,
+        "rooms": 9,
+        "cycles": 1,
+        "inherited_ids": 9,
+        "original_rooms": 9,
+        "unchanged_ids": [
+          "east_end",
+          "hall",
+          "left_core",
+          "left_upper",
+          "north"
+        ],
+        "edges": [
+          [
+            "east_end",
+            "hall"
+          ],
+          [
+            "east_high",
+            "east_low"
+          ],
+          [
+            "east_high",
+            "hall"
+          ],
+          [
+            "east_low",
+            "hall"
+          ],
+          [
+            "hall",
+            "left_core"
+          ],
+          [
+            "hall",
+            "north"
+          ],
+          [
+            "left_core",
+            "left_upper"
+          ],
+          [
+            "left_inner",
+            "left_low"
+          ],
+          [
+            "left_inner",
+            "left_upper"
+          ]
+        ],
+        "nodes": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_low",
+          "left_upper",
+          "north"
+        ],
+        "opening_count": 15,
+        "signature_2cm": "9a75a03f6b1482aa3b3b9f31c88474045a63d3e8452760cefb86b5b387e4126c",
+        "static": {
+          "player_triangles": 340,
+          "boss_triangles": 330,
+          "links": 30,
+          "boss_smash_schedule": [
+            "gate_2",
+            "gate_4",
+            "gate_7",
+            "gate_8",
+            "gate_9",
+            "gate_11"
+          ],
+          "portal_types": {
+            "normal": 6,
+            "window": 3,
+            "through": 4,
+            "break": 2
+          },
+          "left_ring_vertices": 97,
+          "east_cycles": [
+            [
+              "east_high",
+              "east_low",
+              "hall"
+            ]
+          ]
+        }
+      },
+      "topology_changed": true,
+      "generation_seconds": 5.120598100000279
+    },
+    {
+      "id": "root-07.1-B",
+      "arm": "B",
+      "parent": "root-07.1",
+      "geometry_request": "root-07.1-wing_resize-00-B",
+      "selection_journal": [
+        {
+          "id": "root-07.1-wing_resize-00-B",
+          "sha256": "e0f367cb9985218aa0ad32089acb08c261b3bee133b429c5462931fbe2846743",
+          "status": "valid",
+          "attempts": 2,
+          "failures": [
+            {
+              "parameters": [
+                "depth",
+                "east",
+                -0.7357043773444643,
+                [
+                  "east_end",
+                  16.066964,
+                  18.224402,
+                  -2.104668,
+                  -1
+                ]
+              ],
+              "issue": "small_room:east_end"
+            }
+          ],
+          "generation_seconds": 1.365079600000172
+        }
+      ],
+      "layout_hash": "774178a932fa0326453ceb94ef54e63508b11c7c5b3b15259552b7d71726b2cb",
+      "package_hash": "bc705c32fbd1832c8ef59c5a32a51f1c362957b8510ec84b39a0e6ac66daf61c",
+      "geometry": {
+        "symmetric_difference_m2": 2.2706406894464513,
+        "shell_iou": 0.9877023410121009,
+        "shell_area": 182.36943525352356,
+        "net_area": 169.4086466037751,
+        "aspect": 1.0744406324300937,
+        "hall_aspect": 4.048797789122879,
+        "turns": 20,
+        "rigid_shape_changed": true,
+        "rooms": 9,
+        "cycles": 2,
+        "inherited_ids": 9,
+        "original_rooms": 9,
+        "unchanged_ids": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_low",
+          "left_upper"
+        ],
+        "edges": [
+          [
+            "east_end",
+            "hall"
+          ],
+          [
+            "east_high",
+            "east_low"
+          ],
+          [
+            "east_high",
+            "hall"
+          ],
+          [
+            "east_low",
+            "hall"
+          ],
+          [
+            "hall",
+            "left_core"
+          ],
+          [
+            "hall",
+            "north"
+          ],
+          [
+            "left_core",
+            "left_inner"
+          ],
+          [
+            "left_core",
+            "left_upper"
+          ],
+          [
+            "left_inner",
+            "left_low"
+          ],
+          [
+            "left_inner",
+            "left_upper"
+          ]
+        ],
+        "nodes": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_low",
+          "left_upper",
+          "north"
+        ],
+        "opening_count": 17,
+        "signature_2cm": "fcdea21fbcab487e54b009910d3c959dace5445af2d1158f2ca4881e9619c3f7",
+        "static": {
+          "player_triangles": 340,
+          "boss_triangles": 330,
+          "links": 34,
+          "boss_smash_schedule": [
+            "gate_16",
+            "gate_3",
+            "gate_4",
+            "gate_5",
+            "gate_6",
+            "gate_8"
+          ],
+          "portal_types": {
+            "normal": 8,
+            "window": 3,
+            "through": 4,
+            "break": 2
+          },
+          "left_ring_vertices": 97,
+          "east_cycles": [
+            [
+              "east_high",
+              "east_low",
+              "hall"
+            ]
+          ]
+        }
+      },
+      "topology_changed": false,
+      "generation_seconds": 1.365079600000172
+    },
+    {
+      "id": "root-07.1-C",
+      "arm": "C",
+      "parent": "root-07.1",
+      "geometry_request": "root-07.1-envelope_reshape-00-B",
+      "selection_journal": [
+        {
+          "id": "root-07.1-envelope_reshape-00-B",
+          "sha256": "fac9e2e177c2a6165634d0b47e66cfbd69bda3306537916f2806c76007669b6e",
+          "status": "valid",
+          "attempts": 2,
+          "failures": [
+            {
+              "parameters": [
+                [
+                  "east_high",
+                  [
+                    9.70652,
+                    -3.954242
+                  ],
+                  [
+                    6.360443999999999,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    6.61407
+                  ]
+                ],
+                0.6352575108485204
+              ],
+              "issue": "v2_invalid_corner_L:east_high"
+            }
+          ],
+          "generation_seconds": 1.2639266999995016
+        }
+      ],
+      "layout_hash": "ed86c9643d4e661443d01ae7e29b0a4e3ff29d35f806bc1c04c3f1ab4c2f2778",
+      "package_hash": "e84f4abddd6b464d98397055677e92c15b495a62a14fbe5414fa7f3a3522663a",
+      "geometry": {
+        "symmetric_difference_m2": 0.20854133829381816,
+        "shell_iou": 0.9988705521418967,
+        "shell_area": 184.4315346046762,
+        "net_area": 171.42344187079874,
+        "aspect": 1.047330132173238,
+        "hall_aspect": 4.048797789122879,
+        "turns": 21,
+        "rigid_shape_changed": true,
+        "rooms": 9,
+        "cycles": 2,
+        "inherited_ids": 9,
+        "original_rooms": 9,
+        "unchanged_ids": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "hall",
+          "left_inner",
+          "left_low",
+          "left_upper",
+          "north"
+        ],
+        "edges": [
+          [
+            "east_end",
+            "hall"
+          ],
+          [
+            "east_high",
+            "east_low"
+          ],
+          [
+            "east_high",
+            "hall"
+          ],
+          [
+            "east_low",
+            "hall"
+          ],
+          [
+            "hall",
+            "left_core"
+          ],
+          [
+            "hall",
+            "north"
+          ],
+          [
+            "left_core",
+            "left_inner"
+          ],
+          [
+            "left_core",
+            "left_upper"
+          ],
+          [
+            "left_inner",
+            "left_low"
+          ],
+          [
+            "left_inner",
+            "left_upper"
+          ]
+        ],
+        "nodes": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_low",
+          "left_upper",
+          "north"
+        ],
+        "opening_count": 17,
+        "signature_2cm": "32e6aa9ceb077e09f180a9486e193bf4aa469e6194209641b70c5f96841d76a7",
+        "static": {
+          "player_triangles": 341,
+          "boss_triangles": 331,
+          "links": 34,
+          "boss_smash_schedule": [
+            "gate_16",
+            "gate_3",
+            "gate_4",
+            "gate_5",
+            "gate_6",
+            "gate_8"
+          ],
+          "portal_types": {
+            "normal": 8,
+            "window": 3,
+            "through": 4,
+            "break": 2
+          },
+          "left_ring_vertices": 97,
+          "east_cycles": [
+            [
+              "east_high",
+              "east_low",
+              "hall"
+            ]
+          ]
+        }
+      },
+      "topology_changed": false,
+      "generation_seconds": 1.2639266999995016
+    },
+    {
+      "id": "root-07.1-D",
+      "arm": "D",
+      "parent": "root-07.1",
+      "geometry_request": "root-07.1-region_repartition-00-B",
+      "selection_journal": [
+        {
+          "id": "root-07.1-region_repartition-00-B",
+          "sha256": "7d03ab61fc3d71f6b20683d491ff0ab266d74690e1c78018bb75b0d48fc84ae2",
+          "status": "valid",
+          "attempts": 1,
+          "failures": [],
+          "generation_seconds": 1.1209759000012127
+        }
+      ],
+      "layout_hash": "912d0010445f3375e0f1eeb951256e84a85cd2a528cd746ab3db794ab1d79c27",
+      "package_hash": "07299a3f3ea38c021088b5a2f2b5ddf7f6f682ac7d446e2fb3ce9ac046c868a1",
+      "geometry": {
+        "symmetric_difference_m2": 0.0,
+        "shell_iou": 1.0,
+        "shell_area": 184.64007594297001,
+        "net_area": 171.6032853011782,
+        "aspect": 1.047330132173238,
+        "hall_aspect": 4.048797789122879,
+        "turns": 20,
+        "rigid_shape_changed": false,
+        "rooms": 9,
+        "cycles": 2,
+        "inherited_ids": 9,
+        "original_rooms": 9,
+        "unchanged_ids": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "hall",
+          "left_core",
+          "left_upper",
+          "north"
+        ],
+        "edges": [
+          [
+            "east_end",
+            "hall"
+          ],
+          [
+            "east_high",
+            "east_low"
+          ],
+          [
+            "east_high",
+            "hall"
+          ],
+          [
+            "east_low",
+            "hall"
+          ],
+          [
+            "hall",
+            "left_core"
+          ],
+          [
+            "hall",
+            "north"
+          ],
+          [
+            "left_core",
+            "left_inner"
+          ],
+          [
+            "left_core",
+            "left_upper"
+          ],
+          [
+            "left_inner",
+            "left_low"
+          ],
+          [
+            "left_inner",
+            "left_upper"
+          ]
+        ],
+        "nodes": [
+          "east_end",
+          "east_high",
+          "east_low",
+          "hall",
+          "left_core",
+          "left_inner",
+          "left_low",
+          "left_upper",
+          "north"
+        ],
+        "opening_count": 17,
+        "signature_2cm": "d67ba024ba84f2a3aa411d4fc02531f7a9645eceff71cbfb77e2f7eb60e67a11",
+        "static": {
+          "player_triangles": 340,
+          "boss_triangles": 330,
+          "links": 34,
+          "boss_smash_schedule": [
+            "gate_16",
+            "gate_3",
+            "gate_4",
+            "gate_5",
+            "gate_6",
+            "gate_8"
+          ],
+          "portal_types": {
+            "normal": 8,
+            "window": 3,
+            "through": 4,
+            "break": 2
+          },
+          "left_ring_vertices": 97,
+          "east_cycles": [
+            [
+              "east_high",
+              "east_low",
+              "hall"
+            ]
+          ]
+        }
+      },
+      "topology_changed": false,
+      "generation_seconds": 1.1209759000012127
+    }
+  ],
+  "pairs": [
+    {
+      "id": "root-01.1-A/output_0",
+      "node": "root-01.1-A",
+      "case": {
+        "id": "output_0",
+        "policy": "output",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "aaa1ea82bc8bd9425d3fcf545777f908d74b6870313c754ec00e31d16d89a287",
+      "package_hash": "2fa7f33540bc0ab4c3cf3cf4e72eb34c239c8210ed075fd4a3b1af9731064d77"
+    },
+    {
+      "id": "root-01.1-A/output_1",
+      "node": "root-01.1-A",
+      "case": {
+        "id": "output_1",
+        "policy": "output",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "c95bbedfc6b55030113f133024749241de7a1a812cfb0e8fab8f466e1f753f12",
+      "package_hash": "2fa7f33540bc0ab4c3cf3cf4e72eb34c239c8210ed075fd4a3b1af9731064d77"
+    },
+    {
+      "id": "root-01.1-A/output_2",
+      "node": "root-01.1-A",
+      "case": {
+        "id": "output_2",
+        "policy": "output",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "c24286e66444af9a0626469a35d955c351e68337b7c19b0c4c516c3f6b2b8ac3",
+      "package_hash": "2fa7f33540bc0ab4c3cf3cf4e72eb34c239c8210ed075fd4a3b1af9731064d77"
+    },
+    {
+      "id": "root-01.1-A/output_3",
+      "node": "root-01.1-A",
+      "case": {
+        "id": "output_3",
+        "policy": "output",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "73b7256993b1aad9665c15725b0a654d3621e13e0773b0652ffc78d5cd8d3e7d",
+      "package_hash": "2fa7f33540bc0ab4c3cf3cf4e72eb34c239c8210ed075fd4a3b1af9731064d77"
+    },
+    {
+      "id": "root-01.1-A/occlusion_0",
+      "node": "root-01.1-A",
+      "case": {
+        "id": "occlusion_0",
+        "policy": "occlusion",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "4e44a2a5399e54dd3f6d08ab61e935432639a5850c59744aca247043a2e80408",
+      "package_hash": "2fa7f33540bc0ab4c3cf3cf4e72eb34c239c8210ed075fd4a3b1af9731064d77"
+    },
+    {
+      "id": "root-01.1-A/occlusion_1",
+      "node": "root-01.1-A",
+      "case": {
+        "id": "occlusion_1",
+        "policy": "occlusion",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "7f388e0171920b7c347eaa37192e7ff5d913ae6c5502e085544fb4740b58a765",
+      "package_hash": "2fa7f33540bc0ab4c3cf3cf4e72eb34c239c8210ed075fd4a3b1af9731064d77"
+    },
+    {
+      "id": "root-01.1-A/occlusion_2",
+      "node": "root-01.1-A",
+      "case": {
+        "id": "occlusion_2",
+        "policy": "occlusion",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "aab9bf32bb7c77de2b19856f118cf3348a61d133b33176bfeba785ca3cc0984d",
+      "package_hash": "2fa7f33540bc0ab4c3cf3cf4e72eb34c239c8210ed075fd4a3b1af9731064d77"
+    },
+    {
+      "id": "root-01.1-A/occlusion_3",
+      "node": "root-01.1-A",
+      "case": {
+        "id": "occlusion_3",
+        "policy": "occlusion",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "d5c60dfb4a54f4084c0039954eb7378a56bb91fba0b2f3e9cd91eb117171a1b4",
+      "package_hash": "2fa7f33540bc0ab4c3cf3cf4e72eb34c239c8210ed075fd4a3b1af9731064d77"
+    },
+    {
+      "id": "root-01.1-A/supply_0",
+      "node": "root-01.1-A",
+      "case": {
+        "id": "supply_0",
+        "policy": "supply",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "92796a4aea3906bb0575194fbda42df421db87d75ef50c856b10ab3fe5d4d622",
+      "package_hash": "2fa7f33540bc0ab4c3cf3cf4e72eb34c239c8210ed075fd4a3b1af9731064d77"
+    },
+    {
+      "id": "root-01.1-A/supply_1",
+      "node": "root-01.1-A",
+      "case": {
+        "id": "supply_1",
+        "policy": "supply",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "bc02804c6ff91297b2beda8010787c83e782a5a1ecc83ac24b42414833fe5ed1",
+      "package_hash": "2fa7f33540bc0ab4c3cf3cf4e72eb34c239c8210ed075fd4a3b1af9731064d77"
+    },
+    {
+      "id": "root-01.1-A/supply_2",
+      "node": "root-01.1-A",
+      "case": {
+        "id": "supply_2",
+        "policy": "supply",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "e154968e6682f30dc5e15a7a189bb1e00e525b25a5b2177395b6a506dbaa2d0c",
+      "package_hash": "2fa7f33540bc0ab4c3cf3cf4e72eb34c239c8210ed075fd4a3b1af9731064d77"
+    },
+    {
+      "id": "root-01.1-A/supply_3",
+      "node": "root-01.1-A",
+      "case": {
+        "id": "supply_3",
+        "policy": "supply",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "0ccbd6eba7ed7ce998784b1bdacdb4eb7ba74ccb169750b74fab97ea771d3af3",
+      "package_hash": "2fa7f33540bc0ab4c3cf3cf4e72eb34c239c8210ed075fd4a3b1af9731064d77"
+    },
+    {
+      "id": "root-01.1-B/output_0",
+      "node": "root-01.1-B",
+      "case": {
+        "id": "output_0",
+        "policy": "output",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "75196e33c13d4c1eb69456c906a080ca37b13a367e582202285507123bee5885",
+      "package_hash": "480999a0574dab697f992a2757f7281146acc3f584828b700094e8f747f5cf66"
+    },
+    {
+      "id": "root-01.1-B/output_1",
+      "node": "root-01.1-B",
+      "case": {
+        "id": "output_1",
+        "policy": "output",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "ccc4ae7db57b0b11a26938db406815721227c20e625d8169fcfe05ef7734cfc3",
+      "package_hash": "480999a0574dab697f992a2757f7281146acc3f584828b700094e8f747f5cf66"
+    },
+    {
+      "id": "root-01.1-B/output_2",
+      "node": "root-01.1-B",
+      "case": {
+        "id": "output_2",
+        "policy": "output",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "5d3e6ea5f470a82a41e49382b9899f6f58fa2f8bd04e3c38e9f5fc760fe814db",
+      "package_hash": "480999a0574dab697f992a2757f7281146acc3f584828b700094e8f747f5cf66"
+    },
+    {
+      "id": "root-01.1-B/output_3",
+      "node": "root-01.1-B",
+      "case": {
+        "id": "output_3",
+        "policy": "output",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "cfe16b19f95d63cf5306b5259b65e7f803049f2c6a0a67128ca953b2d0549572",
+      "package_hash": "480999a0574dab697f992a2757f7281146acc3f584828b700094e8f747f5cf66"
+    },
+    {
+      "id": "root-01.1-B/occlusion_0",
+      "node": "root-01.1-B",
+      "case": {
+        "id": "occlusion_0",
+        "policy": "occlusion",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "32ce88533a25216d51971be8a378af20966c3dab471f2a3226356c9bb245f344",
+      "package_hash": "480999a0574dab697f992a2757f7281146acc3f584828b700094e8f747f5cf66"
+    },
+    {
+      "id": "root-01.1-B/occlusion_1",
+      "node": "root-01.1-B",
+      "case": {
+        "id": "occlusion_1",
+        "policy": "occlusion",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "3cc24ad50ec7a2c9a53d9be82486d4118c4739e2db9fe83df1f41e6dd3e7e067",
+      "package_hash": "480999a0574dab697f992a2757f7281146acc3f584828b700094e8f747f5cf66"
+    },
+    {
+      "id": "root-01.1-B/occlusion_2",
+      "node": "root-01.1-B",
+      "case": {
+        "id": "occlusion_2",
+        "policy": "occlusion",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "8b699e25719f056362ed15a67820d4149712d12b0aad34d98add1a13ae8c310a",
+      "package_hash": "480999a0574dab697f992a2757f7281146acc3f584828b700094e8f747f5cf66"
+    },
+    {
+      "id": "root-01.1-B/occlusion_3",
+      "node": "root-01.1-B",
+      "case": {
+        "id": "occlusion_3",
+        "policy": "occlusion",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "c5ae395669ace08d47fa73cd281ef800519639bf00ab5754b2dc8eb02c99ba77",
+      "package_hash": "480999a0574dab697f992a2757f7281146acc3f584828b700094e8f747f5cf66"
+    },
+    {
+      "id": "root-01.1-B/supply_0",
+      "node": "root-01.1-B",
+      "case": {
+        "id": "supply_0",
+        "policy": "supply",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "d480b96ace2a38757140a32b16e416308958573b3fd931130a33b50712bd7dcc",
+      "package_hash": "480999a0574dab697f992a2757f7281146acc3f584828b700094e8f747f5cf66"
+    },
+    {
+      "id": "root-01.1-B/supply_1",
+      "node": "root-01.1-B",
+      "case": {
+        "id": "supply_1",
+        "policy": "supply",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "ddb75170a899515cbb11ad9c41e4ad32410b00390869932e23c9a872cf30b3c0",
+      "package_hash": "480999a0574dab697f992a2757f7281146acc3f584828b700094e8f747f5cf66"
+    },
+    {
+      "id": "root-01.1-B/supply_2",
+      "node": "root-01.1-B",
+      "case": {
+        "id": "supply_2",
+        "policy": "supply",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "6f61a1f6fb67b95eda265ee8232252157ddd88a5dbde2aafc0aeb98849c9a7bf",
+      "package_hash": "480999a0574dab697f992a2757f7281146acc3f584828b700094e8f747f5cf66"
+    },
+    {
+      "id": "root-01.1-B/supply_3",
+      "node": "root-01.1-B",
+      "case": {
+        "id": "supply_3",
+        "policy": "supply",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "c9bd2681d0f63894e71d0f060c9b050bd8a42ecf76c022ed08d662ad22ba1d2f",
+      "package_hash": "480999a0574dab697f992a2757f7281146acc3f584828b700094e8f747f5cf66"
+    },
+    {
+      "id": "root-01.1-C/output_0",
+      "node": "root-01.1-C",
+      "case": {
+        "id": "output_0",
+        "policy": "output",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "3e46d996501268798f7dfe742c4530d3c4edd0bcb7a3b2805ff83f70b93d1922",
+      "package_hash": "e9449208c2f318a92beb572b924ee0f63502ad2244c2ef7d896722b8f1bdcde5"
+    },
+    {
+      "id": "root-01.1-C/output_1",
+      "node": "root-01.1-C",
+      "case": {
+        "id": "output_1",
+        "policy": "output",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "404a30fade13e89788c6134bbd21648621d7bacabc4f9ac4bab576ae8f8dde3c",
+      "package_hash": "e9449208c2f318a92beb572b924ee0f63502ad2244c2ef7d896722b8f1bdcde5"
+    },
+    {
+      "id": "root-01.1-C/output_2",
+      "node": "root-01.1-C",
+      "case": {
+        "id": "output_2",
+        "policy": "output",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "dc74ef08d37fac2ca534fa6af29ce61df05270198ad33765a3adbb4baf7f1bf7",
+      "package_hash": "e9449208c2f318a92beb572b924ee0f63502ad2244c2ef7d896722b8f1bdcde5"
+    },
+    {
+      "id": "root-01.1-C/output_3",
+      "node": "root-01.1-C",
+      "case": {
+        "id": "output_3",
+        "policy": "output",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "822160c87a44f3978af64644c337b8a69bc6a0cae15a75fb0f114c419f5a9c14",
+      "package_hash": "e9449208c2f318a92beb572b924ee0f63502ad2244c2ef7d896722b8f1bdcde5"
+    },
+    {
+      "id": "root-01.1-C/occlusion_0",
+      "node": "root-01.1-C",
+      "case": {
+        "id": "occlusion_0",
+        "policy": "occlusion",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "e36582fa3a6520d7c426629f6affd48f8292d3376b2c9389ed7c03e53222690e",
+      "package_hash": "e9449208c2f318a92beb572b924ee0f63502ad2244c2ef7d896722b8f1bdcde5"
+    },
+    {
+      "id": "root-01.1-C/occlusion_1",
+      "node": "root-01.1-C",
+      "case": {
+        "id": "occlusion_1",
+        "policy": "occlusion",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "63586a3dfc4da3a8fd49f7da3cca847c3f6a79e875796bb2dda11745d40d357d",
+      "package_hash": "e9449208c2f318a92beb572b924ee0f63502ad2244c2ef7d896722b8f1bdcde5"
+    },
+    {
+      "id": "root-01.1-C/occlusion_2",
+      "node": "root-01.1-C",
+      "case": {
+        "id": "occlusion_2",
+        "policy": "occlusion",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "e1016613f3b1e4b45d0c6e8b2b1c1ffa82c5281c295a3a4e58edd104376ceab8",
+      "package_hash": "e9449208c2f318a92beb572b924ee0f63502ad2244c2ef7d896722b8f1bdcde5"
+    },
+    {
+      "id": "root-01.1-C/occlusion_3",
+      "node": "root-01.1-C",
+      "case": {
+        "id": "occlusion_3",
+        "policy": "occlusion",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "347b700444fbdfcca8f7e16ac83a65bb2d70d90a6c3a653871c4724c7e938779",
+      "package_hash": "e9449208c2f318a92beb572b924ee0f63502ad2244c2ef7d896722b8f1bdcde5"
+    },
+    {
+      "id": "root-01.1-C/supply_0",
+      "node": "root-01.1-C",
+      "case": {
+        "id": "supply_0",
+        "policy": "supply",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "a7c31f4a476d5c5d3bcf309fb487954d0c1bbac8e9cdfd2cd63d46205fa914e7",
+      "package_hash": "e9449208c2f318a92beb572b924ee0f63502ad2244c2ef7d896722b8f1bdcde5"
+    },
+    {
+      "id": "root-01.1-C/supply_1",
+      "node": "root-01.1-C",
+      "case": {
+        "id": "supply_1",
+        "policy": "supply",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "0ebc62a78053dd12de71f70ba1910eb745fa01e154dc3d3b540ee3ac4eee4c0f",
+      "package_hash": "e9449208c2f318a92beb572b924ee0f63502ad2244c2ef7d896722b8f1bdcde5"
+    },
+    {
+      "id": "root-01.1-C/supply_2",
+      "node": "root-01.1-C",
+      "case": {
+        "id": "supply_2",
+        "policy": "supply",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "05f54558748a13c18371d64f2b509e76d876c61a4353e58f10fe117f56a49c62",
+      "package_hash": "e9449208c2f318a92beb572b924ee0f63502ad2244c2ef7d896722b8f1bdcde5"
+    },
+    {
+      "id": "root-01.1-C/supply_3",
+      "node": "root-01.1-C",
+      "case": {
+        "id": "supply_3",
+        "policy": "supply",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "b84b1581fd93dcbb6698eeb434d3e26188069c1e552d95b1a5b2ad2600d56234",
+      "package_hash": "e9449208c2f318a92beb572b924ee0f63502ad2244c2ef7d896722b8f1bdcde5"
+    },
+    {
+      "id": "root-01.1-D/output_0",
+      "node": "root-01.1-D",
+      "case": {
+        "id": "output_0",
+        "policy": "output",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "a2ff829a0d841906e1f237e3356d3eff293832aa2aa13177a81aa5a7ef476095",
+      "package_hash": "b8d02b85e1831a6231c049b3966900420d66736f50165208e39ca7dab3c11aee"
+    },
+    {
+      "id": "root-01.1-D/output_1",
+      "node": "root-01.1-D",
+      "case": {
+        "id": "output_1",
+        "policy": "output",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "2e6e67ef5a4fdffe587d174fa41c125e526888667e839cfb647462e3dd7cfba0",
+      "package_hash": "b8d02b85e1831a6231c049b3966900420d66736f50165208e39ca7dab3c11aee"
+    },
+    {
+      "id": "root-01.1-D/output_2",
+      "node": "root-01.1-D",
+      "case": {
+        "id": "output_2",
+        "policy": "output",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "32dc6d7fdc5b457624bcbaeae2cdc1ef733509c511b387278b1c7eba4d11a3b9",
+      "package_hash": "b8d02b85e1831a6231c049b3966900420d66736f50165208e39ca7dab3c11aee"
+    },
+    {
+      "id": "root-01.1-D/output_3",
+      "node": "root-01.1-D",
+      "case": {
+        "id": "output_3",
+        "policy": "output",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "9b0b1e820a9c051010d98752edf89329e65df994435415ad38e3919f0c1df551",
+      "package_hash": "b8d02b85e1831a6231c049b3966900420d66736f50165208e39ca7dab3c11aee"
+    },
+    {
+      "id": "root-01.1-D/occlusion_0",
+      "node": "root-01.1-D",
+      "case": {
+        "id": "occlusion_0",
+        "policy": "occlusion",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "64239556371024a58111bdbf42b1b301510ded98aa2d5d1ffd766ca0d022d05c",
+      "package_hash": "b8d02b85e1831a6231c049b3966900420d66736f50165208e39ca7dab3c11aee"
+    },
+    {
+      "id": "root-01.1-D/occlusion_1",
+      "node": "root-01.1-D",
+      "case": {
+        "id": "occlusion_1",
+        "policy": "occlusion",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "2aea3eba1ad6b867a9b6b30a7051de5e635f590346af8ebb606b2a753389b286",
+      "package_hash": "b8d02b85e1831a6231c049b3966900420d66736f50165208e39ca7dab3c11aee"
+    },
+    {
+      "id": "root-01.1-D/occlusion_2",
+      "node": "root-01.1-D",
+      "case": {
+        "id": "occlusion_2",
+        "policy": "occlusion",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "2aa2de4026870880c7b568197fc140e4ad359d11f41e3e82f2db7cd2c3d42f4b",
+      "package_hash": "b8d02b85e1831a6231c049b3966900420d66736f50165208e39ca7dab3c11aee"
+    },
+    {
+      "id": "root-01.1-D/occlusion_3",
+      "node": "root-01.1-D",
+      "case": {
+        "id": "occlusion_3",
+        "policy": "occlusion",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "5d946a2930dac4ce60a529145a2ab9098da7341df9bf7d038c3423a65456157e",
+      "package_hash": "b8d02b85e1831a6231c049b3966900420d66736f50165208e39ca7dab3c11aee"
+    },
+    {
+      "id": "root-01.1-D/supply_0",
+      "node": "root-01.1-D",
+      "case": {
+        "id": "supply_0",
+        "policy": "supply",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "4aabc88eb2adce135e45c2d0711550061b2072d019347f9889ed5ec0340b66fb",
+      "package_hash": "b8d02b85e1831a6231c049b3966900420d66736f50165208e39ca7dab3c11aee"
+    },
+    {
+      "id": "root-01.1-D/supply_1",
+      "node": "root-01.1-D",
+      "case": {
+        "id": "supply_1",
+        "policy": "supply",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "15976c50dd1052f379b0e41e761adb324012eecdd310242e529981d1bd9410e7",
+      "package_hash": "b8d02b85e1831a6231c049b3966900420d66736f50165208e39ca7dab3c11aee"
+    },
+    {
+      "id": "root-01.1-D/supply_2",
+      "node": "root-01.1-D",
+      "case": {
+        "id": "supply_2",
+        "policy": "supply",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "8c985c0435c8eb08452ad393dca4d93f8da57e9a8a40a80b203aa001ddb7afe6",
+      "package_hash": "b8d02b85e1831a6231c049b3966900420d66736f50165208e39ca7dab3c11aee"
+    },
+    {
+      "id": "root-01.1-D/supply_3",
+      "node": "root-01.1-D",
+      "case": {
+        "id": "supply_3",
+        "policy": "supply",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "68e518cc1f11fdef2876fcdcd7c565af9ed52d8d92aabf4847cba406f0446160",
+      "package_hash": "b8d02b85e1831a6231c049b3966900420d66736f50165208e39ca7dab3c11aee"
+    },
+    {
+      "id": "root-07.1-A/output_0",
+      "node": "root-07.1-A",
+      "case": {
+        "id": "output_0",
+        "policy": "output",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "f4b342d94327b92dba660a148327a46a124d989f12d532b6ca808ab6a5cc45bd",
+      "package_hash": "6f7699a22696c2bbb11a9e4f3f04d84137a2ccd4398f302c16e395a42210b8e3"
+    },
+    {
+      "id": "root-07.1-A/output_1",
+      "node": "root-07.1-A",
+      "case": {
+        "id": "output_1",
+        "policy": "output",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "f64b2e2eb59702cec9678308343610b69ed1817f4aeb895b76d456780d740b10",
+      "package_hash": "6f7699a22696c2bbb11a9e4f3f04d84137a2ccd4398f302c16e395a42210b8e3"
+    },
+    {
+      "id": "root-07.1-A/output_2",
+      "node": "root-07.1-A",
+      "case": {
+        "id": "output_2",
+        "policy": "output",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "5a8740fc996742a1b167a07c2e9804d569f9444fae440527ee0ad66662d4aa62",
+      "package_hash": "6f7699a22696c2bbb11a9e4f3f04d84137a2ccd4398f302c16e395a42210b8e3"
+    },
+    {
+      "id": "root-07.1-A/output_3",
+      "node": "root-07.1-A",
+      "case": {
+        "id": "output_3",
+        "policy": "output",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "fb10b819793df7d698802273b75c7dc338893f8b9e0f46bfccb2fc4ee212f1d6",
+      "package_hash": "6f7699a22696c2bbb11a9e4f3f04d84137a2ccd4398f302c16e395a42210b8e3"
+    },
+    {
+      "id": "root-07.1-A/occlusion_0",
+      "node": "root-07.1-A",
+      "case": {
+        "id": "occlusion_0",
+        "policy": "occlusion",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "40d44bcdcf3ed73b7370d972df73b2fe5a4596e9e538710e6063b196123e1193",
+      "package_hash": "6f7699a22696c2bbb11a9e4f3f04d84137a2ccd4398f302c16e395a42210b8e3"
+    },
+    {
+      "id": "root-07.1-A/occlusion_1",
+      "node": "root-07.1-A",
+      "case": {
+        "id": "occlusion_1",
+        "policy": "occlusion",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "8a6f7c89e918dd56a4eef8cac8aef9ad887fdf4096f18cf30942df9b4b2a0737",
+      "package_hash": "6f7699a22696c2bbb11a9e4f3f04d84137a2ccd4398f302c16e395a42210b8e3"
+    },
+    {
+      "id": "root-07.1-A/occlusion_2",
+      "node": "root-07.1-A",
+      "case": {
+        "id": "occlusion_2",
+        "policy": "occlusion",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "26d40407600fbee5830b7ea19c38099c6486df1d0e766dbc24b74a2d983f70b6",
+      "package_hash": "6f7699a22696c2bbb11a9e4f3f04d84137a2ccd4398f302c16e395a42210b8e3"
+    },
+    {
+      "id": "root-07.1-A/occlusion_3",
+      "node": "root-07.1-A",
+      "case": {
+        "id": "occlusion_3",
+        "policy": "occlusion",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "291e9c9a039793f87c697e051f0b97cdf6562bd7e0e5435268ddaf5be1b7f037",
+      "package_hash": "6f7699a22696c2bbb11a9e4f3f04d84137a2ccd4398f302c16e395a42210b8e3"
+    },
+    {
+      "id": "root-07.1-A/supply_0",
+      "node": "root-07.1-A",
+      "case": {
+        "id": "supply_0",
+        "policy": "supply",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "28dba03151a6c87b19adc01d4e43c9d75e4284d6987a5ab91916b4c5c679a242",
+      "package_hash": "6f7699a22696c2bbb11a9e4f3f04d84137a2ccd4398f302c16e395a42210b8e3"
+    },
+    {
+      "id": "root-07.1-A/supply_1",
+      "node": "root-07.1-A",
+      "case": {
+        "id": "supply_1",
+        "policy": "supply",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "23fa935d96f690b72a76d9ae45fdcfb48b98febdebc2492f39c6d156757c0a30",
+      "package_hash": "6f7699a22696c2bbb11a9e4f3f04d84137a2ccd4398f302c16e395a42210b8e3"
+    },
+    {
+      "id": "root-07.1-A/supply_2",
+      "node": "root-07.1-A",
+      "case": {
+        "id": "supply_2",
+        "policy": "supply",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "9b5ec362f408730c9c5dbd2feb571cbccadfb4b7116c358aeab283248f59b032",
+      "package_hash": "6f7699a22696c2bbb11a9e4f3f04d84137a2ccd4398f302c16e395a42210b8e3"
+    },
+    {
+      "id": "root-07.1-A/supply_3",
+      "node": "root-07.1-A",
+      "case": {
+        "id": "supply_3",
+        "policy": "supply",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "ca9fd31f39ffb20599bd2bdb299d5b81e55dbf3a0f8654f4d928ebe733ee431f",
+      "package_hash": "6f7699a22696c2bbb11a9e4f3f04d84137a2ccd4398f302c16e395a42210b8e3"
+    },
+    {
+      "id": "root-07.1-B/output_0",
+      "node": "root-07.1-B",
+      "case": {
+        "id": "output_0",
+        "policy": "output",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "8fdc586164ca82b1d893fb08d97322fea3be8ea8e0f92fba15d89d10d8bbf6bb",
+      "package_hash": "bc705c32fbd1832c8ef59c5a32a51f1c362957b8510ec84b39a0e6ac66daf61c"
+    },
+    {
+      "id": "root-07.1-B/output_1",
+      "node": "root-07.1-B",
+      "case": {
+        "id": "output_1",
+        "policy": "output",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "a9fbe22f9fb16ae0aa93b0a4a62b94446feb73d099951243340d2808583b0e48",
+      "package_hash": "bc705c32fbd1832c8ef59c5a32a51f1c362957b8510ec84b39a0e6ac66daf61c"
+    },
+    {
+      "id": "root-07.1-B/output_2",
+      "node": "root-07.1-B",
+      "case": {
+        "id": "output_2",
+        "policy": "output",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "70dc0900ee861126be7f6d9cc2b24cd564681f20f5909bf348f634bd44a21c32",
+      "package_hash": "bc705c32fbd1832c8ef59c5a32a51f1c362957b8510ec84b39a0e6ac66daf61c"
+    },
+    {
+      "id": "root-07.1-B/output_3",
+      "node": "root-07.1-B",
+      "case": {
+        "id": "output_3",
+        "policy": "output",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "7a4e167d6ca0fb31bc2d0867d1f57f5dac011db1625c17414583b72a1e8d13a6",
+      "package_hash": "bc705c32fbd1832c8ef59c5a32a51f1c362957b8510ec84b39a0e6ac66daf61c"
+    },
+    {
+      "id": "root-07.1-B/occlusion_0",
+      "node": "root-07.1-B",
+      "case": {
+        "id": "occlusion_0",
+        "policy": "occlusion",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "cf025f23df6a28c1967b3225917fa78feeda987e9ba80930be8bf66bdc44ff81",
+      "package_hash": "bc705c32fbd1832c8ef59c5a32a51f1c362957b8510ec84b39a0e6ac66daf61c"
+    },
+    {
+      "id": "root-07.1-B/occlusion_1",
+      "node": "root-07.1-B",
+      "case": {
+        "id": "occlusion_1",
+        "policy": "occlusion",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "8cd13a22cf32b68e5a9d856ceec98b177ba1ba4349862442c548498c1bec09ab",
+      "package_hash": "bc705c32fbd1832c8ef59c5a32a51f1c362957b8510ec84b39a0e6ac66daf61c"
+    },
+    {
+      "id": "root-07.1-B/occlusion_2",
+      "node": "root-07.1-B",
+      "case": {
+        "id": "occlusion_2",
+        "policy": "occlusion",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "446436029d3489b8fda371edc829c511712afa01e211dfc329bc66398e1bbf1d",
+      "package_hash": "bc705c32fbd1832c8ef59c5a32a51f1c362957b8510ec84b39a0e6ac66daf61c"
+    },
+    {
+      "id": "root-07.1-B/occlusion_3",
+      "node": "root-07.1-B",
+      "case": {
+        "id": "occlusion_3",
+        "policy": "occlusion",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "01b4af557de6fd5bb4d9e3c306a8e2621ceba8a252c3cd85344754ecf884a718",
+      "package_hash": "bc705c32fbd1832c8ef59c5a32a51f1c362957b8510ec84b39a0e6ac66daf61c"
+    },
+    {
+      "id": "root-07.1-B/supply_0",
+      "node": "root-07.1-B",
+      "case": {
+        "id": "supply_0",
+        "policy": "supply",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "08bd9a59ff6789c6acf086e04b606f77b464bd7d06f0288a34b3a4a348b17045",
+      "package_hash": "bc705c32fbd1832c8ef59c5a32a51f1c362957b8510ec84b39a0e6ac66daf61c"
+    },
+    {
+      "id": "root-07.1-B/supply_1",
+      "node": "root-07.1-B",
+      "case": {
+        "id": "supply_1",
+        "policy": "supply",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "77f9e28f868b7daae6e51269f946cc4d07143cbb81d4404a4ae1f995afeb2418",
+      "package_hash": "bc705c32fbd1832c8ef59c5a32a51f1c362957b8510ec84b39a0e6ac66daf61c"
+    },
+    {
+      "id": "root-07.1-B/supply_2",
+      "node": "root-07.1-B",
+      "case": {
+        "id": "supply_2",
+        "policy": "supply",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "bc68f818bb2b4de79ca3693c6a5f4e577b053412efb8e592b133f59df6454e9b",
+      "package_hash": "bc705c32fbd1832c8ef59c5a32a51f1c362957b8510ec84b39a0e6ac66daf61c"
+    },
+    {
+      "id": "root-07.1-B/supply_3",
+      "node": "root-07.1-B",
+      "case": {
+        "id": "supply_3",
+        "policy": "supply",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "d1401de9195b7aa41c6ad6f135a8293faf7a52fab15f61ae1841604f856a1a69",
+      "package_hash": "bc705c32fbd1832c8ef59c5a32a51f1c362957b8510ec84b39a0e6ac66daf61c"
+    },
+    {
+      "id": "root-07.1-C/output_0",
+      "node": "root-07.1-C",
+      "case": {
+        "id": "output_0",
+        "policy": "output",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "cfd75d23e729a3541a90cc64d55d2d9db94a51c2f61330261d3bafb1af7e3da4",
+      "package_hash": "e84f4abddd6b464d98397055677e92c15b495a62a14fbe5414fa7f3a3522663a"
+    },
+    {
+      "id": "root-07.1-C/output_1",
+      "node": "root-07.1-C",
+      "case": {
+        "id": "output_1",
+        "policy": "output",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "4eae7bd4227a8a5e2feccdd81d157076b5f51009f4cc12f4fe3ec833a693ee37",
+      "package_hash": "e84f4abddd6b464d98397055677e92c15b495a62a14fbe5414fa7f3a3522663a"
+    },
+    {
+      "id": "root-07.1-C/output_2",
+      "node": "root-07.1-C",
+      "case": {
+        "id": "output_2",
+        "policy": "output",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "f5d9ab60d60fa5709558083d4be36efaaf84bea42f450721ead601b47e234a7c",
+      "package_hash": "e84f4abddd6b464d98397055677e92c15b495a62a14fbe5414fa7f3a3522663a"
+    },
+    {
+      "id": "root-07.1-C/output_3",
+      "node": "root-07.1-C",
+      "case": {
+        "id": "output_3",
+        "policy": "output",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "3d8e20dcd6b198d8b71d8b4101fe8c7349c3f1cedf3a66c57af6833115887d0c",
+      "package_hash": "e84f4abddd6b464d98397055677e92c15b495a62a14fbe5414fa7f3a3522663a"
+    },
+    {
+      "id": "root-07.1-C/occlusion_0",
+      "node": "root-07.1-C",
+      "case": {
+        "id": "occlusion_0",
+        "policy": "occlusion",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "1bc8611f873a9409a0c58bb913f5b9b72fc616997cad5dc434b483633ec3f179",
+      "package_hash": "e84f4abddd6b464d98397055677e92c15b495a62a14fbe5414fa7f3a3522663a"
+    },
+    {
+      "id": "root-07.1-C/occlusion_1",
+      "node": "root-07.1-C",
+      "case": {
+        "id": "occlusion_1",
+        "policy": "occlusion",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "fdf75d0d23dac40aa6407db8f158a1092afb6364f5010bf672f250b2d916baa3",
+      "package_hash": "e84f4abddd6b464d98397055677e92c15b495a62a14fbe5414fa7f3a3522663a"
+    },
+    {
+      "id": "root-07.1-C/occlusion_2",
+      "node": "root-07.1-C",
+      "case": {
+        "id": "occlusion_2",
+        "policy": "occlusion",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "2ee46210755b804ba335253ceb053ddf82356e4dc9b618a8e8d32531a98a686d",
+      "package_hash": "e84f4abddd6b464d98397055677e92c15b495a62a14fbe5414fa7f3a3522663a"
+    },
+    {
+      "id": "root-07.1-C/occlusion_3",
+      "node": "root-07.1-C",
+      "case": {
+        "id": "occlusion_3",
+        "policy": "occlusion",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "7f7b50122302fd47eddc07f01dce16cf40933414958df5e32dbbec9cb804a8c3",
+      "package_hash": "e84f4abddd6b464d98397055677e92c15b495a62a14fbe5414fa7f3a3522663a"
+    },
+    {
+      "id": "root-07.1-C/supply_0",
+      "node": "root-07.1-C",
+      "case": {
+        "id": "supply_0",
+        "policy": "supply",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "a50c903a2adb987ef09c155aced6b55fe1b95d09d7b1cbc0b06744c97e7241ee",
+      "package_hash": "e84f4abddd6b464d98397055677e92c15b495a62a14fbe5414fa7f3a3522663a"
+    },
+    {
+      "id": "root-07.1-C/supply_1",
+      "node": "root-07.1-C",
+      "case": {
+        "id": "supply_1",
+        "policy": "supply",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "601d169fdffc12cb60c08c55e03871b9c512d732e4755db3966812a7bcbfce7e",
+      "package_hash": "e84f4abddd6b464d98397055677e92c15b495a62a14fbe5414fa7f3a3522663a"
+    },
+    {
+      "id": "root-07.1-C/supply_2",
+      "node": "root-07.1-C",
+      "case": {
+        "id": "supply_2",
+        "policy": "supply",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "cd56e06e428039e0d6a9608742bf6fb6754b29d56073471cee6f841a34e3839e",
+      "package_hash": "e84f4abddd6b464d98397055677e92c15b495a62a14fbe5414fa7f3a3522663a"
+    },
+    {
+      "id": "root-07.1-C/supply_3",
+      "node": "root-07.1-C",
+      "case": {
+        "id": "supply_3",
+        "policy": "supply",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "f8f423d45d704653683988aeb20f8e2480f3b36d309555fc67d8d4a909e3d878",
+      "package_hash": "e84f4abddd6b464d98397055677e92c15b495a62a14fbe5414fa7f3a3522663a"
+    },
+    {
+      "id": "root-07.1-D/output_0",
+      "node": "root-07.1-D",
+      "case": {
+        "id": "output_0",
+        "policy": "output",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "bd8f60c7a67a3d204b05b5f837b12a93e92c19222af74c2bbdeb1f4b49ea48cd",
+      "package_hash": "07299a3f3ea38c021088b5a2f2b5ddf7f6f682ac7d446e2fb3ce9ac046c868a1"
+    },
+    {
+      "id": "root-07.1-D/output_1",
+      "node": "root-07.1-D",
+      "case": {
+        "id": "output_1",
+        "policy": "output",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "c3e9d09fabb01a3006f4ad2df83883f3502113895d88602e5afc4ca7d3822350",
+      "package_hash": "07299a3f3ea38c021088b5a2f2b5ddf7f6f682ac7d446e2fb3ce9ac046c868a1"
+    },
+    {
+      "id": "root-07.1-D/output_2",
+      "node": "root-07.1-D",
+      "case": {
+        "id": "output_2",
+        "policy": "output",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "bf7f38f504a374a6dcda6b3dc899723557e0f0ffff023171da7c4e3eadf4d9a1",
+      "package_hash": "07299a3f3ea38c021088b5a2f2b5ddf7f6f682ac7d446e2fb3ce9ac046c868a1"
+    },
+    {
+      "id": "root-07.1-D/output_3",
+      "node": "root-07.1-D",
+      "case": {
+        "id": "output_3",
+        "policy": "output",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "b20d3c9eca9f04d8212daa8e8901c054fd4d1525ea84eadf997af67151576d4b",
+      "package_hash": "07299a3f3ea38c021088b5a2f2b5ddf7f6f682ac7d446e2fb3ce9ac046c868a1"
+    },
+    {
+      "id": "root-07.1-D/occlusion_0",
+      "node": "root-07.1-D",
+      "case": {
+        "id": "occlusion_0",
+        "policy": "occlusion",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "931e104bd9ebf119f9928ce93a7152af0b069d01d32cb02cdcfa2866901ac271",
+      "package_hash": "07299a3f3ea38c021088b5a2f2b5ddf7f6f682ac7d446e2fb3ce9ac046c868a1"
+    },
+    {
+      "id": "root-07.1-D/occlusion_1",
+      "node": "root-07.1-D",
+      "case": {
+        "id": "occlusion_1",
+        "policy": "occlusion",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "3ca56becbc3c72537e8e6f75b2f7098e1a5aef0ad2c6adeddd3859d78a39bd96",
+      "package_hash": "07299a3f3ea38c021088b5a2f2b5ddf7f6f682ac7d446e2fb3ce9ac046c868a1"
+    },
+    {
+      "id": "root-07.1-D/occlusion_2",
+      "node": "root-07.1-D",
+      "case": {
+        "id": "occlusion_2",
+        "policy": "occlusion",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "261de37c8789a30c3aae34f3c00edafb6215295286d742bf1b1a8daa05e63093",
+      "package_hash": "07299a3f3ea38c021088b5a2f2b5ddf7f6f682ac7d446e2fb3ce9ac046c868a1"
+    },
+    {
+      "id": "root-07.1-D/occlusion_3",
+      "node": "root-07.1-D",
+      "case": {
+        "id": "occlusion_3",
+        "policy": "occlusion",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "c67e6024acc9e11ebd19acff06e8e6e28e1c1673c7123e7f7720050eb3b0dcd2",
+      "package_hash": "07299a3f3ea38c021088b5a2f2b5ddf7f6f682ac7d446e2fb3ce9ac046c868a1"
+    },
+    {
+      "id": "root-07.1-D/supply_0",
+      "node": "root-07.1-D",
+      "case": {
+        "id": "supply_0",
+        "policy": "supply",
+        "seed": 0,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "0b1c16d8b58757a7c2d600815ce0d0923a76886bfd1e643db883e39e8606f0d0",
+      "package_hash": "07299a3f3ea38c021088b5a2f2b5ddf7f6f682ac7d446e2fb3ce9ac046c868a1"
+    },
+    {
+      "id": "root-07.1-D/supply_1",
+      "node": "root-07.1-D",
+      "case": {
+        "id": "supply_1",
+        "policy": "supply",
+        "seed": 1,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "2c55885ed8b9b11603fa6b718dbb268961577b896b3590c903a21e3c6652e3f9",
+      "package_hash": "07299a3f3ea38c021088b5a2f2b5ddf7f6f682ac7d446e2fb3ce9ac046c868a1"
+    },
+    {
+      "id": "root-07.1-D/supply_2",
+      "node": "root-07.1-D",
+      "case": {
+        "id": "supply_2",
+        "policy": "supply",
+        "seed": 2,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "ae7558ec8fb57b38e99bf11f61e3d44c05200cef3576638e3868bb188c39d6d9",
+      "package_hash": "07299a3f3ea38c021088b5a2f2b5ddf7f6f682ac7d446e2fb3ce9ac046c868a1"
+    },
+    {
+      "id": "root-07.1-D/supply_3",
+      "node": "root-07.1-D",
+      "case": {
+        "id": "supply_3",
+        "policy": "supply",
+        "seed": 3,
+        "decision_variant": "paced",
+        "ability": {}
+      },
+      "inputs_sha256": "19803bf8e0f08ba0e191606b2c47af9c50586da2b410b938c65f33a0905927e1",
+      "package_hash": "07299a3f3ea38c021088b5a2f2b5ddf7f6f682ac7d446e2fb3ce9ac046c868a1"
+    }
+  ],
+  "parent_space": {
+    "root-01.1": {
+      "path": "space/e65714a5498f407f326f6104c60faffc11b949e3d595522fbd9c563bb48415f8/comparison.json",
+      "sha256": "aa043b4d5958d29754ceb45cab8833847ec044f471c30a4d8a4404a4eccdbdab",
+      "layout_hash": "e65714a5498f407f326f6104c60faffc11b949e3d595522fbd9c563bb48415f8",
+      "historical_certificate_sha256": "5ae875e91a125207564748d7c36f1260b5a6a6d8735bc37fa56df23729e810ab"
+    },
+    "root-07.1": {
+      "path": "space/a8b354b3f7a040bbf3221b672cd2805ac247c620a21085f73300419aa3ab3edc/comparison.json",
+      "sha256": "e2ad1f0e9841494d9168a0d006309f439ac0be8c72454583be2e05af32b9cf73",
+      "layout_hash": "a8b354b3f7a040bbf3221b672cd2805ac247c620a21085f73300419aa3ab3edc",
+      "historical_certificate_sha256": "6795b1209edc46b47c68ece392ace0a333d657637ac5b6c2d80aa223f5b4bf4d"
+    }
+  },
+  "reused_child_space": {},
+  "expected_depthmap_launches": 80,
+  "analysis": {
+    "normalization_divisor": 100,
+    "hv_reference": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "budget": {
+    "new_battles": 96,
+    "reused_parent_battles": 24,
+    "depthmap_launches": 80,
+    "godot_launches": 100,
+    "evolution": 0,
+    "training": 0
+  },
+  "cache_namespace_sha256": "9161ae2ac8dec5b3c9c4c5163f131fe77cd64e13d5ad5111490c1195fbdcbbe1"
+}

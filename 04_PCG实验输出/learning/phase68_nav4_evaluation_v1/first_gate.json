@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "layout": "root-07.1",
+  "battles": 12,
+  "findings": {},
+  "episode_hashes": {
+    "root-07.1/output_0": "cd644204fa04addd8a4eba0b30f649cd116953e7132b746f22d4b5d5948e8320",
+    "root-07.1/output_1": "106e9d7befc5219e5760e6edce8837f60de02a4a5c81f25f25ba7fb021840221",
+    "root-07.1/output_2": "2a61bbbc40026353deaefe50609fbd4753be993750deb3c77aa0219a4d2b3a85",
+    "root-07.1/output_3": "8e99e86ab7748c1dbdb535771c9c13640de297f626b66c9e5bdb2243d1d8ab54",
+    "root-07.1/occlusion_0": "61d77b8fb419f4dc1bb2de433ffc9060aa6b8d332e562669ed1467c9a1ede416",
+    "root-07.1/occlusion_1": "ef3932c52ebe87c585065ed62b9eb24afd1106c6cf289225595aaad38abeae0c",
+    "root-07.1/occlusion_2": "f5d6eecbe9da65f0f6a0d121a056e787006efe0496c85ec1cc4494cad90c9d43",
+    "root-07.1/occlusion_3": "a8f834a312487142de18d17d451b0820576f8a51b4a72de16a1c2c8d920dbfed",
+    "root-07.1/supply_0": "d4ac49e79cb8e63787ea0ace7457d3a5f59f2c5bd020cb0ee40756609c09931d",
+    "root-07.1/supply_1": "b2fb711eda06685239beaeb012fb8f98f3e8b33dbcda6890fcbc353a911ac8eb",
+    "root-07.1/supply_2": "f8f141681dc196571270860b66c1f0b176562eac11eae2f5a33cf7cbd57fa2c3",
+    "root-07.1/supply_3": "232246f9ac31e51c11f99d7e1844c3ec1cf40fc51bfcbc6faa9c9d368ae7b8f1"
+  }
+}

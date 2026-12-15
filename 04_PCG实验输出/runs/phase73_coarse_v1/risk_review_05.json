@@ -1,0 +1,71 @@
+{
+  "schema": "phase73-risk-review/1",
+  "previous_sha256": "ca5aadc6b94803628e5a4fdf4671be123d417538cb47e5c4c27235f67f83bc60",
+  "carry_over": {
+    "layouts": 63,
+    "godot": 757,
+    "depthmap": 630
+  },
+  "diagnostics": 6,
+  "slot": "C-3-06",
+  "flags": {
+    "e50c7efc46d1a56d513129c6274ac6d837df4a82c0dbc55c4d45376fa81eca59/occlusion_0": [
+      {
+        "step": 2168,
+        "motion": 0.08658144848738328,
+        "limit": 0.04833333333333333,
+        "radial_cos": 0.9999999999671643,
+        "overlap": 0.09847372234978113,
+        "gap_after": 0.9366193148577422,
+        "active_target_delta": 0.0,
+        "nav": {
+          "boss_after": [
+            19.569889068603516,
+            -0.3394647538661957
+          ],
+          "collisions": [
+            {
+              "body": "Player",
+              "layer": 16
+            }
+          ],
+          "motion_m": 0.08658145368099213,
+          "route": {
+            "end_gap_m": 0.6867399215698242,
+            "length_m": 0.5025749206542969,
+            "points": 2,
+            "target": [
+              20.112102508544922,
+              -1.1031795740127563
+            ]
+          },
+          "selected": [
+            19.609527587890625,
+            -0.41643965244293213
+          ],
+          "selection": {
+            "reason": "player_contact_stop",
+            "safe_prefix_m": 0.0
+          },
+          "smashing": "gate_16",
+          "step": 2168
+        },
+        "result": "death",
+        "end_step": 2172,
+        "nearest_probe_m": 2.288818359375e-05
+      }
+    ]
+  },
+  "rule": "Same family and through gate_16. Start within 0.023 mm of A-3-07. Four frames to death as in B-3-05. Reject exact candidate, no score or probe.",
+  "code": {},
+  "quarantine": {
+    "layout": "e50c7efc46d1a56d513129c6274ac6d837df4a82c0dbc55c4d45376fa81eca59",
+    "gate_digest": "bdbdb5a035f9f198d7254dd78f1df5395731b301c74a0f3bd2436f3cd0a72cdc",
+    "certificate": "dc16a24f8cb586acb7ce08c9a26902501c47ce8059fe3db239bb24fd71a141db"
+  },
+  "anchors": {
+    "C/requests/03-06.pending.json": "c875af67399cc01a787268011c2edc713ffced4b012b5775e0adc0c8095820d6",
+    "diagnosis/screen_684.json": "f18d8ca5d67075c15c31547d68960b98634af5db3f4000ffbaf6d35d3446b740",
+    "layouts/e50c7efc46d1a56d513129c6274ac6d837df4a82c0dbc55c4d45376fa81eca59/attempts/05/case_evidence.json": "7aff28f2fccffc63a01b82811f5c02a6bb1423756f1205d7a862d83410c62c25"
+  }
+}

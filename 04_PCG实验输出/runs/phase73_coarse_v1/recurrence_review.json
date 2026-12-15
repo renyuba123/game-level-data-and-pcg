@@ -1,0 +1,25 @@
+{
+  "schema": "phase73-recurrence/1",
+  "previous_sha256": "dabaee9ad313cdf5121f7f39e030119a018c51d35b67ab73bdc665a04fb60e1f",
+  "carry_over": {
+    "layouts": 24,
+    "godot": 289,
+    "depthmap": 240
+  },
+  "diagnostics": 5,
+  "rule": "Same inherited east_high through interfaces. Reject exact reviewed evidence only.",
+  "quarantine": {
+    "layout": "47072ac75e0e56333f6144d8614f90e95865b02ad882bedd0245328ecd7ace88",
+    "gate_digest": "cf551882edb8073b8b052ef583cde04dd57b3206c750a60dc214321f817ebf07",
+    "certificate": "b3ac8d0adefd3c241f419aaff5eaa5d7c9b3505fad66eeb243c15193543ddb7d"
+  },
+  "anchors": {
+    "diagnosis/attempts/05/result.json": "823474b577321a4ba171527b98b439bd2574133856024fa2af018ee3f7fe8433",
+    "diagnosis/contact_v2_12.json": "42c2ae0025d15c19fbba788be70e5976636cae771ca259de22cc05b3b6cb8798",
+    "A/requests/03-07.pending.json": "fdb444854392db104c78118cebb27561bbb342bd4f97f822b96ddf2af37bf8a7"
+  },
+  "code": {
+    "phase73_run.py": "c89ae34dfd016492451da62f9d2f5544e13b2252dc5e16af1d0aed5fbe746921",
+    "phase73_integrity.py": "7daf14098c83997ee6f1d106d14210493a22027175303e4cadea3b1b2af2a229"
+  }
+}

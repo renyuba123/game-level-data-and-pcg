@@ -1,0 +1,30 @@
+{
+  "records": 256,
+  "families": {
+    "root-07": 145,
+    "root-01": 111
+  },
+  "unique_layouts": 233,
+  "status": {
+    "INVALID": 20,
+    "COMPLETE_DRAFT": 195,
+    "MECHANISM_INVALID": 28,
+    "UNCERTAIN": 13
+  },
+  "operator": {
+    "region_repartition": 24,
+    "wing_regeneration": 88,
+    "envelope_reshape": 29,
+    "wing_reorientation": 45,
+    "macro_resampling": 27,
+    "wing_resize": 23,
+    "local": 20
+  },
+  "censored": 96,
+  "no_followup": 32,
+  "complete": 195,
+  "no_parameters": 19,
+  "complete_without_parameters": [],
+  "sha256": "5bba49a5142f5a7e243771d073ed49326f80ffbd8d441f363d9c48b82d880524",
+  "registration": "1a3d2eec9a2e9a5c6035f352feddab06013689c91572c5d727bdb547e6c2c432"
+}

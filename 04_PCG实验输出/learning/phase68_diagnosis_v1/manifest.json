@@ -1,0 +1,12 @@
+{
+  "formal_requests": 0,
+  "new_evaluations": 0,
+  "geometry_only_replay": true,
+  "code_sha256": "868c46ba295951ccc9c2fa6b23ed070802d432d8afeb36806f3efc13c05a6a4f",
+  "rows": 91,
+  "sources": {
+    "phase6_pcgrl_two_step_v1": "3f0a9af67527a390f8b9d6c52c81aa69ecca6370f4a76573985e320ece5fc826",
+    "phase6_paired_edits_measured_v1": "45e82f8142364fe114eb8afc1a07bb61a346f4beac575b8a678e04084ad65c38",
+    "phase6_contextual_bandit_v1": "a36dc027fde126f6d420913a58dedbdee8c622acc35949498190c8589ab0c2d9"
+  }
+}

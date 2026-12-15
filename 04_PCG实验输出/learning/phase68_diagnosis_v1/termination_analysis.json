@@ -1,0 +1,369 @@
+{
+  "paths": [
+    {
+      "seed": 1909264647,
+      "stop_state_layout": "18514ee85c23dd3048f7e8c61cf7dc2b941ebe7fe1a972912dc43e8781d89f9e",
+      "decision": "unseen_state_greedy",
+      "stop_estimate": null,
+      "candidates": [
+        {
+          "arm": "opening",
+          "operation": [
+            "shift_opening",
+            "left_core",
+            "left_upper"
+          ],
+          "layout_hash": "98f32f4e7c6509cdc2707ee3513c7ddb7cb28d654ef9fb62682058bb78777eaf",
+          "net_proxy_gain": -0.003,
+          "measured_increment": -0.006928934815634641,
+          "learned": null
+        }
+      ]
+    },
+    {
+      "seed": 843385163,
+      "stop_state_layout": "cac4fd5459b91a7972e4eea2cb7c7999c7f76c8e35b11059d338a8aae8d4f640",
+      "decision": "unseen_state_greedy",
+      "stop_estimate": null,
+      "candidates": [
+        {
+          "arm": "opening",
+          "operation": [
+            "shift_opening",
+            "east_high",
+            "east_low"
+          ],
+          "layout_hash": "a7f633c3e9c320717be43652e4c23cd8c2c8245fee34b7531908d7c4b8a77fb0",
+          "net_proxy_gain": -0.003,
+          "measured_increment": null,
+          "learned": null
+        },
+        {
+          "arm": "partition",
+          "operation": [
+            "move_partition",
+            "left_inner",
+            "left_low"
+          ],
+          "layout_hash": "38045b69e0b73acbf392180931c5dd18f3a333b29a1646f2d684f73f8caf95e7",
+          "net_proxy_gain": -0.003,
+          "measured_increment": null,
+          "learned": null
+        },
+        {
+          "arm": "topology",
+          "operation": [
+            "merge",
+            "left_inner",
+            "left_low"
+          ],
+          "layout_hash": "805b431bf2b7200fc1a0a765fe11c10986bb1c21e8e7b5f7f69ce12d52c9ca2d",
+          "net_proxy_gain": -0.06996428571428559,
+          "measured_increment": null,
+          "learned": null
+        }
+      ]
+    },
+    {
+      "seed": 256000954,
+      "stop_state_layout": "f50000d270b7b362e0f9073870063471519f8ef58702ab6ad6abfe3d8f583f38",
+      "decision": "learned",
+      "stop_estimate": {
+        "state": [
+          1,
+          3,
+          2,
+          1,
+          1,
+          15
+        ],
+        "action": 0,
+        "value": 0.0,
+        "visits": 11
+      },
+      "candidates": [
+        {
+          "arm": "opening",
+          "operation": [
+            "shift_opening",
+            "left_low",
+            "left_upper"
+          ],
+          "layout_hash": "5cea6c914f3f38450bb0f92f74bb427b1a21c7bb4de452b9395c4b4a9f3e31bc",
+          "net_proxy_gain": -0.003,
+          "measured_increment": -0.04205358325986072,
+          "learned": {
+            "state": [
+              1,
+              3,
+              2,
+              1,
+              1,
+              15
+            ],
+            "action": 1,
+            "value": -0.00105,
+            "visits": 1
+          }
+        },
+        {
+          "arm": "partition",
+          "operation": [
+            "move_partition",
+            "east_high",
+            "east_low"
+          ],
+          "layout_hash": "5586572bb986891e1cafebd878845b6dd861d82c6a8f349f52af1dd41f5e5f54",
+          "net_proxy_gain": -0.003,
+          "measured_increment": null,
+          "learned": {
+            "state": [
+              1,
+              3,
+              2,
+              1,
+              1,
+              15
+            ],
+            "action": 2,
+            "value": -0.00105,
+            "visits": 1
+          }
+        },
+        {
+          "arm": "topology",
+          "operation": [
+            "seal_connection",
+            "left_core",
+            "left_upper"
+          ],
+          "layout_hash": "c2b3ef4c9cb2af7d00346bb7070fa2ea0a9194a3b62a8517f0d957e6f1fbfa71",
+          "net_proxy_gain": -0.20299999999999996,
+          "measured_increment": -0.03585479365457962,
+          "learned": {
+            "state": [
+              1,
+              3,
+              2,
+              1,
+              1,
+              15
+            ],
+            "action": 3,
+            "value": -0.0448,
+            "visits": 1
+          }
+        }
+      ]
+    },
+    {
+      "seed": 1526414479,
+      "stop_state_layout": "8aaa67feb2dd23c541f63a36c165ef9103e6ceea37d699130a25ce9371308d06",
+      "decision": "unseen_state_greedy",
+      "stop_estimate": null,
+      "candidates": [
+        {
+          "arm": "opening",
+          "operation": [
+            "shift_opening",
+            "east_high",
+            "east_low"
+          ],
+          "layout_hash": "e7405be25d7dfb2067b7ae9f00d011a91aa49ddad84648ae407ef2695cddd97a",
+          "net_proxy_gain": -0.003,
+          "measured_increment": 0.0,
+          "learned": null
+        },
+        {
+          "arm": "partition",
+          "operation": [
+            "move_partition",
+            "left_inner",
+            "left_low"
+          ],
+          "layout_hash": "1f43a157fad101b2d7baab28bc0d61928ee0c22e4fd40da3b6761ef2381fff21",
+          "net_proxy_gain": -0.003,
+          "measured_increment": 0.0,
+          "learned": null
+        }
+      ]
+    },
+    {
+      "seed": 1435041564,
+      "stop_state_layout": "9ff25ac374286349ede1df197ef2b4d1a80f1dfc1efac4f9a23a1a9d126ba433",
+      "decision": "learned",
+      "stop_estimate": {
+        "state": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          7
+        ],
+        "action": 0,
+        "value": 0.0,
+        "visits": 12
+      },
+      "candidates": [
+        {
+          "arm": "opening",
+          "operation": [
+            "shift_opening",
+            "east_high",
+            "east_low"
+          ],
+          "layout_hash": "c1c4e57c7e0e5865df2e7db4f26cda3a5e85fb9a61cec5815e85d00227b9476c",
+          "net_proxy_gain": -0.003,
+          "measured_increment": null,
+          "learned": {
+            "state": [
+              1,
+              2,
+              2,
+              2,
+              2,
+              7
+            ],
+            "action": 1,
+            "value": -0.00105,
+            "visits": 1
+          }
+        },
+        {
+          "arm": "partition",
+          "operation": [
+            "move_partition",
+            "east_high",
+            "east_low"
+          ],
+          "layout_hash": "fcecc6d4daf74e1161b8f326bebd69b23a9cdd116b8cc8dff35f2a9ad5af6ba2",
+          "net_proxy_gain": -0.003,
+          "measured_increment": null,
+          "learned": null
+        }
+      ]
+    },
+    {
+      "seed": 1538435548,
+      "stop_state_layout": "52cf8a97572b4ebd0817441e3ab3ffda6516a347b643d8b855cd1bfa7519808a",
+      "decision": "learned",
+      "stop_estimate": {
+        "state": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          7
+        ],
+        "action": 0,
+        "value": 0.0,
+        "visits": 10
+      },
+      "candidates": [
+        {
+          "arm": "opening",
+          "operation": [
+            "shift_opening",
+            "east_high",
+            "east_low"
+          ],
+          "layout_hash": "e76d3f766221ca1a2aab77d330edae2301927edb3b2be13c5222aedcefe67c3d",
+          "net_proxy_gain": -0.003,
+          "measured_increment": null,
+          "learned": {
+            "state": [
+              1,
+              2,
+              1,
+              2,
+              2,
+              7
+            ],
+            "action": 1,
+            "value": -0.0017325,
+            "visits": 2
+          }
+        },
+        {
+          "arm": "partition",
+          "operation": [
+            "move_partition",
+            "east_high",
+            "east_low"
+          ],
+          "layout_hash": "907b1544be5eeb1ba51f9bfabf526dc15c7db8a912f9601f1c8579723cdf1c89",
+          "net_proxy_gain": -0.003,
+          "measured_increment": null,
+          "learned": {
+            "state": [
+              1,
+              2,
+              1,
+              2,
+              2,
+              7
+            ],
+            "action": 2,
+            "value": -0.0017325,
+            "visits": 2
+          }
+        }
+      ]
+    },
+    {
+      "seed": 1364618555,
+      "stop_state_layout": "0c2bed21241417c31c8b86c12183c4fe421512e734ca24b592e4c0dd0973caf0",
+      "decision": "unseen_state_greedy",
+      "stop_estimate": null,
+      "candidates": [
+        {
+          "arm": "opening",
+          "operation": [
+            "shift_opening",
+            "east_high",
+            "east_low"
+          ],
+          "layout_hash": "6a522eddcb26545b075aa4c9f3264210c80b2faa1b1140644876f8dcc6bfac74",
+          "net_proxy_gain": -0.003,
+          "measured_increment": null,
+          "learned": null
+        },
+        {
+          "arm": "topology",
+          "operation": [
+            "merge",
+            "left_inner",
+            "left_low"
+          ],
+          "layout_hash": "22cba5b8b3ee2943cdf2563d64764e930a2a1ba1fa75725fc148604de9dab0f5",
+          "net_proxy_gain": -0.03201785714285721,
+          "measured_increment": 0.014339864293266877,
+          "learned": null
+        }
+      ]
+    },
+    {
+      "seed": 878630612,
+      "stop_state_layout": "6279c0028b347220a19cc8c95d9c146c62dbb912e55356f957f83bdb862953a7",
+      "decision": "unseen_state_greedy",
+      "stop_estimate": null,
+      "candidates": [
+        {
+          "arm": "opening",
+          "operation": [
+            "shift_opening",
+            "east_high",
+            "east_low"
+          ],
+          "layout_hash": "97c23015f50bee6f96d88853f7d9f212d5971b03794a3589e5d1fec1707ec03b",
+          "net_proxy_gain": -0.003,
+          "measured_increment": null,
+          "learned": null
+        }
+      ]
+    }
+  ],
+  "edit_cost": 0.003
+}

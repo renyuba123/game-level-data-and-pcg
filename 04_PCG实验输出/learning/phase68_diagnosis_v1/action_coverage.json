@@ -1,0 +1,46 @@
+{
+  "train": {
+    "states_with_offers": 25,
+    "statuses": {
+      "OFFERED": 54,
+      "INVALID": 21
+    },
+    "concrete_offers_by_family": {
+      "opening": 25,
+      "partition": 25,
+      "topology": 25
+    },
+    "distinct_targets": 6,
+    "realized_offers": 54,
+    "repeat_layout_offers": 0,
+    "operation_attempts": {
+      "shift_opening": 25,
+      "move_partition": 25,
+      "seal_connection": 7,
+      "merge": 13,
+      "split": 5
+    }
+  },
+  "test": {
+    "states_with_offers": 22,
+    "statuses": {
+      "OFFERED": 48,
+      "INVALID": 18
+    },
+    "concrete_offers_by_family": {
+      "opening": 22,
+      "partition": 22,
+      "topology": 22
+    },
+    "distinct_targets": 5,
+    "realized_offers": 48,
+    "repeat_layout_offers": 1,
+    "operation_attempts": {
+      "shift_opening": 22,
+      "move_partition": 22,
+      "merge": 14,
+      "seal_connection": 2,
+      "split": 6
+    }
+  }
+}
