@@ -19,7 +19,11 @@ def load(directory, summary_hash, bundle_hash):
         raise ValueError("建筑布局档案校验失败")
     bundle = json.loads(gzip.decompress(raw))
     summary = (directory/"summary.json").read_bytes()
-    if sha256(summary).hexdigest()!=summary_hash or bundle["summary_sha256"]!=summary_hash:
+    if sha256(summary).hexdigest() != summary_hash:
+        raise ValueError("Summary changed during read")
+    # Git can normalize the original Windows line endings on Linux.
+    windows = summary.replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
+    if bundle["summary_sha256"] not in {summary_hash, sha256(windows).hexdigest()}:
         raise ValueError("布局与请求清单版本不一致")
     return bundle,json.loads(summary)
 
