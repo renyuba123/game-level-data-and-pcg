@@ -153,7 +153,7 @@ def admission(root):
 
 
 def render_learning(root=LEARNING):
-    page = st.selectbox('学习实验', list(PAGES), key='phase6_page')
+    page = st.selectbox('学习实验', [k for k, folder in PAGES.items() if (root / folder).is_dir()], key='phase6_page')
     archive = root / PAGES[page]
     try:
         if page == '接入结果':
